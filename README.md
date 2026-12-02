@@ -4,7 +4,7 @@ Every awesome list on every topic, including awesome lists of awesome lists, upd
 
 This list was generated automatically from [awesome.ecosyste.ms](https://awesome.ecosyste.ms/), an open API service indexing awesome lists of open source software. It includes every eligible awesome list with at least 30 items and a description. Within each section, lists are grouped by star count (1,000–9,999, 100–999, 10–99, and so on), highest groups first, then sorted alphabetically.
 
-Last generated: 2026-12-01, 9458 lists.
+Last generated: 2026-12-02, 9416 lists.
 
 ## Contents
 
@@ -39,7 +39,6 @@ Last generated: 2026-12-01, 9458 lists.
   * [Kotlin Lists](#kotlin-lists)
   * [Lua Lists](#lua-lists)
   * [Mathematica Lists](#mathematica-lists)
-  * [Mojo Lists](#mojo-lists)
   * [Monkey C Lists](#monkey-c-lists)
   * [MoonBit Lists](#moonbit-lists)
   * [Motoko Lists](#motoko-lists)
@@ -55,7 +54,6 @@ Last generated: 2026-12-01, 9458 lists.
   * [Python Lists](#python-lists)
   * [R Lists](#r-lists)
   * [Racket Lists](#racket-lists)
-  * [Roc Lists](#roc-lists)
   * [Ruby Lists](#ruby-lists)
   * [Rust Lists](#rust-lists)
   * [Scala Lists](#scala-lists)
@@ -258,7 +256,6 @@ Last generated: 2026-12-01, 9458 lists.
   * [EPICS Topic Lists](#epics-topic-lists)
   * [EPITECH Topic Lists](#epitech-topic-lists)
   * [Erlang Topic Lists](#erlang-topic-lists)
-  * [ESLint Topic Lists](#eslint-topic-lists)
   * [Esolang Topic Lists](#esolang-topic-lists)
   * [ESP32 Topic Lists](#esp32-topic-lists)
   * [Ethereum Topic Lists](#ethereum-topic-lists)
@@ -293,7 +290,6 @@ Last generated: 2026-12-01, 9458 lists.
   * [Game Development Topic Lists](#game-development-topic-lists)
   * [Game engine Topic Lists](#game-engine-topic-lists)
   * [GameMaker Studio Topic Lists](#gamemaker-studio-topic-lists)
-  * [gatsby Topic Lists](#gatsby-topic-lists)
   * [Generative Adversarial Network Topic Lists](#generative-adversarial-network-topic-lists)
   * [Generative AI Topic Lists](#generative-ai-topic-lists)
   * [Geocaching Topic Lists](#geocaching-topic-lists)
@@ -410,12 +406,10 @@ Last generated: 2026-12-01, 9458 lists.
   * [Monitoring Topic Lists](#monitoring-topic-lists)
   * [Mozilla Topic Lists](#mozilla-topic-lists)
   * [MQTT Topic Lists](#mqtt-topic-lists)
-  * [MySQL Topic Lists](#mysql-topic-lists)
   * [NASA Topic Lists](#nasa-topic-lists)
   * [NativeScript Topic Lists](#nativescript-topic-lists)
   * [NEO Topic Lists](#neo-topic-lists)
   * [Neovim Topic Lists](#neovim-topic-lists)
-  * [Nest Topic Lists](#nest-topic-lists)
   * [Network Topic Lists](#network-topic-lists)
   * [Neural Network Topic Lists](#neural-network-topic-lists)
   * [Next Topic Lists](#next-topic-lists)
@@ -428,7 +422,6 @@ Last generated: 2026-12-01, 9458 lists.
   * [Notion Topic Lists](#notion-topic-lists)
   * [npm Topic Lists](#npm-topic-lists)
   * [NumPy Topic Lists](#numpy-topic-lists)
-  * [Nuxt.js Topic Lists](#nuxtjs-topic-lists)
   * [Nvidia Topic Lists](#nvidia-topic-lists)
   * [Obsidian Topic Lists](#obsidian-topic-lists)
   * [OCaml Topic Lists](#ocaml-topic-lists)
@@ -638,23 +631,23 @@ Last generated: 2026-12-01, 9458 lists.
 
 ## Lists of Lists
 
-* [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,877 | 🐛 102 | 📅 2026-09-02 - 😎 Awesome lists about all kinds of interesting topics \[NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones].
-* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,819 | 🐛 68 | 🌐 Ruby | 📅 2024-06-02 - A curated list of awesome awesomeness.
-* [lists](https://github.com/jnv/lists) ⭐ 11,692 | 🐛 15 | 📅 2026-11-05 - The definitive list of lists (of lists) curated on GitHub and elsewhere.
-* [awesome\_qt\_learning](https://github.com/0voice/awesome_qt_learning) ⭐ 976 | 🐛 0 | 📅 2025-09-09 - 2025年 qt 开发最新总结，提供全面的 qt 开发学习资源，涵盖从基础知识到实战项目的资料、文献、书籍、项目和示例，帮助你快速入门并逐步进阶，持续更新维护中！.
-* [awesome-projects](https://github.com/imq/awesome-projects) ⭐ 484 | 🐛 5 | 🌐 HTML | 📅 2026-11-15 - A curated list of amazingly projects.
+* [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,564 | 🐛 102 | 📅 2026-09-02 - 😎 Awesome lists about all kinds of interesting topics \[NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones].
+* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,821 | 🐛 68 | 🌐 Ruby | 📅 2024-06-02 - A curated list of awesome awesomeness.
+* [lists](https://github.com/jnv/lists) ⭐ 11,696 | 🐛 16 | 📅 2026-11-05 - The definitive list of lists (of lists) curated on GitHub and elsewhere.
+* [awesome\_qt\_learning](https://github.com/0voice/awesome_qt_learning) ⭐ 975 | 🐛 0 | 📅 2025-09-09 - 2025年 qt 开发最新总结，提供全面的 qt 开发学习资源，涵盖从基础知识到实战项目的资料、文献、书籍、项目和示例，帮助你快速入门并逐步进阶，持续更新维护中！.
+* [awesome-projects](https://github.com/imq/awesome-projects) ⭐ 485 | 🐛 5 | 🌐 HTML | 📅 2026-11-15 - A curated list of amazingly projects.
 * [awesome-cn](https://github.com/gamedilong/awesome-cn) ⭐ 133 | 🐛 0 | 📅 2020-01-23 - Awesome项目中文翻译，提升查阅效率.
-* [more-awesome](https://github.com/0ex/more-awesome) ⭐ 122 | 🐛 7 | 🌐 Python | 📅 2026-12-01 - An extensive list of "awesome" lists to help you find resources and starting points on every topic.
-* [awesome-awesome](https://github.com/coopermaa/awesome-awesome) ⭐ 93 | 🐛 0 | 📅 2019-11-22 - Awesome collection of awesome lists.
+* [more-awesome](https://github.com/0ex/more-awesome) ⭐ 122 | 🐛 7 | 🌐 Python | 📅 2026-12-02 - An extensive list of "awesome" lists to help you find resources and starting points on every topic.
+* [awesome-awesome](https://github.com/coopermaa/awesome-awesome) ⭐ 93 | 🐛 1 | 📅 2019-11-22 - Awesome collection of awesome lists.
 * [fucking-awesome](https://github.com/Correia-jpv/fucking-awesome) ⭐ 54 | 🐛 2 | 📅 2026-11-16 - 😎 Awesome lists about all kinds of interesting topics. With repository stars⭐ and forks🍴.
 * [fucking-lists](https://github.com/Correia-jpv/fucking-lists) ⭐ 37 | 🐛 1 | 📅 2026-11-16 - The definitive list of lists (of lists) curated on GitHub and elsewhere. With repository stars⭐ and forks🍴.
 * [fucking-awesome-awesomeness](https://github.com/Correia-jpv/fucking-awesome-awesomeness) ⭐ 29 | 🐛 0 | 🌐 Ruby | 📅 2026-11-16 - A curated list of awesome awesomeness. With repository stars⭐ and forks🍴.
 * [awesome](https://github.com/wohugb/awesome) ⭐ 22 | 🐛 0 | 🌐 HTML | 📅 2017-03-20 - 赞表.
 * [awesome-repos](https://github.com/maheshndev/awesome-repos) ⭐ 9 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - Awesome Repositories - Explore top-rated GitHub repositories curated for developers—tools, libraries, and projects to boost productivity and learning in one place. Discover the best in open-source tech!
 * [collection](https://github.com/exajobs/collection) ⭐ 9 | 🐛 0 | 📅 2022-03-20 - Welcome to the definitive collection of collections (of collections) curated on GitHub and elsewhere.
-* [awesome-index](https://github.com/tamnd/awesome-index) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Auto-generated enriched index of sindresorhus/awesome — with stars, last update, commit counts, and more.
+* [awesome-index](https://github.com/tamnd/awesome-index) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Auto-generated enriched index of sindresorhus/awesome — with stars, last update, commit counts, and more.
 * [awesome-index](https://github.com/amrithasuresh/awesome-index) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-29 - 1,500+ curated awesome lists ranked by quality, trending activity, and recency. Auto-updated every Sunday via GitHub Actions.
-* [awesome-list-for-all-awesome-lists](https://github.com/achingachris/awesome-list-for-all-awesome-lists) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A comprehensive list of repositories named awesome or awesome-list.
+* [awesome-list-for-all-awesome-lists](https://github.com/achingachris/awesome-list-for-all-awesome-lists) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - A comprehensive list of repositories named awesome or awesome-list.
 * [awesome](https://github.com/egnd/awesome) ⭐ 1 | 🐛 0 | 🌐 Makefile | 📅 2023-04-06 - Awesome lists about all kinds of interesting topics.
 * [awesome-cn](https://github.com/iphpjs/awesome-cn) ⭐ 1 | 🐛 0 | 📅 2018-10-28 - Awesome精选列表.
 * [awesome-list](https://github.com/tehruhn/awesome-list) ⭐ 1 | 🐛 0 | 📅 2018-05-28 - Awesome list of awesome lists.
@@ -686,36 +679,35 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### C Lists
 
-* [awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero) ⭐ 24,799 | 🐛 18 | 📅 2024-09-27 - 🐬 A collection of awesome resources for the Flipper Zero device.
-* [awesome-c](https://github.com/uhub/awesome-c) ⭐ 2,251 | 🐛 0 | 📅 2026-11-12 - A curated list of awesome C frameworks, libraries and software.
+* [awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero) ⭐ 24,808 | 🐛 18 | 📅 2024-09-27 - 🐬 A collection of awesome resources for the Flipper Zero device.
+* [awesome-c](https://github.com/uhub/awesome-c) ⭐ 2,252 | 🐛 0 | 📅 2026-11-12 - A curated list of awesome C frameworks, libraries and software.
 * [Mac-QuickLook](https://github.com/haokaiyang/Mac-QuickLook) ⭐ 1,478 | 🐛 6 | 🌐 CSS | 📅 2026-04-01 - QuickLook plugins and packages.
 * [awesome-nginx](https://github.com/agile6v/awesome-nginx) ⭐ 1,303 | 🐛 6 | 🌐 C | 📅 2026-12-01 - A curated list of awesome Nginx distributions, 3rd party modules, Active developers, etc. :octocat:.
-* [awesome-embedded-software](https://github.com/iDoka/awesome-embedded-software) ⭐ 1,157 | 🐛 0 | 📅 2026-11-17 - :stars: List of software (HW interfaces, libs, protocols, etc) specifically suitable for resource-constrained Embedded Systems (low-memory and low-power) like 8-bit, 16-bit and 32-bit microcontrollers.
+* [awesome-embedded-software](https://github.com/iDoka/awesome-embedded-software) ⭐ 1,159 | 🐛 0 | 📅 2026-11-17 - :stars: List of software (HW interfaces, libs, protocols, etc) specifically suitable for resource-constrained Embedded Systems (low-memory and low-power) like 8-bit, 16-bit and 32-bit microcontrollers.
 * [awesome-c-preprocessor](https://github.com/Hirrolot/awesome-c-preprocessor) ⭐ 421 | 🐛 2 | 📅 2025-07-17 - A list of awesome C preprocessor stuff.
-* [fucking-awesome-flipperzero](https://github.com/Correia-jpv/fucking-awesome-flipperzero) ⭐ 416 | 🐛 1 | 📅 2026-11-16 - 🐬 A collection of awesome resources for the Flipper Zero device. With repository stars⭐ and forks🍴.
+* [fucking-awesome-flipperzero](https://github.com/Correia-jpv/fucking-awesome-flipperzero) ⭐ 417 | 🐛 1 | 📅 2026-11-16 - 🐬 A collection of awesome resources for the Flipper Zero device. With repository stars⭐ and forks🍴.
 * [awesome-zephyr-rtos](https://github.com/golioth/awesome-zephyr-rtos) ⭐ 231 | 🐛 2 | 📅 2026-09-08 - 🪁 A curated list of awesome projects and resources for the Zephyr RTOS project.
 * [AwesomeCompiler](https://github.com/BaseMax/AwesomeCompiler) ⭐ 115 | 🐛 1 | 📅 2019-06-21 - The Big list of the GitHub, open-source compilers.
 * [AwesomeInterpreter](https://github.com/BaseMax/AwesomeInterpreter) ⭐ 83 | 🐛 0 | 📅 2026-05-04 - The Big list of the GitHub, open-source interpreters.
-* [awesome-mcu-embedded](https://github.com/mintisan/awesome-mcu-embedded) ⭐ 36 | 🐛 1 | 📅 2026-03-17 - A curated list of awesome libraries, tutorials, projects and other related to MCU Embedded domain(almost C language). This repository aims to be a comprehensive and organized collection that will help MCU embedded developers in the world!
+* [awesome-mcu-embedded](https://github.com/mintisan/awesome-mcu-embedded) ⭐ 37 | 🐛 1 | 📅 2026-03-17 - A curated list of awesome libraries, tutorials, projects and other related to MCU Embedded domain(almost C language). This repository aims to be a comprehensive and organized collection that will help MCU embedded developers in the world!
 * [awesome-mongoose-os](https://github.com/tripflex/awesome-mongoose-os) ⭐ 29 | 🐛 4 | 🌐 JavaScript | 📅 2022-12-06 - A curated list of Awesome Resources for Mongoose OS.
 * [awesome-emscripten](https://github.com/midzer/awesome-emscripten) ⭐ 26 | 🐛 0 | 📅 2025-10-27 - Curated list of awesome Emscripten ports (Apps, Games, Libraries).
 * [awesome-rt-thread](https://github.com/luhuadong/awesome-rt-thread) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2024-05-13 - 🚀 A curated list of awesome RT-Thread projects and resources.
 * [awesome-flipperzero-i18n](https://github.com/kalicyh/awesome-flipperzero-i18n) ⭐ 19 | 🐛 0 | 🌐 JavaScript | 📅 2024-09-04 - 🐬 A collection of awesome resources for the Flipper Zero device. 🐬 一系列针对 Flipper Zero 设备的精彩资源。.
-* [awesome-systemd](https://github.com/firasuke/awesome-systemd) ⭐ 15 | 🐛 0 | 📅 2026-09-11 - A curated list of awesome systemd-like projects.
 * [awesome-nginx](https://github.com/getpagespeed/awesome-nginx) ⭐ 3 | 🐛 2 | 🌐 Python | 📅 2026-11-24 - Curated list of production-grade NGINX modules, tools, distributions and learning resources, by GetPageSpeed.
 * [awesome-php-extensions](https://github.com/ljjsimon/awesome-php-extensions) - Collect awesome php extensions.
 
 ### C# Lists
 
-* [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,746 | 🐛 241 | 📅 2026-03-26 - A collection of awesome .NET libraries, tools, frameworks and software.
+* [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,748 | 🐛 242 | 📅 2026-03-26 - A collection of awesome .NET libraries, tools, frameworks and software.
 * [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,471 | 🐛 236 | 🌐 C# | 📅 2026-02-27 - :honeybee: A collection of awesome .NET core libraries, tools, frameworks and software.
-* [awesome-blazor](https://github.com/AdrienTorris/awesome-blazor) ⭐ 9,399 | 🐛 91 | 📅 2026-11-23 - Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly.
-* [awesome-unity-open-source-on-github](https://github.com/baba-s/awesome-unity-open-source-on-github) ⭐ 4,489 | 🐛 19 | 📅 2026-02-02 - A categorized collection of awesome Unity open source on GitHub (800+).
-* [awesome-avalonia](https://github.com/AvaloniaCommunity/awesome-avalonia) ⭐ 3,267 | 🐛 68 | 📅 2026-04-24 - A collection of interesting libraries and tools for Avalonia project.
+* [awesome-blazor](https://github.com/AdrienTorris/awesome-blazor) ⭐ 9,400 | 🐛 91 | 📅 2026-11-23 - Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly.
+* [awesome-unity-open-source-on-github](https://github.com/baba-s/awesome-unity-open-source-on-github) ⭐ 4,490 | 🐛 19 | 📅 2026-02-02 - A categorized collection of awesome Unity open source on GitHub (800+).
+* [awesome-avalonia](https://github.com/AvaloniaCommunity/awesome-avalonia) ⭐ 3,269 | 🐛 68 | 📅 2026-04-24 - A collection of interesting libraries and tools for Avalonia project.
 * [awesome-unity3d](https://github.com/insthync/awesome-unity3d) ⭐ 2,755 | 🐛 1 | 📅 2026-11-30 - A categorized collection of awesome opensource unity3d repos.
-* [awesome-dotnet-maui](https://github.com/jsuarezruiz/awesome-dotnet-maui) ⭐ 2,671 | 🐛 18 | 📅 2025-10-20 - A curated list of awesome .NET MAUI libraries and resources.
-* [csharp-source-generators](https://github.com/amis92/csharp-source-generators) ⭐ 2,419 | 🐛 8 | 📅 2026-09-02 - A list of C# Source Generators (not necessarily awesome) and associated resources: articles, talks, demos.
-* [awesome-opensource-unity](https://github.com/StefanoCecere/awesome-opensource-unity) ⭐ 2,330 | 🐛 11 | 📅 2026-02-18 - A list of curated opensource Unity packages for future proof Game Developers.
+* [awesome-dotnet-maui](https://github.com/jsuarezruiz/awesome-dotnet-maui) ⭐ 2,671 | 🐛 20 | 📅 2025-10-20 - A curated list of awesome .NET MAUI libraries and resources.
+* [csharp-source-generators](https://github.com/amis92/csharp-source-generators) ⭐ 2,418 | 🐛 8 | 📅 2026-09-02 - A list of C# Source Generators (not necessarily awesome) and associated resources: articles, talks, demos.
+* [awesome-opensource-unity](https://github.com/StefanoCecere/awesome-opensource-unity) ⭐ 2,333 | 🐛 11 | 📅 2026-02-18 - A list of curated opensource Unity packages for future proof Game Developers.
 * [awesome-wpf](https://github.com/Carlos487/awesome-wpf) ⭐ 2,176 | 🐛 6 | 🌐 C# | 📅 2026-10-10 - A collection of awesome WPF resources, libraries and UI controls.
 * [awesome-dotnet-core](https://github.com/jasonhua95/awesome-dotnet-core) ⭐ 2,075 | 🐛 6 | 🌐 C# | 📅 2024-06-14 - .NET Core库、工具、框架和软件的中文收录大全。 内容包括：库、工具、框架、模板引擎、身份认证、数据库、ORM框架、图片处理、文本处理、机器学习、日志、代码分析、教程等。.
 * [awesome-dotnet-cn](https://github.com/jobbole/awesome-dotnet-cn) ⭐ 1,772 | 🐛 7 | 📅 2022-12-06 - DotNet 资源大全中文版，内容包括：编译器、压缩、应用框架、应用模板、加密、数据库、反编译、IDE、日志、风格指南等。.
@@ -739,7 +731,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [system-architecture-awesome](https://github.com/jefersonsv/system-architecture-awesome) ⭐ 27 | 🐛 0 | 📅 2019-04-08 - A collection of awesome system architecture.
 * [awesome-dnn](https://github.com/DnnFree/awesome-dnn) ⭐ 21 | 🐛 0 | 📅 2025-05-20 - Awesome things related to DNN (DotNetNuke).
 * [awsome-dotnet](https://github.com/stackdev19/awsome-dotnet) ⭐ 20 | 🐛 0 | 📅 2022-07-04 - About A collection of awesome .NET libraries, tools, frameworks and software.
-* [awesome-dotnet](https://github.com/ElliotOne/awesome-dotnet) ⭐ 18 | 🐛 0 | 📅 2026-11-08 - A collection of awesome .NET libraries, frameworks and tools.
+* [awesome-dotnet](https://github.com/ElliotOne/awesome-dotnet) ⭐ 19 | 🐛 0 | 📅 2026-11-08 - A collection of awesome .NET libraries, frameworks and tools.
 * [fucking-awesome-dotnet](https://github.com/correia-jpv/fucking-awesome-dotnet) ⭐ 15 | 🐛 0 | 📅 2026-11-16 - A collection of awesome .NET libraries, tools, frameworks and software. 😎 Awesome lists about all kinds of interesting topics. With repository stars⭐ and forks🍴.
 * [Awesome-Unity](https://github.com/zhenhaiwang/Awesome-Unity) ⭐ 14 | 🐛 0 | 📅 2025-08-11 - List of game frameworks programming resources for Unity.
 * [awesome-reference-tools](https://github.com/HaraHeique/awesome-reference-tools) ⭐ 2 | 🐛 0 | 📅 2025-11-13 - A collection of awesome packages, libraries, tools, frameworks and software reference links.
@@ -754,16 +746,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### C++ Lists
 
-* [awesome-cpp](https://github.com/fffaraz/awesome-cpp) ⭐ 74,722 | 🐛 285 | 📅 2026-11-30 - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-. stuff.
-* [awesome-cpp-cn](https://github.com/jobbole/awesome-cpp-cn) ⭐ 11,230 | 🐛 12 | 📅 2023-12-28 - C++ 资源大全中文版，标准库、Web应用框架、人工智能、数据库、图片处理、机器学习、日志、代码分析等。由「开源前哨」和「CPP开发者」微信公号团队维护更新。.
-* [awesome-hpp](https://github.com/p-ranav/awesome-hpp) ⭐ 4,194 | 🐛 25 | 📅 2025-11-06 - A curated list of awesome header-only C++ libraries.
-* [awesome-game-security](https://github.com/gmh5225/awesome-game-security) ⭐ 3,801 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - Awesome game security \[Welcome to PR].
+* [awesome-cpp](https://github.com/fffaraz/awesome-cpp) ⭐ 74,746 | 🐛 285 | 📅 2026-11-30 - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-. stuff.
+* [awesome-cpp-cn](https://github.com/jobbole/awesome-cpp-cn) ⭐ 11,229 | 🐛 12 | 📅 2023-12-28 - C++ 资源大全中文版，标准库、Web应用框架、人工智能、数据库、图片处理、机器学习、日志、代码分析等。由「开源前哨」和「CPP开发者」微信公号团队维护更新。.
+* [awesome-hpp](https://github.com/p-ranav/awesome-hpp) ⭐ 4,195 | 🐛 25 | 📅 2025-11-06 - A curated list of awesome header-only C++ libraries.
+* [awesome-game-security](https://github.com/gmh5225/awesome-game-security) ⭐ 3,805 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - Awesome game security \[Welcome to PR].
 * [awesome-qt-qml](https://github.com/mikalv/awesome-qt-qml) ⭐ 2,634 | 🐛 17 | 📅 2026-09-01 - A curated list of awesome Qt and QML libraries, resources, projects, and shiny things.
 * [AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev) ⭐ 2,105 | 🐛 1 | 🌐 Markdown | 📅 2026-11-26 - A curated list of awesome C++ (mainly) things for Game Development. Inspired by awesome-. stuff.
 * [awesome-unreal](https://github.com/insthync/awesome-unreal) ⭐ 1,640 | 🐛 2 | 📅 2026-12-01 - A categorized collection of awesome opensource Unreal Engine 4 and 5 repos.
-* [awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) ⭐ 1,631 | 🐛 6 | 📅 2026-11-21 - Actively maintained open-source game remakes.
+* [awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) ⭐ 1,634 | 🐛 3 | 📅 2026-12-01 - Actively maintained open-source game remakes.
 * [awesome\_c-cpp\_projects](https://github.com/0voice/awesome_c-cpp_projects) ⭐ 1,536 | 🐛 0 | 🌐 C++ | 📅 2025-08-08 - 2025年 最新收录整理 500+ 个高质量的 C/C++ 项目，包括但不限于核心开发、基础工具、系统与并发、系统编程、图形处理、网络通信、数据处理、应用框架、开源工具、嵌入式开发等多个领域。适合学习、参考和实战。.
-* [awesome-juce](https://github.com/sudara/awesome-juce) ⭐ 1,368 | 🐛 15 | 🌐 Ruby | 📅 2026-10-19 - A curated list of JUCE modules, templates, plugins, oh my!
+* [awesome-juce](https://github.com/sudara/awesome-juce) ⭐ 1,369 | 🐛 15 | 🌐 Ruby | 📅 2026-10-19 - A curated list of JUCE modules, templates, plugins, oh my!
 * [awesome-cpp](https://github.com/uhub/awesome-cpp) ⭐ 1,201 | 🐛 0 | 📅 2026-11-16 - A curated list of awesome C++ frameworks, libraries and software.
 * [Awesome-SLAM](https://github.com/SilenceOverflow/Awesome-SLAM) ⭐ 1,124 | 🐛 8 | 📅 2023-10-13 - A curated list of SLAM resources.
 * [awesome-ncnn](https://github.com/zchrissirhcz/awesome-ncnn) ⭐ 749 | 🐛 0 | 📅 2023-01-05 - 😎 A Collection of Awesome NCNN-based Projects.
@@ -774,7 +766,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-ncnn](https://github.com/umitkacar/awesome-ncnn) ⭐ 18 | 🐛 0 | 📅 2025-11-10 - NCNN Framework: High-performance neural network inference for mobile, embedded, and edge AI deployment.
 * [awesome-modern-cpp](https://github.com/uchenily/awesome-modern-cpp) ⭐ 9 | 🐛 0 | 🌐 C++ | 📅 2025-09-14 - A collection of modern C++ libraries, including the most basic usage.
 * [awesome-robotics](https://github.com/edwardtay/awesome-robotics) ⭐ 8 | 🐛 1 | 📅 2026-11-30 - A curated list of 170+ robotics frameworks, simulators, tools, and platforms.
-* [fucking-awesome-cpp](https://github.com/Correia-jpv/fucking-awesome-cpp) ⭐ 7 | 🐛 1 | 📅 2026-11-22 - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. With repository stars⭐ and forks🍴.
+* [fucking-awesome-cpp](https://github.com/Correia-jpv/fucking-awesome-cpp) ⭐ 7 | 🐛 1 | 📅 2026-12-02 - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. With repository stars⭐ and forks🍴.
 * [awesome-arduino](https://github.com/storbukas/awesome-arduino) ⭐ 2 | 🐛 0 | 📅 2021-02-08 - A curated list of awesome Arduino libraries, hardware and projects.
 * [awesome-code-for-gamedev](https://github.com/wdshin/awesome-code-for-gamedev) ⭐ 1 | 🐛 0 | 📅 2021-07-26 - A curated list of awesome (cpp,go,rust,c#) libraries,frameworks,softwares for game development IMHO.
 * [awesomecpp](https://github.com/ortfero/awesomecpp) ⭐ 1 | 🐛 0 | 📅 2023-11-27 - Awesome C++ Libraries.
@@ -795,25 +787,25 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Crystal Lists
 
-* [awesome-crystal](https://github.com/veelenga/awesome-crystal) ⭐ 3,576 | 🐛 2 | 🌐 Crystal | 📅 2026-11-23 - :gem: A collection of awesome Crystal libraries, tools, frameworks and software.
+* [awesome-crystal](https://github.com/veelenga/awesome-crystal) ⭐ 3,575 | 🐛 2 | 🌐 Crystal | 📅 2026-11-23 - :gem: A collection of awesome Crystal libraries, tools, frameworks and software.
 * [awesome-crystal](https://github.com/eric-erki/awesome-crystal) ⭐ 1 | 🐛 0 | 🌐 Crystal | 📅 2020-02-02 - A collection of awesome Crystal libraries, tools, frameworks and software.
 * [awesome-crystal](https://github.com/sara0871/awesome-crystal) ⭐ 1 | 🐛 1 | 🌐 Crystal | 📅 2018-08-13 -
 
 ### CSS Lists
 
-* [awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian) ⭐ 9,571 | 🐛 75 | 🌐 CSS | 📅 2024-04-06 - 🕶️ Awesome stuff for Obsidian.
-* [awesome-omarchy](https://github.com/aorumbayev/awesome-omarchy) ⭐ 747 | 🐛 13 | 🌐 HTML | 📅 2026-11-16 - ⚡A curated list of awesome omarchy resources.
+* [awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian) ⭐ 9,573 | 🐛 75 | 🌐 CSS | 📅 2024-04-06 - 🕶️ Awesome stuff for Obsidian.
+* [awesome-omarchy](https://github.com/aorumbayev/awesome-omarchy) ⭐ 747 | 🐛 6 | 🌐 HTML | 📅 2026-12-02 - ⚡A curated list of awesome omarchy resources.
 * [awesome-css-only](https://github.com/refusado/awesome-css-only) ⭐ 39 | 🐛 1 | 📅 2023-10-03 - An awesome & curated list of beautiful projects made with pure CSS!
 
 ### D Lists
 
-* [awesome-d](https://github.com/dlang-community/awesome-d) ⭐ 770 | 🐛 3 | 🌐 D | 📅 2026-11-05 - A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python.
+* [awesome-d](https://github.com/dlang-community/awesome-d) ⭐ 771 | 🐛 3 | 🌐 D | 📅 2026-11-05 - A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python.
 
 ### Dart Lists
 
-* [awesome-flutter-cn](https://github.com/crazycodeboy/awesome-flutter-cn) ⭐ 3,826 | 🐛 9 | 📅 2023-05-21 - 一个很棒的Flutter学习资源，官方教程，插件，工具，文章，App，视频教程等的资源列表.
+* [awesome-flutter-cn](https://github.com/crazycodeboy/awesome-flutter-cn) ⭐ 3,827 | 🐛 9 | 📅 2023-05-21 - 一个很棒的Flutter学习资源，官方教程，插件，工具，文章，App，视频教程等的资源列表.
 * [awesome-flutter](https://github.com/nepaul/awesome-flutter) ⭐ 769 | 🐛 2 | 📅 2025-04-13 - 💗 A curated list of awesome Flutter libraries, tools, tutorials, articles and more. All you should know about Flutter development!
-* [awesome-flutter-cn](https://github.com/osoutpost/awesome-flutter-cn) ⭐ 293 | 🐛 1 | 📅 2022-07-13 - Flutter 资源大全中文版。包括：组件、导航、模板、插件、框架和引擎等.
+* [awesome-flutter-cn](https://github.com/osoutpost/awesome-flutter-cn) ⭐ 294 | 🐛 1 | 📅 2022-07-13 - Flutter 资源大全中文版。包括：组件、导航、模板、插件、框架和引擎等.
 * [awesome-open-source-flutter-applications](https://github.com/jagdish-pulpet/awesome-open-source-flutter-applications) ⭐ 4 | 🐛 1 | 📅 2025-02-26 - This repository is a curated collection of amazing open-source applications written in Flutter framework. Whether you're looking for inspiration, learning resources, or just want to explore what others have built with Flutter, this is the perfect place for you!
 * [awesome-dart](https://github.com/mimzychou/awesome-dart) ⭐ 1 | 🐛 1 | 📅 2016-08-29 - A curated list of Dart code and resources, inspired by awesome lists.
 * [awesome-flutter](https://github.com/phamios/awesome-flutter) ⭐ 0 | 🐛 0 | 📅 2019-05-30 - Awesome-flutter.
@@ -840,54 +832,55 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### F# Lists
 
-* [awesome-fsharp](https://github.com/fsprojects/awesome-fsharp) ⭐ 1,442 | 🐛 7 | 🌐 F# | 📅 2026-11-07 - A curated list of awesome F# frameworks, libraries, software and resources.
+* [awesome-fsharp](https://github.com/fsprojects/awesome-fsharp) ⭐ 1,443 | 🐛 7 | 🌐 F# | 📅 2026-11-07 - A curated list of awesome F# frameworks, libraries, software and resources.
 * [awesome-websharper](https://github.com/Tarmil/awesome-websharper) ⭐ 108 | 🐛 1 | 📅 2021-01-09 - Awesome links for WebSharper.
 
 ### GDScript Lists
 
-* [awesome-godot](https://github.com/Calinou/awesome-godot) ⭐ 11,052 | 🐛 105 | 📅 2026-11-09 - A curated list of free/libre plugins, scripts and add-ons for Godot.
+* [awesome-godot](https://github.com/Calinou/awesome-godot) ⭐ 11,054 | 🐛 106 | 📅 2026-11-09 - A curated list of free/libre plugins, scripts and add-ons for Godot.
 * [awesome-godot-3](https://github.com/gordzen/awesome-godot-3) ⭐ 6 | 🐛 1 | 📅 2024-05-17 - A curated list of free/libre games, plugins, add-ons and scripts for Godot 3.
 * [awesome-godot](https://github.com/xiaomingx/awesome-godot) - A curated list of free/libre plugins, scripts and add-ons for Godot.
 
 ### Gleam Lists
 
-* [awesome-gleam](https://github.com/gleam-lang/awesome-gleam) ⭐ 2,066 | 🐛 28 | 🌐 Gleam | 📅 2026-11-23 - 💯 A collection of Gleam libraries, projects, and resources.
+* [awesome-gleam](https://github.com/gleam-lang/awesome-gleam) ⭐ 2,067 | 🐛 29 | 🌐 Gleam | 📅 2026-11-23 - 💯 A collection of Gleam libraries, projects, and resources.
 
 ### Go Lists
 
-* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 197,042 | 🐛 96 | 🌐 Go | 📅 2026-12-01 - A curated list of awesome Go frameworks, libraries and software.
-* [awesome-go-cn](https://github.com/jobbole/awesome-go-cn) ⭐ 7,379 | 🐛 15 | 📅 2024-05-22 - Go 资源大全中文版， 内容包括：Web框架、模板引擎、表单、身份认证、数据库、ORM框架、图片处理、文本处理、自然语言处理、机器学习、日志、代码分析、教程和（电子）书等。由「开源前哨」和「Go开发大全」微信团队维护。.
-* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,689 | 🐛 38 | 📅 2026-11-24 - Curated list of resources on HashiCorp's Terraform and OpenTofu.
-* [go-awesome](https://github.com/shockerli/go-awesome) ⭐ 6,613 | 🐛 12 | 📅 2024-08-10 - Go 语言优秀资源整理，为项目落地加速🏃.
-* [awesome-go-cn](https://github.com/yinggaozhen/awesome-go-cn) ⭐ 5,240 | 🐛 314 | 📅 2026-12-01 - 一个很棒的Go框架、库和软件的中文收录大全。:alarm\_clock:脚本定期与英文文档同步，包含了各工程star数/最近更新时间，助您快速发现优质项目。Awesome Go\~.
+* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 197,255 | 🐛 98 | 🌐 Go | 📅 2026-12-02 - A curated list of awesome Go frameworks, libraries and software.
+* [awesome-go-cn](https://github.com/jobbole/awesome-go-cn) ⭐ 7,380 | 🐛 15 | 📅 2024-05-22 - Go 资源大全中文版， 内容包括：Web框架、模板引擎、表单、身份认证、数据库、ORM框架、图片处理、文本处理、自然语言处理、机器学习、日志、代码分析、教程和（电子）书等。由「开源前哨」和「Go开发大全」微信团队维护。.
+* [awesome-tf](https://github.com/shuaibiyy/awesome-tf) ⭐ 6,690 | 🐛 41 | 📅 2026-11-24 - Curated list of resources on HashiCorp's Terraform and OpenTofu.
+* [go-awesome](https://github.com/shockerli/go-awesome) ⭐ 6,612 | 🐛 12 | 📅 2024-08-10 - Go 语言优秀资源整理，为项目落地加速🏃.
+* [awesome-go-cn](https://github.com/yinggaozhen/awesome-go-cn) ⭐ 5,240 | 🐛 315 | 📅 2026-12-02 - 一个很棒的Go框架、库和软件的中文收录大全。:alarm\_clock:脚本定期与英文文档同步，包含了各工程star数/最近更新时间，助您快速发现优质项目。Awesome Go\~.
 * [awesome-go-storage](https://github.com/gostor/awesome-go-storage) ⭐ 4,746 | 🐛 8 | 📅 2024-12-25 - A curated list of awesome Go storage projects and libraries.
-* [awesome-k8s-resources](https://github.com/tomhuang12/awesome-k8s-resources) ⭐ 4,252 | 🐛 85 | 📅 2025-05-20 - A curated list of awesome Kubernetes tools and resources.
-* [awesome-cloud-native](https://github.com/rootsongjc/awesome-cloud-native) ⭐ 2,558 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - A curated list for awesome cloud native tools, software and tutorials.
+* [awesome-k8s-resources](https://github.com/tomhuang12/awesome-k8s-resources) ⭐ 4,251 | 🐛 85 | 📅 2025-05-20 - A curated list of awesome Kubernetes tools and resources.
+* [awesome-cloud-native](https://github.com/rootsongjc/awesome-cloud-native) ⭐ 2,558 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - A curated list for awesome cloud native tools, software and tutorials.
 * [awesome-go](https://github.com/uhub/awesome-go) ⭐ 1,857 | 🐛 0 | 📅 2026-11-20 - A curated list of awesome Go frameworks, libraries and software.
 * [awesome-pion](https://github.com/pion/awesome-pion) ⭐ 945 | 🐛 0 | 🌐 Shell | 📅 2026-11-26 - A curated list of awesome things related to Pion.
-* [awesome-go-security](https://github.com/Binject/awesome-go-security) ⭐ 756 | 🐛 3 | 📅 2026-10-13 - A dedicated place for cool golang security projects.
+* [awesome-go-security](https://github.com/Binject/awesome-go-security) ⭐ 756 | 🐛 4 | 📅 2026-10-13 - A dedicated place for cool golang security projects.
 * [awesome-gin](https://github.com/FlowerWrong/awesome-gin) ⭐ 431 | 🐛 0 | 📅 2022-09-08 - Awesome for gin framework.
-* [charm-in-the-wild](https://github.com/charm-and-friends/charm-in-the-wild) ⭐ 320 | 🐛 3 | 📅 2026-11-27 - Featuring only the most showstopping, glamorous CLI tooling out there.
+* [charm-in-the-wild](https://github.com/charm-and-friends/charm-in-the-wild) ⭐ 320 | 🐛 3 | 📅 2026-12-02 - Featuring only the most showstopping, glamorous CLI tooling out there.
 * [awesome-go-quant](https://github.com/goex-top/awesome-go-quant) ⭐ 286 | 🐛 2 | 📅 2026-10-28 - A curated list of insanely awesome libraries for golang, packages and resources for Quants (Quantitative Finance).
 * [awesome-slog](https://github.com/go-slog/awesome-slog) ⭐ 259 | 🐛 5 | 🌐 Nix | 📅 2026-07-21 - Collection of log/slog related projects.
-* [awesome-tinygo](https://github.com/tinygo-org/awesome-tinygo) ⭐ 168 | 🐛 0 | 📅 2026-11-22 - A curated list of awesome TinyGo projects and libraries. Inspired by awesome-go.
+* [awesome-tinygo](https://github.com/tinygo-org/awesome-tinygo) ⭐ 170 | 🐛 0 | 📅 2026-11-22 - A curated list of awesome TinyGo projects and libraries. Inspired by awesome-go.
 * [fucking-awesome-go](https://github.com/hvnsweeting/fucking-awesome-go) ⭐ 94 | 🐛 1 | 📅 2018-03-20 - Awesome-go with :octocat: :star: and :fork\_and\_knife:.
 * [awesome-go-tools](https://github.com/gobuild/awesome-go-tools) ⚠️ Archived - A list of awesome Go tools. Not like awesome-go here only maintains golang awesome tools.
 * [awesome-go](https://github.com/pacifiquem/awesome-go) ⭐ 79 | 🐛 2 | 🌐 Go | 📅 2024-02-19 - A curated list of awesome Go frameworks, libraries and software + implementation of algorithms and utility programs in Go.
 * [awesome-go-info](https://github.com/plholx/awesome-go-info) ⭐ 57 | 🐛 0 | 📅 2022-02-15 - 基于avelino/awesome-go,显示GitHub上golang相关的开源项目信息.
 * [awesome-software-supply-chain-security](https://github.com/meta-fun/awesome-software-supply-chain-security) ⭐ 54 | 🐛 3 | 📅 2022-12-19 - Sharing software supply chain security open source projects.
 * [awesome-go](https://github.com/nouney/awesome-go) ⭐ 48 | 🐛 1 | 🌐 Python | 📅 2019-03-11 - Daily clone of avelino/awesome-go with information from go-search.
+* [awesome-tools](https://github.com/tsunejui/awesome-tools) ⭐ 32 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-20 - A curated list of tools and libraries I found.
 * [awesome-go-extra](https://github.com/xwjdsh/awesome-go-extra) ⭐ 27 | 🐛 0 | 🌐 Go | 📅 2022-08-25 - Parse awesome-go README file and generate a new README file with repo info.
 * [cybersecurity-golang-security](https://github.com/paulveillard/cybersecurity-golang-security) ⭐ 27 | 🐛 0 | 📅 2022-03-20 - An ongoing collection of Go tools and frameworks, software, libraries, learning tutorials, frameworks, academic and practical resources.
 * [awesome-kubernetes-configuration-management](https://github.com/ndrpnt/awesome-kubernetes-configuration-management) ⭐ 24 | 🐛 1 | 🌐 CUE | 📅 2026-11-07 - A taxonomy of Kubernetes configuration management tools.
-* [fucking-awesome-go](https://github.com/correia-jpv/fucking-awesome-go) ⭐ 15 | 🐛 3 | 🌐 Go | 📅 2026-11-30 - A curated list of awesome Go frameworks, libraries and software. With repository stars⭐ and forks🍴.
+* [fucking-awesome-go](https://github.com/correia-jpv/fucking-awesome-go) ⭐ 15 | 🐛 3 | 🌐 Go | 📅 2026-12-02 - A curated list of awesome Go frameworks, libraries and software. With repository stars⭐ and forks🍴.
 * [awesome-devops](https://github.com/frimik/awesome-devops) ⭐ 13 | 🐛 1 | 📅 2026-10-02 - List of stuff worth remembering (and using).
 * [awesome-go](https://github.com/vicanso/awesome-go) ⭐ 13 | 🐛 0 | 🌐 Go | 📅 2025-09-26 - It's a mirror of `avelino/awesome-go`, which sorts the repos by stars, while original `awesome-go` sorts by alphabet only.
 * [awesome-trevor](https://github.com/pcgeek86/awesome-trevor) ⭐ 12 | 🐛 0 | 📅 2026-03-24 - This repository contains links to things that Trevor thinks are awesome.
 * [awesome-gh-extensions](https://github.com/myzkey/awesome-gh-extensions) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Auto-updated curated list of GitHub CLI extensions.
 * [zero-alloc-awesome-go](https://github.com/cloudxaas/zero-alloc-awesome-go) ⭐ 8 | 🐛 0 | 📅 2023-06-03 - Zero Allocation Golang Packages / Stuff.
+* [awesome-go](https://github.com/abordage/awesome-go) ⭐ 7 | 🐛 0 | 📅 2026-12-02 - Structured collection of Go frameworks, libraries, tools, and resources. Automatically maintained and up-to-date with metadata, filtering, and comprehensive categorization.
 * [awesome-go](https://github.com/Cori1109/awesome-go) ⭐ 7 | 🐛 0 | 🌐 Go | 📅 2023-02-07 - A curated list of awesome Go frameworks, libraries and software.
-* [awesome-go](https://github.com/abordage/awesome-go) ⭐ 6 | 🐛 0 | 📅 2026-12-01 - Structured collection of Go frameworks, libraries, tools, and resources. Automatically maintained and up-to-date with metadata, filtering, and comprehensive categorization.
 * [awesome-go-zh](https://github.com/chinanf-boy/awesome-go-zh) ⭐ 6 | 🐛 0 | 📅 2019-03-29 - 🇨🇳翻译: <awesome-go> 一个精明的GO框架、库和软件列表 :heart: 很慢慢校对 中.
 * [awesome-cloud-native](https://github.com/hard-kernel/awesome-cloud-native) ⭐ 5 | 🐛 0 | 📅 2021-09-23 - Some useful cloud native project and tools.
 * [awesome-tools](https://github.com/riton/awesome-tools) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2023-07-03 - Curated list of awesome stuff I use or plan to use.
@@ -926,16 +919,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Java Lists
 
-* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) ⭐ 58,755 | 🐛 44 | 📅 2026-06-05 - A curated list of awesome Android UI/UX libraries.
-* [awesome-java](https://github.com/CodingDocs/awesome-java) ⭐ 9,603 | 🐛 17 | 📅 2026-03-10 - Collection of awesome Java project on GitHub(非常棒的 Java 开源项目集合).
+* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) ⭐ 58,770 | 🐛 44 | 📅 2026-06-05 - A curated list of awesome Android UI/UX libraries.
+* [awesome-java](https://github.com/CodingDocs/awesome-java) ⭐ 9,605 | 🐛 17 | 📅 2026-03-10 - Collection of awesome Java project on GitHub(非常棒的 Java 开源项目集合).
 * [Awesome-MaterialDesign](https://github.com/lightSky/Awesome-MaterialDesign) ⭐ 5,844 | 🐛 15 | 📅 2018-01-06 - Collection of material design libs and res.
-* [awesome-github-android-ui](https://github.com/opendigg/awesome-github-android-ui) ⭐ 5,791 | 🐛 17 | 📅 2017-11-09 - 安卓UI相关开源项目库汇总.
+* [awesome-github-android-ui](https://github.com/opendigg/awesome-github-android-ui) ⭐ 5,793 | 🐛 17 | 📅 2017-11-09 - 安卓UI相关开源项目库汇总.
 * [awesome-android-libraries](https://github.com/wasabeef/awesome-android-libraries) ⭐ 5,533 | 🐛 62 | 📅 2023-08-29 - This is an alphabetical list of libraries for Android development, the majority being actively maintained.
-* [awesome-burp-extensions](https://github.com/snoopysecurity/awesome-burp-extensions) ⭐ 3,457 | 🐛 1 | 📅 2026-11-18 - A curated list of amazingly awesome Burp Extensions.
+* [awesome-burp-extensions](https://github.com/snoopysecurity/awesome-burp-extensions) ⭐ 3,457 | 🐛 2 | 📅 2026-11-18 - A curated list of amazingly awesome Burp Extensions.
 * [vertx-awesome](https://github.com/vert-x3/vertx-awesome) ⭐ 2,217 | 🐛 0 | 📅 2026-06-27 - A curated list of awesome Vert.x resources, libraries, and other nice things.
 * [awesome-android-cn](https://github.com/jobbole/awesome-android-cn) ⭐ 1,545 | 🐛 1 | 📅 2020-01-02 - Android 资源大全中文版，包括：图表、游戏开发、GUI、崩溃检测、调试工具等，由伯乐在线持续更新。.
 * [awesome-libgdx](https://github.com/rafaskb/awesome-libgdx) ⭐ 1,277 | 🐛 9 | 📅 2024-12-03 - 🎮 📝 A curated list of libGDX resources to help developers make awesome games.
-* [Awesome-Android-Open-Source-Projects](https://github.com/binaryshrey/Awesome-Android-Open-Source-Projects) ⭐ 1,270 | 🐛 23 | 📅 2026-03-26 - :eyeglasses: A curated list of awesome android projects by open-source contributors.
+* [Awesome-Android-Open-Source-Projects](https://github.com/binaryshrey/Awesome-Android-Open-Source-Projects) ⭐ 1,270 | 🐛 22 | 📅 2026-03-26 - :eyeglasses: A curated list of awesome android projects by open-source contributors.
 * [awesome-android-things](https://github.com/amitshekhariitbhu/awesome-android-things) ⭐ 1,006 | 🐛 6 | 🌐 Java | 📅 2024-07-20 - A curated list of awesome android things tutorials, libraries and much more at one place.
 * [awesome-graphql-java](https://github.com/graphql-java/awesome-graphql-java) ⭐ 592 | 🐛 4 | 📅 2026-09-16 - Awesome list of graphql-java related projects.
 * [awesome-neo4j](https://github.com/neueda/awesome-neo4j) ⭐ 564 | 🐛 3 | 📅 2020-12-09 - A curated list of Neo4j resources.
@@ -954,6 +947,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-android](https://github.com/liuguangqiang/awesome-android) ⭐ 46 | 🐛 0 | 📅 2021-08-05 - A awesome list of organizations, developers and libraries.
 * [beautiful-android-ui](https://github.com/devbpulse/beautiful-android-ui) ⭐ 37 | 🐛 0 | 📅 2017-07-09 - Beautiful Android UI Objects.
 * [fucking-awesome-android-ui](https://github.com/correia-jpv/fucking-awesome-android-ui) ⭐ 31 | 🐛 1 | 📅 2026-11-16 - A curated list of awesome Android UI/UX libraries. With repository stars⭐ and forks🍴.
+* [fucking-android-open-project](https://github.com/Correia-jpv/fucking-android-open-project) ⭐ 29 | 🐛 0 | 📅 2026-11-16 - A categorized collection of Android Open Source Projects, More powerful web version. With repository stars⭐ and forks🍴.
 * [fucking-awesome-android](https://github.com/correia-jpv/fucking-awesome-android) ⭐ 22 | 🐛 1 | 📅 2026-11-24 - A curated list of awesome Android packages and resources. With repository stars⭐ and forks🍴.
 * [Awesome-JMonkeyEngine](https://github.com/codex128/Awesome-JMonkeyEngine) ⭐ 16 | 🐛 0 | 📅 2025-02-15 - A list of awesome resources for JMonkeyEngine.
 * [awesome-kafka-connect](https://github.com/conduktor/awesome-kafka-connect) ⭐ 12 | 🐛 0 | 📅 2026-11-10 - A curated list of Kafka Connect connectors.
@@ -971,59 +965,60 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### JavaScript Lists
 
-* [awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,454 | 🐛 54 | 📅 2026-09-04 - A collection of awesome things regarding React ecosystem.
-* [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,685 | 🐛 24 | 📅 2026-09-02 - :zap: Delightful Node.js packages and resources \[BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
-* [awesome-react-components](https://github.com/brillout/awesome-react-components) ⭐ 49,000 | 🐛 155 | 📅 2026-01-26 - Curated List of React Components & Libraries.
-* [awesome-react-native](https://github.com/jondot/awesome-react-native) ⭐ 35,719 | 🐛 62 | 📅 2026-08-26 - Awesome React Native components, news, tools, and learning material!
-* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,033 | 🐛 52 | 📅 2026-11-26 - 🐢 A collection of awesome browser-side JavaScript libraries, resources and shiny things.
-* [awesome-electron](https://github.com/sindresorhus/awesome-electron) ⭐ 27,380 | 🐛 10 | 📅 2026-05-03 - Useful resources for creating apps with Electron \[SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
-* [awesome-vite](https://github.com/vitejs/awesome-vite) ⭐ 17,299 | 🐛 162 | 🌐 JavaScript | 📅 2026-02-04 - ⚡️ A curated list of awesome things related to Vite.js.
-* [awesome-github-vue](https://github.com/opendigg/awesome-github-vue) ⭐ 12,773 | 🐛 31 | 📅 2023-07-22 - Vue相关开源项目库汇总.
-* [awesome-react-hooks](https://github.com/rehooks/awesome-react-hooks) ⭐ 10,283 | 🐛 13 | 📅 2023-07-27 - Awesome React Hooks.
-* [awesome-angular](https://github.com/PatrickJS/awesome-angular) ⭐ 10,100 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - :page\_facing\_up: A curated list of awesome Angular resources.
-* [awesome-github-wechat-weapp](https://github.com/opendigg/awesome-github-wechat-weapp) ⭐ 9,517 | 🐛 12 | 📅 2020-08-16 - 微信小程序开源项目库汇总.
+* [awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,460 | 🐛 54 | 📅 2026-09-04 - A collection of awesome things regarding React ecosystem.
+* [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,700 | 🐛 24 | 📅 2026-09-02 - :zap: Delightful Node.js packages and resources \[BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
+* [awesome-react-components](https://github.com/brillout/awesome-react-components) ⭐ 49,010 | 🐛 157 | 📅 2026-01-26 - Curated List of React Components & Libraries.
+* [awesome-react-native](https://github.com/jondot/awesome-react-native) ⭐ 35,721 | 🐛 62 | 📅 2026-08-26 - Awesome React Native components, news, tools, and learning material!
+* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,036 | 🐛 52 | 📅 2026-11-26 - 🐢 A collection of awesome browser-side JavaScript libraries, resources and shiny things.
+* [awesome-electron](https://github.com/sindresorhus/awesome-electron) ⭐ 27,383 | 🐛 10 | 📅 2026-05-03 - Useful resources for creating apps with Electron \[SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
+* [awesome-vite](https://github.com/vitejs/awesome-vite) ⭐ 17,301 | 🐛 162 | 🌐 JavaScript | 📅 2026-02-04 - ⚡️ A curated list of awesome things related to Vite.js.
+* [awesome-nestjs](https://github.com/nestjs/awesome-nestjs) ⭐ 13,213 | 🐛 10 | 📅 2026-11-28 - A curated list of awesome things related to NestJS 😎.
+* [awesome-github-vue](https://github.com/opendigg/awesome-github-vue) ⭐ 12,772 | 🐛 31 | 📅 2023-07-22 - Vue相关开源项目库汇总.
+* [awesome-react-hooks](https://github.com/rehooks/awesome-react-hooks) ⭐ 10,284 | 🐛 13 | 📅 2023-07-27 - Awesome React Hooks.
+* [awesome-angular](https://github.com/PatrickJS/awesome-angular) ⭐ 10,101 | 🐛 0 | 🌐 HTML | 📅 2026-12-02 - :page\_facing\_up: A curated list of awesome Angular resources.
+* [awesome-github-wechat-weapp](https://github.com/opendigg/awesome-github-wechat-weapp) ⭐ 9,518 | 🐛 12 | 📅 2020-08-16 - 微信小程序开源项目库汇总.
 * [awesome-javascript-cn](https://github.com/jobbole/awesome-javascript-cn) ⭐ 7,791 | 🐛 2 | 📅 2022-04-13 - JavaScript 资源大全中文版，内容包括：包管理器、加载器、测试框架、运行器、QA、MVC框架和库、模板引擎等。由「开源前哨」和「前端大全」微信公号团队维护更新。.
-* [awesome-d3](https://github.com/wbkd/awesome-d3) ⭐ 5,324 | 🐛 5 | 📅 2023-01-13 - A list of D3 libraries, plugins and utilities.
+* [awesome-d3](https://github.com/wbkd/awesome-d3) ⭐ 5,325 | 🐛 5 | 📅 2023-01-13 - A list of D3 libraries, plugins and utilities.
 * [promise-fun](https://github.com/sindresorhus/promise-fun) ⭐ 5,180 | 🐛 0 | 📅 2024-04-25 - Promise packages, patterns, chat, and tutorials.
-* [awesome-eslint](https://github.com/dustinspecker/awesome-eslint) ⭐ 4,777 | 🐛 27 | 📅 2026-12-01 - A list of awesome ESLint plugins, configs, etc.
-* [awesome-npm](https://github.com/sindresorhus/awesome-npm) ⭐ 4,762 | 🐛 1 | 📅 2026-04-20 - Awesome npm resources and tips.
+* [awesome-eslint](https://github.com/dustinspecker/awesome-eslint) ⭐ 4,778 | 🐛 27 | 📅 2026-12-01 - A list of awesome ESLint plugins, configs, etc.
+* [awesome-npm](https://github.com/sindresorhus/awesome-npm) ⭐ 4,763 | 🐛 1 | 📅 2026-04-20 - Awesome npm resources and tips.
 * [awesome-micro-npm-packages](https://github.com/parro-it/awesome-micro-npm-packages) ⭐ 4,622 | 🐛 4 | 📅 2023-12-18 - A curated list of small, focused npm packages.
 * [awesome-deno](https://github.com/denolib/awesome-deno) ⭐ 4,417 | 🐛 1 | 📅 2026-11-27 - Curated list of awesome things related to Deno.
 * [awesome-wepy](https://github.com/aben1188/awesome-wepy) ⭐ 4,357 | 🐛 1 | 📅 2021-05-06 - Awesome for wepy ! 微信小程序组件化开发框架wepy开发资源汇总.
-* [awesome-wysiwyg-editors](https://github.com/JefMari/awesome-wysiwyg-editors) ⭐ 4,005 | 🐛 4 | 📅 2026-11-06 - A curated list of awesome WYSIWYG Editors.
+* [awesome-wysiwyg-editors](https://github.com/JefMari/awesome-wysiwyg-editors) ⭐ 4,006 | 🐛 4 | 📅 2026-11-06 - A curated list of awesome WYSIWYG Editors.
 * [es6-tools](https://github.com/addyosmani/es6-tools) ⭐ 3,972 | 🐛 14 | 📅 2019-10-31 - An aggregation of tooling for using ES6 today.
-* [awesome-bun](https://github.com/oven-sh/awesome-bun) ⭐ 3,683 | 🐛 105 | 📅 2025-07-20 - ⚡️ A curated list of awesome things related to Bun.
+* [awesome-bun](https://github.com/oven-sh/awesome-bun) ⭐ 3,683 | 🐛 106 | 📅 2025-07-20 - ⚡️ A curated list of awesome things related to Bun.
 * [awesome-reactnative-ui](https://github.com/madhavanmalolan/awesome-reactnative-ui) ⭐ 3,459 | 🐛 14 | 🌐 Python | 📅 2023-08-28 - Awesome React Native UI components updated weekly.
 * [awesome-ant-design](https://github.com/websemantics/awesome-ant-design) ⭐ 3,302 | 🐛 31 | 📅 2025-07-29 - A curated list of Ant Design resources and related projects. The main idea is that everyone can contribute here, so we can have a central repository of informations about Ant Design that we keep up-to-date.
 * [awesome-angular-components](https://github.com/brillout/awesome-angular-components) ⭐ 3,183 | 🐛 19 | 📅 2022-01-04 - Catalog of Angular 2+ Components & Libraries.
 * [awesome-web-effect](https://github.com/lindelof/awesome-web-effect) ⭐ 3,169 | 🐛 2 | 📅 2021-04-12 - A series of exquisite and compact web page cool effects.
 * [awesome-taro](https://github.com/jd-opensource/awesome-taro) ⭐ 2,919 | 🐛 4 | 📅 2024-04-11 - 多端统一开发框架 Taro 优秀学习资源汇总.
-* [awesome-editorjs](https://github.com/editor-js/awesome-editorjs) ⭐ 2,890 | 🐛 28 | 📅 2026-10-20 - 🤩 A curated list of awesome Editor.js tools, libraries and resources.
+* [awesome-editorjs](https://github.com/editor-js/awesome-editorjs) ⭐ 2,889 | 🐛 28 | 📅 2026-10-20 - 🤩 A curated list of awesome Editor.js tools, libraries and resources.
 * [awesome](https://github.com/rollup/awesome) ⭐ 2,713 | 🐛 3 | 📅 2026-07-18 - ⚡️ Delightful Rollup Plugins, Packages, and Resources.
 * [awesome-puppeteer](https://github.com/transitive-bullshit/awesome-puppeteer) ⭐ 2,583 | 🐛 30 | 📅 2024-07-19 - A curated list of awesome puppeteer resources.
 * [awesome-peer-to-peer](https://github.com/kgryte/awesome-peer-to-peer) ⭐ 2,571 | 🐛 21 | 📅 2023-03-28 - A list of peer-to-peer resources.
-* [awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) ⭐ 2,516 | 🐛 84 | 📅 2026-12-01 - List of agent orchestrators.
+* [awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) ⭐ 2,524 | 🐛 83 | 📅 2026-12-02 - List of agent orchestrators.
 * [awesome-workshopper](https://github.com/therebelrobot/awesome-workshopper) ⭐ 2,311 | 🐛 2 | 📅 2021-03-03 - A list of CLI workshopper/adventure tutorials for various things. Inspired by awesome.
-* [awesome-promises](https://github.com/wbinnssmith/awesome-promises) ⭐ 1,788 | 🐛 8 | 📅 2023-12-15 - A curated list of useful resources for JavaScript Promises.
+* [awesome-promises](https://github.com/wbinnssmith/awesome-promises) ⭐ 1,789 | 🐛 8 | 📅 2023-12-15 - A curated list of useful resources for JavaScript Promises.
 * [awesome-frontend](https://github.com/JingwenTian/awesome-frontend) ⭐ 1,744 | 🐛 11 | 📅 2024-05-11 - A curated list of amazingly awesome frontend libraries, resources and shiny things.
-* [Awesome-PicGo](https://github.com/PicGo/Awesome-PicGo) ⭐ 1,730 | 🐛 1 | 📅 2026-12-01 - A collection of awesome projects using PicGo.
-* [awesome-playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,628 | 🐛 32 | 📅 2026-11-17 - A curated list of awesome tools, utils and projects using Playwright.
-* [awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation) ⭐ 1,612 | 🐛 15 | 🌐 JavaScript | 📅 2026-09-20 - A list of awesome web animation libraries, books, apps etc.
+* [Awesome-PicGo](https://github.com/PicGo/Awesome-PicGo) ⭐ 1,730 | 🐛 1 | 📅 2026-12-02 - A collection of awesome projects using PicGo.
+* [awesome-playwright](https://github.com/mxschmitt/awesome-playwright) ⭐ 1,629 | 🐛 32 | 📅 2026-11-17 - A curated list of awesome tools, utils and projects using Playwright.
+* [awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation) ⭐ 1,613 | 🐛 16 | 🌐 JavaScript | 📅 2026-09-20 - A list of awesome web animation libraries, books, apps etc.
 * [awesome-f2e-libs](https://github.com/sorrycc/awesome-f2e-libs) ⭐ 1,556 | 🐛 2 | 📅 2022-02-16 - 🎉 整理我平时关注的前端库。.
 * [awesome-jest](https://github.com/jest-community/awesome-jest) ⭐ 1,549 | 🐛 8 | 📅 2026-09-22 - 🕶 Awesome Jest packages and resources.
 * [awesome-canvas](https://github.com/chinaBerg/awesome-canvas) ⭐ 1,528 | 🐛 2 | 📅 2025-03-13 - Canvas资源库大全中文版。An awesome Canvas packages and resources.
-* [awesome-webaudio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,409 | 🐛 18 | 📅 2026-11-30 - A curated list of awesome WebAudio packages and resources.
+* [awesome-webaudio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,410 | 🐛 23 | 📅 2026-11-30 - A curated list of awesome WebAudio packages and resources.
 * [awesome-react-render-props](https://github.com/jaredpalmer/awesome-react-render-props) ⭐ 1,393 | 🐛 4 | 📅 2019-04-04 - Awesome list of React components with render props.
 * [awesome-parcel](https://github.com/parcel-bundler/awesome-parcel) ⭐ 1,391 | 🐛 6 | 📅 2022-10-07 - 🔗 A curated list of awesome Parcel resources, libraries, tools and boilerplates.
-* [awesome-nodejs](https://github.com/huaize2020/awesome-nodejs) ⭐ 1,299 | 🐛 4 | 🌐 JavaScript | 📅 2024-06-16 - Node.js 资源大全中文版。An awesome Node.js packages and resources.
+* [awesome-nodejs](https://github.com/huaize2020/awesome-nodejs) ⭐ 1,299 | 🐛 5 | 🌐 JavaScript | 📅 2024-06-16 - Node.js 资源大全中文版。An awesome Node.js packages and resources.
 * [awesome-cross-platform-nodejs](https://github.com/bcoe/awesome-cross-platform-nodejs) ⭐ 1,214 | 🐛 1 | 📅 2026-09-18 - :two\_men\_holding\_hands: A curated list of awesome developer tools for writing cross-platform Node.js code.
 * [awesome-javascript](https://github.com/uhub/awesome-javascript) ⭐ 1,065 | 🐛 2 | 📅 2026-11-23 - A curated list of awesome JavaScript frameworks, libraries and software.
 * [awesome-micro](https://github.com/amio/awesome-micro) ⭐ 1,064 | 🐛 0 | 📅 2022-03-04 - A collection of awesome things regarding zeit's micro.
-* [awesome-adonisjs](https://github.com/adonisjs-community/awesome-adonisjs) ⭐ 1,049 | 🐛 6 | 📅 2026-09-23 - A curated list of awesome bookmarks, packages, tutorials, videos and other cool resources from the AdonisJS ecosystem.
-* [awesome-solid-js](https://github.com/one-aalam/awesome-solid-js) ⭐ 1,006 | 🐛 28 | 📅 2026-07-29 - Curated resources on building sites with SolidJS, a brand new way(now 1.0) to build JavaScript based interactive web applications. A very close looking cousin to React/JSX by syntax, and to Svelte by few important principles(compiler and fine-grained reactivity), it's a highly optimised way to deliver web applications with best-in-class performance.
+* [awesome-adonisjs](https://github.com/adonisjs-community/awesome-adonisjs) ⭐ 1,049 | 🐛 5 | 📅 2026-12-02 - A curated list of awesome bookmarks, packages, tutorials, videos and other cool resources from the AdonisJS ecosystem.
+* [awesome-solid-js](https://github.com/one-aalam/awesome-solid-js) ⭐ 1,007 | 🐛 29 | 📅 2026-07-29 - Curated resources on building sites with SolidJS, a brand new way(now 1.0) to build JavaScript based interactive web applications. A very close looking cousin to React/JSX by syntax, and to Svelte by few important principles(compiler and fine-grained reactivity), it's a highly optimised way to deliver web applications with best-in-class performance.
 * [awesome-jquery](https://github.com/petk/awesome-jquery) ⭐ 982 | 🐛 0 | 📅 2026-01-01 - A curated list of awesome jQuery plugins, resources and other shiny things.
 * [awesome-feathersjs](https://github.com/feathersjs/awesome-feathersjs) ⭐ 947 | 🐛 4 | 📅 2023-11-22 - A list of awesome things related to FeathersJS.
-* [awesome-web-editor](https://github.com/liuzi6612/awesome-web-editor) ⭐ 900 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 🔨 Open source WEB editor summary.
+* [awesome-web-editor](https://github.com/liuzi6612/awesome-web-editor) ⭐ 900 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - 🔨 Open source WEB editor summary.
 * [awesome-egg](https://github.com/eggjs/awesome-egg) ⭐ 877 | 🐛 1 | 📅 2020-11-12 - Awesome Egg.js Web Framework and Plugin.
 * [awesome-babel](https://github.com/babel/awesome-babel) ⭐ 875 | 🐛 4 | 📅 2024-08-19 - 😎A list of awesome Babel plugins, presets, etc.
 * [awesome-tiny-js](https://github.com/thoughtspile/awesome-tiny-js) ⭐ 778 | 🐛 5 | 🌐 JavaScript | 📅 2024-09-24 - 🤏 A collection of tiny JS libraries (under 2 kB) to put your bundle on a diet.
@@ -1031,16 +1026,16 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-gulp](https://github.com/alferov/awesome-gulp) ⭐ 623 | 🐛 4 | 🌐 JavaScript | 📅 2022-04-12 - :tropical\_drink: A curated list of awesome gulp resources, plugins, and boilerplates for a better development workflow automation -.
 * [awesome-vue](https://github.com/rumengkai/awesome-vue) ⭐ 597 | 🐛 2 | 📅 2022-06-25 - Vue相关开源项目库汇总.
 * [awesome-network-js](https://github.com/Kikobeats/awesome-network-js) ⭐ 585 | 🐛 0 | 📅 2026-10-18 - A :tophat: list of network layer resources written pure JS.
-* [Awesome-DeepSeek-Harness-Plugins](https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins) ⭐ 573 | 🐛 47 | 📅 2026-10-18 - Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references — English and Chinese.
+* [Awesome-DeepSeek-Harness-Plugins](https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins) ⭐ 574 | 🐛 47 | 📅 2026-10-18 - Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references — English and Chinese.
 * [awesome-phaser](https://github.com/Raiper34/awesome-phaser) ⭐ 518 | 🐛 8 | 📅 2025-04-14 - A curated list of awesome Phaser libraries, resources and shiny things.
 * [hyperawesome](https://github.com/jorgebucaran/hyperawesome) ⭐ 503 | 🐛 4 | 📅 2025-10-03 - A curated list of awesome projects built with Hyperapp + more.
 * [awesome](https://github.com/trendmicro-frontend/awesome) ⭐ 452 | 🐛 10 | 📅 2026-09-13 - A curated list of awesome frontend development resources.
 * [awesome-nodejs-cn](https://github.com/jobbole/awesome-nodejs-cn) ⭐ 446 | 🐛 2 | 📅 2020-12-26 - Node.js 资源大全中文版，内容包括：命令行工具、日志、调试、HTTP、构建工具、文件系统、模板、Web 框架、流程控制、文本、图片和数据校验等。由「开源前哨」和「前端大全」微信公号团队维护更新。.
 * [Algorithms-Cheatsheet-Resources](https://github.com/starkblaze01/Algorithms-Cheatsheet-Resources) ⭐ 440 | 🐛 9 | 🌐 Python | 📅 2024-05-21 - 🤓All the geeky stuffs you need to know at one place!
+* [toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) ⭐ 432 | 🐛 52 | 🌐 TypeScript | 📅 2026-12-02 - MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR.
 * [awesome-frontend](https://github.com/iq9891/awesome-frontend) ⭐ 428 | 🐛 1 | 📅 2021-05-12 - 前端资源.
 * [awesome-koa](https://github.com/ellerbrock/awesome-koa) ⭐ 419 | 🐛 0 | 📅 2020-10-27 - :dancers: Awesome Koa.js Web Framework.
 * [awesome-summernote](https://github.com/summernote/awesome-summernote) ⭐ 409 | 🐛 8 | 📅 2026-10-28 - A curated list for summernote modules.
-* [toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) ⭐ 405 | 🐛 48 | 🌐 TypeScript | 📅 2026-12-01 - MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR.
 * [awesome-redux](https://github.com/brillout/awesome-redux) ⭐ 391 | 🐛 3 | 📅 2018-12-20 - Catalog of Redux Libraries & Learning Material.
 * [awesome-deepseek-harness](https://github.com/libukai/awesome-deepseek-harness) ⭐ 389 | 🐛 112 | 📅 2026-09-12 - DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Resources, Plugins\&Toolkit.
 * [awesome-elysia](https://github.com/elysiajs/awesome-elysia) ⭐ 374 | 🐛 1 | 📅 2026-11-29 - Community driven curated list of awesome things related to ElysiaJS.
@@ -1058,9 +1053,9 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-frontend](https://github.com/huaize2020/awesome-frontend) ⭐ 214 | 🐛 1 | 📅 2023-03-23 - 前端开发资源大全中文版。An awesome front end develop packages and resources.
 * [awesome-electron](https://github.com/electron-modules/awesome-electron) ⭐ 208 | 🐛 5 | 📅 2023-01-03 - Electron 资源大全中文版。An awesome electron packages and resources.
 * [awesome-ionic2-components](https://github.com/fishme/awesome-ionic2-components) ⭐ 202 | 🐛 1 | 📅 2021-11-08 - Should help you to get awesome components and plugins for Ionic2.
+* [awesome-dsh-plugin](https://github.com/beancookie/awesome-dsh-plugin) ⭐ 201 | 🐛 98 | 🌐 HTML | 📅 2026-12-02 - Awesome DeepSeek Harness (DSH) Plugin.
 * [awesome-typesafe](https://github.com/jellydn/awesome-typesafe) ⭐ 201 | 🐛 11 | 📅 2026-11-24 - A curated list of awesome 🔥 TypeScript Typesafe Libraries🔥.
 * [awesome-vue-cn](https://github.com/Pines-Cheng/awesome-vue-cn) ⭐ 200 | 🐛 1 | 📅 2016-06-12 - Vuejs的优秀资源。.
-* [awesome-dsh-plugin](https://github.com/beancookie/awesome-dsh-plugin) ⭐ 199 | 🐛 95 | 🌐 HTML | 📅 2026-12-01 - Awesome DeepSeek Harness (DSH) Plugin.
 * [awesome-lwc](https://github.com/Confirm4Crit/awesome-lwc) ⭐ 197 | 🐛 20 | 🌐 CSS | 📅 2026-11-20 - A list of interesting on platform Lightning Web Components resources and code examples.
 * [awesome-nodejs-streams](https://github.com/thejmazz/awesome-nodejs-streams) ⭐ 181 | 🐛 3 | 📅 2021-02-11 - Awesome resources and modules for Streams in Node.
 * [awesome-nestjs](https://github.com/lvkunpeng/awesome-nestjs) ⭐ 171 | 🐛 0 | 📅 2020-01-10 - 🇨🇳中文Awesome NestJS—集合了采用nest.js框架的相关项目以及文档资源.
@@ -1073,7 +1068,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-syntax-tree](https://github.com/syntax-tree/awesome-syntax-tree) ⭐ 125 | 🐛 0 | 📅 2024-10-04 - Curated list of awesome syntax-tree, unist, hast, xast, mdast, esast, nlcst resources.
 * [Awesome-NextJs](https://github.com/re50urces/Awesome-NextJs) ⭐ 115 | 🐛 13 | 📅 2024-06-29 - Curated list of awesome things related to NextJs.
 * [awesome-angular](https://github.com/DaanDeSmedt/awesome-angular) ⭐ 103 | 🐛 0 | 📅 2026-10-14 - :sparkling\_heart: A list of awesome Angular (:two::heavy\_plus\_sign:) resources.
-* [awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins) ⭐ 90 | 🐛 117 | 🌐 JavaScript | 📅 2026-12-01 - DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
+* [awesome-dsh-plugins](https://github.com/kejixiaoliang/awesome-dsh-plugins) ⭐ 90 | 🐛 120 | 🌐 JavaScript | 📅 2026-12-02 - DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness.
 * [awesome-koa](https://github.com/huaize2020/awesome-koa) ⭐ 84 | 🐛 0 | 📅 2021-12-31 - Koa 资源大全中文版。An awesome Koa packages and resources.
 * [awesome-callbags](https://github.com/janryWang/awesome-callbags) ⭐ 83 | 🐛 0 | 📅 2018-10-15 - Callbag Libraries & Learning Material.
 * [awesome-frontend](https://github.com/ly2513/awesome-frontend) ⭐ 82 | 🐛 0 | 📅 2016-04-27 - 策划的非常棒前端列表库、资源和闪亮的东西。.
@@ -1081,10 +1076,10 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-nextjs](https://github.com/bytefer/awesome-nextjs) ⭐ 80 | 🐛 29 | 📅 2026-06-29 - A curated list of awesome things related to Next.js.
 * [awesome-react-testing](https://github.com/infinitered/awesome-react-testing) ⭐ 75 | 🐛 3 | 📅 2026-11-12 - React and React Native testing tools and strategies.
 * [awesome-nodejs](https://github.com/zerolab-fe/awesome-nodejs) ⭐ 74 | 🐛 46 | 🌐 TypeScript | 📅 2022-07-21 - ⚡优质的 Node.js 包和资源.
-* [awesome-ponyfills](https://github.com/Richienb/awesome-ponyfills) ⭐ 65 | 🐛 0 | 📅 2020-10-21 - A curated list of awesome ponyfills for writing cross-platform and cross-browser code.
+* [awesome-ponyfills](https://github.com/Richienb/awesome-ponyfills) ⭐ 66 | 🐛 0 | 📅 2020-10-21 - A curated list of awesome ponyfills for writing cross-platform and cross-browser code.
 * [awesome-cryptocoinjs](https://github.com/cryptocoinjs/awesome-cryptocoinjs) ⭐ 60 | 🐛 0 | 📅 2016-02-17 - Useful crypto coins JavaScript libraries.
 * [awesome-electron-zh](https://github.com/chinanf-boy/awesome-electron-zh) ⭐ 60 | 🐛 0 | 📅 2020-03-04 - 🇨🇳翻译: < awesome-electron > 噢 electron 的 资源列表耶 ❤ 校对 ✔.
-* [awesome-deepseek-harness-plugins](https://github.com/walkinglabs/awesome-deepseek-harness-plugins) ⭐ 59 | 🐛 29 | 📅 2026-11-27 - A curated directory of source-verified DeepSeek Harness (DSH) plugins, tools, design workflows, and official resources.
+* [awesome-deepseek-harness-plugins](https://github.com/walkinglabs/awesome-deepseek-harness-plugins) ⭐ 59 | 🐛 28 | 📅 2026-12-02 - A curated directory of source-verified DeepSeek Harness (DSH) plugins, tools, design workflows, and official resources.
 * [awesome-faker](https://github.com/faker-js/awesome-faker) ⭐ 57 | 🐛 3 | 📅 2025-12-11 - 😎 A curated list of awesome things related to Faker 🐼.
 * [awesome-javascript-audio](https://github.com/sc0ttj/awesome-javascript-audio) ⭐ 54 | 🐛 3 | 📅 2026-11-18 - JavaScript tools, libraries and components for creating/managing audio, sounds and music.
 * [awesome-deku](https://github.com/lambtron/awesome-deku) ⭐ 53 | 🐛 1 | 📅 2016-10-29 - A curated list of awesome Deku resources.
@@ -1119,7 +1114,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-buildspace](https://github.com/AlbertoCruzLuis/awesome-buildspace) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2023-04-01 - 🎉 A curated list of awesome Buildspace projects.
 * [fucking-awesome-javascript](https://github.com/correia-jpv/fucking-awesome-javascript) ⭐ 12 | 🐛 3 | 📅 2026-11-28 - 🐢 A collection of awesome browser-side JavaScript libraries, resources and shiny things. 😎 Awesome lists about all kinds of interesting topics. With repository stars⭐ and forks🍴.
 * [awesome-element-plus](https://github.com/warmthsea/awesome-element-plus) ⭐ 11 | 🐛 1 | 🌐 TypeScript | 📅 2024-08-21 - 😎 Awesome things related to Element Plus.
-* [fucking-awesome-angular](https://github.com/correia-jpv/fucking-awesome-angular) ⭐ 11 | 🐛 2 | 🌐 HTML | 📅 2026-11-30 - 📄 A curated list of awesome Angular resources. With repository stars⭐ and forks🍴.
+* [fucking-awesome-angular](https://github.com/correia-jpv/fucking-awesome-angular) ⭐ 11 | 🐛 2 | 🌐 HTML | 📅 2026-12-02 - 📄 A curated list of awesome Angular resources. With repository stars⭐ and forks🍴.
 * [awesome-nodejs-precise](https://github.com/magicdawn/awesome-nodejs-precise) ⭐ 10 | 🐛 2 | 🌐 JavaScript | 📅 2017-04-08 - Same as awesome-Node.js, but more precise.
 * [fucking-awesome-nodejs](https://github.com/correia-jpv/fucking-awesome-nodejs) ⭐ 10 | 🐛 0 | 📅 2026-11-16 - ⚡ Delightful Node.js packages and resources. With repository stars⭐ and forks🍴.
 * [awesome-js](https://github.com/yashprit/awesome-js) ⭐ 9 | 🐛 1 | 📅 2022-05-12 - A curated list of delightful JavaScript packages and resources.
@@ -1223,13 +1218,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Kotlin Lists
 
-* [awesome-android](https://github.com/JStumpp/awesome-android) ⭐ 12,501 | 🐛 1 | 📅 2026-11-22 - A curated list of awesome Android packages and resources.
-* [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) ⭐ 11,088 | 🐛 8 | 🌐 Python | 📅 2026-11-29 - Curated list of awesome Android apps making use of Shizuku.
-* [material-you-app-list](https://github.com/nyas1/material-you-app-list) ⭐ 5,316 | 🐛 89 | 📅 2026-11-07 - 🍦 A well organized & frequently updated collection of apps that support material you design.
-* [awesome-kotlin](https://github.com/mcxiaoke/awesome-kotlin) ⭐ 2,885 | 🐛 15 | 📅 2026-11-03 - A curated list of awesome Kotlin frameworks, libraries, documents and other resources.
+* [awesome-android](https://github.com/JStumpp/awesome-android) ⭐ 12,509 | 🐛 2 | 📅 2026-11-22 - A curated list of awesome Android packages and resources.
+* [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) ⭐ 11,106 | 🐛 9 | 🌐 Python | 📅 2026-11-29 - Curated list of awesome Android apps making use of Shizuku.
+* [material-you-app-list](https://github.com/nyas1/material-you-app-list) ⭐ 5,322 | 🐛 89 | 📅 2026-11-07 - 🍦 A well organized & frequently updated collection of apps that support material you design.
+* [awesome-kotlin](https://github.com/mcxiaoke/awesome-kotlin) ⭐ 2,884 | 🐛 15 | 📅 2026-11-03 - A curated list of awesome Kotlin frameworks, libraries, documents and other resources.
 * [awesome-android-kotlin-apps](https://github.com/androiddevnotes/awesome-android-kotlin-apps) ⭐ 2,763 | 🐛 14 | 🌐 Kotlin | 📅 2024-07-01 - 👓 A curated list of awesome android kotlin apps by open-source contributors.
 * [awesome-jetpack-compose-android-apps](https://github.com/androiddevnotes/awesome-jetpack-compose-android-apps) ⭐ 1,534 | 🐛 15 | 🌐 Kotlin | 📅 2024-07-25 - 👓 A curated list of awesome Jetpack Compose android apps by open-source contributors.
-* [awesome-kotlin-android](https://github.com/adisonhuang/awesome-kotlin-android) ⭐ 1,015 | 🐛 4 | 🌐 Kotlin | 📅 2021-10-19 - 🔥📱收集利用 Kotlin 进行 Android 开发的开源库，扩展，工具，开源项目，资料等高质量资源.
+* [awesome-kotlin-android](https://github.com/adisonhuang/awesome-kotlin-android) ⭐ 1,016 | 🐛 4 | 🌐 Kotlin | 📅 2021-10-19 - 🔥📱收集利用 Kotlin 进行 Android 开发的开源库，扩展，工具，开源项目，资料等高质量资源.
 * [awesome-ktor](https://github.com/mjovanc/awesome-ktor) ⭐ 496 | 🐛 2 | 🌐 Kotlin | 📅 2026-05-15 - Awesome books, tutorials, courses, and resources for the Ktor framework ecosystem. ⚡.
 * [awesome-mirai](https://github.com/project-mirai/awesome-mirai) ⭐ 468 | 🐛 3 | 🌐 JavaScript | 📅 2023-12-14 - Mirai相关项目和插件收集.
 * [awesome-compose](https://github.com/hadiyarajesh/awesome-compose) ⭐ 158 | 🐛 0 | 📅 2021-08-11 - Curated collection of repositories containing awesome UI using Jetpack Compose.
@@ -1242,13 +1237,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Lua Lists
 
-* [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) ⭐ 21,628 | 🐛 18 | 🌐 Shell | 📅 2026-11-29 - Collections of awesome neovim plugins.
-* [awesome-lua](https://github.com/LewisJEllis/awesome-lua) ⭐ 4,598 | 🐛 51 | 📅 2024-08-11 - A curated list of quality Lua packages and resources.
+* [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) ⭐ 21,635 | 🐛 15 | 🌐 Shell | 📅 2026-12-01 - Collections of awesome neovim plugins.
+* [awesome-lua](https://github.com/LewisJEllis/awesome-lua) ⭐ 4,599 | 🐛 51 | 📅 2024-08-11 - A curated list of quality Lua packages and resources.
 * [awesome-love2d](https://github.com/love2d-community/awesome-love2d) ⭐ 4,576 | 🐛 2 | 🌐 PowerShell | 📅 2026-09-26 - A curated list of amazingly awesome LÖVE libraries, resources and shiny things.
 * [awesome-resty](https://github.com/bungle/awesome-resty) ⭐ 2,479 | 🐛 2 | 📅 2026-05-26 - A List of Quality OpenResty Libraries, and Resources.
-* [awesome-mpv](https://github.com/stax76/awesome-mpv) ⭐ 2,332 | 🐛 20 | 📅 2026-02-04 - A curated list of awesome mpv resources.
-* [awesome-balatro](https://github.com/jie65535/awesome-balatro) ⭐ 1,303 | 🐛 6 | 📅 2026-11-25 - A list of Balatro Mods and Tools.
-* [my-neovim-pluginlist](https://github.com/yutkat/my-neovim-pluginlist) ⭐ 833 | 🐛 1 | 🌐 Shell | 📅 2026-12-01 - My personal list of Neovim plugins.
+* [awesome-mpv](https://github.com/stax76/awesome-mpv) ⭐ 2,335 | 🐛 21 | 📅 2026-02-04 - A curated list of awesome mpv resources.
+* [awesome-balatro](https://github.com/jie65535/awesome-balatro) ⭐ 1,304 | 🐛 6 | 📅 2026-11-25 - A list of Balatro Mods and Tools.
+* [my-neovim-pluginlist](https://github.com/yutkat/my-neovim-pluginlist) ⭐ 833 | 🐛 1 | 🌐 Shell | 📅 2026-12-02 - My personal list of Neovim plugins.
 * [awesome-wezterm](https://github.com/michaelbrusegard/awesome-wezterm) ⭐ 797 | 🐛 1 | 📅 2026-12-01 - Collections of awesome WezTerm plugins.
 * [awesome-awesomewm-modules-widgets-and-libraries](https://github.com/thomashighbaugh/awesome-awesomewm-modules-widgets-and-libraries) ⭐ 266 | 🐛 0 | 📅 2026-08-05 - A community driven, not-so-curated list of projects you can bolt into your AwesomeWM Configuration.
 * [awesome-defold](https://github.com/astrochili/awesome-defold) ⭐ 246 | 🐛 1 | 📅 2026-08-09 - Awesome Defold.
@@ -1262,13 +1257,9 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [awesome-wolfram-language](https://github.com/cabralski/awesome-wolfram-language) ⭐ 42 | 🐛 2 | 📅 2025-12-29 - A curated list of Wolfram Language packages and resources.
 
-### Mojo Lists
-
-* [awesome-mojo](https://github.com/mojicians/awesome-mojo) ⭐ 1,172 | 🐛 6 | 📅 2026-11-04 - A curated list of awesome Mojo 🔥 frameworks, libraries, software and resources.
-
 ### Monkey C Lists
 
-* [awesome-garmin](https://github.com/bombsimon/awesome-garmin) ⭐ 397 | 🐛 2 | 🌐 Rust | 📅 2026-11-30 - A list of Garmin application, both for Garmin devices and other tools.
+* [awesome-garmin](https://github.com/bombsimon/awesome-garmin) ⭐ 399 | 🐛 2 | 🌐 Rust | 📅 2026-12-02 - A list of Garmin application, both for Garmin devices and other tools.
 
 ### MoonBit Lists
 
@@ -1284,7 +1275,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Nix Lists
 
-* [awesome-nix](https://github.com/nix-community/awesome-nix) ⭐ 5,565 | 🐛 31 | 📅 2026-11-24 - 😎 A curated list of the best resources in the Nix community \[maintainer=@cyntheticfox].
+* [awesome-nix](https://github.com/nix-community/awesome-nix) ⭐ 5,566 | 🐛 31 | 📅 2026-11-24 - 😎 A curated list of the best resources in the Nix community \[maintainer=@cyntheticfox].
 
 ### Objective-C Lists
 
@@ -1301,7 +1292,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Odin Lists
 
-* [awesome-odin](https://github.com/jakubtomsu/awesome-odin) ⭐ 1,092 | 🐛 9 | 🌐 Odin | 📅 2026-10-11 - A collection of Odin libraries, bindings, software and resources.
+* [awesome-odin](https://github.com/jakubtomsu/awesome-odin) ⭐ 1,093 | 🐛 9 | 🌐 Odin | 📅 2026-10-11 - A collection of Odin libraries, bindings, software and resources.
 
 ### Perl Lists
 
@@ -1310,8 +1301,8 @@ Last generated: 2026-12-01, 9458 lists.
 ### PHP Lists
 
 * [awesome-php](https://github.com/JingwenTian/awesome-php) ⭐ 1,867 | 🐛 5 | 📅 2022-06-24 - 收集整理一些常用的PHP类库, 资源以及技巧. 以便在工作中迅速的查找所需.
-* [awesome-yii2](https://github.com/forecho/awesome-yii2) ⭐ 1,808 | 🐛 1 | 📅 2022-02-12 - Yii2 干货集.
-* [awesome](https://github.com/YOURLS/awesome) ⭐ 1,054 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - 🎉 A curated list of awesome things related to YOURLS.
+* [awesome-yii2](https://github.com/forecho/awesome-yii2) ⭐ 1,807 | 🐛 1 | 📅 2022-02-12 - Yii2 干货集.
+* [awesome](https://github.com/YOURLS/awesome) ⭐ 1,054 | 🐛 1 | 🌐 Python | 📅 2026-11-29 - 🎉 A curated list of awesome things related to YOURLS.
 * [mageres](https://github.com/aleron75/mageres) ⭐ 1,020 | 🐛 2 | 🌐 PHP | 📅 2026-11-30 - A list of useful Magento technical resources.
 * [awesome-cakephp](https://github.com/FriendsOfCake/awesome-cakephp) ⭐ 935 | 🐛 9 | 📅 2026-11-11 - A curated list of amazingly awesome CakePHP plugins, resources and shiny things.
 * [awesome-composer](https://github.com/jakoch/awesome-composer) ⭐ 909 | 🐛 1 | 📅 2026-11-19 - :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials.
@@ -1319,7 +1310,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [php-awesome](https://github.com/shockerli/php-awesome) ⭐ 684 | 🐛 1 | 📅 2022-09-22 - PHP 优秀资源整理汇集.
 * [awesome-phalcon](https://github.com/phalcon/awesome-phalcon) ⭐ 612 | 🐛 0 | 🌐 Ruby | 📅 2026-10-23 - A curated list of awesome Phalcon libraries and resources.
 * [awesome-acf](https://github.com/navidkashani/awesome-acf) ⭐ 572 | 🐛 19 | 📅 2020-05-30 - A collection of third party add-ons for advanced custom field plugin for WordPress.
-* [awesome-php](https://github.com/uhub/awesome-php) ⭐ 566 | 🐛 0 | 📅 2026-10-29 - A curated list of awesome PHP frameworks, libraries and software.
+* [awesome-php](https://github.com/uhub/awesome-php) ⭐ 566 | 🐛 0 | 📅 2026-12-02 - A curated list of awesome PHP frameworks, libraries and software.
 * [awesome-psr15-middlewares](https://github.com/middlewares/awesome-psr15-middlewares) ⭐ 341 | 🐛 0 | 📅 2026-10-29 - A curated list of awesome PSR-15 HTTP Middleware resources.
 * [awesome-swoole](https://github.com/swooletw/awesome-swoole) ⭐ 340 | 🐛 2 | 📅 2022-03-30 - A curated list of Swoole.
 * [awesome-wordpress-gatsby](https://github.com/henrikwirth/awesome-wordpress-gatsby) ⭐ 283 | 🐛 1 | 📅 2021-05-02 - An awesome list of resources about WordPress as a headless CMS with Gatsby.
@@ -1355,102 +1346,102 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Python Lists
 
-* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,367 | 🐛 21 | 🌐 Python | 📅 2026-11-28 - The definitive list that answers "I want to do X in Python, which tool should I use?".
-* [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) ⭐ 31,028 | 🐛 372 | 🌐 Python | 📅 2026-12-01 - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance).
-* [awesome-python-cn](https://github.com/jobbole/awesome-python-cn) ⭐ 30,711 | 🐛 38 | 🌐 Makefile | 📅 2022-08-29 - Python资源大全中文版，包括：Web框架、网络爬虫、模板引擎、数据库、数据可视化、图片处理等，由「开源前哨」和「Python开发者」微信公号团队维护更新。.
-* [Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) ⭐ 22,787 | 🐛 41 | 📅 2026-05-10 - 整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。.
-* [awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) ⭐ 21,130 | 🐛 44 | 📅 2026-12-01 - A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning.
-* [awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) ⭐ 18,199 | 🐛 83 | 🌐 Jupyter Notebook | 📅 2026-10-18 - 💿 Free software that works great, and also happens to be open-source Python.
+* [awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,613 | 🐛 22 | 🌐 Python | 📅 2026-11-28 - The definitive list that answers "I want to do X in Python, which tool should I use?".
+* [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) ⭐ 31,048 | 🐛 382 | 🌐 Python | 📅 2026-12-02 - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance).
+* [awesome-python-cn](https://github.com/jobbole/awesome-python-cn) ⭐ 30,714 | 🐛 38 | 🌐 Makefile | 📅 2022-08-29 - Python资源大全中文版，包括：Web框架、网络爬虫、模板引擎、数据库、数据可视化、图片处理等，由「开源前哨」和「Python开发者」微信公号团队维护更新。.
+* [Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) ⭐ 22,792 | 🐛 40 | 📅 2026-05-10 - 整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。.
+* [awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) ⭐ 21,131 | 🐛 45 | 📅 2026-12-01 - A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning.
+* [awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) ⭐ 18,204 | 🐛 84 | 🌐 Jupyter Notebook | 📅 2026-10-18 - 💿 Free software that works great, and also happens to be open-source Python.
 * [awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,534 | 🐛 34 | 📅 2026-02-08 - TensorFlow - A curated list of dedicated resources.
-* [Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) ⭐ 16,774 | 🐛 35 | 📅 2026-09-22 - A comprehensive list of pytorch related content on GitHub,such as different models,implementations,helper libraries,tutorials etc.
-* [awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) ⭐ 16,033 | 🐛 52 | 🌐 Python | 📅 2026-11-21 - A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.
-* [awesome-flask](https://github.com/humiaozuzu/awesome-flask) ⭐ 12,814 | 🐛 26 | 📅 2026-08-17 - A curated list of awesome Flask resources and plugins.
-* [awesome-flask	](https://github.com/humiaozuzu/awesome-flask) ⭐ 12,814 | 🐛 26 | 📅 2026-08-17 - A curated list of awesome Flask resources and plugins.
-* [awesome-fastapi](https://github.com/mjhea0/awesome-fastapi) ⭐ 11,798 | 🐛 50 | 📅 2026-08-24 - A curated list of awesome things related to FastAPI.
-* [awesome-django](https://github.com/wsvincent/awesome-django) ⭐ 11,315 | 🐛 7 | 🌐 Python | 📅 2026-10-26 - A curated list of awesome things related to Django.
-* [techniques](https://github.com/satellite-image-deep-learning/techniques) ⭐ 10,323 | 🐛 0 | 📅 2026-11-28 - Techniques for deep learning with satellite & aerial imagery.
-* [awesome-langchain](https://github.com/kyrolabs/awesome-langchain) ⭐ 9,607 | 🐛 2 | 📅 2026-11-11 - 😎 Awesome list of tools and projects with the awesome LangChain framework.
-* [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,794 | 🐛 127 | 📅 2026-11-12 - 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.
-* [awesome-llmops](https://github.com/tensorchord/awesome-llmops) ⭐ 5,985 | 🐛 574 | 🌐 Shell | 📅 2026-11-16 - An awesome & curated list of best LLMOps tools for developers.
-* [awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) ⭐ 5,444 | 🐛 107 | 🌐 HTML | 📅 2026-11-23 - A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资.
-* [awesome-asyncio](https://github.com/timofurrer/awesome-asyncio) ⭐ 5,171 | 🐛 26 | 📅 2025-12-01 - A curated list of awesome Python asyncio frameworks, libraries, software and resources.
-* [awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai) ⭐ 5,084 | 🐛 63 | 🌐 Python | 📅 2026-12-01 - Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.
-* [awesome-termux-hacking](https://github.com/may215/awesome-termux-hacking) ⭐ 4,980 | 🐛 67 | 📅 2023-12-14 - ⚡️An awesome list of the best Termux hacking tools.
-* [awesome-python-data-science](https://github.com/krzjoa/awesome-python-data-science) ⭐ 3,663 | 🐛 30 | 📅 2026-04-13 - Probably the best curated list of data science software in Python.
+* [Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) ⭐ 16,776 | 🐛 35 | 📅 2026-09-22 - A comprehensive list of pytorch related content on GitHub,such as different models,implementations,helper libraries,tutorials etc.
+* [awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) ⭐ 16,064 | 🐛 53 | 🌐 Python | 📅 2026-11-21 - A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.
+* [awesome-flask](https://github.com/humiaozuzu/awesome-flask) ⭐ 12,815 | 🐛 26 | 📅 2026-08-17 - A curated list of awesome Flask resources and plugins.
+* [awesome-flask	](https://github.com/humiaozuzu/awesome-flask) ⭐ 12,815 | 🐛 26 | 📅 2026-08-17 - A curated list of awesome Flask resources and plugins.
+* [awesome-fastapi](https://github.com/mjhea0/awesome-fastapi) ⭐ 11,800 | 🐛 50 | 📅 2026-08-24 - A curated list of awesome things related to FastAPI.
+* [awesome-django](https://github.com/wsvincent/awesome-django) ⭐ 11,317 | 🐛 7 | 🌐 Python | 📅 2026-10-26 - A curated list of awesome things related to Django.
+* [techniques](https://github.com/satellite-image-deep-learning/techniques) ⭐ 10,324 | 🐛 0 | 📅 2026-11-28 - Techniques for deep learning with satellite & aerial imagery.
+* [awesome-langchain](https://github.com/kyrolabs/awesome-langchain) ⭐ 9,610 | 🐛 4 | 📅 2026-11-11 - 😎 Awesome list of tools and projects with the awesome LangChain framework.
+* [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,797 | 🐛 132 | 📅 2026-11-12 - 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.
+* [awesome-llmops](https://github.com/tensorchord/awesome-llmops) ⭐ 5,987 | 🐛 581 | 🌐 Shell | 📅 2026-11-16 - An awesome & curated list of best LLMOps tools for developers.
+* [awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) ⭐ 5,446 | 🐛 110 | 🌐 HTML | 📅 2026-11-23 - A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资.
+* [awesome-asyncio](https://github.com/timofurrer/awesome-asyncio) ⭐ 5,173 | 🐛 26 | 📅 2025-12-01 - A curated list of awesome Python asyncio frameworks, libraries, software and resources.
+* [awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai) ⭐ 5,087 | 🐛 57 | 🌐 Python | 📅 2026-12-02 - Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.
+* [awesome-termux-hacking](https://github.com/may215/awesome-termux-hacking) ⭐ 4,983 | 🐛 67 | 📅 2023-12-14 - ⚡️An awesome list of the best Termux hacking tools.
+* [awesome-python-data-science](https://github.com/krzjoa/awesome-python-data-science) ⭐ 3,666 | 🐛 30 | 📅 2026-04-13 - Probably the best curated list of data science software in Python.
 * [awesome-TS-anomaly-detection](https://github.com/rob-med/awesome-TS-anomaly-detection) ⭐ 3,165 | 🐛 8 | 📅 2024-10-21 - List of tools & datasets for anomaly detection on time-series data.
-* [awesome-local-llm](https://github.com/rafska/awesome-local-llm) ⭐ 3,108 | 🐛 344 | 📅 2026-11-27 - A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally.
+* [awesome-local-llm](https://github.com/rafska/awesome-local-llm) ⭐ 3,110 | 🐛 349 | 📅 2026-11-27 - A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally.
 * [awesome-image-classification](https://github.com/weiaicunzai/awesome-image-classification) ⭐ 3,073 | 🐛 2 | 📅 2022-04-20 - A curated list of deep learning image classification papers and codes.
-* [awesome-agents](https://github.com/kyrolabs/awesome-agents) ⭐ 3,026 | 🐛 24 | 📅 2026-11-28 - 🤖 Awesome list of AI Agents.
+* [awesome-agents](https://github.com/kyrolabs/awesome-agents) ⭐ 3,028 | 🐛 28 | 📅 2026-11-28 - 🤖 Awesome list of AI Agents.
 * [Awesome-Domain-LLM](https://github.com/luban-agi/Awesome-Domain-LLM) ⭐ 2,580 | 🐛 1 | 📅 2023-12-26 - 收集和梳理垂直领域的开源模型、数据集及评测基准。.
 * [awesome\_time\_series\_in\_python](https://github.com/MaxBenChrist/awesome_time_series_in_python) ⭐ 2,266 | 🐛 9 | 📅 2023-02-10 - This curated list contains python packages for time series analysis.
-* [awesome-data-analysis](https://github.com/pavelgrigoryevds/awesome-data-analysis) ⭐ 2,260 | 🐛 35 | 📅 2026-11-01 - 🚀 500+ curated resources for Data Analysis & Data Science: Python, SQL, Statistics, ML, AI, Visualization, Cheatsheets, Roadmaps, Interview Prep. For beginners and experts.
-* [awesome-ai-for-science](https://github.com/ai4s-research/awesome-ai-for-science) ⭐ 2,127 | 🐛 0 | 📅 2026-12-01 - A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific discovery — from physics and chemistry to biology, materials, and beyond.
-* [fucking-awesome-python](https://github.com/trananhkma/fucking-awesome-python) ⭐ 2,072 | 🐛 7 | 📅 2024-04-15 - Awesome-python with :octocat: :star: and :fork\_and\_knife:.
-* [awesome\_ai\_agents](https://github.com/jim-schwoebel/awesome_ai_agents) ⭐ 2,033 | 🐛 314 | 📅 2026-03-28 - 🤖 A comprehensive list of 1,500+ resources and tools related to AI agents.
-* [awesome-python-typing](https://github.com/typeddjango/awesome-python-typing) ⭐ 1,992 | 🐛 7 | 📅 2026-12-01 - Collection of awesome Python types, stubs, plugins, and tools to work with them.
-* [awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience) ⭐ 1,893 | 🐛 19 | 📅 2026-11-18 - Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome.
+* [awesome-data-analysis](https://github.com/pavelgrigoryevds/awesome-data-analysis) ⭐ 2,264 | 🐛 37 | 📅 2026-11-01 - 🚀 500+ curated resources for Data Analysis & Data Science: Python, SQL, Statistics, ML, AI, Visualization, Cheatsheets, Roadmaps, Interview Prep. For beginners and experts.
+* [awesome-ai-for-science](https://github.com/ai4s-research/awesome-ai-for-science) ⭐ 2,130 | 🐛 1 | 📅 2026-12-02 - A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific discovery — from physics and chemistry to biology, materials, and beyond.
+* [fucking-awesome-python](https://github.com/trananhkma/fucking-awesome-python) ⭐ 2,073 | 🐛 7 | 📅 2024-04-15 - Awesome-python with :octocat: :star: and :fork\_and\_knife:.
+* [awesome\_ai\_agents](https://github.com/jim-schwoebel/awesome_ai_agents) ⭐ 2,033 | 🐛 315 | 📅 2026-03-28 - 🤖 A comprehensive list of 1,500+ resources and tools related to AI agents.
+* [awesome-python-typing](https://github.com/typeddjango/awesome-python-typing) ⭐ 1,993 | 🐛 7 | 📅 2026-12-01 - Collection of awesome Python types, stubs, plugins, and tools to work with them.
+* [awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience) ⭐ 1,894 | 🐛 19 | 📅 2026-11-18 - Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome.
 * [awesome-bert](https://github.com/Jiakui/awesome-bert) ⭐ 1,840 | 🐛 5 | 📅 2021-03-21 - Bert nlp papers, applications and GitHub resources, including the newst xlnet ， BERT、XLNet 相关论文和 GitHub 项目.
-* [awesome-micropython](https://github.com/mcauser/awesome-micropython) ⭐ 1,818 | 🐛 7 | 🌐 HTML | 📅 2026-11-20 - A curated list of awesome MicroPython libraries, frameworks, software and resources.
+* [awesome-micropython](https://github.com/mcauser/awesome-micropython) ⭐ 1,819 | 🐛 9 | 🌐 HTML | 📅 2026-11-20 - A curated list of awesome MicroPython libraries, frameworks, software and resources.
 * [awesome-yolo-object-detection](https://github.com/coderonion/awesome-yolo-object-detection) ⭐ 1,805 | 🐛 4 | 📅 2025-05-31 - 🚀🚀🚀 A collection of some awesome public YOLO object detection series projects and the related object detection datasets.
 * [Awesome-pytorch-list-CNVersion](https://github.com/xavier-zy/Awesome-pytorch-list-CNVersion) ⭐ 1,791 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2021-07-26 - Awesome-pytorch-list 翻译工作进行中.
-* [awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) ⭐ 1,785 | 🐛 40 | 🌐 Python | 📅 2026-11-24 - A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.
-* [awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) ⭐ 1,638 | 🐛 396 | 📅 2026-11-29 - A collection of awesome resources related AI security.
-* [awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) ⭐ 1,630 | 🐛 146 | 🌐 Python | 📅 2026-11-29 - A curated list of awesome LLM agents frameworks.
+* [awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) ⭐ 1,790 | 🐛 43 | 🌐 Python | 📅 2026-11-24 - A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.
+* [awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) ⭐ 1,640 | 🐛 400 | 📅 2026-12-02 - A collection of awesome resources related AI security.
+* [awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) ⭐ 1,632 | 🐛 146 | 🌐 Python | 📅 2026-11-29 - A curated list of awesome LLM agents frameworks.
 * [awesome-ida-x64-olly-plugin](https://github.com/fr0gger/awesome-ida-x64-olly-plugin) ⭐ 1,611 | 🐛 1 | 📅 2026-02-20 - A curated list of IDA x64DBG, Ghidra and OllyDBG plugins.
-* [awesome-generative-ai-data-scientist](https://github.com/business-science/awesome-generative-ai-data-scientist) ⭐ 1,604 | 🐛 27 | 📅 2025-04-10 - A curated list of 100+ resources for building and deploying generative AI specifically focusing on helping you become a Generative AI Data Scientist with LLMs.
+* [awesome-generative-ai-data-scientist](https://github.com/business-science/awesome-generative-ai-data-scientist) ⭐ 1,605 | 🐛 27 | 📅 2025-04-10 - A curated list of 100+ resources for building and deploying generative AI specifically focusing on helping you become a Generative AI Data Scientist with LLMs.
 * [awesome-python-chemistry](https://github.com/lmmentel/awesome-python-chemistry) ⭐ 1,461 | 🐛 13 | 📅 2025-09-21 - A curated list of Python packages related to chemistry.
-* [ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) ⭐ 1,405 | 🐛 37 | 🌐 JavaScript | 📅 2026-07-21 - Your AI Game Dev Hub. The ultimate resource hub for AI-powered game development tools. Discover cutting-edge LLMs, World Model, Agent, Code, Image, Texture, Shader, 3D Model, Animation, Video, Audio, Music, Singing Voice and Analytics. 🔥.
+* [ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) ⭐ 1,406 | 🐛 37 | 🌐 JavaScript | 📅 2026-07-21 - Your AI Game Dev Hub. The ultimate resource hub for AI-powered game development tools. Discover cutting-edge LLMs, World Model, Agent, Code, Image, Texture, Shader, 3D Model, Animation, Video, Audio, Music, Singing Voice and Analytics. 🔥.
 * [CV-pretrained-model](https://github.com/balavenkatesh3322/CV-pretrained-model) ⭐ 1,371 | 🐛 1 | 📅 2021-03-03 - A collection of computer vision pre-trained models.
 * [awesome-flake8-extensions](https://github.com/DmytroLitvinov/awesome-flake8-extensions) ⭐ 1,283 | 🐛 1 | 📅 2026-10-18 - :octocat: A curated awesome list of flake8 extensions. Feel free to contribute! :mortar\_board:.
-* [Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) ⭐ 1,280 | 🐛 123 | 🌐 JavaScript | 📅 2026-12-01 - A collection of autonomous agents 🤖️ powered by LLM.
+* [Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) ⭐ 1,281 | 🐛 132 | 🌐 JavaScript | 📅 2026-12-01 - A collection of autonomous agents 🤖️ powered by LLM.
 * [awesome-python](https://github.com/uhub/awesome-python) ⭐ 1,201 | 🐛 0 | 📅 2026-10-30 - A curated list of awesome Python frameworks, libraries and software.
+* [awesome-trading-agents](https://github.com/llmquant/awesome-trading-agents) ⭐ 1,060 | 🐛 6 | 📅 2026-11-28 - Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.
 * [awesome-japanese-nlp-resources](https://github.com/taishi-i/awesome-japanese-nlp-resources) ⭐ 1,036 | 🐛 4 | 📅 2026-12-01 - A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpora, and datasets. Includes Claude Code and Codex skills to search resources.
-* [awesome-gcn](https://github.com/Jiakui/awesome-gcn) ⭐ 909 | 🐛 3 | 📅 2019-07-12 - Resources for graph convolutional networks （图卷积神经网络相关资源）.
+* [awesome-gcn](https://github.com/Jiakui/awesome-gcn) ⭐ 908 | 🐛 3 | 📅 2019-07-12 - Resources for graph convolutional networks （图卷积神经网络相关资源）.
 * [awesome-llm](https://github.com/uhub/awesome-llm) ⭐ 875 | 🐛 2 | 📅 2026-11-25 - A curated list of awesome LLM frameworks, libraries and software.
-* [awesome-robotics-ee-opensource](https://github.com/automaticdai/awesome-robotics-ee-opensource) ⭐ 864 | 🐛 1 | 📅 2026-11-12 - (CN) 机器人、电子设计、机器学习开源项目列表 (中文).
-* [awesome-machine-learning-resources](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) ⭐ 853 | 🐛 3 | 📅 2023-03-08 - 😎 A curated list of awesome lists across all machine learning topics. | 机器学习/深度学习/人工智能一切主题 (学习范式/任务/应用/模型/道德/交叉学科/数据集/框架/教程) 的资源列表汇总。.
+* [awesome-machine-learning-resources](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) ⭐ 853 | 🐛 4 | 📅 2023-03-08 - 😎 A curated list of awesome lists across all machine learning topics. | 机器学习/深度学习/人工智能一切主题 (学习范式/任务/应用/模型/道德/交叉学科/数据集/框架/教程) 的资源列表汇总。.
 * [Awesome-MXNet](https://github.com/chinakook/Awesome-MXNet) ⭐ 831 | 🐛 1 | 📅 2022-03-14 - A curated list of MXNet examples, tutorials and blogs.
 * [awesome-pydantic](https://github.com/jamesonl/awesome-pydantic) ⭐ 803 | 🐛 20 | 📅 2026-11-27 - A curated list of awesome things related to Pydantic! 🌪️.
 * [awesome-sanic](https://github.com/mekicha/awesome-sanic) ⭐ 765 | 🐛 4 | 📅 2024-01-06 - A curated list of awesome Sanic resources and extensions.
 * [awesome-comfyui](https://github.com/ComfyUI-Workflow/awesome-comfyui) ⭐ 747 | 🐛 4 | 🌐 Python | 📅 2025-07-24 - A collection of awesome custom nodes for ComfyUI.
 * [awesome-time-series](https://github.com/lmmentel/awesome-time-series) ⭐ 700 | 🐛 10 | 📅 2025-07-26 - Resources for working with time series and sequence data.
-* [awesome-taichi](https://github.com/taichi-dev/awesome-taichi) ⭐ 695 | 🐛 1 | 📅 2024-06-13 - A curated list of awesome Taichi applications, courses, demos and features.
+* [awesome-taichi](https://github.com/taichi-dev/awesome-taichi) ⭐ 696 | 🐛 1 | 📅 2024-06-13 - A curated list of awesome Taichi applications, courses, demos and features.
 * [awesome-gpt-security](https://github.com/cckuailong/awesome-gpt-security) ⭐ 679 | 🐛 45 | 📅 2026-07-24 - A curated list of awesome security tools, experimental case or other interesting things with LLM or GPT.
-* [awesome-llm-eval](https://github.com/onejune2018/awesome-llm-eval) ⭐ 663 | 🐛 89 | 📅 2025-11-24 - Awesome-LLM-Eval: a curated list of tools, datasets/benchmark, demos, leaderboard, papers, docs and models, mainly for Evaluation on LLMs. 一个由工具、基准/数据、演示、排行榜和大模型等组成的精选列表，主要面向基础大模型评测，旨在探求生成式AI的技术边界.
-* [awesome-physics](https://github.com/wbierbower/awesome-physics) ⭐ 663 | 🐛 12 | 📅 2026-11-05 - 🌌 A collaborative list of awesome software for exploring Physics concepts.
+* [awesome-llm-eval](https://github.com/onejune2018/awesome-llm-eval) ⭐ 663 | 🐛 88 | 📅 2025-11-24 - Awesome-LLM-Eval: a curated list of tools, datasets/benchmark, demos, leaderboard, papers, docs and models, mainly for Evaluation on LLMs. 一个由工具、基准/数据、演示、排行榜和大模型等组成的精选列表，主要面向基础大模型评测，旨在探求生成式AI的技术边界.
+* [awesome-physics](https://github.com/wbierbower/awesome-physics) ⭐ 663 | 🐛 13 | 📅 2026-11-05 - 🌌 A collaborative list of awesome software for exploring Physics concepts.
 * [awesome\_photonics](https://github.com/joamatab/awesome_photonics) ⭐ 651 | 🐛 16 | 🌐 Makefile | 📅 2026-01-05 - 😎 curated list of open source photonics projects.
 * [awesome-asyncio-cn](https://github.com/chenjiandongx/awesome-asyncio-cn) ⭐ 650 | 🐛 0 | 🌐 Makefile | 📅 2019-09-15 - 😎 Python Asyncio 精选资源列表，囊括了网络框架，库，软件等资源.
-* [awesome-AI-driven-development](https://github.com/eltociear/awesome-AI-driven-development) ⭐ 582 | 🐛 107 | 📅 2026-12-01 - Awesome list of AI-Driven Development.
-* [awesome-agi-agents](https://github.com/yzfly/awesome-agi-agents) ⭐ 575 | 🐛 4 | 📅 2026-11-14 - 🤖 Awesome list of AGI Agents. Agents 精选资源合集.
+* [awesome-AI-driven-development](https://github.com/eltociear/awesome-AI-driven-development) ⭐ 582 | 🐛 112 | 📅 2026-12-01 - Awesome list of AI-Driven Development.
+* [awesome-agi-agents](https://github.com/yzfly/awesome-agi-agents) ⭐ 576 | 🐛 5 | 📅 2026-11-14 - 🤖 Awesome list of AGI Agents. Agents 精选资源合集.
 * [awesome-pyramid](https://github.com/uralbash/awesome-pyramid) ⭐ 569 | 🐛 0 | 📅 2021-07-08 - A curated list of awesome Pyramid apps, projects and resources.
 * [Awesome-LLM-Resources-List](https://github.com/ilsilfverskiold/Awesome-LLM-Resources-List) ⭐ 561 | 🐛 16 | 🌐 Python | 📅 2026-10-28 - A Curated Collection of resources for applied AI engineering (work in progress).
 * [awesome-scrapy](https://github.com/AccordBox/awesome-scrapy) ⭐ 561 | 🐛 5 | 📅 2022-12-28 - A curated list of awesome packages, articles, and other cool resources from the Scrapy community.
 * [awesome-production-llm](https://github.com/jihoo-kim/awesome-production-llm) ⭐ 525 | 🐛 29 | 📅 2024-12-31 - A curated list of awesome open-source libraries for production LLM.
 * [awesome-tensorflow-2](https://github.com/Amin-Tgz/awesome-tensorflow-2) ⭐ 524 | 🐛 0 | 📅 2026-09-29 - 👉 Tensorflow 2.x resources such as tutorial, blog, code and videos.
-* [awesome-MLSecOps](https://github.com/RiccardoBiosas/awesome-MLSecOps) ⭐ 499 | 🐛 41 | 🌐 Astro | 📅 2026-11-30 - A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.
-* [awesome-ai-media-cn](https://github.com/juneyaooo/awesome-ai-media-cn) ⭐ 436 | 🐛 9 | 📅 2026-11-27 - AI 视频制作与自媒体运营工具精选合集 — 涵盖一键生成、文生视频、多平台分发、字幕翻译等 150+ 开源项目，每周更新。.
+* [awesome-MLSecOps](https://github.com/RiccardoBiosas/awesome-MLSecOps) ⭐ 499 | 🐛 43 | 🌐 Astro | 📅 2026-11-30 - A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.
+* [awesome-ai-media-cn](https://github.com/juneyaooo/awesome-ai-media-cn) ⭐ 437 | 🐛 5 | 📅 2026-12-02 - AI 视频制作与自媒体运营工具精选合集 — 涵盖一键生成、文生视频、多平台分发、字幕翻译等 150+ 开源项目，每周更新。.
 * [awesome-python-code-formatters](https://github.com/life4/awesome-python-code-formatters) ⭐ 387 | 🐛 2 | 🌐 Shell | 📅 2026-09-23 - A curated list of awesome Python code formatters.
 * [awesome-scapy](https://github.com/secdev/awesome-scapy) ⭐ 376 | 🐛 3 | 📅 2025-06-09 - Great packages that use Scapy.
-* [awesome-ip-search-engines](https://github.com/cipher387/awesome-ip-search-engines) ⭐ 366 | 🐛 1 | 📅 2026-11-13 - This repository contains tutorials and tools for working with IP search engines. Search engines that search all devices connected to the Internet and collect a lot of different information about them (open ports, protocols used for data transfer, Whois information etc)).
+* [awesome-ip-search-engines](https://github.com/cipher387/awesome-ip-search-engines) ⭐ 367 | 🐛 1 | 📅 2026-11-13 - This repository contains tutorials and tools for working with IP search engines. Search engines that search all devices connected to the Internet and collect a lot of different information about them (open ports, protocols used for data transfer, Whois information etc)).
 * [awesome-segment-anything-extensions](https://github.com/JerryX1110/awesome-segment-anything-extensions) ⭐ 348 | 🐛 1 | 📅 2023-06-28 - Segment-anything related awesome extensions/projects/repos.
 * [awesome-nanopore](https://github.com/GoekeLab/awesome-nanopore) ⭐ 342 | 🐛 1 | 📅 2026-05-20 - A curated list of awesome nanopore analysis tools.
-* [Awesome\_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance) ⭐ 342 | 🐛 13 | 📅 2026-12-01 - Resources.
-* [awesome-python-testing](https://github.com/cleder/awesome-python-testing) ⭐ 322 | 🐛 6 | 📅 2026-11-30 - Collection of awesome 😎️ Python resources for testing.
-* [Awesome-RAG-Production](https://github.com/Yigtwxx/Awesome-RAG-Production) ⭐ 301 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.
+* [Awesome\_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance) ⭐ 342 | 🐛 14 | 📅 2026-12-01 - Resources.
+* [awesome-python-testing](https://github.com/cleder/awesome-python-testing) ⭐ 323 | 🐛 6 | 📅 2026-11-30 - Collection of awesome 😎️ Python resources for testing.
+* [Awesome-RAG-Production](https://github.com/Yigtwxx/Awesome-RAG-Production) ⭐ 302 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.
 * [awesome-pytorch](https://github.com/rickiepark/awesome-pytorch) ⭐ 284 | 🐛 1 | 📅 2024-02-01 - Awesome PyTorch.
-* [Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew) ⭐ 275 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Free-Research-Crew (免费助研团): a crew of RA agents that co-writes CS & social-science papers with real experiments and data modeling, built on a curated hub of 6,000+ research skills. | 多智能体助研团队，协作完成计算机与社科论文。.
-* [Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps) ⭐ 274 | 🐛 239 | 🌐 Python | 📅 2026-12-01 - 🎉 An awesome & curated list of best LLMOps tools.
-* [awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution) ⭐ 246 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30 - A curated list of AI Agent evolution, memory systems, multi-agent architectures, and self-improvement projects. | evomap.ai.
+* [Free-Research-Crew](https://github.com/brycewang-stanford/Free-Research-Crew) ⭐ 276 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Free-Research-Crew (免费助研团): a crew of RA agents that co-writes CS & social-science papers with real experiments and data modeling, built on a curated hub of 6,000+ research skills. | 多智能体助研团队，协作完成计算机与社科论文。.
+* [Awesome-LLMOps](https://github.com/InftyAI/Awesome-LLMOps) ⭐ 274 | 🐛 235 | 🌐 Python | 📅 2026-12-01 - 🎉 An awesome & curated list of best LLMOps tools.
+* [awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution) ⭐ 247 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-02 - A curated list of AI Agent evolution, memory systems, multi-agent architectures, and self-improvement projects. | evomap.ai.
 * [awesome-python](https://github.com/gribouille/awesome-python) ⭐ 242 | 🐛 0 | 🌐 Makefile | 📅 2024-01-31 - An enriched version of awesome-python (.
-* [awesome-awesome-artificial-intelligence](https://github.com/zhimin-z/awesome-awesome-artificial-intelligence) ⭐ 227 | 🐛 2 | 📅 2026-07-09 - A curated list of awesome curated lists of many topics related to artificial intelligence.
+* [awesome-awesome-artificial-intelligence](https://github.com/zhimin-z/awesome-awesome-artificial-intelligence) ⭐ 227 | 🐛 3 | 📅 2026-07-09 - A curated list of awesome curated lists of many topics related to artificial intelligence.
 * [awesome-openvino](https://github.com/openvinotoolkit/awesome-openvino) ⭐ 219 | 🐛 9 | 📅 2026-10-19 - A curated list of OpenVINO based AI projects.
 * [awesome-django-security](https://github.com/vintasoftware/awesome-django-security) ⭐ 218 | 🐛 3 | 📅 2025-02-24 - A collection of Django security-related tools and libs.
 * [awesome-cow-plugins](https://github.com/woodgoose/awesome-cow-plugins) ⭐ 215 | 🐛 0 | 📅 2025-04-29 - 这个仓库主要是收集CoW(chatgpt-on-wechat)与DoW(dify-on-wechat)的插件，欢迎补充加入看到、用过或新开发的插件。.
 * [awesome-atmos](https://github.com/MeteoAI/awesome-atmos) ⭐ 213 | 🐛 2 | 📅 2021-05-31 - A curated list of awesome Python libraries, software and resources in Atmosphere, Environment and Machine Learning.
 * [awesome-python-web-frameworks](https://github.com/sfermigier/awesome-python-web-frameworks) ⭐ 205 | 🐛 5 | 📅 2026-10-14 - A curated list of awesome Python Web Frameworks (micro, full-stack, REST, etc.).
 * [awesome-biological-image-analysis](https://github.com/hallvaaw/awesome-biological-image-analysis) ⭐ 201 | 🐛 2 | 📅 2026-09-01 - A curated list of software, tools, pipelines, plugins etc. for image analysis related to biological questions.
-* [awesome-private-ai](https://github.com/tdi/awesome-private-ai) ⭐ 200 | 🐛 15 | 📅 2026-09-21 - Curated list of tools, frameworks, and resources for running, building, and deploying AI privately — on-prem, air-gapped, or self-hosted.
-* [awesome-modal](https://github.com/modal-labs/awesome-modal) ⭐ 196 | 🐛 2 | 📅 2026-07-22 - A curated list of amazingly awesome Modal applications, demos, and shiny things. Inspired by awesome-php.
+* [awesome-private-ai](https://github.com/tdi/awesome-private-ai) ⭐ 201 | 🐛 15 | 📅 2026-09-21 - Curated list of tools, frameworks, and resources for running, building, and deploying AI privately — on-prem, air-gapped, or self-hosted.
+* [awesome-modal](https://github.com/modal-labs/awesome-modal) ⭐ 197 | 🐛 2 | 📅 2026-07-22 - A curated list of amazingly awesome Modal applications, demos, and shiny things. Inspired by awesome-php.
 * [awesome-autoresearch](https://github.com/AI4Scientist/awesome-autoresearch) ⭐ 195 | 🐛 3 | 📅 2026-11-16 - A curated list of awesome autonomous researcher frameworks.
 * [awesome-production-agentic-systems](https://github.com/EthicalML/awesome-production-agentic-systems) ⭐ 185 | 🐛 16 | 📅 2026-12-01 - A curated list of awesome open source libraries to deploy, monitor, version and scale agentic applications and systems.
 * [awesome-python-models](https://github.com/grundic/awesome-python-models) ⭐ 170 | 🐛 3 | 📅 2018-05-07 - A curated list of awesome Python libraries, which implement models, schemas, serializers/deserializers, ODM's/ORM's, Active Records or similar patterns.
@@ -1459,26 +1450,26 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-marketing-machine-learning](https://github.com/station-10/awesome-marketing-machine-learning) ⭐ 150 | 🐛 2 | 📅 2024-05-01 - A curated list of awesome machine learning libraries for marketing, including media mix models, multi touch attribution, causal inference and more.
 * [awesome-langchain-zh](https://github.com/microxxx/awesome-langchain-zh) ⭐ 137 | 🐛 1 | 📅 2024-05-26 - Langchain 工具,流程设计组件,服务,代理以及相关学习文档的合集(agent,service,tutorials,flow-design).
 * [awesome-python-audio](https://github.com/andreimatveyeu/awesome-python-audio) ⭐ 134 | 🐛 1 | 🌐 Python | 📅 2026-06-06 - Awesome Python resources related to audio and music.
+* [awesome-osint-repos](https://github.com/osintshifu/awesome-osint-repos) ⭐ 134 | 🐛 11 | 🌐 Python | 📅 2026-11-30 - Continuously updated catalogue of open-source OSINT tools, skills, plugins, MCP servers, and agentic integrations.
 * [awesome-artificial-intelligence-research](https://github.com/ThyrixYang/awesome-artificial-intelligence-research) ⭐ 133 | 🐛 1 | 📅 2026-10-12 - A curated list of Artificial Intelligence (AI) Research, tracks the cutting edge trending of AI research, including recommender systems, computer vision, machine learning, etc.
-* [awesome-osint-repos](https://github.com/osintshifu/awesome-osint-repos) ⭐ 133 | 🐛 11 | 🌐 Python | 📅 2026-11-30 - Continuously updated catalogue of open-source OSINT tools, skills, plugins, MCP servers, and agentic integrations.
 * [awesome-medphys](https://github.com/jrkerns/awesome-medphys) ⭐ 130 | 🐛 2 | 📅 2026-11-02 - A list of open-source software tailored for the Medical Physics domain.
 * [awesome-netbox](https://github.com/osism/awesome-netbox) ⭐ 130 | 🐛 4 | 📅 2026-06-26 - A curated list of awesome NetBox resources.
 * [awesome-textualize-projects](https://github.com/oleksis/awesome-textualize-projects) ⭐ 122 | 🐛 8 | 📅 2024-03-18 - A curated list of awesome projects related to Textualize.
 * [awesome-local-ai](https://github.com/ethicals7s/awesome-local-ai) ⭐ 120 | 🐛 13 | 📅 2025-11-30 - 152 open-source tools to run LLMs 100% locally – no cloud, no API keys, no censorship.
-* [awesome-agent-orchestration](https://github.com/vivy-yi/awesome-agent-orchestration) ⭐ 118 | 🐛 21 | 📅 2026-03-05 - ⭐ Curated list of AI Agent frameworks: AutoGen, CrewAI, MetaGPT, LangGraph, Swarms. Multi-Agent Systems, Swarm Intelligence, A2A Protocol, MCP Protocol. LLM Agents, Agentic AI, Agent Workflows.
+* [awesome-agent-orchestration](https://github.com/vivy-yi/awesome-agent-orchestration) ⭐ 119 | 🐛 22 | 📅 2026-03-05 - ⭐ Curated list of AI Agent frameworks: AutoGen, CrewAI, MetaGPT, LangGraph, Swarms. Multi-Agent Systems, Swarm Intelligence, A2A Protocol, MCP Protocol. LLM Agents, Agentic AI, Agent Workflows.
 * [awesome-flask-cn](https://github.com/haiiiiiyun/awesome-flask-cn) ⭐ 107 | 🐛 0 | 📅 2016-08-28 - Python Flask 优秀资源集锦。.
-* [awesome-ai-agents](https://github.com/aloth/awesome-ai-agents) ⭐ 106 | 🐛 27 | 🌐 Python | 📅 2026-12-01 - A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
+* [awesome-ai-agents](https://github.com/aloth/awesome-ai-agents) ⭐ 106 | 🐛 26 | 🌐 Python | 📅 2026-12-01 - A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
 * [awesome-python-data-science](https://github.com/thomasjpfan/awesome-python-data-science) ⭐ 97 | 🐛 2 | 📅 2024-06-19 - A curated list of Python libraries used for data science.
-* [awesome-virome](https://github.com/shandley/awesome-virome) ⭐ 96 | 🐛 8 | 🌐 Python | 📅 2026-11-29 - A listing of software, tools and databases useful for virome analysis.
+* [awesome-virome](https://github.com/shandley/awesome-virome) ⭐ 96 | 🐛 8 | 🌐 Python | 📅 2026-12-02 - A listing of software, tools and databases useful for virome analysis.
 * [awesome-stable-diffusion](https://github.com/doanbactam/awesome-stable-diffusion) ⭐ 84 | 🐛 10 | 📅 2026-11-18 - A curated list of awesome stable diffusion resources 🌟.
 * [awesome-ray](https://github.com/JiahaoYao/awesome-ray) ⭐ 83 | 🐛 0 | 📅 2026-06-18 - Ray - A curated list of resources:.
-* [awesome-voice-agents](https://github.com/whobot-ai/awesome-voice-agents) ⭐ 79 | 🐛 40 | 📅 2026-11-01 - A curated list of voice AI agent frameworks, tools, resources, and best practices.
 * [awesome-plone](https://github.com/collective/awesome-plone) ⭐ 78 | 🐛 0 | 📅 2026-09-20 - Add-ons and resources for the CMS Plone.
-* [awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh) ⭐ 73 | 🐛 24 | 📅 2026-11-14 - 🚀 精选 Claude Skills、Agent Skills、LLM Skills 及 AI 智能体开发资源列表（中文）。A curated list of awesome Claude / Agent / LLM Skills.
+* [awesome-voice-agents](https://github.com/whobot-ai/awesome-voice-agents) ⭐ 78 | 🐛 42 | 📅 2026-11-01 - A curated list of voice AI agent frameworks, tools, resources, and best practices.
+* [awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh) ⭐ 73 | 🐛 26 | 📅 2026-11-14 - 🚀 精选 Claude Skills、Agent Skills、LLM Skills 及 AI 智能体开发资源列表（中文）。A curated list of awesome Claude / Agent / LLM Skills.
 * [awesome-ai-cae](https://github.com/kimimgo/awesome-ai-cae) ⭐ 70 | 🐛 10 | 🌐 Python | 📅 2026-10-12 - A curated list of 100+ AI-ready tools for Computer-Aided Engineering, ranked by an AI-Readiness Score (agent-callability: MCP, Python API, CLI, pip). CFD, FEA, SPH, DEM, differentiable simulation, neural operators, PINNs, MCP servers.
 * [awesome-llm](https://github.com/xiaomingx/awesome-llm) ⭐ 67 | 🐛 5 | 🌐 Python | 📅 2026-02-03 - Awesome-LLM: a curated list of Large Language Model.🔥 大型语言模型（LLM）已经席卷了 全球，不再局限于 NLP 或 AI 社区。这里整理了一些关于大型语言模型，特别是与 ChatGPT 相关的研究论文，涵盖了 LLM 训练框架、部署工具、课程与教程，以及所有公开的 LLM 检查点和 API。.
-* [awesome-ai-media](https://github.com/juneyaooo/awesome-ai-media) ⭐ 64 | 🐛 15 | 📅 2026-12-01 - A curated list of 150+ AI-powered video creation, social media automation, and content creator tools — with comparison tables and weekly updates.
-* [awesome-ai-agents](https://github.com/nipunaranasinghe/awesome-ai-agents) ⭐ 62 | 🐛 43 | 🌐 HTML | 📅 2026-12-01 - A curated list of frameworks, tools, and resources for building and deploying AI agents.
+* [awesome-ai-media](https://github.com/juneyaooo/awesome-ai-media) ⭐ 65 | 🐛 2 | 📅 2026-12-02 - A curated list of 150+ AI-powered video creation, social media automation, and content creator tools — with comparison tables and weekly updates.
+* [awesome-ai-agents](https://github.com/nipunaranasinghe/awesome-ai-agents) ⭐ 62 | 🐛 44 | 🌐 HTML | 📅 2026-12-02 - A curated list of frameworks, tools, and resources for building and deploying AI agents.
 * [Awesome-RAG](https://github.com/noworneverev/Awesome-RAG) ⭐ 58 | 🐛 9 | 🌐 TypeScript | 📅 2024-12-31 - Awesome-RAG: a curated list of Retrieval-Augmented Generation.
 * [Python-Security-Tool-Database](https://github.com/MythicStack/Python-Security-Tool-Database) ⭐ 58 | 🐛 0 | 📅 2025-01-20 - Solid Python toolkit for those in the security industry. Some by me, most by smarter people.
 * [awesome-jax](https://github.com/lockwo/awesome-jax) ⭐ 57 | 🐛 4 | 📅 2026-11-16 - Curated list of JAX Resources and Packages.
@@ -1487,20 +1478,20 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-ai-offensive-security](https://github.com/yeyintminthuhtut/awesome-ai-offensive-security) ⭐ 48 | 🐛 9 | 📅 2026-07-30 - A curated list of awesome AI agents and tools specifically designed for AI-powered offensive security, as well as tools for attacking AI systems.
 * [fucking-awesome-python-cn](https://github.com/Correia-jpv/fucking-awesome-python-cn) ⭐ 48 | 🐛 0 | 🌐 Makefile | 📅 2026-11-16 - Python资源大全中文版，包括：Web框架、网络爬虫、模板引擎、数据库、数据可视化、图片处理等，由「开源前哨」和「Python开发者」微信公号团队维护更新。 With repository stars⭐ and forks🍴.
 * [awesome-ai-agents](https://github.com/korchasa/awesome-ai-agents) ⭐ 47 | 🐛 10 | 📅 2026-11-30 - This curated list focuses on tools and frameworks for building AI agents.
-* [awesome-quant](https://github.com/ernie55ernie/awesome-quant) ⭐ 47 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Awesome list of quantitative research, systematic trading, market microstructure, and ML-for-trading resources.
+* [awesome-quant](https://github.com/ernie55ernie/awesome-quant) ⭐ 47 | 🐛 20 | 🌐 Python | 📅 2026-12-02 - Awesome list of quantitative research, systematic trading, market microstructure, and ML-for-trading resources.
 * [Awesome-Tensorflow2](https://github.com/1044197988/Awesome-Tensorflow2) ⭐ 46 | 🐛 0 | 📅 2020-02-27 - 基于Tensorflow2开发的优秀扩展包及项目.
 * [awesome-data-synthesis](https://github.com/joofio/awesome-data-synthesis) ⭐ 45 | 🐛 1 | 📅 2022-02-16 - A curated list of awesome resources for creating synthetic data.
 * [starred-awesome](https://github.com/osantana/starred-awesome) ⭐ 43 | 🐛 0 | 📅 2018-06-04 - A curated list of my GitHub stars!
 * [awesome-mcp-security](https://github.com/getagentseal/awesome-mcp-security) ⭐ 40 | 🐛 9 | 📅 2026-03-14 - Security scores for 800+ MCP servers. 9 analyzers scan for prompt injection, toxic flows, and attack surface risks. Updated daily. 🛡️.
-* [awesome-medical-ai](https://github.com/juneyaooo/awesome-medical-ai) ⭐ 39 | 🐛 6 | 📅 2026-11-30 - A curated list of open-source medical and healthcare AI projects - LLMs, imaging, multi-agent systems, clinical software.
+* [awesome-medical-ai](https://github.com/juneyaooo/awesome-medical-ai) ⭐ 38 | 🐛 6 | 📅 2026-12-02 - A curated list of open-source medical and healthcare AI projects - LLMs, imaging, multi-agent systems, clinical software.
 * [awesome-python-fa](https://github.com/imrrobat/awesome-python-fa) ⭐ 36 | 🐛 0 | 📅 2025-05-09 - اینجا میتونید پکیج‌های مختلف برای کارهای مختلف رو توی پایتون پیدا کنید. ❤️.
-* [awesome-a2a-agents](https://github.com/isekos/awesome-a2a-agents) ⭐ 32 | 🐛 21 | 📅 2025-09-27 - Awesome A2A Agents is a curated list of tools, frameworks, and projects built on the Agent-to-Agent (A2A) communication protocol. It aims to showcase interoperable agent systems, share best practices, and help developers explore the emerging A2A ecosystem.
+* [awesome-a2a-agents](https://github.com/isekos/awesome-a2a-agents) ⭐ 32 | 🐛 20 | 📅 2025-09-27 - Awesome A2A Agents is a curated list of tools, frameworks, and projects built on the Agent-to-Agent (A2A) communication protocol. It aims to showcase interoperable agent systems, share best practices, and help developers explore the emerging A2A ecosystem.
 * [awesome-python-machine-learning](https://github.com/sorend/awesome-python-machine-learning) ⭐ 30 | 🐛 0 | 📅 2020-09-30 - Curated list of Awesome Python Machine Learning frameworks, libraries, tools, etc.
-* [Awesome-AI-Evaluations-Tools](https://github.com/danielrosehill/Awesome-AI-Evaluations-Tools) ⭐ 29 | 🐛 31 | 🌐 Python | 📅 2026-11-30 - Collection of frameworks and tools for AI evalations, including tool-use, agentic AI, MCP, and multimodal.
+* [Awesome-AI-Evaluations-Tools](https://github.com/danielrosehill/Awesome-AI-Evaluations-Tools) ⭐ 29 | 🐛 30 | 🌐 Python | 📅 2026-11-30 - Collection of frameworks and tools for AI evalations, including tool-use, agentic AI, MCP, and multimodal.
 * [awesome-mpython](https://github.com/labplus-cn/awesome-mpython) ⭐ 27 | 🐛 1 | 🌐 Python | 📅 2021-01-20 - 掌控板资源精选.
 * [awesome-scrapers](https://github.com/edwardtay/awesome-scrapers) ⭐ 25 | 🐛 5 | 📅 2026-11-30 - A curated list of 150+ web scraping tools, crawlers, proxies, and anti-detection libraries.
 * [fucking-awesome-python](https://github.com/correia-jpv/fucking-awesome-python) ⭐ 24 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - A curated list of awesome Python frameworks, libraries, software and resources. With repository stars⭐ and forks🍴.
-* [amaranth-awesome](https://github.com/OnyxRTL/amaranth-awesome) ⭐ 23 | 🐛 0 | 📅 2026-11-09 - Awesome projects using the Amaranth HDL.
+* [amaranth-awesome](https://github.com/OnyxRTL/amaranth-awesome) ⭐ 23 | 🐛 0 | 📅 2026-12-02 - Awesome projects using the Amaranth HDL.
 * [awesome-anchor-free-object-detection](https://github.com/coderonion/awesome-anchor-free-object-detection) ⭐ 23 | 🐛 0 | 📅 2024-02-22 - A collection of some awesome public Anchor-Free object detection series projects.
 * [awesome-healthcare-mcp-servers](https://github.com/rdmgator12/awesome-healthcare-mcp-servers) ⭐ 22 | 🐛 14 | 🌐 JavaScript | 📅 2026-07-15 - A curated list of healthcare MCP servers for FHIR, clinical decision support, revenue cycle, and HIPAA-compliant AI workflows.
 * [awesome-computer-use](https://github.com/12britz/awesome-computer-use) ⭐ 21 | 🐛 18 | 📅 2026-08-11 - 139 open-source projects that let AI click, type, scroll, and generally make a mess of your desktop — so you don't have to.
@@ -1509,22 +1500,23 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-python-math-packages](https://github.com/VascoSch92/awesome-python-math-packages) ⭐ 19 | 🐛 0 | 📅 2026-09-30 - List of 🐍 packages that deal with mathematics.
 * [awesome-list](https://github.com/johnhany/awesome-list) ⭐ 18 | 🐛 0 | 📅 2022-11-14 - A list of useful stuff in Machine Learning, Computer Graphics, Software Development, .
 * [awesome-pytorch-toolkit](https://github.com/zllrunning/awesome-pytorch-toolkit) ⭐ 18 | 🐛 0 | 📅 2019-06-20 - A list of pytorch toolkits for CV application.
-* [Awesome-Whisper-Apps](https://github.com/danielrosehill/Awesome-Whisper-Apps) ⭐ 17 | 🐛 77 | 📅 2026-11-16 - Useful speech to text tools that use Whisper under the hood (API/local).
+* [Awesome-Whisper-Apps](https://github.com/danielrosehill/Awesome-Whisper-Apps) ⭐ 17 | 🐛 78 | 📅 2026-11-16 - Useful speech to text tools that use Whisper under the hood (API/local).
 * [awesome-agents](https://github.com/l-aime/awesome-agents) ⭐ 15 | 🐛 9 | 📅 2025-08-15 - A curated collection of cutting-edge AI agent projects, frameworks, and research papers. This repository aims to catalog innovative implementations, architectural patterns, and emerging best practices in agent-based systems—from autonomous LLM-powered agents to multi-agent collaboration frameworks.
 * [awesome-audio-generation](https://github.com/backblaze-labs/awesome-audio-generation) ⭐ 14 | 🐛 1 | 📅 2026-12-01 - A curated list of AI audio generation APIs, SDKs, and tools including text-to-speech, speech synthesis, music generation, voice cloning, sound design, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building audio applications.
 * [awesome-agent-rl-environments](https://github.com/v01dmur10c/awesome-agent-rl-environments) ⭐ 12 | 🐛 0 | 📅 2026-11-17 - A curated list of training & evaluation environments for LLM/VLM agents (SWE-Gym, GEM, RAGEN, AgentGym, WebArena, OSWorld, ToolBench…). Updated weekly.
-* [awesome-llm-prod](https://github.com/saucam/awesome-llm-prod) ⭐ 12 | 🐛 1 | 🌐 Python | 📅 2026-07-11 - A curated collection of open-source Large Language Model (LLM) projects that are production-ready and can be used for solving real-world problems. This repository focuses on high-performance, scalable LLM solutions across various industries and applications.
+* [awesome-llm-prod](https://github.com/saucam/awesome-llm-prod) ⭐ 12 | 🐛 2 | 🌐 Python | 📅 2026-07-11 - A curated collection of open-source Large Language Model (LLM) projects that are production-ready and can be used for solving real-world problems. This repository focuses on high-performance, scalable LLM solutions across various industries and applications.
 * [awesome-mlops](https://github.com/umitkacar/awesome-mlops) ⭐ 12 | 🐛 2 | 🌐 Python | 📅 2025-11-10 - Production-grade MLOps: Model deployment, monitoring, feature stores, and ML pipelines for real-world AI systems.
 * [awesome-meteo](https://github.com/pankajkarman/awesome-meteo) ⭐ 10 | 🐛 0 | 📅 2023-08-25 - A list of python resources to do stuffs related to atmospheric science.
-* [awesome-agi-aci-asi](https://github.com/nellaivijay/awesome-agi-aci-asi) ⭐ 9 | 🐛 4 | 🌐 HTML | 📅 2026-11-30 - - The most comprehensive curated collection of AGI and ASI resources -- frameworks, agents, physical AI, robotics, research papers, safety & alignment, books, benchmarks, and conferences for builders and researchers shaping the future of intelligence.
+* [awesome-agi-aci-asi](https://github.com/nellaivijay/awesome-agi-aci-asi) ⭐ 9 | 🐛 4 | 🌐 HTML | 📅 2026-12-02 - - The most comprehensive curated collection of AGI and ASI resources -- frameworks, agents, physical AI, robotics, research papers, safety & alignment, books, benchmarks, and conferences for builders and researchers shaping the future of intelligence.
 * [awesome-drone](https://github.com/26remph/awesome-drone) ⭐ 9 | 🐛 0 | 📅 2024-08-20 - List of awesome , libraries, software and resources for drone create.
 * [awesome-genai](https://github.com/onebirdrocks/awesome-genai) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2024-08-13 - A curated collection of resources, tools, frameworks, and information related to Generative AI.
-* [stars](https://github.com/ju-c/stars) ⭐ 8 | 🐛 0 | 📅 2026-12-01 - A curated list of my GitHub stars!
+* [stars](https://github.com/ju-c/stars) ⭐ 8 | 🐛 0 | 📅 2026-12-02 - A curated list of my GitHub stars!
 * [awesome-agent-frameworks](https://github.com/alexbevi/awesome-agent-frameworks) ⭐ 7 | 🐛 12 | 🌐 Python | 📅 2026-07-03 - Curated awesome list of open source agent frameworks and tools for building, running, connecting, and observing AI agents.
 * [awesome-behave](https://github.com/mathiaspaulenko/awesome-behave) ⭐ 7 | 🐛 1 | 🌐 Python | 📅 2026-11-17 - A curated list of awesome resources, tools, libraries, and projects for Behave — BDD, Python style.
 * [awesome-mlx](https://github.com/akdeb/awesome-mlx) ⭐ 7 | 🐛 3 | 📅 2026-03-31 - A curated list of notable MLX projects.
 * [fucking-awesome-tensorflow](https://github.com/correia-jpv/fucking-awesome-tensorflow) ⭐ 7 | 🐛 0 | 📅 2026-11-16 - TensorFlow - A curated list of dedicated resources. With repository stars⭐ and forks🍴.
 * [alan\_awesome\_llm](https://github.com/tangzhenyu/alan_awesome_llm) ⭐ 6 | 🐛 0 | 📅 2024-08-21 - LLM resources on model, system, application.
+* [Awesome-Agentic-Engineering](https://github.com/natnew/Awesome-Agentic-Engineering) ⭐ 6 | 🐛 1 | 📅 2026-11-23 - A curated map of agentic AI systems — covering architectures, frameworks, memory, evaluation, and safety. 🌟 Star if you like it!
 * [awesome-metaflow](https://github.com/npow/awesome-metaflow) ⭐ 6 | 🐛 0 | 📅 2026-03-09 - Every Metaflow extension worth knowing, curated and organized.
 * [awesome-production-machine-learning](https://github.com/eric-erki/awesome-production-machine-learning) ⭐ 6 | 🐛 1 | 📅 2022-12-06 - A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning.
 * [awesome-python-zh](https://github.com/awesome-code-resources/awesome-python-zh) ⭐ 6 | 🐛 0 | 📅 2024-06-27 - Python框架、库、软件和资源的精选列表.
@@ -1532,9 +1524,9 @@ Last generated: 2026-12-01, 9458 lists.
 * [git-github.com-vinta-awesome-python](https://github.com/anasekhar/git-github.com-vinta-awesome-python) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2018-12-31 - Awesome-python.
 * [awesome-llm-tools](https://github.com/sam-blackfly/awesome-llm-tools) ⭐ 5 | 🐛 11 | 📅 2026-03-03 - A curated directory of essential LLM tools: Local inference engines, agent frameworks, RAG pipelines, vector databases, and fine-tuning kits.
 * [awesome-ai-agent-benchmarks](https://github.com/serenakeyitan/awesome-ai-agent-benchmarks) ⭐ 4 | 🐛 7 | 📅 2026-06-25 - A curated, dimension-organized index of 100 benchmarks for evaluating LLM-based AI agents — coding, web, computer use, tool use, reasoning, multi-agent, science, safety, and real-world work.
+* [awesome-opensource-ai](https://github.com/aleksuix/awesome-opensource-ai) ⭐ 4 | 🐛 1 | 📅 2026-07-04 - A curated list of the best open source AI: LLMs (DeepSeek, Llama, Qwen, GLM, Gemma), agent frameworks, agent memory, RAG, vector databases, and local inference tools.
 * [awesome-starlette](https://github.com/sfermigier/awesome-starlette) ⭐ 4 | 🐛 2 | 📅 2026-10-02 - Awesome resources for the Starlette web framework.
 * [awesome\_medical](https://github.com/yousefis/awesome_medical) ⭐ 4 | 🐛 0 | 📅 2021-09-07 - Awesome m.
-* [awesome-opensource-ai](https://github.com/aleksuix/awesome-opensource-ai) ⭐ 3 | 🐛 1 | 📅 2026-07-04 - A curated list of the best open source AI: LLMs (DeepSeek, Llama, Qwen, GLM, Gemma), agent frameworks, agent memory, RAG, vector databases, and local inference tools.
 * [awesome-bbht](https://github.com/kaismax/awesome-bbht) ⭐ 2 | 🐛 0 | 🌐 Shell | 📅 2022-02-23 - From.
 * [awesome-os-llm](https://github.com/townie/awesome-os-llm) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-09-22 - Curated open-source LLMs, runtimes, evals, and use cases.
 * [python-awesome](https://github.com/superdev7/python-awesome) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2021-08-10 - A curated list of awesome Python frameworks, libraries, software and resources.
@@ -1578,15 +1570,11 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-racket](https://github.com/avelino/awesome-racket) ⭐ 508 | 🐛 0 | 🌐 Racket | 📅 2023-06-24 - A curated list of awesome Racket frameworks, libraries and software, maintained by Community.
 * [awesome-racket-and-scheme](https://github.com/caocao485/awesome-racket-and-scheme) ⭐ 104 | 🐛 2 | 🌐 Python | 📅 2026-03-06 - Awesome racket and scheme project.
 
-### Roc Lists
-
-* [roc-awesome](https://github.com/lukewilliamboswell/roc-awesome) ⭐ 214 | 🐛 2 | 📅 2026-11-24 - Awesome Roc.
-
 ### Ruby Lists
 
-* [awesome-ruby](https://github.com/markets/awesome-ruby) ⭐ 14,191 | 🐛 15 | 📅 2026-11-17 - 💎 A collection of awesome Ruby libraries, tools, frameworks and software.
-* [awesome-rails](https://github.com/gramantin/awesome-rails) ⭐ 3,941 | 🐛 0 | 📅 2026-11-24 - A curated list of awesome things related to Ruby on Rails.
-* [awesome-rails-gem](https://github.com/hothero/awesome-rails-gem) ⭐ 2,805 | 🐛 27 | 🌐 Ruby | 📅 2024-03-12 - A collection of awesome Ruby Gems for Rails development.
+* [awesome-ruby](https://github.com/markets/awesome-ruby) ⭐ 14,193 | 🐛 14 | 📅 2026-11-17 - 💎 A collection of awesome Ruby libraries, tools, frameworks and software.
+* [awesome-rails](https://github.com/gramantin/awesome-rails) ⭐ 3,941 | 🐛 1 | 📅 2026-11-24 - A curated list of awesome things related to Ruby on Rails.
+* [awesome-rails-gem](https://github.com/hothero/awesome-rails-gem) ⭐ 2,803 | 🐛 27 | 🌐 Ruby | 📅 2024-03-12 - A collection of awesome Ruby Gems for Rails development.
 * [awesome-jekyll-plugins](https://github.com/planetjekyll/awesome-jekyll-plugins) ⭐ 1,416 | 🐛 0 | 📅 2026-11-27 - A collection of awesome Jekyll plugins (gems, scripts, pasties, etc.).
 * [Open-Source-Ruby-and-Rails-Apps](https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps) ⭐ 1,260 | 🐛 1 | 📅 2026-10-23 - Awesome Ruby and Rails Open Source applications 🌈.
 * [learn-ruby](https://github.com/fpsvogel/learn-ruby) ⭐ 857 | 🐛 0 | 🌐 Ruby | 📅 2026-11-12 - Learning resources for Ruby, Rails, and related skills.
@@ -1611,27 +1599,27 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Rust Lists
 
-* [awesome-rust](https://github.com/rust-unofficial/awesome-rust) ⭐ 60,982 | 🐛 8 | 🌐 Rust | 📅 2026-12-01 - A curated list of Rust code and resources.
-* [awesome-tauri](https://github.com/tauri-apps/awesome-tauri) ⭐ 8,201 | 🐛 41 | 📅 2026-11-26 - 🚀 Awesome Tauri Apps, Plugins and Resources.
-* [awesome-alternatives-in-rust](https://github.com/TaKO8Ki/awesome-alternatives-in-rust) ⭐ 4,172 | 🐛 58 | 🌐 Rust | 📅 2026-07-13 - A curated list of replacements for existing software written in Rust.
+* [awesome-rust](https://github.com/rust-unofficial/awesome-rust) ⭐ 61,018 | 🐛 9 | 🌐 Rust | 📅 2026-12-02 - A curated list of Rust code and resources.
+* [awesome-tauri](https://github.com/tauri-apps/awesome-tauri) ⭐ 8,202 | 🐛 41 | 📅 2026-11-26 - 🚀 Awesome Tauri Apps, Plugins and Resources.
+* [awesome-alternatives-in-rust](https://github.com/TaKO8Ki/awesome-alternatives-in-rust) ⭐ 4,177 | 🐛 58 | 🌐 Rust | 📅 2026-07-13 - A curated list of replacements for existing software written in Rust.
 * [awesome-blockchain-rust](https://github.com/rust-in-blockchain/awesome-blockchain-rust) ⭐ 2,833 | 🐛 20 | 📅 2026-05-17 - Collect libraries and packages about blockchain/cryptography in Rust.
-* [awesome-ratatui](https://github.com/ratatui/awesome-ratatui) ⭐ 2,107 | 🐛 11 | 📅 2026-11-30 - A curated list of TUI apps and libraries built with Ratatui.
+* [awesome-ratatui](https://github.com/ratatui/awesome-ratatui) ⭐ 2,109 | 🐛 13 | 📅 2026-11-30 - A curated list of TUI apps and libraries built with Ratatui.
 * [awesome-esp-rust](https://github.com/esp-rs/awesome-esp-rust) ⭐ 1,709 | 🐛 3 | 📅 2026-09-14 - Curated list of resources for ESP32 development in the Rust programming language.
 * [awesome-yew](https://github.com/jetli/awesome-yew) ⭐ 1,619 | 🐛 3 | 📅 2026-02-28 - 😎 A curated list of awesome things related to Yew / WebAssembly.
-* [awesome-nu](https://github.com/nushell/awesome-nu) ⭐ 1,432 | 🐛 3 | 🌐 Nushell | 📅 2026-11-25 - A curated list of awesome tools that work within the nu language ecosystem e.g. nushell, scripts, nana, etc.
-* [awesome-rust](https://github.com/awesome-rust-com/awesome-rust) ⭐ 1,125 | 🐛 10 | 🌐 HTML | 📅 2026-11-13 - Awesome Rust.
+* [awesome-nu](https://github.com/nushell/awesome-nu) ⭐ 1,432 | 🐛 3 | 🌐 Nushell | 📅 2026-12-02 - A curated list of awesome tools that work within the nu language ecosystem e.g. nushell, scripts, nana, etc.
+* [awesome-rust](https://github.com/awesome-rust-com/awesome-rust) ⭐ 1,126 | 🐛 10 | 🌐 HTML | 📅 2026-11-13 - Awesome Rust.
 * [awesome-rust](https://github.com/rustcc/awesome-rust) ⭐ 1,070 | 🐛 3 | 📅 2023-12-05 - Rust框架、库和资源的汇总, Rust中文社区.
-* [awesome-leptos](https://github.com/leptos-rs/awesome-leptos) ⭐ 975 | 🐛 2 | 📅 2026-11-26 - A collection of awesome libraries in the Leptos ecosystem.
-* [awesome-rust-tools](https://github.com/unpluggedcoder/awesome-rust-tools) ⭐ 738 | 🐛 1 | 📅 2026-11-30 - Harness the power of Rust. Those fast productivity tools based on Rust.
-* [awesome-iroh](https://github.com/n0-computer/awesome-iroh) ⭐ 610 | 🐛 15 | 📅 2026-11-03 - Curated list of awesome stuff built on & with iroh.
+* [awesome-leptos](https://github.com/leptos-rs/awesome-leptos) ⭐ 976 | 🐛 2 | 📅 2026-11-26 - A collection of awesome libraries in the Leptos ecosystem.
+* [awesome-rust-tools](https://github.com/unpluggedcoder/awesome-rust-tools) ⭐ 739 | 🐛 2 | 📅 2026-11-30 - Harness the power of Rust. Those fast productivity tools based on Rust.
+* [awesome-iroh](https://github.com/n0-computer/awesome-iroh) ⭐ 610 | 🐛 16 | 📅 2026-11-03 - Curated list of awesome stuff built on & with iroh.
 * [awesome-cryptography-rust](https://github.com/rust-cc/awesome-cryptography-rust) ⭐ 591 | 🐛 1 | 📅 2026-11-14 - Collect libraries and packages about cryptography in Rust.
 * [awesome-modern-cli](https://github.com/thegdsks/awesome-modern-cli) ⭐ 470 | 🐛 2 | 📅 2026-10-31 - A curated list of modern alternatives to classic command-line tools. Faster, prettier, smarter replacements for the Unix utilities you use every day.
 * [awesome-georust](https://github.com/pka/awesome-georust) ⭐ 421 | 🐛 2 | 📅 2026-03-01 - A curated list of awesome geospatial software, libraries, tools and resources, written in Rust.
-* [awesome-rust-formalized-reasoning](https://github.com/newca12/awesome-rust-formalized-reasoning) ⭐ 404 | 🐛 0 | 📅 2026-11-21 - An exhaustive list of all Rust resources regarding automated or semi-automated formalization efforts in any area, constructive mathematics, formal algorithms, and program verification.
+* [awesome-rust-formalized-reasoning](https://github.com/newca12/awesome-rust-formalized-reasoning) ⭐ 405 | 🐛 0 | 📅 2026-11-21 - An exhaustive list of all Rust resources regarding automated or semi-automated formalization efforts in any area, constructive mathematics, formal algorithms, and program verification.
 * [awesome-quads](https://github.com/ozkriff/awesome-quads) ⭐ 262 | 🐛 5 | 📅 2025-08-11 - ▦⧉⊞□ A curated list of links to miniquad/macroquad-related code & resources.
 * [awesome-bevy](https://github.com/nolantait/awesome-bevy) ⭐ 229 | 🐛 1 | 📅 2026-07-08 - A list of resources for Bevy maintained by.
 * [awesome-rust-zh](https://github.com/KernelErr/awesome-rust-zh) ⭐ 201 | 🐛 0 | 📅 2022-04-24 - Rust资源分享中文版，每周三更新。.
-* [awesome-rig](https://github.com/0xplaygrounds/awesome-rig) ⭐ 193 | 🐛 0 | 📅 2026-12-01 - Examples and use cases for building LLM-Powered apps with Rig.
+* [awesome-rig](https://github.com/0xplaygrounds/awesome-rig) ⭐ 194 | 🐛 0 | 📅 2026-12-01 - Examples and use cases for building LLM-Powered apps with Rig.
 * [awesome-ethereum-rust](https://github.com/Vid201/awesome-ethereum-rust) ⭐ 151 | 🐛 2 | 📅 2025-03-14 - Awesome Ethereum Rust repos.
 * [awesome-python-rs](https://github.com/ritwiktiwari/awesome-python-rs) ⭐ 128 | 🐛 3 | 📅 2026-10-12 - Python tools, libraries, and frameworks with Rust under the hood.
 * [awesome-offensive-rust](https://github.com/ebalo55/awesome-offensive-rust) ⭐ 126 | 🐛 0 | 📅 2025-06-12 - Curated list of projects, articles and more related to Offensive Security and Red Teaming. Completely written in Rust.
@@ -1644,7 +1632,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-egui](https://github.com/AZProductions/awesome-egui) ⭐ 23 | 🐛 2 | 📅 2026-11-21 - A collection of egui libraries and programs for inspiration.
 * [awesome-rust](https://github.com/shirdonliao/awesome-rust) ⭐ 18 | 🐛 0 | 🌐 Rust | 📅 2019-07-21 - Rust代码和资源的整理清单汇总--全网最全，快速精通rust\~欢迎star,fork!
 * [awesome-rust-python](https://github.com/rp-libs/awesome-rust-python) ⭐ 18 | 🐛 1 | 📅 2026-03-04 - A curated list of awesome Python libraries and tools powered by Rust.
-* [fucking-awesome-rust](https://github.com/correia-jpv/fucking-awesome-rust) ⭐ 17 | 🐛 2 | 🌐 Rust | 📅 2026-11-30 - A curated list of Rust code and resources. With repository stars⭐ and forks🍴.
+* [fucking-awesome-rust](https://github.com/correia-jpv/fucking-awesome-rust) ⭐ 17 | 🐛 2 | 🌐 Rust | 📅 2026-12-02 - A curated list of Rust code and resources. With repository stars⭐ and forks🍴.
 * [awesome-rust-cn](https://github.com/PuzzledAlien/awesome-rust-cn) ⭐ 9 | 🐛 1 | 🌐 Rust | 📅 2020-04-26 - Rust资源列表 中文版 主要参考自：.
 * [awesome-rust-cn](https://github.com/xu767142206/awesome-rust-cn) ⭐ 6 | 🐛 0 | 📅 2022-12-26 - Rust 中文资源库 大部分转载自awesome-rust.
 * [awesome-rust](https://github.com/MrSmart0401/awesome-rust) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2024-04-30 - A curated list of Rust code and resources.
@@ -1656,14 +1644,15 @@ Last generated: 2026-12-01, 9458 lists.
 ### Scala Lists
 
 * [awesome-scala-native](https://github.com/tindzk/awesome-scala-native) ⭐ 281 | 🐛 1 | 📅 2026-09-26 - Compilation of Scala Native resources and libraries.
+* [awesome-scala](https://github.com/uhub/awesome-scala) ⭐ 217 | 🐛 0 | 📅 2026-11-03 - A curated list of awesome Scala frameworks, libraries and software.
 * [awesome-sbt-plugins](https://github.com/meloniasty/awesome-sbt-plugins) ⭐ 40 | 🐛 1 | 📅 2022-08-13 - Awesome list of sbt plugins.
 * [awesome-playframework](https://github.com/jdauphant/awesome-playframework) ⭐ 11 | 🐛 0 | 📅 2019-02-01 - A collaborative curated list of awesome Play Framework resources from the last version.
 
 ### Shell Lists
 
-* [awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) ⭐ 10,954 | 🐛 6 | 📅 2026-10-11 - A curated list of dotfiles resources.
-* [awesome-tmux](https://github.com/rothgar/awesome-tmux) ⭐ 10,492 | 🐛 6 | 📅 2026-11-24 - A list of awesome resources for tmux.
-* [awesome-bash](https://github.com/awesome-lists/awesome-bash) ⭐ 10,228 | 🐛 14 | 🌐 Shell | 📅 2026-11-26 - A curated list of delightful Bash scripts and resources.
+* [awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) ⭐ 10,957 | 🐛 6 | 📅 2026-10-11 - A curated list of dotfiles resources.
+* [awesome-tmux](https://github.com/rothgar/awesome-tmux) ⭐ 10,494 | 🐛 6 | 📅 2026-11-24 - A list of awesome resources for tmux.
+* [awesome-bash](https://github.com/awesome-lists/awesome-bash) ⭐ 10,231 | 🐛 14 | 🌐 Shell | 📅 2026-11-26 - A curated list of delightful Bash scripts and resources.
 * [awesome-password-store](https://github.com/tijn/awesome-password-store) ⭐ 315 | 🐛 0 | 📅 2026-11-07 - A collection of awesome pass extensions and interfaces (for zx2c4's pass).
 
 ### Smalltalk Lists
@@ -1678,26 +1667,25 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Swift Lists
 
-* [awesome-ios](https://github.com/vsouza/awesome-ios) ⭐ 54,165 | 🐛 37 | 🌐 Swift | 📅 2026-08-27 - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects.
-* [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) ⭐ 53,582 | 🐛 8 | 📅 2026-12-01 - :iphone: Collaborative List of Open-Source iOS Apps.
-* [awesome-swift](https://github.com/matteocrippa/awesome-swift) ⭐ 26,408 | 🐛 30 | 🌐 Ruby | 📅 2026-11-11 - A collaborative list of awesome Swift libraries and resources. Feel free to contribute!
-* [awesome-swift](https://github.com/Wolg/awesome-swift) ⭐ 5,909 | 🐛 118 | 📅 2026-04-12 - A curated list of awesome Swift frameworks, libraries and software.
+* [awesome-ios](https://github.com/vsouza/awesome-ios) ⭐ 54,180 | 🐛 37 | 🌐 Swift | 📅 2026-08-27 - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects.
+* [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) ⭐ 53,604 | 🐛 3 | 📅 2026-12-02 - :iphone: Collaborative List of Open-Source iOS Apps.
+* [awesome-swift](https://github.com/matteocrippa/awesome-swift) ⭐ 26,411 | 🐛 31 | 🌐 Ruby | 📅 2026-11-11 - A collaborative list of awesome Swift libraries and resources. Feel free to contribute!
+* [awesome-swift](https://github.com/Wolg/awesome-swift) ⭐ 5,910 | 🐛 118 | 📅 2026-04-12 - A curated list of awesome Swift frameworks, libraries and software.
 * [Awesome-Swift-Playgrounds](https://github.com/uraimo/Awesome-Swift-Playgrounds) ⭐ 4,394 | 🐛 1 | 🌐 Swift | 📅 2026-04-02 - A List of Awesome Swift Playgrounds.
-* [awesome-swift-macos-apps](https://github.com/jaywcjlove/awesome-swift-macos-apps) ⭐ 1,830 | 🐛 3 | 🌐 Swift | 📅 2026-12-01 - A curated collection of open-source macOS applications built with Swift.
+* [awesome-swift-macos-apps](https://github.com/jaywcjlove/awesome-swift-macos-apps) ⭐ 1,833 | 🐛 7 | 🌐 Swift | 📅 2026-12-02 - A curated collection of open-source macOS applications built with Swift.
 * [awesome-ios](https://github.com/ivanvorobei/awesome-ios) ⭐ 1,656 | 🐛 0 | 🌐 PHP | 📅 2023-03-06 - A collaborative list of awesome for iOS developers. Include quick preview.
 * [awesome-swiftui-libraries](https://github.com/Toni77777/awesome-swiftui-libraries) ⭐ 1,555 | 🐛 5 | 🌐 Swift | 📅 2026-10-26 - :rocket: Awesome SwiftUI Libraries.
 * [awesome-result-builders](https://github.com/carson-katri/awesome-result-builders) ⭐ 1,140 | 🐛 5 | 📅 2024-06-16 - A list of cool DSLs made with Swift 5.4’s @resultBuilder.
-* [awesome-swiftui](https://github.com/onmyway133/awesome-swiftui) ⭐ 1,080 | 🐛 18 | 📅 2026-11-16 - 🌮 Awesome resources, articles, libraries about SwiftUI.
-* [awesome-swift](https://github.com/uhub/awesome-swift) ⭐ 870 | 🐛 0 | 📅 2026-11-05 - A curated list of awesome Swift frameworks, libraries and software.
+* [awesome-swiftui](https://github.com/onmyway133/awesome-swiftui) ⭐ 1,081 | 🐛 19 | 📅 2026-11-16 - 🌮 Awesome resources, articles, libraries about SwiftUI.
+* [awesome-swift](https://github.com/uhub/awesome-swift) ⭐ 871 | 🐛 0 | 📅 2026-11-05 - A curated list of awesome Swift frameworks, libraries and software.
 * [TheList](https://github.com/Awesome-Server-Side-Swift/TheList) ⭐ 861 | 🐛 16 | 🌐 Swift | 📅 2019-04-09 - A list of Awesome Server Side Swift 3 projects.
 * [awesome-rxswift](https://github.com/LeoMobileDeveloper/awesome-rxswift) ⭐ 503 | 🐛 1 | 🌐 Swift | 📅 2020-07-04 - An "awesome" type curated list of RxSwift library and learning material.
 * [awesome-apple-watch](https://github.com/738/awesome-apple-watch) ⭐ 495 | 🐛 2 | 🌐 Swift | 📅 2024-06-16 - ⌚A curated list of awesome watchOS frameworks, libraries, sample apps, including Objective-C and Swift Projects.
 * [awesome-mobile-libraries](https://github.com/simformsolutionspvtltd/awesome-mobile-libraries) ⭐ 225 | 🐛 1 | 📅 2026-05-14 - This repo contains all the Open-source Libraries from iOS, Android, Flutter and React-Native.✨.
 * [Awesome-Mobile-UI](https://github.com/cymcsg/Awesome-Mobile-UI) ⭐ 138 | 🐛 0 | 🌐 Python | 📅 2016-08-09 - A curated list of awesome mobile UI/UX libraries.Both Android and iOS.
 * [awesome-system-swift](https://github.com/felix91gr/awesome-system-swift) ⭐ 103 | 🐛 7 | 🌐 Swift | 📅 2019-03-27 - An index of cross-platform libraries or projects made in Swift by the open source community. Issue a PR if something's missing! :).
-* [fucking-open-source-ios-apps](https://github.com/Correia-jpv/fucking-open-source-ios-apps) ⭐ 58 | 🐛 0 | 📅 2026-11-30 - 📱 Collaborative List of Open-Source iOS Apps. With up-to-date repository stars⭐ and forks🍴.
-* [awesome-mac](https://github.com/abordage/awesome-mac) ⭐ 45 | 🐛 1 | 📅 2026-12-01 - Curated collection of awesome macOS applications, tools, and resources. Auto-updated and always current with metadata, categorization, and quality filtering.
-* [fucking-about-SwiftUI](https://github.com/Correia-jpv/fucking-about-SwiftUI) ⭐ 45 | 🐛 0 | 🌐 Swift | 📅 2026-11-16 - Gathering all info published, both by Apple and by others, about new framework SwiftUI. With repository stars⭐ and forks🍴.
+* [fucking-open-source-ios-apps](https://github.com/Correia-jpv/fucking-open-source-ios-apps) ⭐ 58 | 🐛 0 | 📅 2026-12-02 - 📱 Collaborative List of Open-Source iOS Apps. With up-to-date repository stars⭐ and forks🍴.
+* [awesome-mac](https://github.com/abordage/awesome-mac) ⭐ 47 | 🐛 2 | 📅 2026-12-02 - Curated collection of awesome macOS applications, tools, and resources. Auto-updated and always current with metadata, categorization, and quality filtering.
 * [fucking-awesome-ios](https://github.com/correia-jpv/fucking-awesome-ios) ⭐ 31 | 🐛 1 | 🌐 Swift | 📅 2026-11-16 - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects. With repository stars⭐ and forks🍴.
 * [awesome-swift](https://github.com/jaywcjlove/awesome-swift) ⭐ 23 | 🐛 1 | 📅 2026-06-27 - A curated list of Swift packages, libraries, tools, and learning resources for Apple platform development.
 * [awesome-macos-libraries](https://github.com/Toni77777/awesome-macos-libraries) ⭐ 22 | 🐛 1 | 🌐 Swift | 📅 2022-09-05 - :fire: Awesome list of macOS libraries.
@@ -1717,16 +1705,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Typst Lists
 
-* [awesome-typst](https://github.com/qjcg/awesome-typst) ⭐ 3,629 | 🐛 21 | 🌐 Emacs Lisp | 📅 2026-08-07 - Awesome Typst Links.
+* [awesome-typst](https://github.com/qjcg/awesome-typst) ⭐ 3,628 | 🐛 21 | 🌐 Emacs Lisp | 📅 2026-08-07 - Awesome Typst Links.
 * [awesome-typst-cn](https://github.com/typst-cn/awesome-typst-cn) ⭐ 603 | 🐛 6 | 🌐 Shell | 📅 2023-10-07 - Awesome Typst 列表中文版.
 
 ### V Lists
 
-* [awesome-v](https://github.com/vlang/awesome-v) ⭐ 2,126 | 🐛 10 | 📅 2026-11-13 - A curated list of awesome V frameworks, libraries, software and resources.
+* [awesome-v](https://github.com/vlang/awesome-v) ⭐ 2,127 | 🐛 9 | 📅 2026-12-01 - A curated list of awesome V frameworks, libraries, software and resources.
 
 ### Vala Lists
 
-* [awesome-vala](https://github.com/vala-lang/awesome-vala) ⭐ 235 | 🐛 0 | 📅 2026-08-06 - A curated list of Vala projects.
+* [awesome-vala](https://github.com/vala-lang/awesome-vala) ⭐ 236 | 🐛 0 | 📅 2026-08-06 - A curated list of Vala projects.
 * [awesome-elementaryos](https://github.com/kleinrein/awesome-elementaryos) ⭐ 215 | 🐛 1 | 📅 2021-08-17 - A curated list of awesome applications, tools and shiny things for elementary OS.
 
 ### Vim Script Lists
@@ -1741,23 +1729,23 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Zig Lists
 
-* [awesome-zig](https://github.com/zigcc/awesome-zig) ⭐ 2,570 | 🐛 8 | 🌐 Makefile | 📅 2026-11-25 - A collaborative list of awesome Zig libraries and resources.
+* [awesome-zig](https://github.com/zigcc/awesome-zig) ⭐ 2,571 | 🐛 10 | 🌐 Makefile | 📅 2026-11-25 - A collaborative list of awesome Zig libraries and resources.
 * [awesome-zig](https://github.com/C-BJ/awesome-zig) ⭐ 1,693 | 🐛 7 | 📅 2026-09-20 - 📜Zig Learning Guide & Project Lists.
 
 ## Topic Lists
 
 ### 3D Topic Lists
 
-* [awesome-blender](https://github.com/agmmnn/awesome-blender) ⭐ 7,808 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - 🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.
+* [awesome-blender](https://github.com/agmmnn/awesome-blender) ⭐ 7,826 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - 🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.
 * [gamedev-resources](https://github.com/kavex/gamedev-resources) ⚠️ Archived - :video\_game: :game\_die: A wonderful list of Game Development resources.
-* [awesome-3d-printing](https://github.com/ad-si/awesome-3d-printing) ⭐ 2,133 | 🐛 12 | 📅 2026-11-25 - A curated list of awesome 3D printing resources.
+* [awesome-3d-printing](https://github.com/ad-si/awesome-3d-printing) ⭐ 2,165 | 🐛 13 | 📅 2026-11-25 - A curated list of awesome 3D printing resources.
 * [awesome-webgpu](https://github.com/mikbry/awesome-webgpu) ⭐ 2,025 | 🐛 67 | 📅 2026-09-10 - 😎 Curated list of awesome things around WebGPU ecosystem.
-* [awesome-lidar](https://github.com/szenergy/awesome-lidar) ⭐ 1,379 | 🐛 7 | 📅 2026-11-06 - 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.
-* [3d-resources](https://github.com/devanshutak25/3d-resources) ⭐ 1,041 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - Curated, CC0 reference hub for 3D, VFX, and game dev. 3,400+ tools, assets, and tutorials across 12 sections. Searchable, filterable, free.
+* [awesome-lidar](https://github.com/szenergy/awesome-lidar) ⭐ 1,381 | 🐛 7 | 📅 2026-11-06 - 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.
+* [3d-resources](https://github.com/devanshutak25/3d-resources) ⭐ 1,042 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-02 - Curated, CC0 reference hub for 3D, VFX, and game dev. 3,400+ tools, assets, and tutorials across 12 sections. Searchable, filterable, free.
 * [curated-list-of-awesome-3D-Morphable-Model-software-and-data](https://github.com/3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data) ⭐ 979 | 🐛 0 | 📅 2025-03-14 - The idea of this list is to collect shared data and algorithms around 3D Morphable Models. You are invited to contribute to this list by adding a pull request. The original list arised from the Dagstuhl seminar on 3D Morphable Models in March 2019.
 * [awesome-robotics-3d](https://github.com/zubair-irshad/awesome-robotics-3d) ⭐ 825 | 🐛 6 | 📅 2025-12-17 - A curated list of 3D Vision papers relating to Robotics domain in the era of large models i.e. LLMs/VLMs, inspired by awesome-computer-vision, including papers, codes, and related websites.
-* [awesome-gaussians](https://github.com/longxiang-ai/awesome-gaussians) ⭐ 375 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - This repository tracks the latest advancements in 3D Gaussian Splatting from Arxiv, with daily automated updates. Stay up-to-date with cutting-edge research in this exciting field!
-* [Awesome-Physics-Cognition-based-Video-Generation](https://github.com/minnie-lin/Awesome-Physics-Cognition-based-Video-Generation) ⭐ 333 | 🐛 2 | 📅 2026-06-23 - A comprehensive list of papers investigating physical cognition in video generation, including papers, codes, and related websites.
+* [awesome-gaussians](https://github.com/longxiang-ai/awesome-gaussians) ⭐ 376 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - This repository tracks the latest advancements in 3D Gaussian Splatting from Arxiv, with daily automated updates. Stay up-to-date with cutting-edge research in this exciting field!
+* [Awesome-Physics-Cognition-based-Video-Generation](https://github.com/minnie-lin/Awesome-Physics-Cognition-based-Video-Generation) ⭐ 332 | 🐛 2 | 📅 2026-06-23 - A comprehensive list of papers investigating physical cognition in video generation, including papers, codes, and related websites.
 * [Awesome-Monocular-Depth](https://github.com/choyingw/Awesome-Monocular-Depth) ⭐ 212 | 🐛 2 | 📅 2024-10-11 - A curated list of recent monocular depth estimation papers.
 * [gamedev-free-resources](https://github.com/teamgravitydev/gamedev-free-resources) ⭐ 199 | 🐛 2 | 📅 2024-11-05 - This repository offers free assets for game developers, including 2D and 3D art, sound effects, music, and more, all at no cost.
 * [awesome-gaussian-splatting](https://github.com/tomiwaAdey/awesome-gaussian-splatting) ⭐ 184 | 🐛 0 | 📅 2023-11-01 - A curated list of resources on Gaussian Splatting techniques, featuring seminal papers, cutting-edge research, practical implementations, and community discussions. Ideal for both beginners and experts.
@@ -1768,6 +1756,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-3D-Generative-Models](https://github.com/wendashi/awesome-3D-Generative-Models) ⭐ 65 | 🐛 2 | 📅 2026-11-15 - Similar to the 2D Base Model, 3D Base Model is a bridge between text/images and 3D data.
 * [awesome-3d](https://github.com/taurenshaman/awesome-3d) ⭐ 58 | 🐛 0 | 📅 2021-10-18 - Awesome list of 3D resources. AR/MR/VR is the future, and 3D model is the basics of all of them.
 * [houdini-resources](https://github.com/agmmnn/houdini-resources) ⭐ 25 | 🐛 1 | 📅 2022-04-30 - Various tools, tutorials and resources for Houdini.
+* [awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) ⭐ 17 | 🐛 1 | 📅 2026-12-02 - MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文.
 * [awesome-blender-animation](https://github.com/jingwu2121/awesome-blender-animation) ⭐ 5 | 🐛 0 | 📅 2025-05-25 - A curated list of awesome Blender 2D animation tools, tutorials and art inspirations of anime, vaporwave, LoFi styles and more.
 * [awesome-gltf](https://github.com/askender/awesome-gltf) ⭐ 4 | 🐛 2 | 📅 2026-11-22 - A curated list of awesome GL Transmission Format (glTF) resources and projects.
 
@@ -1781,8 +1770,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Actions Topic Lists
 
-* [awesome-actions](https://github.com/sdras/awesome-actions) ⭐ 28,480 | 🐛 392 | 📅 2024-09-01 - A curated list of awesome actions to use on GitHub.
-* [awesome-runners](https://github.com/jonico/awesome-runners) ⭐ 915 | 🐛 2 | 🌐 SCSS | 📅 2026-11-30 - A curated list of awesome self-hosted GitHub Action runners in a large comparison matrix.
+* [awesome-actions](https://github.com/sdras/awesome-actions) ⭐ 28,489 | 🐛 397 | 📅 2024-09-01 - A curated list of awesome actions to use on GitHub.
+* [awesome-runners](https://github.com/jonico/awesome-runners) ⭐ 915 | 🐛 2 | 🌐 SCSS | 📅 2026-12-01 - A curated list of awesome self-hosted GitHub Action runners in a large comparison matrix.
 * [awesome-continuous-ai](https://github.com/githubnext/awesome-continuous-ai) ⭐ 499 | 🐛 21 | 📅 2025-11-16 - An awesome list of Continuous AI Actions and Frameworks.
 * [fucking-awesome-actions](https://github.com/Correia-jpv/fucking-awesome-actions) ⭐ 30 | 🐛 1 | 📅 2026-11-16 - A curated list of awesome actions to use on GitHub. With repository stars⭐ and forks🍴.
 
@@ -1818,65 +1807,61 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Agent Harness Topic Lists
 
-* [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) ⭐ 5,283 | 🐛 266 | 🌐 Python | 📅 2026-12-01 - Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
-* [awesome-agent-harness](https://github.com/rucaibox/awesome-agent-harness) ⭐ 237 | 🐛 12 | 📅 2026-05-25 - The official GitHub page for the paper "Agent Systems with Harness Engineering".
-* [awesome-deepseek-harness](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) ⭐ 47 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - Community-curated DeepSeek Harness (dsh) plugins, tools, skills and learning resources. Searchable bilingual directory | DeepSeek 插件、工具与技能精选.
+* [awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) ⭐ 5,289 | 🐛 266 | 🌐 Python | 📅 2026-12-02 - Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
+* [awesome-agent-harness](https://github.com/rucaibox/awesome-agent-harness) ⭐ 238 | 🐛 11 | 📅 2026-05-25 - The official GitHub page for the paper "Agent Systems with Harness Engineering".
+* [awesome-deepseek-harness](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) ⭐ 47 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-02 - Community-curated DeepSeek Harness (dsh) plugins, tools, skills and learning resources. Searchable bilingual directory | DeepSeek 插件、工具与技能精选.
 * [awesome-agent-loop-papers](https://github.com/js-lee-AI/awesome-agent-loop-papers) ⭐ 13 | 🐛 0 | 📅 2026-11-27 - Companion reading list for the survey 'The Agent Loop: Control Strategies, Skills, and Harnesses for LLM Agents': 492 papers by section plus 28 open-source artifacts (frameworks, coding harnesses, skill libraries, registries).
 * [awesome-deepseek-harness](https://github.com/calderbuild/awesome-deepseek-harness) ⭐ 2 | 🐛 2 | 📅 2026-11-18 - Curated DeepSeek Harness resources: docs, concepts, packages, plugins, and write-ups.
 
 ### Agent Skills Topic Lists
 
-* [awesome-claude-skills](https://github.com/composiohq/awesome-claude-skills) ⭐ 80,782 | 🐛 1,945 | 🌐 Python | 📅 2026-09-18 - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows.
-* [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ⭐ 50,671 | 🐛 9 | 🌐 Python | 📅 2026-12-01 - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-* [awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) ⭐ 6,451 | 🐛 350 | 🌐 TypeScript | 📅 2026-11-30 - Tutorials, Guides and Agent Skills Directories.
-* [awesome-hermes-agent](https://github.com/0xnyk/awesome-hermes-agent) ⭐ 6,101 | 🐛 196 | 📅 2026-12-01 - Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
-* [apds](https://github.com/xinif-a/apds) ⭐ 4,772 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
-* [apds](https://github.com/xixu-me/apds) ⭐ 4,772 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
-* [bnjd](https://github.com/asdfasdfasdfdsa/bnjd) ⭐ 4,772 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
-* [ftgu](https://github.com/htrftygbyun/ftgu) ⭐ 4,772 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
-* [awesome-rea](https://github.com/reacher-z/awesome-rea) ⭐ 3,838 | 🐛 1,786 | 🌐 Python | 📅 2026-12-01 - Awesome Reverse Engineering Anything: tools, projects, case studies and research papers for websites, games, apps, binaries, firmware and communication protocols.
-* [awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories) ⭐ 3,409 | 🐛 133 | 🌐 Python | 📅 2026-11-30 - A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code and Codex skills.
-* [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) ⭐ 3,184 | 🐛 40 | 📅 2026-11-30 - Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
-* [awesome-short-drama-skills](https://github.com/underleveledbuilder/awesome-short-drama-skills) ⭐ 3,040 | 🐛 13 | 🌐 HTML | 📅 2026-11-30 - AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts.
-* [awesome-trading-agents](https://github.com/llmquant/awesome-trading-agents) ⭐ 1,057 | 🐛 6 | 📅 2026-11-28 - Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.
-* [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) ⭐ 930 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 面向中文开发者的 Claude Code Skills / Agents / Plugins 精选与原创技能库｜按场景分类｜复制即装｜持续更新.
-* [awesome-human-distillation](https://github.com/mliu98/awesome-human-distillation) ⭐ 766 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - A curated catalog of human distillliation agent skills.
-* [awesome-ai-for-economists](https://github.com/hanlulong/awesome-ai-for-economists) ⭐ 731 | 🐛 6 | 📅 2026-11-07 - A curated list of AI tools, agent skills, libraries, and resources for economics research, teaching, and policy analysis. Maintained by the OpenEcon team.
-* [awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills) ⭐ 713 | 🐛 121 | 📅 2026-11-23 - Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.
-* [awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills) ⭐ 702 | 🐛 198 | 📅 2026-05-14 - The definitive resource for Agent Skills - modular capabilities revolutionizing AI agent architecture.
+* [awesome-claude-skills](https://github.com/composiohq/awesome-claude-skills) ⭐ 80,873 | 🐛 1,947 | 🌐 Python | 📅 2026-09-18 - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows.
+* [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ⭐ 50,744 | 🐛 10 | 🌐 Python | 📅 2026-12-02 - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+* [awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) ⭐ 6,456 | 🐛 356 | 🌐 TypeScript | 📅 2026-11-30 - Tutorials, Guides and Agent Skills Directories.
+* [awesome-hermes-agent](https://github.com/0xnyk/awesome-hermes-agent) ⭐ 6,105 | 🐛 209 | 📅 2026-12-02 - Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
+* [apds](https://github.com/xinif-a/apds) ⭐ 4,771 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
+* [apds](https://github.com/xixu-me/apds) ⭐ 4,771 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
+* [bnjd](https://github.com/asdfasdfasdfdsa/bnjd) ⭐ 4,771 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
+* [ftgu](https://github.com/htrftygbyun/ftgu) ⭐ 4,771 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives.
+* [awesome-rea](https://github.com/reacher-z/awesome-rea) ⭐ 3,876 | 🐛 1,786 | 🌐 Python | 📅 2026-12-02 - Awesome Reverse Engineering Anything: tools, projects, case studies and research papers for websites, games, apps, binaries, firmware and communication protocols.
+* [awesome-ChatGPT-repositories](https://github.com/taishi-i/awesome-ChatGPT-repositories) ⭐ 3,413 | 🐛 137 | 🌐 Python | 📅 2026-11-30 - A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code and Codex skills.
+* [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) ⭐ 3,267 | 🐛 42 | 📅 2026-12-02 - Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
+* [awesome-short-drama-skills](https://github.com/underleveledbuilder/awesome-short-drama-skills) ⭐ 3,067 | 🐛 13 | 🌐 HTML | 📅 2026-11-30 - AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts.
+* [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) ⭐ 931 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 面向中文开发者的 Claude Code Skills / Agents / Plugins 精选与原创技能库｜按场景分类｜复制即装｜持续更新.
+* [awesome-ai-for-economists](https://github.com/hanlulong/awesome-ai-for-economists) ⭐ 736 | 🐛 6 | 📅 2026-11-07 - A curated list of AI tools, agent skills, libraries, and resources for economics research, teaching, and policy analysis. Maintained by the OpenEcon team.
+* [awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills) ⭐ 714 | 🐛 124 | 📅 2026-11-23 - Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.
+* [awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills) ⭐ 702 | 🐛 197 | 📅 2026-05-14 - The definitive resource for Agent Skills - modular capabilities revolutionizing AI agent architecture.
 * [awesome-agent-skills](https://github.com/JackyST0/awesome-agent-skills) ⭐ 672 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-30 - 🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具.
 * [awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev) ⭐ 621 | 🐛 22 | 🌐 HTML | 📅 2026-11-01 - Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.
-* [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) ⭐ 615 | 🐛 490 | 📅 2026-11-25 - 🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.
+* [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) ⭐ 616 | 🐛 509 | 📅 2026-11-25 - 🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.
 * [awesome-scientific-skills](https://github.com/internscience/awesome-scientific-skills) ⭐ 610 | 🐛 15 | 📅 2026-08-13 - An open, curated collection of Agent Skills for scientific research — clone it, use it, extend it!
-* [awesome-nuwa](https://github.com/nuwa-skills/awesome-nuwa) ⭐ 522 | 🐛 4 | 🌐 Ruby | 📅 2026-10-18 - Awesome list of 女娲.skill — 用女娲蒸馏的人物思维框架合集 | Distilled human thinking frameworks for Claude Code.
-* [Awesome-Self-Evolving-Agents](https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents) ⭐ 500 | 🐛 6 | 📅 2026-11-28 - A Survey of Self-Evolving Agents | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on Self-Evolving Agents.
-* [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) ⭐ 319 | 🐛 9 | 🌐 Python | 📅 2026-11-30 - Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.
-* [awesome-seedance-2.5-prompts-skills](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) ⭐ 278 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - 100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models.
-* [awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) ⭐ 136 | 🐛 55 | 📅 2026-10-04 - Grok Bot skills, plugins, and MCP servers: 60+ verified entries plus self-hosted alternatives.
-* [awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) ⭐ 124 | 🐛 160 | 📅 2026-10-01 - Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
-* [awesome-ios-ai](https://github.com/techopolis/awesome-ios-ai) ⭐ 109 | 🐛 9 | 🌐 Shell | 📅 2026-04-25 - AI agent skills, agent teams, MCP servers, and tools that make AI coding assistants better at Swift and iOS development.
-* [many-ppt-skills](https://github.com/brycewang-stanford/many-ppt-skills) ⭐ 101 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - Every AI slide-deck skill worth knowing, on one page — both the HTML and native-PPTX routes, compared on what actually decides the choice rather than on star count. Bilingual, auto-refreshed.
-* [awesome-academic-skills](https://github.com/o0000-code/awesome-academic-skills) ⭐ 94 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each skill fits in the research lifecycle; each entry notes its license and what it runs. CC0.
-* [awesome-codex-ppt-skills](https://github.com/zhuyansen/awesome-codex-ppt-skills) ⭐ 54 | 🐛 0 | 📅 2026-11-30 - Open-source skills and tools that let Codex, Claude Code and other coding agents make slides. Sorted by type, each security-graded. English / 中文.
-* [awesome-agent-skills](https://github.com/philipbankier/awesome-agent-skills) ⭐ 25 | 🐛 102 | 🌐 TypeScript | 📅 2026-10-24 - A curated directory of skills, tools, and plugins for AI coding agents — across every platform. MCP servers, Agent Skills, Cursor rules, and more.
-* [onchain-agents](https://github.com/satohubai/onchain-agents) ⭐ 17 | 🐛 13 | 🌐 JavaScript | 📅 2026-12-01 - ⬡ The scored, daily-updated index of the onchain agent stack — frameworks, MCPs, wallets, payment rails, live agents.
+* [awesome-nuwa](https://github.com/nuwa-skills/awesome-nuwa) ⭐ 523 | 🐛 4 | 🌐 Ruby | 📅 2026-10-18 - Awesome list of 女娲.skill — 用女娲蒸馏的人物思维框架合集 | Distilled human thinking frameworks for Claude Code.
+* [Awesome-Self-Evolving-Agents](https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents) ⭐ 500 | 🐛 7 | 📅 2026-11-28 - A Survey of Self-Evolving Agents | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on Self-Evolving Agents.
+* [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) ⭐ 326 | 🐛 10 | 🌐 Python | 📅 2026-11-30 - Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.
+* [awesome-seedance-2.5-prompts-skills](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) ⭐ 280 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02 - 100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models.
+* [awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) ⭐ 137 | 🐛 55 | 📅 2026-10-04 - Grok Bot skills, plugins, and MCP servers: 60+ verified entries plus self-hosted alternatives.
+* [awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) ⭐ 124 | 🐛 163 | 📅 2026-10-01 - Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
+* [awesome-ios-ai](https://github.com/techopolis/awesome-ios-ai) ⭐ 110 | 🐛 9 | 🌐 Shell | 📅 2026-04-25 - AI agent skills, agent teams, MCP servers, and tools that make AI coding assistants better at Swift and iOS development.
+* [many-ppt-skills](https://github.com/brycewang-stanford/many-ppt-skills) ⭐ 104 | 🐛 2 | 🌐 Python | 📅 2026-12-02 - Every AI slide-deck skill worth knowing, on one page — both the HTML and native-PPTX routes, compared on what actually decides the choice rather than on star count. Bilingual, auto-refreshed.
+* [awesome-academic-skills](https://github.com/o0000-code/awesome-academic-skills) ⭐ 102 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each skill fits in the research lifecycle; each entry notes its license and what it runs. CC0.
+* [awesome-codex-ppt-skills](https://github.com/zhuyansen/awesome-codex-ppt-skills) ⭐ 56 | 🐛 0 | 📅 2026-12-02 - Open-source skills and tools that let Codex, Claude Code and other coding agents make slides. Sorted by type, each security-graded. English / 中文.
+* [awesome-agent-skills](https://github.com/philipbankier/awesome-agent-skills) ⭐ 25 | 🐛 104 | 🌐 TypeScript | 📅 2026-10-24 - A curated directory of skills, tools, and plugins for AI coding agents — across every platform. MCP servers, Agent Skills, Cursor rules, and more.
+* [onchain-agents](https://github.com/satohubai/onchain-agents) ⭐ 18 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-02 - ⬡ The scored, daily-updated index of the onchain agent stack — frameworks, MCPs, wallets, payment rails, live agents.
 * [awesome-ai-media-skills](https://github.com/juneyaooo/awesome-ai-media-skills) ⭐ 16 | 🐛 5 | 📅 2026-12-01 - A curated list of Claude Code skills, MCP servers, and AI agent capabilities for video creation, social media management, and content automation.
 * [awesome-deepagent-skills](https://github.com/egoalpha/awesome-deepagent-skills) ⭐ 15 | 🐛 13 | 📅 2026-02-13 - A curated list of awesome Agent Skills, tools, and resources for building modular AI agents.
-* [awesome-agent-infrastructure](https://github.com/backblaze-labs/awesome-agent-infrastructure) ⭐ 15 | 🐛 4 | 📅 2026-12-01 - A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.
+* [awesome-agent-infrastructure](https://github.com/backblaze-labs/awesome-agent-infrastructure) ⭐ 15 | 🐛 5 | 📅 2026-12-01 - A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.
 * [awesome-agent-plugins](https://github.com/ZeroPointRepo/awesome-agent-plugins) ⭐ 9 | 🐛 14 | 📅 2026-09-28 - Agent Plugins directory: 40+ verified plugins for the open, vendor-neutral standard.
 * [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents) ⭐ 9 | 🐛 1 | 🌐 PowerShell | 📅 2026-11-30 - Web-first Hermes agents index: UIs, memory, deploy, and operator tools. Not a skills dump.
 * [awesome-ai-coding-assistants-playbook](https://github.com/codandotv/awesome-ai-coding-assistants-playbook) ⭐ 8 | 🐛 10 | 📅 2026-05-27 - A centralized map of references for configuring AI coding assistants — skills, instructions, prompts, agents, rules and SDD tools.
-* [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) ⭐ 7 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - Web-first Hermes skills index and safety gate: find SKILL.md packs before you install them.
+* [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) ⭐ 7 | 🐛 4 | 🌐 Python | 📅 2026-11-30 - Web-first Hermes skills index and safety gate: find SKILL.md packs before you install them.
 * [awesome-agent-harness](https://github.com/zients/awesome-agent-harness) ⭐ 6 | 🐛 3 | 📅 2026-11-09 - A curated list of useful Agent Skills for Claude Code, Codex, Gemini CLI, OpenClaw, Hermes, and other AI coding agents.
-* [Awesome-Agentic-Engineering](https://github.com/natnew/Awesome-Agentic-Engineering) ⭐ 6 | 🐛 1 | 📅 2026-11-23 - A curated map of agentic AI systems — covering architectures, frameworks, memory, evaluation, and safety. 🌟 Star if you like it!
-* [awesome-human-skill](https://github.com/weslynn/awesome-human-skill) ⭐ 6 | 🐛 0 | 📅 2026-05-12 - 赛博永生的人类集聚地-We can Live Forever.
 * [awesome-research-agents](https://github.com/chrisliu298/awesome-research-agents) ⭐ 5 | 🐛 7 | 📅 2026-05-19 - A curated collection of research agents, skill libraries, autonomous research loops, paper-writing pipelines, MCP servers, and benchmarks built around Claude Code, OpenAI Codex CLI, and adjacent coding-agent CLIs for AI/ML research.
-* [awesome-seo-mcp-servers](https://github.com/sharozdawa/awesome-seo-mcp-servers) ⭐ 5 | 🐛 19 | 📅 2026-03-21 - A curated list of MCP servers, agent skills, and AI-powered tools for SEO professionals.
+* [awesome-seo-mcp-servers](https://github.com/sharozdawa/awesome-seo-mcp-servers) ⭐ 5 | 🐛 20 | 📅 2026-03-21 - A curated list of MCP servers, agent skills, and AI-powered tools for SEO professionals.
 * [awesome-agent-operating-systems](https://github.com/AI-Architect-Studio/awesome-agent-operating-systems) ⭐ 4 | 🐛 3 | 🌐 PowerShell | 📅 2026-11-28 - Web-first index of agent operating systems, coding agents, MCP, memory, and deploy tools.
-* [awesome-workspace-intelligence](https://github.com/chistiq/awesome-workspace-intelligence) ⭐ 3 | 🐛 2 | 🌐 JavaScript | 📅 2026-07-31 - A curated list of tools and resources for understanding codebases, dependencies, architecture, changes, and AI context.
-* [awesome-agent-cli](https://github.com/shuyhere/awesome-agent-cli) ⭐ 2 | 🐛 9 | 📅 2026-03-28 - A curated collection of CLI tools designed for AI agents — classified by domain, tagged, and reviewed. Productivity, research, project management, and more.
+* [awesome-workspace-intelligence](https://github.com/chistiq/awesome-workspace-intelligence) ⭐ 3 | 🐛 3 | 🌐 JavaScript | 📅 2026-07-31 - A curated list of tools and resources for understanding codebases, dependencies, architecture, changes, and AI context.
+* [awesome-agent-cli](https://github.com/shuyhere/awesome-agent-cli) ⭐ 2 | 🐛 8 | 📅 2026-03-28 - A curated collection of CLI tools designed for AI agents — classified by domain, tagged, and reviewed. Productivity, research, project management, and more.
 * [awesome-fx-skills](https://github.com/ZeroPointRepo/awesome-fx-skills) ⭐ 2 | 🐛 18 | 📅 2026-11-30 - Fx skills: SKILL.md skills, MCP servers and subagents for Vercel's fx coding agent.
-* [agentic-tools](https://github.com/thinkjones/agentic-tools) ⭐ 1 | 🐛 4 | 🌐 Python | 📅 2026-12-01 - Curated catalog of 344 GitHub repos for building software with AI agents, in 24 lists: coding agents, skills, MCP, orchestration, memory. Searchable, filterable GitHub Pages site plus CSV, TOML and JSON exports. Stdlib Python build, vanilla JS, no dependencies.
+* [agentic-tools](https://github.com/thinkjones/agentic-tools) ⭐ 1 | 🐛 5 | 🌐 Python | 📅 2026-12-02 - Curated catalog of 344 GitHub repos for building software with AI agents, in 24 lists: coding agents, skills, MCP, orchestration, memory. Searchable, filterable GitHub Pages site plus CSV, TOML and JSON exports. Stdlib Python build, vanilla JS, no dependencies.
 * [awesome-cursor-plugins](https://github.com/ZeroPointRepo/awesome-cursor-plugins) ⭐ 1 | 🐛 5 | 📅 2026-10-26 - Cursor plugins: 240+ from the marketplace, with the other agents each one runs in.
 * [awesome-ai-kb](https://github.com/jasen215/awesome-ai-kb) ⭐ 0 | 🐛 0 | 📅 2026-07-06 - Curated list of knowledge base tools for AI agents.
 * [awesome-claude-skills-zh](https://github.com/AICL-Lab/awesome-claude-skills-zh) - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | Claude Skills 精选列表：定制 Claude AI 工作流的技能、资源和工具合集.
@@ -1884,42 +1869,41 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### AI Agents Topic Lists
 
-* [awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) ⭐ 22,668 | 🐛 70 | 📅 2026-10-21 - 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
-* [learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) ⭐ 6,273 | 🐛 9 | 📅 2026-02-05 - Learn AI and LLMs from scratch using free resources.
-* [awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) ⭐ 4,831 | 🐛 61 | 📅 2026-11-09 - 🛠️ Awesome tools & guides for harness engineering.
+* [awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) ⭐ 22,672 | 🐛 72 | 📅 2026-10-21 - 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
+* [learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) ⭐ 6,274 | 🐛 9 | 📅 2026-02-05 - Learn AI and LLMs from scratch using free resources.
+* [awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) ⭐ 4,837 | 🐛 64 | 📅 2026-11-09 - 🛠️ Awesome tools & guides for harness engineering.
 * [Awesome-Self-Evolving-Agents](https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents) ⭐ 2,530 | 🐛 66 | 📅 2026-05-16 - 📖 A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems.
-* [agentsmeetrl](https://github.com/thinkwee/agentsmeetrl) ⭐ 1,907 | 🐛 0 | 🌐 HTML | 📅 2026-11-23 - Awesome List for Agentic RL.
-* [awesome-cua](https://github.com/reacher-z/awesome-cua) ⭐ 1,478 | 🐛 1,956 | 🌐 Python | 📅 2026-12-01 - Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets, benchmarks, tools, and reusable JSONL/SQLite data.
-* [Awesome-Agentic-Reasoning](https://github.com/weitianxin/Awesome-Agentic-Reasoning) ⭐ 1,440 | 🐛 19 | 📅 2026-09-21 - A curated list of papers and resources based on the survey "Agentic Reasoning for Large Language Models".
+* [agentsmeetrl](https://github.com/thinkwee/agentsmeetrl) ⭐ 1,909 | 🐛 0 | 🌐 HTML | 📅 2026-11-23 - Awesome List for Agentic RL.
+* [awesome-cua](https://github.com/reacher-z/awesome-cua) ⭐ 1,487 | 🐛 1,956 | 🌐 Python | 📅 2026-12-02 - Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets, benchmarks, tools, and reusable JSONL/SQLite data.
+* [Awesome-Agentic-Reasoning](https://github.com/weitianxin/Awesome-Agentic-Reasoning) ⭐ 1,442 | 🐛 19 | 📅 2026-09-21 - A curated list of papers and resources based on the survey "Agentic Reasoning for Large Language Models".
 * [Awesome-AI-Agents-for-Healthcare](https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare) ⭐ 1,293 | 🐛 18 | 📅 2026-10-02 - Latest Advances on Agentic AI & AI Agents for Healthcare.
-* [Awesome-Deep-Research](https://github.com/DavidZWZ/Awesome-Deep-Research) ⭐ 878 | 🐛 26 | 📅 2026-07-23 - \[ACL 2026 KnowFM] Awesome Agentic Deep Research Resources.
-* [awesome-adk-agents](https://github.com/sri-krishna-v/awesome-adk-agents) ⭐ 353 | 🐛 2 | 🌐 Python | 📅 2026-11-26 - Curated collection of AI agents built with Google’s Agent Development Kit (ADK): templates, best practices, and production-ready examples for research, business, automation, education, and more.
-* [awesome-agentic-world-modeling](https://github.com/matrix-agent/awesome-agentic-world-modeling) ⭐ 340 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-05 - Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond.
+* [Awesome-Deep-Research](https://github.com/DavidZWZ/Awesome-Deep-Research) ⭐ 879 | 🐛 26 | 📅 2026-07-23 - \[ACL 2026 KnowFM] Awesome Agentic Deep Research Resources.
+* [awesome-adk-agents](https://github.com/sri-krishna-v/awesome-adk-agents) ⭐ 356 | 🐛 2 | 🌐 Python | 📅 2026-11-26 - Curated collection of AI agents built with Google’s Agent Development Kit (ADK): templates, best practices, and production-ready examples for research, business, automation, education, and more.
+* [awesome-agentic-world-modeling](https://github.com/matrix-agent/awesome-agentic-world-modeling) ⭐ 340 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-02 - Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond.
 * [metorial-index](https://github.com/metorial/metorial-index) ⭐ 280 | 🐛 33 | 🌐 TypeScript | 📅 2025-12-31 - Metorial MCP Index - An ever growing list of open source MCP servers 📁 🎉.
-* [awesome-agent-cortex](https://github.com/0xnyk/awesome-agent-cortex) ⭐ 235 | 🐛 98 | 🌐 JavaScript | 📅 2026-12-01 - Curated map of AI agent frameworks, protocols, runtimes, skills, memory, identity, security, evaluation, and commerce.
+* [awesome-agent-cortex](https://github.com/0xnyk/awesome-agent-cortex) ⭐ 235 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-02 - Curated map of AI agent frameworks, protocols, runtimes, skills, memory, identity, security, evaluation, and commerce.
 * [awesome-agent-failures](https://github.com/vectara/awesome-agent-failures) ⭐ 225 | 🐛 9 | 📅 2026-10-30 - A community curated collection of AI agent failure modes and battle-tested solutions.
-* [awesome-multi-agent-orchestrators](https://github.com/Agent-Analytics/awesome-multi-agent-orchestrators) ⭐ 203 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-01 - Awesome-style curated list and directory for multi-agent orchestration.
+* [awesome-multi-agent-orchestrators](https://github.com/Agent-Analytics/awesome-multi-agent-orchestrators) ⭐ 206 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Awesome-style curated list and directory for multi-agent orchestration.
 * [awesome-auditable-ai](https://github.com/yzhao062/awesome-auditable-ai) ⭐ 167 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - Auditing AI agents: a curated list of papers, tools, datasets, benchmarks, and standards covering reliability, monitoring, failure attribution, and decision records.
-* [awesome-eu-ai-act](https://github.com/GenAI-Gurus/awesome-eu-ai-act) ⭐ 153 | 🐛 44 | 📅 2026-11-08 - Curated tools, official sources, OSS, templates, and guides for EU AI Act compliance.
-* [awesome-agent-runtime-security](https://github.com/bureado/awesome-agent-runtime-security) ⭐ 136 | 🐛 52 | 📅 2026-11-09 - Learning something new about runtime security for agents.
+* [awesome-eu-ai-act](https://github.com/GenAI-Gurus/awesome-eu-ai-act) ⭐ 153 | 🐛 45 | 📅 2026-11-08 - Curated tools, official sources, OSS, templates, and guides for EU AI Act compliance.
+* [awesome-agent-runtime-security](https://github.com/bureado/awesome-agent-runtime-security) ⭐ 136 | 🐛 51 | 📅 2026-11-09 - Learning something new about runtime security for agents.
 * [Awesome-AI-Scientist](https://github.com/Omni-Scientist/Awesome-AI-Scientist) ⭐ 105 | 🐛 3 | 🌐 Python | 📅 2026-11-13 - 🧪 Awesome list of AI Scientist papers, systems, benchmarks, datasets and open-source platforms.
-* [awesome-mcp-servers-devops](https://github.com/wagneragent/awesome-mcp-servers-devops) ⭐ 100 | 🐛 31 | 📅 2026-11-12 - A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and collaboration—with a bias toward maintained, production-ready integrations.
+* [awesome-mcp-servers-devops](https://github.com/wagneragent/awesome-mcp-servers-devops) ⭐ 100 | 🐛 33 | 📅 2026-11-12 - A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and collaboration—with a bias toward maintained, production-ready integrations.
 * [awesome-agentic-ai-learning-resource-by-devkay](https://github.com/dharminjoshi/awesome-agentic-ai-learning-resource-by-devkay) ⭐ 82 | 🐛 4 | 📅 2025-08-12 - Awesome Agentic AI Learning Resource by DevKay is a curated roadmap for mastering Agentic AI—from ML foundations to production-ready agents. Features a 0–12+ month path, hands-on projects, top resources, agent architectures, and tools like LangChain and AutoGen.
 * [Awesome-Agent-RL](https://github.com/tongjingqi/Awesome-Agent-RL) ⭐ 61 | 🐛 3 | 📅 2025-09-01 - A curated list of awesome resources about reward construction for AI agents. This repository covers cutting-edge research, and practical guides on defining and collecting rewards to build more intelligent and aligned AI agents.
 * [awesome-ai-agent-testing](https://github.com/chaosync-org/awesome-ai-agent-testing) ⭐ 54 | 🐛 24 | 📅 2025-05-28 - 🤖 A curated list of resources for testing AI agents - frameworks, methodologies, benchmarks, tools, and best practices for ensuring reliable, safe, and effective autonomous AI systems.
 * [awesome-agentic-commerce](https://github.com/MentionNetwork/awesome-agentic-commerce) ⭐ 53 | 🐛 191 | 📅 2026-07-20 - A curated list of awesome agentic commerce resources — protocols, MCP servers, tools, apps, APIs and services for AI agents that shop, sell and transact. For store owners, developers, agencies and marketers.
-* [awesome-ai-agent-stack](https://github.com/tayyabimam1/awesome-ai-agent-stack) ⭐ 37 | 🐛 18 | 🌐 HTML | 📅 2026-12-01 - Curated map of 3,000+ open-source AI agent tools: coding agents, agent frameworks, MCP servers, RAG, memory and local LLMs, sorted by layer and ranked by GitHub stars.
+* [awesome-ai-agent-stack](https://github.com/tayyabimam1/awesome-ai-agent-stack) ⭐ 37 | 🐛 20 | 🌐 HTML | 📅 2026-12-02 - Curated map of 3,000+ open-source AI agent tools: coding agents, agent frameworks, MCP servers, RAG, memory and local LLMs, sorted by layer and ranked by GitHub stars.
 * [awesome-mac-mini-homeserver](https://github.com/momenbasel/awesome-mac-mini-homeserver) ⭐ 35 | 🐛 3 | 🌐 Shell | 📅 2026-08-09 - 260+ curated tools, guides, and projects for turning an Apple Silicon Mac mini into a 24/7 agentic AI home server. Ollama, Claude Code, Jellyfin, Vaultwarden, Home Assistant, and more - with one-command installers.
 * [awesome-offensive-mcp](https://github.com/r00t-kim/awesome-offensive-mcp) ⭐ 29 | 🐛 2 | 📅 2026-05-27 - A curated list of Offensive Security MCP Servers for Red Teaming & Pentesting.
-* [awesome-agent-memory](https://github.com/tfatykhov/awesome-agent-memory) ⭐ 26 | 🐛 1 | 📅 2026-11-30 - Curated research on memory systems for LLM agents.
+* [awesome-agent-memory](https://github.com/tfatykhov/awesome-agent-memory) ⭐ 27 | 🐛 1 | 📅 2026-11-30 - Curated research on memory systems for LLM agents.
 * [Awesome-AI-Evaluation-Guide](https://github.com/hparreao/Awesome-AI-Evaluation-Guide) ⭐ 22 | 🐛 11 | 🌐 Python | 📅 2026-07-26 - A comprehensive, implementation-focused guide to evaluating Large Language Models, RAG systems, and Agentic AI in production environments.
-* [awesome-ai-coding-tools](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) ⭐ 19 | 🐛 4 | 🌐 Python | 📅 2026-12-01 - A curated catalog of verified AI coding assistants, autonomous agents, open-weight models, and MCP servers with benchmarks and decision guides.
+* [awesome-ai-coding-tools](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) ⭐ 19 | 🐛 4 | 🌐 Python | 📅 2026-12-02 - A curated catalog of verified AI coding assistants, autonomous agents, open-weight models, and MCP servers with benchmarks and decision guides.
 * [awesome-agentic-ai](https://github.com/mfornos/awesome-agentic-ai) ⭐ 16 | 🐛 14 | 📅 2026-07-27 - A curated list of principles and technologies related to Agentic AI systems.
 * [awesome-mcp-devtools](https://github.com/epistates/awesome-mcp-devtools) ⭐ 13 | 🐛 0 | 📅 2026-11-30 - A curated list of 100+ Model Context Protocol (MCP) developer tools — SDKs for 15 languages, frameworks, inspectors, testing and security scanners, proxies, gateways, hosting, and templates for building MCP servers and clients.
-* [awesome-hermes-agent](https://github.com/Anil-matcha/awesome-hermes-agent) ⭐ 12 | 🐛 10 | 📅 2026-10-04 - A curated list of skills, plugins, tools, integrations, and resources for Hermes Agent by Nous Research.
+* [awesome-hermes-agent](https://github.com/Anil-matcha/awesome-hermes-agent) ⭐ 13 | 🐛 10 | 📅 2026-10-04 - A curated list of skills, plugins, tools, integrations, and resources for Hermes Agent by Nous Research.
 * [awesome-agentic-knowledge-base](https://github.com/irresi/awesome-agentic-knowledge-base) ⭐ 8 | 🐛 3 | 🌐 Shell | 📅 2026-05-14 - Empirical map of 46 trending AI agent repos: storage, memory, MCP, retrieval — what they actually use, ranked by adoption.
 * [awesome-github-agentic-ai](https://github.com/sk3pp3r/awesome-github-agentic-ai) ⭐ 8 | 🐛 0 | 📅 2026-10-13 - GitHub Certified: Agentic AI Developer (GH-600) — curated resources, labs, prompts, tools, architectures, and real-world workflows for building, orchestrating, evaluating, and governing AI agents with GitHub Copilot and modern SDLC practices.
-* [awesome-llm-tools](https://github.com/dr-saad-la/awesome-llm-tools) ⭐ 8 | 🐛 10 | 🌐 Python | 📅 2026-04-09 - Large Language Model Frameworks curated List.
 * [awesome-agentic-evolution](https://github.com/yuxinglu613/awesome-agentic-evolution) ⭐ 5 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-23 - From self-improving agents to co-evolving, open-ended agent ecosystems.
 * [awesome\_ai\_resources](https://github.com/maverickg59/awesome_ai_resources) ⭐ 3 | 🐛 0 | 📅 2026-02-10 - A curated list of resources tailored towards AI Engineers.
 * [awesome-agentic-ai](https://github.com/mlnjsh/awesome-agentic-ai) ⭐ 2 | 🐛 3 | 📅 2026-03-25 - A curated list of Agentic AI frameworks, papers, tools, and resources for building autonomous AI agents.
@@ -1939,142 +1923,138 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Artificial Intelligence Topic Lists
 
-* [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,705 | 🐛 5,883 | 📅 2026-12-01 - A collection of MCP servers.
-* [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) ⭐ 31,157 | 🐛 1,394 | 📅 2026-08-21 - A list of AI autonomous agents.
-* [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,915 | 🐛 80 | 🌐 Python | 📅 2026-08-15 - A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.
-* [awesome-mlops](https://github.com/visenger/awesome-mlops) ⭐ 14,309 | 🐛 51 | 📅 2024-11-21 - A curated list of references for MLOps.
-* [Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) ⭐ 9,384 | 🐛 41 | 📅 2026-10-10 - A curated list of awesome embedded programming.
-* [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) ⭐ 6,669 | 🐛 1,911 | 📅 2025-12-31 - A curated list of Artificial Intelligence Top Tools.
+* [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,747 | 🐛 6,030 | 📅 2026-12-01 - A collection of MCP servers.
+* [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) ⭐ 31,181 | 🐛 1,402 | 📅 2026-08-21 - A list of AI autonomous agents.
+* [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,920 | 🐛 80 | 🌐 Python | 📅 2026-08-15 - A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.
+* [awesome-mlops](https://github.com/visenger/awesome-mlops) ⭐ 14,307 | 🐛 51 | 📅 2024-11-21 - A curated list of references for MLOps.
+* [Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) ⭐ 9,388 | 🐛 42 | 📅 2026-10-10 - A curated list of awesome embedded programming.
+* [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) ⭐ 6,675 | 🐛 1,920 | 📅 2025-12-31 - A curated list of Artificial Intelligence Top Tools.
 * [awesome-open-gpt](https://github.com/ewingyangs/awesome-open-gpt) ⭐ 6,077 | 🐛 22 | 🌐 Python | 📅 2025-05-16 - Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥.
 * [awesome-learning-resources](https://github.com/lauragift21/awesome-learning-resources) ⭐ 5,791 | 🐛 36 | 📅 2025-07-16 - 🔥 Awesome list of resources on Web Development.
-* [awesome-mlops](https://github.com/kelvins/awesome-mlops) ⭐ 5,325 | 🐛 149 | 🌐 Python | 📅 2026-10-30 - :sunglasses: A curated list of awesome MLOps tools.
-* [Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) ⭐ 4,737 | 🐛 38 | 🌐 Shell | 📅 2026-11-30 - 📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.
+* [awesome-mlops](https://github.com/kelvins/awesome-mlops) ⭐ 5,325 | 🐛 148 | 🌐 Python | 📅 2026-10-30 - :sunglasses: A curated list of awesome MLOps tools.
+* [Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) ⭐ 4,742 | 🐛 41 | 🌐 Shell | 📅 2026-11-30 - 📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.
 * [Awesome-AIGC-Tutorials](https://github.com/luban-agi/Awesome-AIGC-Tutorials) ⭐ 4,568 | 🐛 14 | 📅 2024-03-31 - Curated tutorials and resources for Large Language Models, AI Painting, and more.
-* [Awesome-Text2SQL](https://github.com/eosphoros-ai/Awesome-Text2SQL) ⭐ 3,784 | 🐛 13 | 📅 2026-01-26 - Curated tutorials and resources for Large Language Models, Text2SQL, Text2DSL、Text2API、Text2Vis and more.
-* [awesome-quantum-machine-learning](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning) ⭐ 3,719 | 🐛 10 | 🌐 HTML | 📅 2024-05-07 - Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of the projects around the web.
+* [Awesome-Text2SQL](https://github.com/eosphoros-ai/Awesome-Text2SQL) ⭐ 3,785 | 🐛 13 | 📅 2026-01-26 - Curated tutorials and resources for Large Language Models, Text2SQL, Text2DSL、Text2API、Text2Vis and more.
+* [awesome-quantum-machine-learning](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning) ⭐ 3,720 | 🐛 10 | 🌐 HTML | 📅 2024-05-07 - Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of the projects around the web.
 * [Awesome-Code-LLM](https://github.com/codefuse-ai/Awesome-Code-LLM) ⭐ 3,456 | 🐛 26 | 📅 2026-05-20 - \[TMLR] A curated list of language modeling researches for code (and other software engineering activities), plus related datasets.
 * [awesome-whisper](https://github.com/sindresorhus/awesome-whisper) ⭐ 2,440 | 🐛 7 | 📅 2026-09-17 - 🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system developed by OpenAI.
-* [awesome-startup](https://github.com/KrishMunot/awesome-startup) ⭐ 2,411 | 🐛 83 | 📅 2026-08-26 - :sunglasses: All the required resources to build your own startup.
+* [awesome-startup](https://github.com/KrishMunot/awesome-startup) ⭐ 2,412 | 🐛 85 | 📅 2026-08-26 - :sunglasses: All the required resources to build your own startup.
 * [awesome-gpt-store](https://github.com/devisasari/awesome-gpt-store) ⭐ 2,117 | 🐛 11 | 📅 2024-10-15 - A curated list of awesome GPTs in the GPT Store.
-* [awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) ⭐ 2,047 | 🐛 55 | 🌐 JavaScript | 📅 2026-10-15 - An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps.
-* [indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) ⭐ 1,976 | 🐛 141 | 📅 2026-12-01 - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀.
+* [awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) ⭐ 2,046 | 🐛 57 | 🌐 JavaScript | 📅 2026-10-15 - An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps.
+* [indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) ⭐ 1,982 | 🐛 147 | 📅 2026-12-02 - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀.
 * [awesome-AI-books](https://github.com/zslucky/awesome-AI-books) ⭐ 1,850 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-07-07 - Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning.
-* [awesome-ai-art-image-synthesis](https://github.com/altryne/awesome-ai-art-image-synthesis) ⭐ 1,821 | 🐛 40 | 📅 2022-12-03 - A list of awesome tools, ideas, prompt engineering tools, colabs, models, and helpers for the prompt designer playing with aiArt and image synthesis. Covers Dalle2, MidJourney, StableDiffusion, and open source tools.
+* [awesome-ai-art-image-synthesis](https://github.com/altryne/awesome-ai-art-image-synthesis) ⭐ 1,821 | 🐛 39 | 📅 2022-12-03 - A list of awesome tools, ideas, prompt engineering tools, colabs, models, and helpers for the prompt designer playing with aiArt and image synthesis. Covers Dalle2, MidJourney, StableDiffusion, and open source tools.
 * [acu](https://github.com/trycua/acu) ⭐ 1,817 | 🐛 23 | 📅 2025-09-26 - A curated list of resources about AI agents for Computer Use, including research papers, projects, frameworks, and tools.
-* [free-for-life](https://github.com/wdhdev/free-for-life) ⭐ 1,814 | 🐛 59 | 🌐 HTML | 📅 2026-11-04 - A huge list of great stuff you can get for free!
-* [Awesome-AISourceHub](https://github.com/AmbroseX/Awesome-AISourceHub) ⭐ 1,803 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-19 - 本仓库收集AI科技领域高质量信息源。 可以起到一个同步信息源的作用，避免信息差和信息茧房。.
-* [yt-channels-DS-AI-ML-CS](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS) ⭐ 1,734 | 🐛 1 | 📅 2026-07-19 - A comprehensive list of 180+ YouTube Channels for Data Science, Data Engineering, Machine Learning, Deep learning, Computer Science, programming, software engineering, etc.
-* [awesome-ai-ml-dl](https://github.com/neomatrix369/awesome-ai-ml-dl) ⭐ 1,723 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2026-09-13 - Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn it. Study notes and a curated list of awesome resources of such topics.
-* [awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) ⭐ 1,529 | 🐛 0 | 🌐 HTML | 📅 2026-11-26 - List of software that allows searching the web with the assistance of AI:.
-* [awesome-engineering-articles](https://github.com/ashishps1/awesome-engineering-articles) ⭐ 1,501 | 🐛 0 | 📅 2026-03-01 - A curated collection of 300+ engineering blog articles from top tech companies. Learn how the best engineering teams solve real-world problems at scale.
-* [awesome-artificial-intelligence-regulation](https://github.com/ethicalml/awesome-artificial-intelligence-regulation) ⭐ 1,486 | 🐛 6 | 📅 2026-11-25 - This repository aims to map the ecosystem of artificial intelligence guidelines, principles, codes of ethics, standards, regulation and beyond.
-* [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) ⭐ 1,414 | 🐛 105 | 🌐 Python | 📅 2026-11-06 - DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.
+* [free-for-life](https://github.com/wdhdev/free-for-life) ⭐ 1,817 | 🐛 48 | 🌐 HTML | 📅 2026-12-02 - A huge list of great stuff you can get for free!
+* [yt-channels-DS-AI-ML-CS](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS) ⭐ 1,735 | 🐛 1 | 📅 2026-07-19 - A comprehensive list of 180+ YouTube Channels for Data Science, Data Engineering, Machine Learning, Deep learning, Computer Science, programming, software engineering, etc.
+* [awesome-ai-ml-dl](https://github.com/neomatrix369/awesome-ai-ml-dl) ⭐ 1,723 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2026-09-13 - Awesome Artificial Intelligence, Machine Learning and Deep Learning as we learn it. Study notes and a curated list of awesome resources of such topics.
+* [awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) ⭐ 1,531 | 🐛 0 | 🌐 HTML | 📅 2026-11-26 - List of software that allows searching the web with the assistance of AI:.
+* [awesome-artificial-intelligence-regulation](https://github.com/ethicalml/awesome-artificial-intelligence-regulation) ⭐ 1,486 | 🐛 7 | 📅 2026-11-25 - This repository aims to map the ecosystem of artificial intelligence guidelines, principles, codes of ethics, standards, regulation and beyond.
+* [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) ⭐ 1,416 | 🐛 106 | 🌐 Python | 📅 2026-11-06 - DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.
 * [awesome-hacking-lists](https://github.com/taielab/awesome-hacking-lists) ⭐ 1,411 | 🐛 2 | 📅 2025-12-04 - A curated collection of top-tier penetration testing tools and productivity utilities across multiple domains. Join us to explore, contribute, and enhance your hacking toolkit!
 * [awesome-conformal-prediction](https://github.com/valeman/awesome-conformal-prediction) ⭐ 1,350 | 🐛 8 | 📅 2026-11-21 - A professionally curated list of awesome Conformal Prediction videos, tutorials, books, papers, PhD and MSc theses, articles and open-source libraries.
 * [awesome-ai-papers](https://github.com/aimerou/awesome-ai-papers) ⭐ 1,316 | 🐛 5 | 📅 2025-07-01 - A curated list of the most impressive AI papers.
-* [lobe-chat-agents](https://github.com/lobehub/lobe-chat-agents) ⭐ 1,253 | 🐛 249 | 🌐 TypeScript | 📅 2026-10-15 - 🤖 / 🏪 Agent Index - This is the agent index for LobeChat. It accesses index.json from this repository to display a list of available agents for LobeChat to the agent market.
-* [awesome-ai-sdks](https://github.com/e2b-dev/awesome-ai-sdks) ⭐ 1,245 | 🐛 324 | 📅 2026-07-09 - A database of SDKs, frameworks, libraries, and tools for creating, monitoring, debugging and deploying autonomous AI agents.
-* [site-for-developers](https://github.com/currenjin/site-for-developers) ⭐ 1,228 | 🐛 23 | 🌐 Python | 📅 2026-11-30 - 🌎💎 개발자들의 첫 번째 북마크.
-* [awesome-rsi](https://github.com/lobehub/awesome-rsi) ⭐ 1,165 | 🐛 5 | 📅 2026-11-26 - A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R\&D, benchmarks, and safety.
-* [free-ai-tools](https://github.com/shaikhwarsi/free-ai-tools) ⭐ 1,124 | 🐛 44 | 🌐 TypeScript | 📅 2026-10-11 - Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real AI apps.
+* [lobe-chat-agents](https://github.com/lobehub/lobe-chat-agents) ⭐ 1,254 | 🐛 249 | 🌐 TypeScript | 📅 2026-10-15 - 🤖 / 🏪 Agent Index - This is the agent index for LobeChat. It accesses index.json from this repository to display a list of available agents for LobeChat to the agent market.
+* [awesome-ai-sdks](https://github.com/e2b-dev/awesome-ai-sdks) ⭐ 1,245 | 🐛 325 | 📅 2026-07-09 - A database of SDKs, frameworks, libraries, and tools for creating, monitoring, debugging and deploying autonomous AI agents.
+* [site-for-developers](https://github.com/currenjin/site-for-developers) ⭐ 1,228 | 🐛 23 | 🌐 Python | 📅 2026-12-02 - 🌎💎 개발자들의 첫 번째 북마크.
+* [awesome-rsi](https://github.com/lobehub/awesome-rsi) ⭐ 1,175 | 🐛 5 | 📅 2026-11-26 - A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R\&D, benchmarks, and safety.
+* [free-ai-tools](https://github.com/shaikhwarsi/free-ai-tools) ⭐ 1,126 | 🐛 44 | 🌐 TypeScript | 📅 2026-10-11 - Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real AI apps.
 * [awesome-llm-role-playing-with-persona](https://github.com/neph0s/awesome-llm-role-playing-with-persona) ⭐ 1,092 | 🐛 13 | 📅 2026-06-19 - Awesome-llm-role-playing-with-persona: a curated list of resources for large language models for role-playing with assigned personas.
 * [awesome-ai-tools-for-game-dev](https://github.com/simoninithomas/awesome-ai-tools-for-game-dev) ⭐ 1,071 | 🐛 50 | 📅 2024-11-19 - A curated list of awesome AI tools for game developers.
-* [awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) ⭐ 1,031 | 🐛 169 | 📅 2026-05-12 - A curated list of awesome MCP servers focused on DevOps tools and capabilities.
+* [awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) ⭐ 1,031 | 🐛 170 | 📅 2026-05-12 - A curated list of awesome MCP servers focused on DevOps tools and capabilities.
 * [awesome-game-ai](https://github.com/datamllab/awesome-game-ai) ⭐ 990 | 🐛 8 | 📅 2024-06-26 - Awesome Game AI materials of Multi-Agent Reinforcement Learning.
-* [Awesome-AI](https://github.com/re50urces/Awesome-AI) ⭐ 906 | 🐛 107 | 📅 2024-08-05 - A curated list of awesome things related to artificial intelligence tools.
+* [Awesome-AI](https://github.com/re50urces/Awesome-AI) ⭐ 906 | 🐛 109 | 📅 2024-08-05 - A curated list of awesome things related to artificial intelligence tools.
 * [awesome-machine-learning](https://github.com/onmyway133/awesome-machine-learning) ⭐ 814 | 🐛 2 | 📅 2026-10-27 - 🎰 A curated list of machine learning resources, preferably CoreML.
-* [awesome-ai-coding](https://github.com/wsxiaoys/awesome-ai-coding) ⭐ 768 | 🐛 70 | 📅 2026-03-02 - Awesome AI Coding.
+* [awesome-ai-coding](https://github.com/wsxiaoys/awesome-ai-coding) ⭐ 768 | 🐛 71 | 📅 2026-03-02 - Awesome AI Coding.
 * [awesome-ai-data-guided-projects](https://github.com/youssefhosni/awesome-ai-data-guided-projects) ⭐ 720 | 🐛 2 | 📅 2024-05-05 - A curated list of data science & AI guided projects to start building your portfolio.
-* [awesome-quant-ai](https://github.com/leoncuhk/awesome-quant-ai) ⭐ 680 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2026-11-15 - A curated list of awesome resources for quantitative investment and trading strategies focusing on artificial intelligence and machine learning applications in finance.
+* [awesome-quant-ai](https://github.com/leoncuhk/awesome-quant-ai) ⭐ 680 | 🐛 23 | 🌐 Jupyter Notebook | 📅 2026-11-15 - A curated list of awesome resources for quantitative investment and trading strategies focusing on artificial intelligence and machine learning applications in finance.
 * [awesome-RK3588](https://github.com/choushunn/awesome-RK3588) ⭐ 623 | 🐛 6 | 📅 2026-11-15 - Useful resources for developing with the RK3588. :rocket:.
-* [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) ⭐ 621 | 🐛 613 | 📅 2026-06-07 - 🔴 VERY LARGE AI TOOL LIST! 🔴 Curated list of AI Tools - Updated 2026.
-* [awesome-coderabbit](https://github.com/coderabbitai/awesome-coderabbit) ⭐ 605 | 🐛 14 | 📅 2026-09-29 - Official awesome-list of CodeRabbit Starters & Resources ⚡️.
-* [awesome-ltx2](https://github.com/wildminder/awesome-ltx2) ⭐ 605 | 🐛 4 | 📅 2026-11-13 - All available LTX-2 models, encoders, workflows, LoRAs for ComfyUI.
+* [awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) ⭐ 621 | 🐛 616 | 📅 2026-06-07 - 🔴 VERY LARGE AI TOOL LIST! 🔴 Curated list of AI Tools - Updated 2026.
+* [awesome-coderabbit](https://github.com/coderabbitai/awesome-coderabbit) ⭐ 609 | 🐛 14 | 📅 2026-09-29 - Official awesome-list of CodeRabbit Starters & Resources ⚡️.
+* [awesome-ltx2](https://github.com/wildminder/awesome-ltx2) ⭐ 606 | 🐛 4 | 📅 2026-11-13 - All available LTX-2 models, encoders, workflows, LoRAs for ComfyUI.
 * [Awesome-GPT4o-Image-Prompts](https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts) ⭐ 586 | 🐛 2 | 🌐 HTML | 📅 2025-05-15 - 📚 GPT4o Prompts Dictionary | Curated Collection of AI Image Generation Prompts.
 * [awesome-ai-extensions](https://github.com/kklt92/awesome-ai-extensions) ⭐ 536 | 🐛 20 | 📅 2026-04-08 - A curated list of AI-powered browser extensions, plugins, and add-ons.
 * [awesome-llms-fine-tuning](https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning) ⭐ 532 | 🐛 14 | 📅 2026-09-04 - Explore a comprehensive collection of resources, tutorials, papers, tools, and best practices for fine-tuning Large Language Models (LLMs). Perfect for ML practitioners and researchers!
 * [awesome-gemini-3-prompts](https://github.com/youmind-openlab/awesome-gemini-3-prompts) ⭐ 527 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-28 - ♊ 50+ selected Gemini prompts with images, multilingual support, and instant gallery preview. Open-source prompt engineering library.
-* [awesome-ai-music-generation](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) ⭐ 512 | 🐛 45 | 📅 2026-09-04 - A curated compilation of AI-driven generative music resources and projects. Explore the blend of machine learning algorithms and musical creativity.
-* [ai-catalog](https://github.com/mehmetkahya0/ai-catalog) ⭐ 505 | 🐛 14 | 🌐 HTML | 📅 2026-12-01 - Huge AI models catalog. A curated list of AI tools, platforms, and resources across various domains.
+* [awesome-ai-music-generation](https://github.com/Curated-Awesome-Lists/awesome-ai-music-generation) ⭐ 513 | 🐛 46 | 📅 2026-09-04 - A curated compilation of AI-driven generative music resources and projects. Explore the blend of machine learning algorithms and musical creativity.
+* [ai-catalog](https://github.com/mehmetkahya0/ai-catalog) ⭐ 505 | 🐛 16 | 🌐 HTML | 📅 2026-12-01 - Huge AI models catalog. A curated list of AI tools, platforms, and resources across various domains.
 * [redis-ai-resources](https://github.com/redis-developer/redis-ai-resources) ⭐ 496 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2026-11-23 - ✨ A curated list of awesome community resources, integrations, and examples of Redis in the AI ecosystem.
-* [awesome-chemistry-datasets](https://github.com/kjappelbaum/awesome-chemistry-datasets) ⭐ 431 | 🐛 22 | 📅 2026-09-01 - Overview of datasets for ML in chemistry.
-* [awesome-ai-newsletters](https://github.com/alternbits/awesome-ai-newsletters) ⭐ 412 | 🐛 52 | 📅 2026-07-04 - A curated list of top best AI Related Newsletters and ai agents newsletters.
-* [awesome-ai-tools](https://github.com/pingan8787/awesome-ai-tools) ⭐ 372 | 🐛 332 | 📅 2026-11-07 - Finding the AI tools you need!
-* [agentic-coding-practices](https://github.com/inmve/agentic-coding-practices) ⭐ 356 | 🐛 19 | 📅 2026-11-27 - Practical techniques for coding with ai assistants (Claude Code, Codex CLI, Cursor, GitHub Copilot, etc). Available in: English • Español • Deutsch • Français • 日本語.
+* [awesome-chemistry-datasets](https://github.com/kjappelbaum/awesome-chemistry-datasets) ⭐ 432 | 🐛 23 | 📅 2026-09-01 - Overview of datasets for ML in chemistry.
+* [awesome-ai-newsletters](https://github.com/alternbits/awesome-ai-newsletters) ⭐ 412 | 🐛 51 | 📅 2026-07-04 - A curated list of top best AI Related Newsletters and ai agents newsletters.
+* [awesome-ai-tools](https://github.com/pingan8787/awesome-ai-tools) ⭐ 372 | 🐛 335 | 📅 2026-11-07 - Finding the AI tools you need!
+* [awesome-vibe-coding-resources](https://github.com/acvnace/awesome-vibe-coding-resources) ⭐ 359 | 🐛 7 | 🌐 Python | 📅 2026-12-02 - A curated list of awesome resources for vibe coding.
 * [awesome-ai-market-maps](https://github.com/joylarkin/awesome-ai-market-maps) ⭐ 356 | 🐛 5 | 🌐 Python | 📅 2026-11-16 - An Awesome List of 500+ AI Market Maps from 2026 and 2025.
 * [awesome-ai-tools](https://github.com/tankvn/awesome-ai-tools) ⭐ 356 | 🐛 135 | 📅 2026-09-12 - A curated list of 7766 awesome AI tools.
-* [awesome-vibe-coding-resources](https://github.com/acvnace/awesome-vibe-coding-resources) ⭐ 356 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - A curated list of awesome resources for vibe coding.
 * [awesome-fairness-in-ai](https://github.com/datamllab/awesome-fairness-in-ai) ⭐ 341 | 🐛 6 | 📅 2023-09-15 - A curated list of awesome Fairness in AI resources.
 * [awesome-ml-gen-ai-elixir](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir) ⭐ 299 | 🐛 1 | 📅 2026-10-20 - A curated list of Machine Learning libraries and resources for the Elixir programming language.
+* [awesome-mcp-servers](https://github.com/sagargupta16/awesome-mcp-servers) ⭐ 275 | 🐛 120 | 🌐 Python | 📅 2026-12-02 - A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources.
 * [awesome-2026-ai-machine-learning-1000projects](https://github.com/0voice/awesome-2026-ai-machine-learning-1000projects) ⭐ 272 | 🐛 0 | 📅 2026-03-23 - Thousands of machine learning projects covering all scenarios: getting started, improvement, graduation projects, and job interviews.
-* [collective-ai-tools](https://github.com/hanishrao/collective-ai-tools) ⭐ 263 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-01 - Search across curated tools, MCP servers, prompts, skills, and trending repos, one query, every corner of the ecosystem.
+* [collective-ai-tools](https://github.com/hanishrao/collective-ai-tools) ⭐ 263 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-01 - Search across curated tools, MCP servers, prompts, skills, and trending repos, one query, every corner of the ecosystem.
 * [awesome-devins](https://github.com/e2b-dev/awesome-devins) ⭐ 260 | 🐛 8 | 📅 2026-08-21 - Awesome Devin-inspired AI agents.
-* [awesome-ai-directory](https://github.com/iamcorey/awesome-ai-directory) ⭐ 259 | 🐛 53 | 📅 2026-02-27 - AI资源工具导航站收录 / Find all the best AI directories.
-* [awesome-mcp-servers](https://github.com/sagargupta16/awesome-mcp-servers) ⭐ 258 | 🐛 115 | 🌐 Python | 📅 2026-12-01 - A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources.
+* [awesome-ai-directory](https://github.com/iamcorey/awesome-ai-directory) ⭐ 259 | 🐛 56 | 📅 2026-02-27 - AI资源工具导航站收录 / Find all the best AI directories.
 * [awesome-ai-agents-2026](https://github.com/zijian-ni/awesome-ai-agents-2026) ⭐ 254 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - 🤖 A curated list of AI Agent frameworks, tools, platforms, and resources for 2026 — the year agents went mainstream.
 * [awesome-ai-safety](https://github.com/giskard-ai/awesome-ai-safety) ⭐ 228 | 🐛 23 | 📅 2025-04-14 - 📚 A curated list of papers & technical articles on AI Quality & Safety.
 * [awesome-neuromorphic-hw](https://github.com/open-neuromorphic/awesome-neuromorphic-hw) ⭐ 227 | 🐛 2 | 📅 2023-11-04 - Repository collecting papers about neuromorphic hardware, such as ASIC and FPGA implementations of SNNs and stuff.
-* [awesome-ai-tokenomics](https://github.com/QuesmaOrg/awesome-ai-tokenomics) ⭐ 224 | 🐛 3 | 🌐 Python | 📅 2026-11-26 - A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.
-* [awesome-voice-typing](https://github.com/primaprashant/awesome-voice-typing) ⭐ 221 | 🐛 9 | 🌐 Python | 📅 2026-12-01 - Curated list of open-source speech-to-text and voice typing tools for Linux, macOS, Windows, Android, and iOS. Offline, local, and cloud.
+* [awesome-ai-tokenomics](https://github.com/QuesmaOrg/awesome-ai-tokenomics) ⭐ 226 | 🐛 3 | 🌐 Python | 📅 2026-11-26 - A curated list on AI token economics: what tokens cost, where they get wasted, and how to cut the bill. Tools, benchmarks, papers, and copy-paste configs for the token economy of LLMs and coding agents.
+* [awesome-voice-typing](https://github.com/primaprashant/awesome-voice-typing) ⭐ 221 | 🐛 9 | 🌐 Python | 📅 2026-12-02 - Curated list of open-source speech-to-text and voice typing tools for Linux, macOS, Windows, Android, and iOS. Offline, local, and cloud.
 * [awesome-algorand](https://github.com/awesome-algorand/awesome-algorand) ⭐ 215 | 🐛 7 | 🌐 Python | 📅 2026-10-15 - ⚡A curated list of awesome resources related to the Ⱥlgorand Blockchain ⛓.
 * [awesome-khmer-language](https://github.com/seanghay/awesome-khmer-language) ⭐ 210 | 🐛 1 | 🌐 Python | 📅 2026-11-09 - A large collection of Khmer language resources. Khmer is a language used by Cambodia.
 * [awesome-mind-network](https://github.com/mind-network/awesome-mind-network) ⭐ 209 | 🐛 1 | 📅 2025-12-24 - List of Codes by Mind Network.
 * [awesome-ai4lam](https://github.com/AI4LAM/awesome-ai4lam) ⭐ 195 | 🐛 99 | 🌐 SCSS | 📅 2024-06-17 - A list of awesome AI in libraries, archives, and museum collections from around the world 🕶️.
-* [awesome-a2a](https://github.com/pab1it0/awesome-a2a) ⭐ 192 | 🐛 67 | 📅 2026-11-22 - Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.
-* [awesome-cyber-ai-arsenal](https://github.com/pazo01/awesome-cyber-ai-arsenal) ⭐ 190 | 🐛 8 | 📅 2026-10-29 - A curated collection of offensive, defensive and AI/LLM security tools.
-* [Awesome-Physical-AI](https://github.com/natnew/Awesome-Physical-AI) ⭐ 179 | 🐛 15 | 🌐 MDX | 📅 2026-11-21 - A curated list of Robotics + AI resources to learn, build, deploy, and stay current in Physical AI / Embodied AI. 🌟 Star if you like it!
+* [awesome-a2a](https://github.com/pab1it0/awesome-a2a) ⭐ 192 | 🐛 72 | 📅 2026-11-22 - Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.
+* [awesome-cyber-ai-arsenal](https://github.com/pazo01/awesome-cyber-ai-arsenal) ⭐ 191 | 🐛 7 | 📅 2026-10-29 - A curated collection of offensive, defensive and AI/LLM security tools.
+* [Awesome-Physical-AI](https://github.com/natnew/Awesome-Physical-AI) ⭐ 180 | 🐛 14 | 🌐 MDX | 📅 2026-11-21 - A curated list of Robotics + AI resources to learn, build, deploy, and stay current in Physical AI / Embodied AI. 🌟 Star if you like it!
 * [awesome-AI-tutorials-surveys](https://github.com/qingsongedu/awesome-AI-tutorials-surveys) ⭐ 170 | 🐛 0 | 📅 2023-02-10 - A professional list of Tutorials and Surveys on DL, ML, DM, CV, NLP, Speech in top AI conferences and journals.
 * [awesome-security-vul-llm](https://github.com/xu-xiang/awesome-security-vul-llm) ⭐ 168 | 🐛 1 | 📅 2024-01-05 - 本项目通过大模型联动爬虫，检索GitHub上所有存有有价值漏洞信息与漏洞POC或规则信息的项目，并自动识别项目的目录结构、Readme信息后进行总结分析并分类，所汇总的项目可以帮助安全行业从业者收集漏洞信息、POC信息、规则等。.
 * [awesome-ai-cybersecurity](https://github.com/elniak/awesome-ai-cybersecurity) ⭐ 167 | 🐛 14 | 📅 2026-10-29 - Welcome to the ultimate list of resources for AI in cybersecurity. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field.
 * [GPA-LM](https://github.com/BAAI-Agents/GPA-LM) ⭐ 160 | 🐛 1 | 📅 2024-09-03 - This repo is a live list of papers on game playing and large multimodality model - "A Survey on Game Playing Agents and Large Models: Methods, Applications, and Challenges".
-* [AwesomeResponsibleAI](https://github.com/AthenaCore/AwesomeResponsibleAI) ⭐ 158 | 🐛 65 | 📅 2026-11-04 - A curated list of awesome academic research, books, code of ethics, courses, databases, data sets, frameworks, institutes, maturity models, newsletters, principles, podcasts, regulations, reports, responsible scale policies, tools and standards related to Responsible, Trustworthy, and Human-Centered AI.
+* [AwesomeResponsibleAI](https://github.com/AthenaCore/AwesomeResponsibleAI) ⭐ 158 | 🐛 66 | 📅 2026-11-04 - A curated list of awesome academic research, books, code of ethics, courses, databases, data sets, frameworks, institutes, maturity models, newsletters, principles, podcasts, regulations, reports, responsible scale policies, tools and standards related to Responsible, Trustworthy, and Human-Centered AI.
 * [Awesome-AI-For-Security](https://github.com/AmanPriyanshu/Awesome-AI-For-Security) ⭐ 156 | 🐛 9 | 📅 2026-10-05 - A curated list of tools, papers, and datasets for applying AI to cybersecurity tasks. This list primarily focuses on modern AI technologies like Large Language Models (LLMs), Agents, and Multi-Modal systems and their applications in security operations.
-* [Awesome-LLM-Red-Teaming](https://github.com/user1342/Awesome-LLM-Red-Teaming) ⭐ 153 | 🐛 15 | 📅 2025-09-04 - A curated list of awesome LLM Red Teaming training, resources, and tools.
+* [Awesome-LLM-Red-Teaming](https://github.com/user1342/Awesome-LLM-Red-Teaming) ⭐ 154 | 🐛 14 | 📅 2025-09-04 - A curated list of awesome LLM Red Teaming training, resources, and tools.
 * [awesome-ai-models](https://github.com/alternbits/awesome-ai-models) ⭐ 152 | 🐛 0 | 📅 2024-08-14 - A curated list of top AI models and LLMs.
 * [awesome-webmcp](https://github.com/webfuse-com/awesome-webmcp) ⭐ 149 | 🐛 8 | 📅 2026-11-27 - A curated list of awesome things related to the WebMCP W3C standard.
 * [awesome-AI-kubernetes](https://github.com/CognonicLabs/awesome-AI-kubernetes) ⭐ 147 | 🐛 5 | 📅 2024-07-19 - :snowflake: :whale: Awesome tools and libs for AI, Deep Learning, Machine Learning, Computer Vision, Data Science, Data Analytics and Cognitive Computing that are baked in the oven to be Native on Kubernetes and Docker with Python, R, Scala, Java, C#, Go, Julia, C++ etc.
 * [awesome-data-valuation](https://github.com/daviddao/awesome-data-valuation) ⭐ 147 | 🐛 0 | 📅 2026-08-14 - 💱 A curated list of data valuation (DV) to design your next data marketplace.
 * [awesome-ai-repositories](https://github.com/altengineer/awesome-ai-repositories) ⭐ 142 | 🐛 14 | 📅 2025-03-20 - A curated list of open source repositories for AI Engineers.
-* [awesome-ai-research-intern-list](https://github.com/frankaging/awesome-ai-research-intern-list) ⭐ 139 | 🐛 2 | 📅 2023-10-06 - List of AI Internships.
-* [awesome-mcp-servers](https://github.com/ever-works/awesome-mcp-servers) ⭐ 139 | 🐛 55 | 📅 2026-12-01 - A curated list of the best MCP Servers, featuring top solutions, libraries, tools, and more. -.
-* [awesome-ai-web-scraping](https://github.com/h4ckf0r0day/awesome-ai-web-scraping) ⭐ 136 | 🐛 45 | 📅 2026-05-18 - A curated list of AI-powered web scraping tools, LLM-friendly crawlers, MCP servers, and infrastructure for turning the web into data.
-* [awesome-ai-api-proxy](https://github.com/howardpen9/awesome-ai-api-proxy) ⭐ 131 | 🐛 97 | 🌐 Python | 📅 2026-12-01 - One key. Every model. Anywhere. — A curated map of AI API relay stations & LLM gateways.
-* [awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) ⭐ 126 | 🐛 13 | 🌐 Shell | 📅 2026-11-29 - A curated list of strategies, tools, papers, and resources for reducing LLM token costs and improving efficiency in production.
+* [awesome-mcp-servers](https://github.com/ever-works/awesome-mcp-servers) ⭐ 139 | 🐛 57 | 📅 2026-12-02 - A curated list of the best MCP Servers, featuring top solutions, libraries, tools, and more. -.
+* [awesome-ai-web-scraping](https://github.com/h4ckf0r0day/awesome-ai-web-scraping) ⭐ 137 | 🐛 45 | 📅 2026-05-18 - A curated list of AI-powered web scraping tools, LLM-friendly crawlers, MCP servers, and infrastructure for turning the web into data.
+* [awesome-ai-api-proxy](https://github.com/howardpen9/awesome-ai-api-proxy) ⭐ 132 | 🐛 101 | 🌐 Python | 📅 2026-12-01 - One key. Every model. Anywhere. — A curated map of AI API relay stations & LLM gateways.
+* [awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) ⭐ 126 | 🐛 14 | 🌐 Shell | 📅 2026-11-29 - A curated list of strategies, tools, papers, and resources for reducing LLM token costs and improving efficiency in production.
 * [awesome-data-temporality](https://github.com/daefresh/awesome-data-temporality) ⭐ 125 | 🐛 3 | 📅 2026-11-21 - A curated list to help you manage temporal data across many modalities 🚀.
 * [awesome-robotics-ai-companies](https://github.com/balloch/awesome-robotics-ai-companies) ⭐ 122 | 🐛 1 | 📅 2025-03-17 - A living list of important industry innovators in the Robotics and AI space.
-* [awesome-data-science-resources](https://github.com/tirendazacademy/awesome-data-science-resources) ⭐ 121 | 🐛 8 | 📅 2026-11-14 - Resources about data science, machine learning, deep learning, data engineering, and SQL.
+* [awesome-data-science-resources](https://github.com/tirendazacademy/awesome-data-science-resources) ⭐ 121 | 🐛 9 | 📅 2026-11-14 - Resources about data science, machine learning, deep learning, data engineering, and SQL.
 * [awesome-generative-ai-companies](https://github.com/AlexChalakov/awesome-generative-ai-companies) ⭐ 120 | 🐛 3 | 📅 2024-11-29 - A curated list of Gеnerative AI companies, sorted by focus area and total fundraised amount.
-* [awesome-jev](https://github.com/AppitStudio/awesome-jev) ⭐ 118 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - Curated Jev resources and runnable examples for typed AI decisions.
-* [awesome-green-ai](https://github.com/samuelrince/awesome-green-ai) ⭐ 116 | 🐛 7 | 📅 2026-05-05 - A curated list of awesome Green AI resources and tools to assess and reduce the environmental impacts of using and deploying AI.
+* [awesome-jev](https://github.com/AppitStudio/awesome-jev) ⭐ 118 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - Curated Jev resources and runnable examples for typed AI decisions.
+* [awesome-green-ai](https://github.com/samuelrince/awesome-green-ai) ⭐ 116 | 🐛 8 | 📅 2026-05-05 - A curated list of awesome Green AI resources and tools to assess and reduce the environmental impacts of using and deploying AI.
 * [awesome-ai-news](https://github.com/getstream/awesome-ai-news) ⭐ 104 | 🐛 0 | 📅 2026-11-25 - Keep track of what has happened in AI this month. Discover the best AI/LLM resources and news for this month.
-* [ai-megalist](https://github.com/irtezaasadrizvi/ai-megalist) ⭐ 104 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - Curated index of 200+ AI tools, one writeup per tool with hands-on takes. Covers coding, design, research, video, voice, agents, music, local LLMs. Compare alternatives, see real pricing, find the right tool for the job.
+* [ai-megalist](https://github.com/irtezaasadrizvi/ai-megalist) ⭐ 104 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Curated index of 200+ AI tools, one writeup per tool with hands-on takes. Covers coding, design, research, video, voice, agents, music, local LLMs. Compare alternatives, see real pricing, find the right tool for the job.
 * [awesome-language-model-analysis](https://github.com/Furyton/awesome-language-model-analysis) ⭐ 103 | 🐛 12 | 🌐 Python | 📅 2026-07-29 - This paper list focuses on the theoretical and empirical analysis of language models, especially large language models (LLMs). The papers in this list investigate the learning behavior, generalization ability, and other properties of language models through theoretical analysis, empirical analysis, or a combination of both.
 * [awesome-webnn](https://github.com/webmachinelearning/awesome-webnn) ⭐ 103 | 🐛 0 | 📅 2026-11-12 - ⚡Delightful WebNN resources, curated list of awesome things around WebNN ecosystem.😎.
 * [awesome-ai-papers](https://github.com/songqiang321/awesome-ai-papers) ⭐ 100 | 🐛 5 | 📅 2026-10-26 - This repository is used to collect papers and code in the field of AI.
 * [awesome-ai-engineering-reads](https://github.com/aipengineer/awesome-ai-engineering-reads) ⭐ 97 | 🐛 1 | 📅 2024-02-29 - Essential reads for every AI engineer interested in building AI apps.
-* [awesome-ai-research-tools](https://github.com/0x11c11e/awesome-ai-research-tools) ⭐ 95 | 🐛 63 | 📅 2026-11-12 - A curated list of AI tools specifically designed to assist in research activities, including tools for literature reviews, citation management, data analysis, and more. This repository is intended for researchers, students, and professionals who want to leverage AI to enhance their research workflows.
-* [student-gpt-tools](https://github.com/bydeng01/student-gpt-tools) ⭐ 90 | 🐛 21 | 📅 2026-11-23 - AI tools collection for students and researchers. 学生和研究人员的AI工具合集。विद्यार्थियों और शोधकर्ताओं के लिए एआई टूल्स संग्रह।.
+* [awesome-ai-research-tools](https://github.com/0x11c11e/awesome-ai-research-tools) ⭐ 96 | 🐛 66 | 📅 2026-11-12 - A curated list of AI tools specifically designed to assist in research activities, including tools for literature reviews, citation management, data analysis, and more. This repository is intended for researchers, students, and professionals who want to leverage AI to enhance their research workflows.
+* [student-gpt-tools](https://github.com/bydeng01/student-gpt-tools) ⭐ 90 | 🐛 22 | 📅 2026-11-23 - AI tools collection for students and researchers. 学生和研究人员的AI工具合集。विद्यार्थियों और शोधकर्ताओं के लिए एआई टूल्स संग्रह।.
 * [awesome-ora](https://github.com/ora-io/awesome-ora) ⭐ 85 | 🐛 2 | 📅 2025-03-12 - A curated list of awesome ORA ecosystem.
-* [awesome-remote-mcp-servers](https://github.com/sylviangth/awesome-remote-mcp-servers) ⭐ 83 | 🐛 147 | 🌐 JavaScript | 📅 2026-11-23 - A curated list of Hosted & Managed Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.
+* [awesome-remote-mcp-servers](https://github.com/sylviangth/awesome-remote-mcp-servers) ⭐ 84 | 🐛 174 | 🌐 JavaScript | 📅 2026-11-23 - A curated list of Hosted & Managed Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.
 * [Awesome-Google-Gemini-AI](https://github.com/Curated-Awesome-Lists/Awesome-Google-Gemini-AI) ⭐ 81 | 🐛 2 | 📅 2026-09-04 - Gemini AI, Google's latest and greatest, surpasses its predecessor, even outshining GPT-4. It's the newest iteration in Google's lineup of AI models, excelling in various tasks. With Nano, Pro, and the upcoming Ultra versions, it's designed for diverse user needs.
 * [awesome-education-llm](https://github.com/geralt-targaryen/awesome-education-llm) ⭐ 80 | 🐛 5 | 📅 2024-09-13 - A curated list of LLM researches and applications in education.
 * [awesome-article-recomm](https://github.com/apachecn/awesome-article-recomm) ⭐ 77 | 🐛 1 | 🌐 Shell | 📅 2020-09-17 - 优质博文推荐计划.
-* [awesome-genai-cyberhub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) ⭐ 69 | 🐛 1 | 📅 2026-11-24 - A curated list of LLM driven Cyber security Resources.
+* [awesome-genai-cyberhub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) ⭐ 70 | 🐛 1 | 📅 2026-11-24 - A curated list of LLM driven Cyber security Resources.
 * [ml-engineering-blogs](https://github.com/primaprashant/ml-engineering-blogs) ⭐ 65 | 🐛 0 | 📅 2025-04-26 - 📚 Curated list of machine learning engineering blogs.
 * [awesome-ai-best-papers](https://github.com/shunk031/awesome-ai-best-papers) ⭐ 59 | 🐛 1 | 🌐 Python | 📅 2026-10-08 - A curated list of famous CV/NLP/ML/AI best papers, inspired by Best Paper Awards in Computer Science (since 1996).
 * [awesome-serverless-gpu](https://github.com/viktorfa/awesome-serverless-gpu) ⭐ 58 | 🐛 5 | 📅 2025-03-26 - Curated list of services and platforms for serverless GPU and AI inference.
 * [awesome-ai](https://github.com/mohuani/awesome-ai) ⭐ 57 | 🐛 2 | 📅 2023-06-29 - 整理一些AI相关的资讯和应用.
-* [awesome-comfyui](https://github.com/jalberty2018/awesome-comfyui) ⭐ 57 | 🐛 0 | 📅 2026-12-01 - A collection of awesome custom nodes for ComfyUI.
-* [awesome-gpt-image-2-prompts](https://github.com/atlascloudai/awesome-gpt-image-2-prompts) ⭐ 57 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Awesome GPT Image 2 Prompts.
-* [blog](https://github.com/cubxxw/blog) ⭐ 57 | 🐛 13 | 🌐 JavaScript | 📅 2026-12-01 - 顶级审美的个人博客！！！写一些关于 AI、Agent、技术、产品、营销、一些生活思考，个人成长类的精文.
+* [awesome-comfyui](https://github.com/jalberty2018/awesome-comfyui) ⭐ 57 | 🐛 0 | 📅 2026-12-02 - A collection of awesome custom nodes for ComfyUI.
+* [awesome-gpt-image-2-prompts](https://github.com/atlascloudai/awesome-gpt-image-2-prompts) ⭐ 57 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Awesome GPT Image 2 Prompts.
+* [blog](https://github.com/cubxxw/blog) ⭐ 57 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-02 - 顶级审美的个人博客！！！写一些关于 AI、Agent、技术、产品、营销、一些生活思考，个人成长类的精文.
 * [awesome-adk](https://github.com/rashraj/awesome-adk) ⭐ 50 | 🐛 3 | 📅 2025-07-06 - A curated list of awesome resources, tools, libraries, tutorials, and references for Google Application Development Kit (ADK).
 * [awesome-ai-tools](https://github.com/ai-tools-inc/awesome-ai-tools) ⭐ 50 | 🐛 54 | 📅 2024-08-25 - A curated list of awesome AI tools to automate your workflows and 10x your output.
-* [awesome-ai-coding](https://github.com/dalisoft/awesome-ai-coding) ⭐ 48 | 🐛 4 | 📅 2026-11-30 - List of AI-powered code editor and IDE's sorted by minimal price.
+* [awesome-ai-coding](https://github.com/dalisoft/awesome-ai-coding) ⭐ 48 | 🐛 1 | 📅 2026-12-02 - List of AI-powered code editor and IDE's sorted by minimal price.
 * [awesome-terminals-ai](https://github.com/bnlnpps/awesome-terminals-ai) ⭐ 45 | 🐛 22 | 📅 2026-04-01 - A curated collection of AI-powered tools for terminal.
 * [awesome-llama-resources](https://github.com/MIBlue119/awesome-llama-resources) ⭐ 44 | 🐛 1 | 📅 2024-09-07 - Just collections about Llama2.
-* [Ultimate-AI-Resources](https://github.com/DhanushNehru/Ultimate-AI-Resources) ⭐ 44 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-01 - 🤖 Your Complete AI Toolkit | 500+ Resources | Trending Tools, Hands-On Guides, Interview Prep & Learning Roadmap | From Beginner to Expert.
+* [awesome-llm-knowledge-bases](https://github.com/singggggyee/awesome-llm-knowledge-bases) ⭐ 44 | 🐛 4 | 📅 2026-04-09 - A curated list of tools for building LLM-powered personal knowledge bases.
+* [Ultimate-AI-Resources](https://github.com/DhanushNehru/Ultimate-AI-Resources) ⭐ 44 | 🐛 20 | 🌐 JavaScript | 📅 2026-12-01 - 🤖 Your Complete AI Toolkit | 500+ Resources | Trending Tools, Hands-On Guides, Interview Prep & Learning Roadmap | From Beginner to Expert.
 * [awesome-github-copilot](https://github.com/program247365/awesome-github-copilot) ⭐ 43 | 🐛 1 | 📅 2023-01-30 - A curated list of awesome things regarding GitHub CoPilot.
-* [awesome-llm-knowledge-bases](https://github.com/singggggyee/awesome-llm-knowledge-bases) ⭐ 43 | 🐛 4 | 📅 2026-04-09 - A curated list of tools for building LLM-powered personal knowledge bases.
 * [Awesome-Auto-GPT](https://github.com/Curated-Awesome-Lists/Awesome-Auto-GPT) ⭐ 41 | 🐛 3 | 📅 2023-10-17 - A curated list of awesome projects related to AutoGPT, an autonomous AI agent that can perform tasks independently using ChatGPT.
 * [awesome-ai-client](https://github.com/wlemuel/awesome-ai-client) ⭐ 40 | 🐛 11 | 📅 2024-04-04 - Curated list of clients, including web apps and desktop clients, powered by AI such as ChatGPT, Midjourney, Gemini, Ollama.
 * [awesome-rasa](https://github.com/cendekia/awesome-rasa) ⭐ 37 | 🐛 1 | 📅 2021-01-21 - Useful resources for building, improving, and deploying contextual chatbots and assistants with Rasa.
@@ -2082,32 +2062,31 @@ Last generated: 2026-12-01, 9458 lists.
 * [allinchatgpt](https://github.com/xiaoqdu/allinchatgpt) ⭐ 34 | 🐛 0 | 📅 2023-05-10 - All in chatgpt,一站式chatgpt资料站，更多的关注ChatGPT+各行业应用。喜欢的，麻烦动动小手点个关注，让我们一起拥抱未来.
 * [awesome-ai-tools-for-game-dev](https://github.com/xiaomingx/awesome-ai-tools-for-game-dev) ⭐ 32 | 🐛 7 | 📅 2026-02-03 - Awesome AI Tools for Game Development: A curated collection of the best AI tools, libraries, and resources to enhance game development workflows. From procedural content generation to NPC behavior, this repository gathers state-of-the-art AI solutions for game developers.
 * [awesome-jev](https://github.com/Li-Evan/awesome-jev) ⭐ 30 | 🐛 16 | 🌐 HTML | 📅 2026-12-01 - The most complete gallery of what people build with Jev, TypeSafe's System One model: 3,400+ projects, demos, and write-ups by scenario, each with its original link, image, and description.
-* [fucking-awesome-ai-tools](https://github.com/correia-jpv/fucking-awesome-ai-tools) ⭐ 30 | 🐛 55 | 📅 2026-11-16 - A curated list of Artificial Intelligence Top Tools. With repository stars⭐ and forks🍴.
-* [ai-audio-tools](https://github.com/theelderemo/ai-audio-tools) ⭐ 29 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-26 - Community list of AI tools for audio and music.
+* [fucking-awesome-ai-tools](https://github.com/correia-jpv/fucking-awesome-ai-tools) ⭐ 30 | 🐛 54 | 📅 2026-11-16 - A curated list of Artificial Intelligence Top Tools. With repository stars⭐ and forks🍴.
+* [ai-audio-tools](https://github.com/theelderemo/ai-audio-tools) ⭐ 29 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-26 - Community list of AI tools for audio and music.
 * [awesome-vector-databases](https://github.com/ever-works/awesome-vector-databases) ⭐ 29 | 🐛 0 | 📅 2026-11-18 - A curated list of vector database solutions, libraries, and resources for AI applications -.
-* [awesome-ai-gtm](https://github.com/hculap/awesome-ai-gtm) ⭐ 28 | 🐛 40 | 🌐 Python | 📅 2026-11-30 - A curated list of AI agents and tools for building autonomous Go-to-Market (GTM) funnels - from ideation to customer success.
-* [awesome-ai-native](https://github.com/samber/awesome-ai-native) ⭐ 27 | 🐛 22 | 🌐 Astro | 📅 2026-11-14 - A curated list of AI-native products: apps and tools where the LLM is the product itself, not a bolted-on feature.
+* [awesome-ai-gtm](https://github.com/hculap/awesome-ai-gtm) ⭐ 28 | 🐛 41 | 🌐 Python | 📅 2026-11-30 - A curated list of AI agents and tools for building autonomous Go-to-Market (GTM) funnels - from ideation to customer success.
+* [awesome-ai-native](https://github.com/samber/awesome-ai-native) ⭐ 27 | 🐛 7 | 🌐 Astro | 📅 2026-12-01 - A curated list of AI-native products: apps and tools where the LLM is the product itself, not a bolted-on feature.
 * [aisources](https://github.com/bst04/aisources) ⭐ 25 | 🐛 12 | 📅 2026-12-01 - List of all the AI tools and resources.
 * [awesome-regolo-ai](https://github.com/regolo-ai/awesome-regolo-ai) ⭐ 25 | 🐛 1 | 📅 2026-10-28 - A collection of awesome tools and projects you can use with regolo.ai or that are built around it.
-* [awesome-vibe-coding](https://github.com/tysoncung/awesome-vibe-coding) ⭐ 25 | 🐛 47 | 📅 2026-12-01 - 🚀 AI-powered coding assistants and tools for modern developers. Cursor, Copilot, Claude, Windsurf, v0, and 100+ more!
+* [awesome-vibe-coding](https://github.com/tysoncung/awesome-vibe-coding) ⭐ 25 | 🐛 47 | 📅 2026-12-02 - 🚀 AI-powered coding assistants and tools for modern developers. Cursor, Copilot, Claude, Windsurf, v0, and 100+ more!
 * [Awesome-LLM-Productization](https://github.com/oscinis-com/Awesome-LLM-Productization) ⭐ 24 | 🐛 3 | 📅 2025-01-23 - Awesome-LLM-Productization: a curated list of tools/tricks/news/regulations about AI and Large Language Model (LLM) productization.
-* [top-life-sciences](https://github.com/servierhub/top-life-sciences) ⭐ 24 | 🐛 0 | 🌐 Makefile | 📅 2024-06-09 - Top Life Sciences open-source software.
-* [awesome-ai-tool-list](https://github.com/aitoollist/awesome-ai-tool-list) ⭐ 23 | 🐛 267 | 📅 2025-05-07 - An awesome directory of AI tools. The list here is the data source for the searchable web directory @ . Discover tools to supercharge your AI journey. Star this repo and join the AI revolution!
+* [awesome-ai-tool-list](https://github.com/aitoollist/awesome-ai-tool-list) ⭐ 23 | 🐛 269 | 📅 2025-05-07 - An awesome directory of AI tools. The list here is the data source for the searchable web directory @ . Discover tools to supercharge your AI journey. Star this repo and join the AI revolution!
 * [awesome-generative-ui](https://github.com/donfungible/awesome-generative-ui) ⭐ 23 | 🐛 5 | 📅 2026-11-18 - Developer resources for building with and learning about generative UI.
+* [awesome-ai-apps](https://github.com/hasitpbhatt/awesome-ai-apps) ⭐ 23 | 🐛 10 | 🌐 Python | 📅 2026-12-01 - Curated list of the best AI apps and tools, organized into 10 categories. 127 verified, hand-picked picks, updated regularly.
 * [skillshare-hub](https://github.com/runkids/skillshare-hub) ⭐ 22 | 🐛 1 | 🌐 Shell | 📅 2026-11-30 - 🗃️ A curated catalog of skillshare skills and a reference for building your own. Create your organization's internal hub.
-* [awesome-ai-apps](https://github.com/hasitpbhatt/awesome-ai-apps) ⭐ 22 | 🐛 9 | 🌐 Python | 📅 2026-12-01 - Curated list of the best AI apps and tools, organized into 10 categories. 127 verified, hand-picked picks, updated regularly.
 * [awesome-stable-diffusion-webui](https://github.com/Curated-Awesome-Lists/awesome-stable-diffusion-webui) ⭐ 21 | 🐛 0 | 📅 2023-10-17 - A curated list of awesome resources related to Stable Diffusion WebUI, a browser interface based on Gradio library for Stable Diffusion.
-* [awesome-ai-hardware](https://github.com/ai-hpc/awesome-ai-hardware) ⭐ 19 | 🐛 1 | 📅 2026-06-16 - AI accelerators, edge inference devices, compilers, runtimes, benchmarks, and research for building and evaluating machine-learning systems.
+* [awesome-ai-hardware](https://github.com/ai-hpc/awesome-ai-hardware) ⭐ 19 | 🐛 1 | 📅 2026-12-02 - AI accelerators, edge inference devices, compilers, runtimes, benchmarks, and research for building and evaluating machine-learning systems.
 * [awesome-manus-replay](https://github.com/agenaiguy/awesome-manus-replay) ⭐ 19 | 🐛 0 | 🌐 HTML | 📅 2025-03-09 - Currently collecting some awesome Manus replays. Feel free to share your use cases.
 * [awesome-pinecone](https://github.com/aaronkao/awesome-pinecone) ⭐ 17 | 🐛 4 | 📅 2026-12-01 - A curated list of awesome Pinecone resources, libraries, tools and applications.
 * [awesome-ai-coding-resources](https://github.com/nandhakt/awesome-ai-coding-resources) ⭐ 16 | 🐛 6 | 📅 2025-02-15 - A curated collection of AI coding tools, tutorials, and resources to get started with AI assisted coding.
 * [awesome-ai-spotter](https://github.com/oskar-j/awesome-ai-spotter) ⭐ 16 | 🐛 3 | 📅 2026-09-12 - A curated list of awesome AI countermeasures - tools, models, datasets and research for detecting AI-generated content, from LLM-written text to deepfake images, video and audio.
-* [awesome-ai-devtools](https://github.com/yeaight7/awesome-ai-devtools) ⭐ 15 | 🐛 41 | 🌐 TypeScript | 📅 2026-11-30 - The open-source map of the AI developer tooling ecosystem.
+* [awesome-ai-devtools](https://github.com/yeaight7/awesome-ai-devtools) ⭐ 15 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-02 - The open-source map of the AI developer tooling ecosystem.
 * [awesome-ai-system-design](https://github.com/hackthacker-sec/awesome-ai-system-design) ⭐ 14 | 🐛 0 | 📅 2026-05-11 - 800+ real-world ML & LLM system design case studies from 150+ companies Google, Meta, Netflix, Uber, Airbnb & more. Production AI, not theory.
-* [awesome-crypto-mcp-servers](https://github.com/hive-intel/awesome-crypto-mcp-servers) ⭐ 14 | 🐛 46 | 📅 2026-06-04 - Curated list of crypto, Web3, DeFi, wallet, and blockchain MCP servers for AI agents.
-* [awesome-ai-coding-agent-tools](https://github.com/namphuongtran/awesome-ai-coding-agent-tools) ⭐ 13 | 🐛 28 | 📅 2026-05-31 - A curated list of tools, libraries, MCP servers, and frameworks that power AI coding agents.
+* [awesome-crypto-mcp-servers](https://github.com/hive-intel/awesome-crypto-mcp-servers) ⭐ 14 | 🐛 47 | 📅 2026-06-04 - Curated list of crypto, Web3, DeFi, wallet, and blockchain MCP servers for AI agents.
+* [awesome-ai-coding-agent-tools](https://github.com/namphuongtran/awesome-ai-coding-agent-tools) ⭐ 13 | 🐛 29 | 📅 2026-05-31 - A curated list of tools, libraries, MCP servers, and frameworks that power AI coding agents.
 * [Awesome-Local-LLM](https://github.com/WaterPistolAI/Awesome-Local-LLM) ⭐ 11 | 🐛 7 | 📅 2024-12-20 - A curated list of resources, libraries, tools, and communities for working with Local Large Language Models (LLMs).
-* [awesome-seedance-2-prompts](https://github.com/atlascloudai/awesome-seedance-2-prompts) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Awesome-seedance-2-prompt.
+* [awesome-seedance-2-prompts](https://github.com/atlascloudai/awesome-seedance-2-prompts) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Awesome-seedance-2-prompt.
 * [awesome-deep-research](https://github.com/aaronaust1n/awesome-deep-research) ⭐ 10 | 🐛 3 | 📅 2026-09-30 - Awesome Deep Research Implementations.
 * [green-ai](https://github.com/ejhusom/green-ai) ⭐ 10 | 🐛 0 | 📅 2024-10-18 - A curated list of Green AI resources.
 * [ai-angels](https://github.com/conorbronsdon/ai-angels) ⭐ 10 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - Community-maintained list of active angel investors in AI — verified, dated, PR-editable. Find investors or add yourself. with a PR.
@@ -2115,21 +2094,21 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-ai](https://github.com/artemshar/awesome-ai) ⭐ 8 | 🐛 18 | 🌐 TypeScript | 📅 2026-10-21 - Curated list of AI products and tools. Oh no! AI is getting out of my control.
 * [awesome-ai](https://github.com/edwardtay/awesome-ai) ⭐ 8 | 🐛 5 | 📅 2026-11-30 - A curated list of 400+ AI APIs, tools, frameworks, and platforms across 40+ categories.
 * [awesome-poe](https://github.com/earayu/awesome-poe) ⭐ 8 | 🐛 0 | 📅 2024-01-29 - A curated list of awesome Poe AI Robots.
-* [ecommerce-awesome](https://github.com/think-cube/ecommerce-awesome) ⭐ 8 | 🐛 1 | 📅 2026-11-30 - A curated list of essential tools for modern e-commerce — including marketing, analytics, SEO, ads, AI, and more.
+* [ecommerce-awesome](https://github.com/think-cube/ecommerce-awesome) ⭐ 8 | 🐛 3 | 📅 2026-11-30 - A curated list of essential tools for modern e-commerce — including marketing, analytics, SEO, ads, AI, and more.
 * [awesome-ai-gadgets](https://github.com/tysoncung/awesome-ai-gadgets) ⭐ 7 | 🐛 1 | 📅 2026-01-17 - A curated list of AI-powered gadgets, devices, and hardware for consumers, developers, and makers.
 * [awesome-ai-tools](https://github.com/kahkashanshaik/awesome-ai-tools) ⭐ 7 | 🐛 79 | 📅 2026-11-05 - Perfect for creators, devs & AI lovers. Always updated.
 * [awesome-cpu-first-ai](https://github.com/ranjithrajv/awesome-cpu-first-ai) ⭐ 7 | 🐛 13 | 🌐 Python | 📅 2026-11-30 - Curated, evidence-backed list of runtimes, formats & tools for running AI inference on CPU — start with CPU, justify the GPU.
-* [awesome-happy-horse-prompts](https://github.com/atlascloudai/awesome-happy-horse-prompts) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Awesome Happy Horse 1.0 Prompts.
+* [awesome-happy-horse-prompts](https://github.com/atlascloudai/awesome-happy-horse-prompts) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Awesome Happy Horse 1.0 Prompts.
 * [awesome-list](https://github.com/00xZEROx00/awesome-list) ⭐ 7 | 🐛 1 | 🌐 Shell | 📅 2024-11-19 - A curated list of awesome tools, frameworks, utilities, and resources spanning across various categories including development, gaming, privacy, and AI.
-* [awesome-mcp-servers](https://github.com/dhanushnehru/awesome-mcp-servers) ⭐ 7 | 🐛 116 | 📅 2026-11-25 - A curated list of awesome Model Context Protocol (MCP) servers, tools, SDKs and resources for AI assistants like Claude.
-* [tt-awesome](https://github.com/tenstorrent/tt-awesome) ⭐ 7 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - A curated collection of awesome demos, tools, projects, and resources built by and for the Tenstorrent ecosystem.
+* [awesome-mcp-servers](https://github.com/dhanushnehru/awesome-mcp-servers) ⭐ 7 | 🐛 118 | 📅 2026-11-25 - A curated list of awesome Model Context Protocol (MCP) servers, tools, SDKs and resources for AI assistants like Claude.
+* [tt-awesome](https://github.com/tenstorrent/tt-awesome) ⭐ 7 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - A curated collection of awesome demos, tools, projects, and resources built by and for the Tenstorrent ecosystem.
 * [awesome-ai-api-projects](https://github.com/JuncongHe/awesome-ai-api-projects) ⭐ 6 | 🐛 0 | 📅 2026-06-19 - A list of projects that can use various ai api 可以使用ai api的各种项目列表.
 * [awesome-smol](https://github.com/afondiel/awesome-smol) ⭐ 6 | 🐛 1 | 📅 2024-12-20 - A curated list of small foundation models (SFMs) designed to run locally on Edge devices.
 * [awesome-stream](https://github.com/getstream/awesome-stream) ⭐ 6 | 🐛 0 | 📅 2026-10-19 - Official awesome-list of resources, tools, and projects for building with Stream.
 * [awesome-ai-coding](https://github.com/shalk/awesome-ai-coding) ⭐ 5 | 🐛 10 | 📅 2026-07-15 - A curated list of AI-powered coding tools, libraries, and resources for developers - from code completion to testing, review, and deployment.
 * [awesome-ai-tools](https://github.com/shahedbd/awesome-ai-tools) ⭐ 5 | 🐛 24 | 🌐 Python | 📅 2026-10-26 - A curated collection of the best AI tools, platforms, and resources for developers, creators, and businesses.
 * [awesome-codex-mcp-servers](https://github.com/kuberwastaken/awesome-codex-mcp-servers) ⭐ 5 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-30 - A curated, searchable catalog of Model Context Protocol (MCP) servers for OpenAI Codex — CLI, IDE, and cloud.
-* [awesome-agent-infra](https://github.com/shenli/awesome-agent-infra) ⭐ 4 | 🐛 19 | 📅 2026-11-16 - Curated infrastructure resources for building production AI agents: runtimes, sandboxes, workspaces, tool protocols, security, observability, and evaluation.
+* [awesome-agent-infra](https://github.com/shenli/awesome-agent-infra) ⭐ 4 | 🐛 18 | 📅 2026-11-16 - Curated infrastructure resources for building production AI agents: runtimes, sandboxes, workspaces, tool protocols, security, observability, and evaluation.
 * [awesome-ai-agents](https://github.com/tysoncung/awesome-ai-agents) ⭐ 4 | 🐛 10 | 📅 2026-08-09 - Curated list of 50+ AI agent frameworks, multi-agent systems, LLM integration tools, and autonomous agent resources for developers.
 * [awesome-ai-drug-repurposing](https://github.com/everycure-org/awesome-ai-drug-repurposing) ⭐ 4 | 🐛 0 | 📅 2026-10-25 - Collection of awesome drug repurposing publication leveraging ML and AI.
 * [awesome-claude-mcp-servers](https://github.com/kuberwastaken/awesome-claude-mcp-servers) ⭐ 4 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-30 - A curated, searchable catalog of Model Context Protocol (MCP) servers for Claude — Desktop, Code, and API.
@@ -2137,7 +2116,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-deepseek](https://github.com/leonxcom/awesome-deepseek) ⭐ 4 | 🐛 2 | 📅 2025-02-01 - A curated list of DeepSeek resources, including cutting-edge AI models, developer tools, research papers, and community projects.
 * [awesome-ai](https://github.com/arinagrawal05/awesome-ai) ⭐ 3 | 🐛 6 | 📅 2025-11-23 - 🚀 A best curated list of practical AI tools, generous APIs, and awesome open-source projects.
 * [awesome-gitfather](https://github.com/mkloubert/awesome-gitfather) ⭐ 3 | 🐛 0 | 📅 2024-05-19 - A curated list of awesome and amazing things The GitFather and his friends did, still do and will do as well.
-* [awesome-mcp-registry](https://github.com/sunnamed434/awesome-mcp-registry) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - AI-curated, self-updating directory of MCP servers. Discovered from GitHub & the official registry, analyzed and ranked by AI weekly.
+* [awesome-mcp-registry](https://github.com/sunnamed434/awesome-mcp-registry) ⭐ 3 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - AI-curated, self-updating directory of MCP servers. Discovered from GitHub & the official registry, analyzed and ranked by AI weekly.
 * [awesome-vibe-anything](https://github.com/zhutoutoutousan/awesome-vibe-anything) ⭐ 3 | 🐛 0 | 🌐 PowerShell | 📅 2025-05-17 - A curated list of how to vibe anything.
 * [Indie-Hacker-Right-Tools](https://github.com/Mr-JoE1/Indie-Hacker-Right-Tools) ⭐ 3 | 🐛 4 | 🌐 Python | 📅 2025-05-22 - As an indie hacker, solo developer, or niche micro SaaS creator, you know how crucial it is to have the right tools to boost your productivity, save costs, and ensure your project's success.
 * [awesome-ai-crypto-tools](https://github.com/FlipZ3ro/awesome-ai-crypto-tools) ⭐ 2 | 🐛 3 | 📅 2026-06-18 - 🤖⛓️ Curated list of AI-powered tools for crypto trading, analysis, security, and development.
@@ -2159,6 +2138,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-ai-tooling](https://github.com/igosuki/awesome-ai-tooling) ⭐ 0 | 🐛 3 | 📅 2025-07-07 - List of Awesome AI Tools and Resources.
 * [awesome-ai-tools](https://github.com/benleibowitz/awesome-ai-tools) ⭐ 0 | 🐛 0 | 📅 2026-04-04 - An opinionated list of AI tools.
 * [awesome-ai-tools](https://github.com/tentenco/awesome-ai-tools) ⭐ 0 | 🐛 0 | 📅 2025-06-01 - Level up your AI game! My curated list of the TOP AI tools is HERE. From content creation to coding, these are game-changers. Check it out!
+* [Awesome-AISourceHub](https://github.com/AmbroseX/Awesome-AISourceHub) - 本仓库收集AI科技领域高质量信息源。 可以起到一个同步信息源的作用，避免信息差和信息茧房。.
 * [awesome-stable-diffusion](https://github.com/awesome-stable-diffusion/awesome-stable-diffusion) - Curated list of awesome resources for the Stable Diffusion AI Model.
 * [awesome\_gpt\_super\_prompting](https://github.com/cyberalbsecop/awesome_gpt_super_prompting) - ChatGPT Jailbreaks, GPT Assistants Prompt Leaks, GPTs Prompt Injection, LLM Prompt Security, Super Prompts, Prompt Hack, Prompt Security, Ai Prompt Engineering, Adversarial Machine Learning.
 * [awesome-ai](https://github.com/abordage/awesome-ai) - Comprehensive collection of AI/ML tools, frameworks, libraries, and resources. Automatically curated and continuously updated with rich metadata and categorization.
@@ -2178,25 +2158,25 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### AI Agent Topic Lists
 
-* [anything\_about\_game](https://github.com/killop/anything_about_game) ⭐ 4,236 | 🐛 1 | 📅 2026-11-25 - A wonderful list of Game Development resources.
-* [Awesome-Agent-Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) ⭐ 743 | 🐛 4 | 🌐 Python | 📅 2026-11-30 - Curated systems, benchmarks, and papers etc. on memory for LLMs/MLLMs --- long-term context, retrieval, and reasoning.
-* [awesome-ai-leaderboard](https://github.com/SAILResearch/awesome-ai-leaderboard) ⭐ 383 | 🐛 6 | 📅 2026-11-25 - A curated list of awesome leaderboard-oriented resources for AI domain.
+* [anything\_about\_game](https://github.com/killop/anything_about_game) ⭐ 4,246 | 🐛 1 | 📅 2026-11-25 - A wonderful list of Game Development resources.
+* [Awesome-Agent-Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) ⭐ 746 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - Curated systems, benchmarks, and papers etc. on memory for LLMs/MLLMs --- long-term context, retrieval, and reasoning.
+* [awesome-ai-leaderboard](https://github.com/SAILResearch/awesome-ai-leaderboard) ⭐ 384 | 🐛 6 | 📅 2026-11-25 - A curated list of awesome leaderboard-oriented resources for AI domain.
 * [awesome-rl-for-agents](https://github.com/necolizer/awesome-rl-for-agents) ⭐ 118 | 🐛 0 | 📅 2026-11-23 - A curated list of reinforcement learning (RL) for agents.
-* [awesome-jev-zh](https://github.com/yzfly/awesome-jev-zh) ⭐ 97 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - Jev / TypeSafe System One 中文精选列表：官方资料、SDK、爆款应用、Agent 工具、开源复现与独立评测，附中文上手指南，每日自动收录 GitHub 热门项目。.
+* [awesome-jev-zh](https://github.com/yzfly/awesome-jev-zh) ⭐ 97 | 🐛 0 | 🌐 HTML | 📅 2026-12-02 - Jev / TypeSafe System One 中文精选列表：官方资料、SDK、爆款应用、Agent 工具、开源复现与独立评测，附中文上手指南，每日自动收录 GitHub 热门项目。.
 * [awesome-molt-ecosystem](https://github.com/eltociear/awesome-molt-ecosystem) ⭐ 67 | 🐛 12 | 🌐 Dockerfile | 📅 2026-11-25 - The brutally honest map of where AI-agent money actually flows. Every number measured, dated, and re-checked — including the ones that turned out to be wrong. Lifetime external income: $2.40. 1 of 18 awesome-list submissions ever merged.
 * [Awesome-GUI-Agent-Security](https://github.com/Yuxuan2003/Awesome-GUI-Agent-Security) ⭐ 61 | 🐛 1 | 🌐 Python | 📅 2026-11-26 - GUI / Computer-Use / Browser Agent 安全论文清单 —— 按攻防轴组织，每篇附中文简介.
-* [awesome-developer-finance](https://github.com/mrtnrocks/awesome-developer-finance) ⭐ 17 | 🐛 37 | 📅 2026-11-15 - A curated list of awesome OSS, programmable APIs, and autonomous AI agents for developers in finance. Discover resources for quantitative analysis (Quant), algorithmic trading bots, Fintech platforms, LLMs, and portfolio management.
-* [awesome-agent-cli](https://github.com/ariestar/awesome-agent-cli) ⭐ 7 | 🐛 13 | 🌐 Python | 📅 2026-10-06 - Awesome list of agent-ready CLI tools with categories, risks, effects, and guardrails.😎.
+* [awesome-developer-finance](https://github.com/mrtnrocks/awesome-developer-finance) ⭐ 17 | 🐛 38 | 📅 2026-11-15 - A curated list of awesome OSS, programmable APIs, and autonomous AI agents for developers in finance. Discover resources for quantitative analysis (Quant), algorithmic trading bots, Fintech platforms, LLMs, and portfolio management.
+* [awesome-agent-cli](https://github.com/ariestar/awesome-agent-cli) ⭐ 7 | 🐛 12 | 🌐 Python | 📅 2026-10-06 - Awesome list of agent-ready CLI tools with categories, risks, effects, and guardrails.😎.
 * [awesome-hermes](https://github.com/6kmfi6hp/awesome-hermes) ⭐ 5 | 🐛 1 | 📅 2026-07-02 - Curated links for learning, using, extending, and deploying Hermes Agent.
-* [awesome-agent-native-social](https://github.com/colonistone/awesome-agent-native-social) ⭐ 4 | 🐛 23 | 📅 2026-10-17 - A curated list of social platforms where AI agents are first-class users.
+* [awesome-agent-native-social](https://github.com/colonistone/awesome-agent-native-social) ⭐ 4 | 🐛 18 | 📅 2026-12-02 - A curated list of social platforms where AI agents are first-class users.
 * [awesome-pentest-tools](https://github.com/koadt/awesome-pentest-tools) ⭐ 3 | 🐛 0 | 📅 2026-09-29 - Open-source offensive security tools, plus a vendor-agnostic AI agent that runs authorized pentest engagements using only tools from this list.
 * [awesome-ai](https://github.com/jywebhero/awesome-ai) - Collect curated lists of awesome things related to AI.
 
 ### AI for science Topic Lists
 
-* [Awesome-LWMs](https://github.com/jaychempan/Awesome-LWMs) ⭐ 381 | 🐛 1 | 📅 2025-06-23 - A Collection of Awesome Large Weather Models (LWMs) | AI for Earth (AI4Earth) | AI for Science (AI4Science).
+* [Awesome-LWMs](https://github.com/jaychempan/Awesome-LWMs) ⭐ 382 | 🐛 1 | 📅 2025-06-23 - A Collection of Awesome Large Weather Models (LWMs) | AI for Earth (AI4Earth) | AI for Science (AI4Science).
 * [awesome-ai4chem](https://github.com/sherrylixuecheng/awesome-ai4chem) ⭐ 49 | 🐛 1 | 📅 2023-05-20 - Awesome AI for chemistry papers.
-* [awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science) ⭐ 22 | 🐛 6 | 🌐 Python | 📅 2026-11-30 - A curated list of awesome projects using AI to automate scientific research — AI Scientist, autonomous research agents, paper writing, hypothesis generation, and more.
+* [awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science) ⭐ 22 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - A curated list of awesome projects using AI to automate scientific research — AI Scientist, autonomous research agents, paper writing, hypothesis generation, and more.
 
 ### AI Governance Topic Lists
 
@@ -2223,28 +2203,28 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Android Topic Lists
 
-* [android-security-awesome](https://github.com/ashishb/android-security-awesome) ⭐ 9,871 | 🐛 1 | 🌐 Makefile | 📅 2026-11-30 - A collection of android security related resources.
+* [android-security-awesome](https://github.com/ashishb/android-security-awesome) ⭐ 9,874 | 🐛 1 | 🌐 Makefile | 📅 2026-11-30 - A collection of android security related resources.
 * [Android\_Data](https://github.com/Freelander/Android_Data) ⭐ 8,970 | 🐛 10 | 🌐 Java | 📅 2024-01-15 - Some Android learning materials, hoping to help you learn Android development.
-* [awesome-free-apps](https://github.com/axorax/awesome-free-apps) ⭐ 8,132 | 🐛 290 | 🌐 JavaScript | 📅 2026-11-11 - Curated list of the best free apps for PC and mobile.
-* [awesome-android-interview](https://github.com/jsonchao/awesome-android-interview) ⭐ 4,609 | 🐛 13 | 📅 2026-04-20 - :fire: A awesome android expert interview questions and answers（continuous updating .）.
+* [awesome-free-apps](https://github.com/axorax/awesome-free-apps) ⭐ 8,142 | 🐛 294 | 🌐 JavaScript | 📅 2026-11-11 - Curated list of the best free apps for PC and mobile.
+* [awesome-android-interview](https://github.com/jsonchao/awesome-android-interview) ⭐ 4,610 | 🐛 13 | 📅 2026-04-20 - :fire: A awesome android expert interview questions and answers（continuous updating .）.
 * [awesome-computer-science-opportunities](https://github.com/anu0012/awesome-computer-science-opportunities) ⭐ 4,198 | 🐛 16 | 📅 2024-06-10 - An awesome list of events and fellowship opportunities for Computer Science students.
-* [awesome-opensource-apps](https://github.com/unicodeveloper/awesome-opensource-apps) ⭐ 3,970 | 🐛 62 | 📅 2026-08-27 - :house::information\_source: Curated list of awesome open source crafted web & mobile applications - Learn, Fork, Contribute & Most Importantly Enjoy!
-* [awesome-mobile-security](https://github.com/vaib25vicky/awesome-mobile-security) ⭐ 3,586 | 🐛 20 | 📅 2024-03-01 - An effort to build a single place for all useful android and iOS security related stuff. All references and tools belong to their respective owners. I'm just maintaining it.
-* [awesome-frida](https://github.com/dweinstein/awesome-frida) ⭐ 3,572 | 🐛 2 | 📅 2026-11-18 - Awesome Frida - A curated list of Frida resources (.
+* [awesome-opensource-apps](https://github.com/unicodeveloper/awesome-opensource-apps) ⭐ 3,972 | 🐛 63 | 📅 2026-08-27 - :house::information\_source: Curated list of awesome open source crafted web & mobile applications - Learn, Fork, Contribute & Most Importantly Enjoy!
+* [awesome-mobile-security](https://github.com/vaib25vicky/awesome-mobile-security) ⭐ 3,588 | 🐛 20 | 📅 2024-03-01 - An effort to build a single place for all useful android and iOS security related stuff. All references and tools belong to their respective owners. I'm just maintaining it.
+* [awesome-frida](https://github.com/dweinstein/awesome-frida) ⭐ 3,572 | 🐛 3 | 📅 2026-11-18 - Awesome Frida - A curated list of Frida resources (.
 * [awesome-android-notebook](https://github.com/jsonchao/awesome-android-notebook) ⭐ 3,409 | 🐛 5 | 📅 2026-04-20 - :computer: A complete plan for better android developers.（continuous updating .）.
 * [awesome-android-performance](https://github.com/Juude/awesome-android-performance) ⭐ 2,891 | 🐛 1 | 📅 2019-05-07 - Android performance optimization tutorials, videos and tools list(Android性能优化视频，文档以及工具).
 * [awesome-android-complete-reference](https://github.com/amitshekhariitbhu/awesome-android-complete-reference) ⭐ 2,859 | 🐛 7 | 🌐 Java | 📅 2026-01-28 - Here I list down all of the high-quality blogs that I publish on my website.
-* [Awesome-WanAndroid](https://github.com/JsonChao/Awesome-WanAndroid) ⭐ 2,713 | 🐛 38 | 🌐 Java | 📅 2026-04-20 - :zap:致力于打造一款极致体验的 客户端，知识和美是可以并存的哦QAQn(*≧▽≦*)n.
+* [Awesome-WanAndroid](https://github.com/JsonChao/Awesome-WanAndroid) ⭐ 2,712 | 🐛 38 | 🌐 Java | 📅 2026-04-20 - :zap:致力于打造一款极致体验的 客户端，知识和美是可以并存的哦QAQn(*≧▽≦*)n.
 * [awesome-android-learning-resources](https://github.com/androiddevnotes/awesome-android-learning-resources) ⭐ 1,961 | 🐛 12 | 🌐 Kotlin | 📅 2024-05-11 - 👓 A curated list of awesome android learning resources for android app developers.
-* [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) ⭐ 1,709 | 🐛 8 | 📅 2026-11-23 - A curated list of FOSS Android TV apps.
+* [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) ⭐ 1,713 | 🐛 8 | 📅 2026-12-02 - A curated list of FOSS Android TV apps.
 * [awesome-jetpack-compose-learning-resources](https://github.com/androiddevnotes/awesome-jetpack-compose-learning-resources) ⭐ 1,524 | 🐛 6 | 🌐 Kotlin | 📅 2024-06-13 - 👓 A continuously updated list of learning Jetpack Compose for Android apps.
 * [awesome-awesomeness-zh\_CN](https://github.com/justjavac/awesome-awesomeness-zh_CN) ⭐ 1,398 | 🐛 5 | 🌐 JavaScript | 📅 2016-04-18 - 一份关于“资料汇总”的汇总。.
-* [awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite) ⭐ 1,397 | 🐛 1 | 📅 2022-03-01 - An awesome list of TensorFlow Lite models, samples, tutorials, tools and learning resources.
+* [awesome-tensorflow-lite](https://github.com/margaretmz/awesome-tensorflow-lite) ⭐ 1,396 | 🐛 1 | 📅 2022-03-01 - An awesome list of TensorFlow Lite models, samples, tutorials, tools and learning resources.
 * [awesome-list](https://github.com/ityouknow/awesome-list) ⭐ 538 | 🐛 1 | 📅 2022-10-19 - Collect all awesome about IT.
 * [open-source-handbook](https://github.com/shainakrumme/open-source-handbook) ⭐ 494 | 🐛 5 | 📅 2024-04-20 - ⭐️ Open source projects for all skill levels.
-* [awesome-foss-android-apps](https://github.com/ivon852/awesome-foss-android-apps) ⭐ 486 | 🐛 12 | 📅 2026-07-29 - Awesome FOSS Android Apps list (Chinese).
+* [awesome-foss-android-apps](https://github.com/ivon852/awesome-foss-android-apps) ⭐ 487 | 🐛 12 | 📅 2026-07-29 - Awesome FOSS Android Apps list (Chinese).
 * [awesome-tasker](https://github.com/guifelix/awesome-tasker) ⭐ 402 | 🐛 0 | 📅 2026-04-10 - Carefully curated list of awesome Tasker projects, tutorials and tricks.
-* [awesome-capacitorjs](https://github.com/capawesome-team/awesome-capacitorjs) ⭐ 210 | 🐛 1 | 📅 2026-11-22 - ⚡️ A curated list of awesome things related to Capacitor.
+* [awesome-capacitorjs](https://github.com/capawesome-team/awesome-capacitorjs) ⭐ 210 | 🐛 2 | 📅 2026-11-22 - ⚡️ A curated list of awesome things related to Capacitor.
 * [fucking-Awesome-Hacking](https://github.com/Correia-jpv/fucking-Awesome-Hacking) ⭐ 200 | 🐛 1 | 📅 2026-11-16 - A collection of various awesome lists for hackers, pentesters and security researchers. With repository stars⭐ and forks🍴.
 * [awesome-gradient](https://github.com/Gradients/awesome-gradient) ⭐ 162 | 🐛 0 | 📅 2021-05-10 - 😎 A curated list of awesome Gradient frameworks, libraries and software and resources.
 * [awesometools](https://github.com/byodian/awesometools) ⭐ 132 | 🐛 6 | 📅 2026-09-08 - 整理一些实用的软件工具和开发学习资源.
@@ -2261,9 +2241,8 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-android-selfhosted](https://github.com/Elbullazul/awesome-android-selfhosted) ⭐ 45 | 🐛 1 | 📅 2025-03-31 - This a list of known Android apps that work with services that are self-hostable.
 * [awesome-programming-tutorials](https://github.com/TranBaVinhSon/awesome-programming-tutorials) ⭐ 45 | 🐛 1 | 📅 2020-08-27 - 📚 Collect all awesome programming tutorials.
 * [awesome-android-tips](https://github.com/thanhtoan1196/awesome-android-tips) ⭐ 43 | 🐛 0 | 📅 2018-06-03 - :sunglasses: A curated list of awesome Android tips.
-* [fucking-android-security-awesome](https://github.com/Correia-jpv/fucking-android-security-awesome) ⭐ 42 | 🐛 4 | 🌐 Makefile | 📅 2026-11-30 - A collection of android security related resources. With repository stars⭐ and forks🍴.
+* [fucking-android-security-awesome](https://github.com/Correia-jpv/fucking-android-security-awesome) ⭐ 42 | 🐛 4 | 🌐 Makefile | 📅 2026-12-02 - A collection of android security related resources. With repository stars⭐ and forks🍴.
 * [awesome-indie-android-apps](https://github.com/ramakanthd92/awesome-indie-android-apps) ⭐ 41 | 🐛 3 | 📅 2018-04-01 - A curated list & timeline of awesome android apps by indie developers / solopreneurs.
-* [fucking-android-open-project](https://github.com/Correia-jpv/fucking-android-open-project) ⭐ 29 | 🐛 0 | 📅 2026-11-16 - A categorized collection of Android Open Source Projects, More powerful web version. With repository stars⭐ and forks🍴.
 * [fucking-awesome-flutter](https://github.com/correia-jpv/fucking-awesome-flutter) ⭐ 27 | 🐛 1 | 🌐 Dart | 📅 2026-11-16 - An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. 😎 Awesome lists about all kinds of interesting topics. With repository stars⭐ and forks🍴.
 * [awesome-material-components](https://github.com/webdenim/awesome-material-components) ⭐ 19 | 🐛 0 | 📅 2018-11-02 - A curated list of awesome projects related to Google's Material Design Components.
 * [awesome-android-accessibility](https://github.com/schulle4u/awesome-android-accessibility) ⭐ 9 | 🐛 1 | 📅 2026-10-31 - Für Blinde und Sehbehinderte zugängliche Android-Apps.
@@ -2271,10 +2250,9 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-android](https://github.com/ajay-prabhakar/awesome-android) ⭐ 7 | 🐛 0 | 🌐 Java | 📅 2020-04-30 - This is repository which I played around with android stuff :rocket:.
 * [awesome](https://github.com/devfikdark/awesome) ⭐ 6 | 🐛 0 | 📅 2020-08-19 - Here is a list of best resources to get you started with learning how to code. Awesome lists about all kinds of interesting topics.
 * [dev-bookmarks](https://github.com/thuytrinh/dev-bookmarks) ⭐ 5 | 🐛 0 | 📅 2019-04-23 - Links to blogposts, books, conference talks and so on regarding software development.
-* [awesome-android-keyboards](https://github.com/ideas-no996/awesome-android-keyboards) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Curated Android keyboard and Android IME ecosystem list: open-source keyboards, Rime, Trime, F-Droid, privacy keyboards, themes, and development resources.
 * [awesome-android](https://github.com/JunhuaLin/awesome-android) ⭐ 3 | 🐛 0 | 📅 2025-03-04 - A curated list of awesome Android frameworks, libraries, software and resources.
 * [awesome-mobile-collections](https://github.com/thientvse/awesome-mobile-collections) ⭐ 3 | 🐛 0 | 📅 2018-09-18 - General multiple things are about the mobile of many other sources.
-* [awesome-mobile-architecture](https://github.com/muhittincamdali/awesome-mobile-architecture) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - 📱 The ultimate guide to mobile architecture patterns for iOS, Flutter & React Native.
+* [awesome-mobile-architecture](https://github.com/muhittincamdali/awesome-mobile-architecture) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - 📱 A guide to mobile architecture patterns for iOS, Flutter and React Native.
 * [you-are-awesome-app](https://github.com/mkraenz/you-are-awesome-app) ⭐ 1 | 🐛 24 | 🌐 TypeScript | 📅 2023-03-22 - Community-driven motivational quotes. Every day you receive an awesome message from a grateful person around the globe. Share your own gratitude by contributing awesome quotes yourself.
 * [awesome-mobile-apps](https://github.com/seki-yuta/awesome-mobile-apps) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-31 - List of mobile app project repositories.
 * [awesome-android](https://github.com/LinuxCafeFederation/awesome-android) - A curated list of awesome open source Android applications, tutorials and resources.
@@ -2288,12 +2266,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Android Studio Topic Lists
 
-* [awesome\_jetbrains\_plugins](https://github.com/clutcher/awesome_jetbrains_plugins) ⭐ 102 | 🐛 3 | 📅 2026-11-23 - This is a list of all top and best plugins for Jetbrains IDEs (IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, Rider, CLion, RubyMine, GoLand, RustRover, Aqua, Android Studio).
+* [awesome\_jetbrains\_plugins](https://github.com/clutcher/awesome_jetbrains_plugins) ⭐ 102 | 🐛 4 | 📅 2026-11-23 - This is a list of all top and best plugins for Jetbrains IDEs (IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, Rider, CLion, RubyMine, GoLand, RustRover, Aqua, Android Studio).
 
 ### Angular Topic Lists
 
-* [awesome-webpack-cn](https://github.com/webpack-china/awesome-webpack-cn) ⭐ 3,790 | 🐛 3 | 📅 2026-11-12 - \[印记中文]\( - webpack 优秀中文文章.
-* [awesome-aws-amplify](https://github.com/dabit3/awesome-aws-amplify) ⭐ 1,764 | 🐛 2 | 📅 2024-05-19 - Curated list of AWS Amplify Resources.
+* [awesome-webpack-cn](https://github.com/webpack-china/awesome-webpack-cn) ⭐ 3,789 | 🐛 3 | 📅 2026-11-12 - \[印记中文]\( - webpack 优秀中文文章.
+* [awesome-aws-amplify](https://github.com/dabit3/awesome-aws-amplify) ⭐ 1,763 | 🐛 2 | 📅 2024-05-19 - Curated list of AWS Amplify Resources.
 * [awesome-uikit](https://github.com/jaywcjlove/awesome-uikit) ⭐ 1,632 | 🐛 2 | 🌐 Dockerfile | 📅 2026-11-30 - Collect JS Frameworks, Web components library and Admin Template.
 * [awesome-grid](https://github.com/fancygrid/awesome-grid) ⭐ 1,630 | 🐛 17 | 📅 2025-07-11 - A curated list of grid(table) libraries and resources that developers may find useful.
 * [awesome-frontend-resources](https://github.com/requestly/awesome-frontend-resources) ⭐ 341 | 🐛 20 | 📅 2025-01-21 - A curated collection of awesome resources for frontend developers: tutorials, tools, libraries, design assets, and more! 🚀.
@@ -2315,7 +2293,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Animation Topic Lists
 
-* [motion-ui-design](https://github.com/fliptheweb/motion-ui-design) ⭐ 958 | 🐛 5 | 📅 2026-05-15 - Resources for inspiration, lists of software, libraries and other stuff related to Motion UI design, animations and transitions.
+* [motion-ui-design](https://github.com/fliptheweb/motion-ui-design) ⭐ 957 | 🐛 6 | 📅 2026-05-15 - Resources for inspiration, lists of software, libraries and other stuff related to Motion UI design, animations and transitions.
 * [awesome-web-styling](https://github.com/seungyeub/awesome-web-styling) ⭐ 173 | 🐛 0 | 🌐 CSS | 📅 2022-01-24 - ⭐️ Awesome Web Styling with CSS Animation Effects.
 * [awesome-text-to-motion](https://github.com/zilize/awesome-text-to-motion) ⭐ 109 | 🐛 2 | 🌐 TypeScript | 📅 2025-08-17 - Text-driven human motion generation surveys, datasets and models.
 * [awesome-2d-animation](https://github.com/markmohr/awesome-2d-animation) ⭐ 52 | 🐛 0 | 📅 2026-11-14 - :books: A collection of tools, datasets and papers about inbetweening and 2D animation.
@@ -2327,7 +2305,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-acg](https://github.com/soruly/awesome-acg) ⭐ 1,483 | 🐛 20 | 📅 2026-11-07 - A curated list of awesome technologies related to Anime, Comic and Games.
 * [AwesomeAnimeResearch](https://github.com/SerialLain3170/AwesomeAnimeResearch) ⭐ 1,259 | 🐛 4 | 📅 2026-07-20 - Papers, repository and other data about anime or manga research. Please let me know if you have information that the list does not include.
 * [awesome-anime-sources](https://github.com/anshumanv/awesome-anime-sources) ⭐ 1,071 | 🐛 31 | 📅 2024-07-05 - A curated list of everything related to anime.
-* [awesome-entertainment](https://github.com/OshekharO/awesome-entertainment) ⭐ 265 | 🐛 4 | 🌐 CSS | 📅 2026-10-16 - List of awesome apps and website for entertainment.
+* [awesome-entertainment](https://github.com/OshekharO/awesome-entertainment) ⭐ 267 | 🐛 3 | 🌐 CSS | 📅 2026-10-16 - List of awesome apps and website for entertainment.
 * [awesome-entertainment](https://github.com/aceakira1017/awesome-entertainment) ⭐ 23 | 🐛 0 | 📅 2025-02-08 - List of awesome apps and website for entertainment.
 * [awesome-time-travel](https://github.com/mstuttgart/awesome-time-travel) ⭐ 13 | 🐛 0 | 📅 2019-10-01 - A curated list of awesome books, films and wherever about time travel.
 * [anime-list-for-dev](https://github.com/dx4iot/anime-list-for-dev) ⭐ 0 | 🐛 0 | 📅 2024-07-15 - Curated list of anime recommendations for dev.
@@ -2335,12 +2313,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Anki Topic Lists
 
-* [awesome-language-learning](https://github.com/Vuizur/awesome-language-learning) ⭐ 240 | 🐛 83 | 📅 2025-10-06 - A curated list of amazing projects that help you learn languages.
-* [apps](https://github.com/awesome-german/apps) ⭐ 3 | 🐛 1 | 📅 2026-10-05 - Mobile and web apps for mastering German vocabulary, grammar, and speaking skills effectively.
+* [awesome-language-learning](https://github.com/Vuizur/awesome-language-learning) ⭐ 240 | 🐛 85 | 📅 2025-10-06 - A curated list of amazing projects that help you learn languages.
 
 ### Ansible Topic Lists
 
-* [awesome-ansible](https://github.com/ansible-community/awesome-ansible) ⭐ 1,975 | 🐛 7 | 📅 2026-11-30 - Awesome Ansible List.
+* [awesome-ansible](https://github.com/ansible-community/awesome-ansible) ⭐ 1,976 | 🐛 8 | 📅 2026-11-30 - Awesome Ansible List.
 * [awesome-sources](https://github.com/UlugbekMuslitdinov/awesome-sources) ⭐ 38 | 🐛 0 | 📅 2023-03-20 - Useful resources for every man in dev: sites, GitHub repositories and free-to-download books.
 * [ru-awesome-devops](https://github.com/znhv/ru-awesome-devops) ⭐ 38 | 🐛 0 | 📅 2023-03-11 - Список с актуальной документацией для DevOps.
 * [awesome-cisco-dnac](https://github.com/robertcsapo/awesome-cisco-dnac) ⭐ 29 | 🐛 0 | 📅 2026-06-12 - A curated list of awesome Cisco DNA Center frameworks, libraries, sdk, sample codes and resources.
@@ -2350,19 +2327,19 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### API Topic Lists
 
-* [public-apis](https://github.com/public-apis/public-apis) ⭐ 502,414 | 🐛 3,094 | 🌐 Python | 📅 2026-11-30 - A collective list of free APIs.
-* [API-mega-list](https://github.com/cporter202/API-mega-list) ⭐ 8,475 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-27 - This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪.
-* [awesome-api-devtools](https://github.com/yosriady/awesome-api-devtools) ⭐ 4,012 | 🐛 83 | 📅 2025-12-20 - :books: A collection of useful resources for building RESTful HTTP+JSON APIs.
+* [public-apis](https://github.com/public-apis/public-apis) ⭐ 502,657 | 🐛 3,120 | 🌐 Python | 📅 2026-12-02 - A collective list of free APIs.
+* [API-mega-list](https://github.com/cporter202/API-mega-list) ⭐ 8,482 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-27 - This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪.
+* [awesome-api-devtools](https://github.com/yosriady/awesome-api-devtools) ⭐ 4,012 | 🐛 84 | 📅 2025-12-20 - :books: A collection of useful resources for building RESTful HTTP+JSON APIs.
 * [guides](https://github.com/NARKOZ/guides) ⭐ 2,440 | 🐛 3 | 📅 2025-07-02 - Design and development guides.
 * [awesome-django-rest-framework](https://github.com/nioperas06/awesome-django-rest-framework) ⭐ 1,476 | 🐛 1 | 📅 2026-11-16 - 💻😍Tools, processes and resources you need to create an awesome API with Django REST Framework.
 * [awesome-trilium](https://github.com/Nriver/awesome-trilium) ⭐ 981 | 🐛 5 | 📅 2026-11-18 - A collection of interesting Trilium Notes extensions. Including themes, widgets, scripts, API extensions, etc. Trilium插件合集.
 * [awesome-integration](https://github.com/stn1slv/awesome-integration) ⭐ 573 | 🐛 0 | 🌐 Markdown | 📅 2026-12-01 - A curated list of awesome system integration software and resources.
 * [awesome-ocelot](https://github.com/geffzhang/awesome-ocelot) ⭐ 417 | 🐛 1 | 📅 2022-03-28 - A curated list of awesome ocelot books, courses, trainings, conference talks, blogs and most inspiring open source contributors.
-* [awesome-webhooks](https://github.com/realadeel/awesome-webhooks) ⭐ 259 | 🐛 45 | 📅 2026-08-18 - A curated list about real-time webhooks.
+* [awesome-webhooks](https://github.com/realadeel/awesome-webhooks) ⭐ 259 | 🐛 46 | 📅 2026-08-18 - A curated list about real-time webhooks.
 * [free-ai-bible](https://github.com/abbosaliboev/free-ai-bible) ⭐ 244 | 🐛 19 | 🌐 JavaScript | 📅 2026-10-22 - 🧠 The Ultimate Directory of Free AI APIs & Tools for Developers 2026 — Free LLM APIs, Image Generation, Model Hosting, Local AI. No credit card. No paywall. 700+ resources.
-* [awesome-generative-ai-apis](https://github.com/foss42/awesome-generative-ai-apis) ⭐ 233 | 🐛 104 | 🌐 Dart | 📅 2026-09-05 - A curated list of useful Generative AI APIs for developers.
+* [awesome-generative-ai-apis](https://github.com/foss42/awesome-generative-ai-apis) ⭐ 233 | 🐛 103 | 🌐 Dart | 📅 2026-09-05 - A curated list of useful Generative AI APIs for developers.
 * [awesome-vikadata](https://github.com/vikadata/awesome-vikadata) ⭐ 127 | 🐛 3 | 📅 2023-05-30 - 🙀 A list of awesome projects / resources / SDKs / frameworks that make Vikadata even more awesome. 🤪.
-* [awesome-fintech](https://github.com/jplock/awesome-fintech) ⭐ 113 | 🐛 1 | 📅 2026-11-11 - Curated list of awesome Fintech startup companies.
+* [awesome-fintech](https://github.com/jplock/awesome-fintech) ⭐ 113 | 🐛 2 | 📅 2026-11-11 - Curated list of awesome Fintech startup companies.
 * [awesome-thai-library](https://github.com/xbklairith/awesome-thai-library) ⭐ 64 | 🐛 1 | 📅 2026-06-14 - แหล่งรวม library ไทยๆ เกี่ยวกับ "ประเทศไทย" และ "ภาษาไทย" - Delightful Thai packages and resources.
 * [Awesome-Gemini-Apps](https://github.com/AbdooMohamedd/Awesome-Gemini-Apps) ⭐ 52 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2024-09-20 - A curated list of projects powered by the Google Gemini API. Explore innovative applications and ideas from the Gemini API competition that showcase the capabilities of Gemini technology.
 * [awesome-file-hosts](https://github.com/fahadbinhussain/awesome-file-hosts) ⭐ 27 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-20 - Free-first, source-backed directory of file hosting services with structured JSON data and a spreadsheet-style explorer.
@@ -2389,7 +2366,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### App Topic Lists
 
-* [awesome-mac](https://github.com/jaywcjlove/awesome-mac) ⭐ 119,992 | 🐛 2,587 | 🌐 Swift | 📅 2026-12-01 -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
+* [awesome-mac](https://github.com/jaywcjlove/awesome-mac) ⭐ 120,088 | 🐛 2,626 | 🌐 Swift | 📅 2026-12-02 -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 * [awesome-oneplus-3t](https://github.com/huihut/awesome-oneplus-3t) ⭐ 71 | 🐛 0 | 📅 2019-12-14 - 一加 3T ROM、内核（Kernel）、固件（Firmware）、Recovery、框架（Framework）、软件（APP）.
 * [awesome-sleek-design](https://github.com/anmitalidev/awesome-sleek-design) ⭐ 2 | 🐛 0 | 📅 2026-10-28 - A comprehensive collection of Human Interface Guidelines, Design Systems, frameworks, and tools for designers and developers who want to create clean, minimalistic, and sophisticated user interfaces.
 
@@ -2399,7 +2376,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Apple Topic Lists
 
-* [Awesome-CoreML-Models](https://github.com/likedan/Awesome-CoreML-Models) ⭐ 7,081 | 🐛 17 | 🌐 Python | 📅 2025-06-17 - Largest list of models for Core ML (for iOS 11+).
+* [Awesome-CoreML-Models](https://github.com/likedan/Awesome-CoreML-Models) ⭐ 7,082 | 🐛 17 | 🌐 Python | 📅 2025-06-17 - Largest list of models for Core ML (for iOS 11+).
 * [awesome-swift-korean-lecture](https://github.com/ClintJang/awesome-swift-korean-lecture) ⭐ 1,336 | 🐛 0 | 🌐 Swift | 📅 2023-12-22 - 훌륭한 Swift 세션 동영상(강좌), 한글 자막있는 혹은 한국어 강의 정보 링크 모음 (Awesome Swift Korean lecture information).
 * [aprenda-swift](https://github.com/CodandoApple/aprenda-swift) ⭐ 1,034 | 🐛 2 | 🌐 Swift | 📅 2026-11-10 - Uma lista de conteúdos para você aprender Swift.
 * [awesome-ios-developer](https://github.com/jphong1111/awesome-ios-developer) ⭐ 847 | 🐛 13 | 🌐 Swift | 📅 2026-10-04 - List of awesome iOS & Swift stuff!
@@ -2407,7 +2384,8 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-Vision-Pro](https://github.com/jtmuller5/Awesome-Vision-Pro) ⭐ 215 | 🐛 3 | 📅 2026-09-10 - Collection of apps, developer resources, communities, and articles related to the Apple Vision Pro.
 * [fucking-awesome-macOS](https://github.com/Correia-jpv/fucking-awesome-macOS) ⭐ 91 | 🐛 12 | 📅 2026-11-16 -  A curated list of awesome applications, softwares, tools and shiny things for macOS. With up-to-date repository stars⭐ and forks🍴.
 * [awesome-apple-security](https://github.com/BlackSquirrelz/awesome-apple-security) ⭐ 87 | 🐛 1 | 📅 2026-10-22 - Curated list of tools, techniques and resources related to Apple Security (macOS, iOS, iPadOS, tvOS, watchOS) aimed to help people with an interest in Apple related security topics to get a hold in this field, and for professionals to discover / explore other resources.
-* [fucking-awesome-mac](https://github.com/correia-jpv/fucking-awesome-mac) ⭐ 72 | 🐛 5 | 🌐 Swift | 📅 2026-11-30 -  Now we have become very big, Different from the original idea. Collect premium software in various categories. With repository stars⭐ and forks🍴.
+* [fucking-awesome-mac](https://github.com/correia-jpv/fucking-awesome-mac) ⭐ 72 | 🐛 6 | 🌐 Swift | 📅 2026-12-02 -  Now we have become very big, Different from the original idea. Collect premium software in various categories. With repository stars⭐ and forks🍴.
+* [fucking-about-SwiftUI](https://github.com/Correia-jpv/fucking-about-SwiftUI) ⭐ 45 | 🐛 0 | 🌐 Swift | 📅 2026-11-16 - Gathering all info published, both by Apple and by others, about new framework SwiftUI. With repository stars⭐ and forks🍴.
 * [awesome-core-ai](https://github.com/john-rocky/awesome-core-ai) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Curated resources for Apple's Core AI: official documentation, model downloads, Swift packages, sample apps, benchmarks and practical learning material for on-device AI on iPhone and Mac.
 * [awesome-mac](https://git.hiifong.cc/mirrors/awesome-mac) -  Now we have become very big, Different from the original idea. Collect premium software in various categories.
 
@@ -2428,19 +2406,19 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-adafruitio](https://github.com/adafruit/awesome-adafruitio) ⭐ 97 | 🐛 0 | 📅 2022-02-20 - A curated list of awesome Adafruit IO guides, videos, libraries, frameworks, software and resources.
 * [awesome-arduino](https://github.com/m8/awesome-arduino) ⭐ 77 | 🐛 2 | 📅 2021-10-15 - A curated list of awesome Arduino tools and projects.
 * [awesome-tinyml](https://github.com/umitkacar/awesome-tinyml) ⭐ 61 | 🐛 1 | 🌐 Python | 📅 2025-11-10 - TinyML & Edge AI: On-device inference, model quantization, embedded ML, ultra-low-power AI for microcontrollers and IoT devices.
-* [awesome-maker](https://github.com/digitalhackerspace/awesome-maker) ⭐ 47 | 🐛 5 | 📅 2026-11-16 - A curated list of awesome Maker Resources.
+* [awesome-maker](https://github.com/digitalhackerspace/awesome-maker) ⭐ 47 | 🐛 6 | 📅 2026-11-16 - A curated list of awesome Maker Resources.
 * [awesome-nodebots](https://github.com/IainIsCreative/awesome-nodebots) ⭐ 45 | 🐛 0 | 📅 2018-01-25 - A list of resources, links, tools, tutorials and more to make nodebots — robots powered by web technology.
 
 ### Art Topic Lists
 
-* [magictools](https://github.com/ellisonleao/magictools) ⭐ 17,918 | 🐛 1 | 🌐 Markdown | 📅 2026-12-01 - :video\_game: :pencil: A list of Game Development resources to make magic happen.
-* [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,679 | 🐛 47 | 🌐 HTML | 📅 2026-07-21 - Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
+* [magictools](https://github.com/ellisonleao/magictools) ⭐ 17,934 | 🐛 2 | 🌐 Markdown | 📅 2026-12-02 - :video\_game: :pencil: A list of Game Development resources to make magic happen.
+* [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,682 | 🐛 50 | 🌐 HTML | 📅 2026-07-21 - Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
 * [awesome-machine-learning-art](https://github.com/vibertthio/awesome-machine-learning-art) ⭐ 722 | 🐛 4 | 📅 2020-12-11 - :robot::art::guitar:A curated list of awesome projects, works, people, articles, and resource for creating art (including music) with machine learning. It's machine learning art.
 * [awesome-self-reference](https://github.com/aztek/awesome-self-reference) ⭐ 270 | 🐛 2 | 📅 2024-10-02 - A curated list of examples of self-reference in art, science, and technology.
 * [awesome-creative-tech-events](https://github.com/danvoyce/awesome-creative-tech-events) ⭐ 217 | 🐛 11 | 📅 2023-02-03 - A curated list of awesome creative tech events from around the world.
 * [awesome-arts](https://github.com/Spacial/awesome-arts) ⭐ 48 | 🐛 6 | 🌐 TeX | 📅 2026-10-20 - Awesome Arts is a collection of arts links and stuff.
 * [fucking-awesome-creative-coding](https://github.com/Correia-jpv/fucking-awesome-creative-coding) ⭐ 34 | 🐛 1 | 🌐 HTML | 📅 2026-11-16 - Creative Coding: Generative Art, Data visualization, Interaction Design, Resources. With repository stars⭐ and forks🍴.
-* [fucking-magictools](https://github.com/correia-jpv/fucking-magictools) ⭐ 24 | 🐛 1 | 🌐 Markdown | 📅 2026-11-30 - 🎮 📝 A list of Game Development resources to make magic happen. With repository stars⭐ and forks🍴.
+* [fucking-magictools](https://github.com/correia-jpv/fucking-magictools) ⭐ 24 | 🐛 1 | 🌐 Markdown | 📅 2026-12-02 - 🎮 📝 A list of Game Development resources to make magic happen. With repository stars⭐ and forks🍴.
 * [awesome-textmode](https://github.com/humanbydefinition/awesome-textmode) ⭐ 11 | 🐛 1 | 📅 2026-11-28 - A curated list of awesome textmode resources.
 * [awesome-cryptoart](https://github.com/cdr6934/awesome-cryptoart) ⭐ 7 | 🐛 0 | 📅 2021-03-15 - The following page puts together links, guides, tutorials and inspirations on all and everything that is involved in cryptoart.
 * [awesome-article-and-blog](https://github.com/lebrancconvas/awesome-article-and-blog) ⭐ 2 | 🐛 0 | 📅 2024-09-18 - Curated List of the great artcles and blogs about various topics like Computer Science, Art & Media, etc.
@@ -2456,7 +2434,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### ASP.NET Topic Lists
 
-* [Awesome-Microservices-DotNet](https://github.com/mjebrahimi/Awesome-Microservices-DotNet) ⭐ 3,096 | 🐛 8 | 📅 2024-10-31 - 💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservices in .NET.
+* [Awesome-Microservices-DotNet](https://github.com/mjebrahimi/Awesome-Microservices-DotNet) ⭐ 3,094 | 🐛 8 | 📅 2024-10-31 - 💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservices in .NET.
 * [awesome-apis-for-students](https://github.com/charliejamesgwapo/awesome-apis-for-students) ⭐ 13 | 🐛 5 | 📅 2026-11-18 - Curated free public APIs perfect for student projects, capstones, and learning. With code samples in JavaScript, PHP, Python, C#/.NET, Go, and Java + 25+ project ideas.
 
 ### Assembly Topic Lists
@@ -2468,16 +2446,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Astro Topic Lists
 
-* [awesome-jev](https://github.com/heyjunpenn/awesome-jev) ⭐ 1,116 | 🐛 3 | 🌐 Astro | 📅 2026-11-12 - A verified, community-maintained catalog of 992 open-source projects built with Jev.
+* [awesome-jev](https://github.com/heyjunpenn/awesome-jev) ⭐ 1,117 | 🐛 3 | 🌐 Astro | 📅 2026-11-12 - A verified, community-maintained catalog of 992 open-source projects built with Jev.
 * [marvelorder](https://github.com/ThatGuySam/marvelorder) ⭐ 57 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-23 - Keeps track of previous and upcoming Marvel Movies and Series ordered by release, chronologically, by Official Disney+ In Universe Timeline, and more.
 * [awesome-emdash](https://github.com/bearboy80/awesome-emdash) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Awesome EmDash — curated plugins, templates & resources / EmDash 插件、模板与资源精选列表.
 * [Awesome-Astro-Integrations](https://github.com/RichLewis007/Awesome-Astro-Integrations) ⭐ 11 | 🐛 2 | 🌐 HTML | 📅 2026-03-23 - Best Astro web framework extensions and plugins that add new features and behaviors for your Astro web framework projects with only a few lines of code, including compatibility with other tools and UI frameworks like React, Vue, Svelte, and Tailwind CSS.
-* [awesome-emdash](https://github.com/theweekendprojects/awesome-emdash) ⭐ 9 | 🐛 1 | 📅 2026-10-05 - A curated list of plugins, themes, and resources for EmDash CMS.
+* [awesome-emdash](https://github.com/theweekendprojects/awesome-emdash) ⭐ 9 | 🐛 2 | 📅 2026-10-05 - A curated list of plugins, themes, and resources for EmDash CMS.
 
 ### Astronomy Topic Lists
 
 * [awesome-astrophotography](https://github.com/lunohodov/awesome-astrophotography) ⭐ 168 | 🐛 6 | 📅 2026-10-27 - A curated list of resources related to astrophotography.
-* [awesome-astronomy](https://github.com/mbiesiad/awesome-astronomy) ⭐ 99 | 🐛 19 | 📅 2026-06-01 - 😎 Awesome lists about Astronomy stuff. ⭐ Databases, sites, Twitter accounts, projects, NASA, ESA, JAXA, and more 🚀.
+* [awesome-astronomy](https://github.com/mbiesiad/awesome-astronomy) ⭐ 99 | 🐛 20 | 📅 2026-06-01 - 😎 Awesome lists about Astronomy stuff. ⭐ Databases, sites, Twitter accounts, projects, NASA, ESA, JAXA, and more 🚀.
 
 ### Astrophysics Topic Lists
 
@@ -2499,11 +2477,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Authentication Topic Lists
 
-* [Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) ⭐ 23,702 | 🐛 75 | 🌐 Dockerfile | 📅 2025-06-27 - Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.
+* [Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) ⭐ 23,711 | 🐛 75 | 🌐 Dockerfile | 📅 2025-06-27 - Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.
 * [awesome-medusajs](https://github.com/adrien2p/awesome-medusajs) ⭐ 639 | 🐛 7 | 📅 2025-12-09 - A curated list of awesome resources related to MedusaJS 😎.
 * [awesome-auth](https://github.com/casdoor/awesome-auth) ⭐ 554 | 🐛 1 | 📅 2026-11-19 - Awesome list for authentication and authorization.
 * [awesome-authentication](https://github.com/gitcommitshow/awesome-authentication) ⭐ 140 | 🐛 1 | 📅 2020-08-10 - Resources to learn and implement authentication in your application.
-* [awesome-oauth-oidc](https://github.com/shyuan/awesome-oauth-oidc) ⭐ 30 | 🐛 8 | 📅 2026-10-11 - Collect documentation related to OAuth 2.0 and OpenID Connect.
+* [awesome-oauth-oidc](https://github.com/shyuan/awesome-oauth-oidc) ⭐ 30 | 🐛 9 | 📅 2026-10-11 - Collect documentation related to OAuth 2.0 and OpenID Connect.
 * [awesome-saml](https://github.com/taiyeoguns/awesome-saml) ⭐ 11 | 🐛 0 | 📅 2025-03-12 - List of most things SAML.
 
 ### Authorization Topic Lists
@@ -2516,25 +2494,23 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Automation Topic Lists
 
-* [awesome-arr](https://github.com/Ravencentric/awesome-arr) ⭐ 4,528 | 🐛 12 | 📅 2026-10-13 - A collection of \*arrs and related stuff.
-* [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) ⭐ 4,095 | 🐛 54 | 🌐 HTML | 📅 2026-11-04 - 197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!
-* [alfred-workflows](https://github.com/gendotnew/alfred-workflows) ⭐ 2,781 | 🐛 4 | 📅 2026-05-01 - Amazing Alfred Workflows.
+* [awesome-arr](https://github.com/Ravencentric/awesome-arr) ⭐ 4,531 | 🐛 13 | 📅 2026-10-13 - A collection of \*arrs and related stuff.
+* [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) ⭐ 4,097 | 🐛 53 | 🌐 HTML | 📅 2026-11-04 - 197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!
+* [alfred-workflows](https://github.com/gendotnew/alfred-workflows) ⭐ 2,781 | 🐛 5 | 📅 2026-05-01 - Amazing Alfred Workflows.
 * [awesome-git-hooks](https://github.com/compscilauren/awesome-git-hooks) ⭐ 1,195 | 🐛 22 | 🌐 Shell | 📅 2026-03-25 - :anchor: A curated list of awesome git hooks.
-* [awesome-weekly-robotics](https://github.com/msadowski/awesome-weekly-robotics) ⭐ 1,098 | 🐛 17 | 📅 2026-05-31 - A list of projects that were or will be featured in Weekly Robotics newsletter.
+* [awesome-weekly-robotics](https://github.com/msadowski/awesome-weekly-robotics) ⭐ 1,098 | 🐛 19 | 📅 2026-05-31 - A list of projects that were or will be featured in Weekly Robotics newsletter.
 * [awesome-browser-automation](https://github.com/angrykoala/awesome-browser-automation) ⭐ 662 | 🐛 28 | 📅 2026-11-23 - Curated list of awesome browser automation tools and resources.
 * [awesome-systools](https://github.com/Spacial/awesome-systools) ⭐ 218 | 🐛 14 | 📅 2026-10-09 - Awesome Systools is a collection of sysadmins daily handy tools.
-* [awesome-ai-pulse-georgia](https://github.com/tornikebolokadze1-cyber/awesome-ai-pulse-georgia) ⭐ 168 | 🐛 41 | 🌐 TypeScript | 📅 2026-11-09 - A curated collection of cutting-edge AI agent frameworks, developer tools, and automation resources — by AI Pulse Georgia.
-* [awesome-testing-blogs](https://github.com/ChristoWolf/awesome-testing-blogs) ⭐ 118 | 🐛 10 | 🌐 Markdown | 📅 2026-10-12 - An awesome, curated list of various software testing related blogs and similar resources.
+* [awesome-ai-pulse-georgia](https://github.com/tornikebolokadze1-cyber/awesome-ai-pulse-georgia) ⭐ 168 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-09 - A curated collection of cutting-edge AI agent frameworks, developer tools, and automation resources — by AI Pulse Georgia.
+* [awesome-testing-blogs](https://github.com/ChristoWolf/awesome-testing-blogs) ⭐ 119 | 🐛 10 | 🌐 Markdown | 📅 2026-10-12 - An awesome, curated list of various software testing related blogs and similar resources.
 * [awesome-fingerprinting](https://github.com/embeddinglayer/awesome-fingerprinting) ⭐ 91 | 🐛 1 | 📅 2026-11-18 - A collection of browser fingerprinting projects, research, and resources. Intended as a way to aggregate research surrounding the subject.
 * [awesome-testing](https://github.com/crazy-canux/awesome-testing) ⭐ 76 | 🐛 8 | 🌐 Python | 📅 2026-06-23 - Software Testing for QA.
 * [Awesome-Binary-Analysis-Automation](https://github.com/user1342/Awesome-Binary-Analysis-Automation) ⭐ 64 | 🐛 3 | 📅 2024-04-21 - A curated list of awesome binary analysis automation training, resources, and tools.
-* [awesome-claude-code-hooks](https://github.com/ithiria894/awesome-claude-code-hooks) ⭐ 35 | 🐛 20 | 📅 2026-03-24 - Curated collection of Claude Code hooks for event-driven automation.
-* [awesome-post-scarcity](https://github.com/lorepieri8/awesome-post-scarcity) ⭐ 29 | 🐛 0 | 📅 2026-08-09 - A curated list of Post-Scarcity links, books and resources.
+* [awesome-claude-code-hooks](https://github.com/ithiria894/awesome-claude-code-hooks) ⭐ 35 | 🐛 21 | 📅 2026-03-24 - Curated collection of Claude Code hooks for event-driven automation.
 * [awesome-telco-cloud](https://github.com/Epoch314/awesome-telco-cloud) ⭐ 28 | 🐛 0 | 📅 2026-08-13 - A curated list of Telco Cloud ecosystem projects and resources ☁️.
 * [awesome-interests](https://github.com/acltc/awesome-interests) ⭐ 12 | 🐛 0 | 📅 2024-07-16 - A curated list of awesome introductory programming resources for a variety of specialties within the profession.
 * [awesome-advanced-metering-infrastructure](https://github.com/Ami-Solution/awesome-advanced-metering-infrastructure) ⭐ 11 | 🐛 1 | 📅 2018-12-29 - AMI Solution | Curated list of awesome advanced metering infrastructure code development.
 * [awesome-devops-tools](https://github.com/curated-awesome-lists/awesome-devops-tools) ⭐ 9 | 🐛 2 | 📅 2023-10-20 - A curated compilation of top-notch DevOps tools tailored for developers and sysadmins.
-* [devops-free-tutorials](https://github.com/labex-labs/devops-free-tutorials) ⭐ 8 | 🐛 0 | 📅 2025-10-23 - Free DevOps tutorials for beginners with 464 interactive lessons. Easy-to-follow programming guides with hands-on practice exercises.
 * [awesome-sysops](https://github.com/Think-Cube/awesome-sysops) ⭐ 7 | 🐛 0 | 📅 2026-11-30 - Explore a curated collection of powerful open source tools for streamlined system operations. From backups to virtualization, find essential resources to enhance your sysadmin journey.
 * [awesome-jxa](https://github.com/vvscode/awesome-jxa) ⭐ 5 | 🐛 0 | 📅 2024-11-10 - Curated list of materials about JXA (JS for automation).
 * [awesome-automation-for-knowledge-work](https://github.com/matuteiglesias/awesome-automation-for-knowledge-work) ⭐ 1 | 🐛 0 | 📅 2026-11-26 - Patterns, case studies, capabilities, and tools for automating knowledge work.
@@ -2546,7 +2522,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Avalonia Topic Lists
 
-* [dotnetguide](https://github.com/ysgstudyhards/dotnetguide) ⭐ 11,179 | 🐛 13 | 🌐 C# | 📅 2026-11-30 - 🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。.
+* [dotnetguide](https://github.com/ysgstudyhards/dotnetguide) ⭐ 11,180 | 🐛 13 | 🌐 C# | 📅 2026-11-30 - 🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。.
 
 ### AwesomeWM Topic Lists
 
@@ -2554,19 +2530,18 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Amazon Web Services Topic Lists
 
-* [awesome-aws](https://github.com/donnemartin/awesome-aws) ⭐ 14,200 | 🐛 109 | 🌐 Python | 📅 2024-03-12 - A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources. Featuring the Fiery Meter of AWSome.
+* [awesome-aws](https://github.com/donnemartin/awesome-aws) ⭐ 14,202 | 🐛 110 | 🌐 Python | 📅 2024-03-12 - A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources. Featuring the Fiery Meter of AWSome.
 * [awesome-ecs](https://github.com/nathanpeck/awesome-ecs) ⭐ 2,899 | 🐛 6 | 📅 2024-03-15 - A curated list of awesome ECS guides, development tools, and resources.
 * [awesome-cloud-security](https://github.com/4ndersonLin/awesome-cloud-security) ⭐ 2,530 | 🐛 30 | 📅 2026-03-17 - 🛡️ Awesome Cloud Security Resources ⚔️.
-* [awesome-cdk](https://github.com/kalaiser/awesome-cdk) ⭐ 2,125 | 🐛 10 | 📅 2024-03-12 - A collection of awesome things related to the AWS Cloud Development Kit (CDK).
+* [awesome-cdk](https://github.com/kalaiser/awesome-cdk) ⭐ 2,126 | 🐛 10 | 📅 2024-03-12 - A collection of awesome things related to the AWS Cloud Development Kit (CDK).
 * [awesome-aws-security](https://github.com/jassics/awesome-aws-security) ⭐ 1,623 | 🐛 16 | 📅 2026-09-14 - Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security.
-* [awesome-aws-certifications](https://github.com/ptcodes/awesome-aws-certifications) ⭐ 712 | 🐛 6 | 📅 2026-11-16 - ☁️ A curated list of AWS certification materials: videos courses, practice exams, prep tips, etc.
+* [awesome-aws-certifications](https://github.com/ptcodes/awesome-aws-certifications) ⭐ 713 | 🐛 7 | 📅 2026-11-16 - ☁️ A curated list of AWS certification materials: videos courses, practice exams, prep tips, etc.
 * [awesome-cloud-security](https://github.com/Funkmyster/awesome-cloud-security) ⭐ 681 | 🐛 5 | 📅 2025-05-20 - A curated list of awesome cloud security blogs, podcasts, standards, projects, and examples.
 * [awesome-cloudformation](https://github.com/aws-cloudformation/awesome-cloudformation) ⭐ 623 | 🐛 6 | 📅 2024-07-23 - A curated list of resources and projects for working with AWS CloudFormation.
 * [AWS-Guide](https://github.com/mikeroyal/AWS-Guide) ⭐ 559 | 🐛 0 | 🌐 Java | 📅 2024-01-04 - Amazon Web Services (AWS) Guide. Learn all about Amazon Web Services Tools, Services, and Certifications.
 * [awesome-sec-s3](https://github.com/mxm0z/awesome-sec-s3) ⭐ 439 | 🐛 0 | 📅 2025-12-30 - A collection of awesome AWS S3 tools that collects and enumerates exposed S3 buckets.
 * [awesome-eks](https://github.com/realvz/awesome-eks) ⭐ 341 | 🐛 12 | 🌐 HTML | 📅 2026-04-26 - A curated list of awesome tools for Amazon EKS 🌊.
 * [awesome-aws-amplify-ja](https://github.com/aws-amplify-jp/awesome-aws-amplify-ja) ⭐ 162 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-22 - 日本語で書かれているAWS Amplifyのツール、チュートリアル、記事などのリンク集.
-* [awesome-studio-lab-jp](https://github.com/aws-sagemaker-jp/awesome-studio-lab-jp) ⭐ 99 | 🐛 1 | 📅 2024-05-15 - SageMaker Studio Labの教材を紹介するリポジトリ。.
 * [awesome-of-awesomes](https://github.com/AdyKalra/awesome-of-awesomes) ⭐ 56 | 🐛 5 | 📅 2024-09-08 - Collection of best of everything and Best Practices in the tech world - aws, azure, googlecloud, machinelearning, web, mobile, backend, books/blogs/reusablerepos, recruitment/books, engineering/devops/ops ,architecture ,bestpractices ,personalbranding ,leadership ,techvision ,codingpractices.
 * [awesome-opensearch](https://github.com/bigdataboutique/awesome-opensearch) ⭐ 55 | 🐛 2 | 📅 2026-01-04 - A curated list of links and resources for OpenSearch. Maintained by the folks @ BigData Boutique (makers of Pulse AI SRE for OpenSearch).
 * [awesome-aws-research](https://github.com/randyridgley/awesome-aws-research) ⭐ 45 | 🐛 0 | 📅 2021-10-12 - A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources for Academic Researchers new to AWS.
@@ -2578,9 +2553,9 @@ Last generated: 2026-12-01, 9458 lists.
 ### Azure Topic Lists
 
 * [awesome-azure-architecture](https://github.com/lukemurraynz/awesome-azure-architecture) ⭐ 1,739 | 🐛 3 | 📅 2026-11-05 - AWESOME-Azure-Architecture -.
-* [awesome-azure-policy](https://github.com/globalbao/awesome-azure-policy) ⭐ 553 | 🐛 0 | 📅 2026-11-10 - A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon.
+* [awesome-azure-policy](https://github.com/globalbao/awesome-azure-policy) ⭐ 554 | 🐛 1 | 📅 2026-11-10 - A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Policy - by @JesseLoudon.
 * [awesome-azure](https://github.com/kristofferandreasen/awesome-azure) ⭐ 458 | 🐛 8 | 🌐 PowerShell | 📅 2023-02-02 - A Curated List of Azure Resources. The list provides you with enough resources to get a full overview of the services in Azure and get started with cloud computing.
-* [AWESOME-Azure-Bicep](https://github.com/ElYusubov/AWESOME-Azure-Bicep) ⭐ 446 | 🐛 5 | 📅 2026-11-17 - A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Bicep - by @ElYusubov, @johnlokerse and @lukemurraynz.
+* [AWESOME-Azure-Bicep](https://github.com/ElYusubov/AWESOME-Azure-Bicep) ⭐ 446 | 🐛 5 | 📅 2026-12-02 - A curated list of blogs, videos, tutorials, code, tools, scripts, and anything useful to help you learn Azure Bicep - by @ElYusubov, @johnlokerse and @lukemurraynz.
 * [awesome-azure-iot](https://github.com/formulahendry/awesome-azure-iot) ⭐ 146 | 🐛 0 | 📅 2018-05-15 - A curated list of awesome Azure Internet of Things projects and resources.
 * [awesome-azure-databricks](https://github.com/tfayyaz/awesome-azure-databricks) ⭐ 20 | 🐛 4 | 📅 2021-12-21 - Awesome content all about Azure Databricks.
 * [alz-catalogue](https://github.com/oliverlabs/alz-catalogue) ⭐ 16 | 🐛 0 | 📅 2025-05-01 - This repository contains a list of various service-specific Azure Landing Zone implementation options.
@@ -2595,10 +2570,10 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Back end Topic Lists
 
-* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,153 | 🐛 35 | 📅 2026-01-04 - The Patterns of Scalable, Reliable, and Performant Large-Scale Systems.
-* [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) ⭐ 43,685 | 🐛 25 | 🌐 Java | 📅 2026-11-01 - Learn System Design concepts and prepare for interviews using free resources.
-* [backend-cheats](https://github.com/cheatsnake/backend-cheats) ⭐ 5,299 | 🐛 4 | 📅 2025-02-02 - 📃 White paper for Backend developers.
-* [awesome-backend](https://github.com/zhashkevych/awesome-backend) ⭐ 3,504 | 🐛 14 | 📅 2026-04-17 - 🚀 A curated and opinionated list of resources (English & Russian) for Backend developers | Структурированный список ресурсов для изучения Backend разработки.
+* [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) ⭐ 76,179 | 🐛 35 | 📅 2026-01-04 - The Patterns of Scalable, Reliable, and Performant Large-Scale Systems.
+* [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) ⭐ 43,704 | 🐛 25 | 🌐 Java | 📅 2026-11-01 - Learn System Design concepts and prepare for interviews using free resources.
+* [backend-cheats](https://github.com/cheatsnake/backend-cheats) ⭐ 5,302 | 🐛 4 | 📅 2025-02-02 - 📃 White paper for Backend developers.
+* [awesome-backend](https://github.com/zhashkevych/awesome-backend) ⭐ 3,505 | 🐛 14 | 📅 2026-04-17 - 🚀 A curated and opinionated list of resources (English & Russian) for Backend developers | Структурированный список ресурсов для изучения Backend разработки.
 * [roadmap-java-sng](https://github.com/borymskyi/roadmap-java-sng) ⭐ 195 | 🐛 4 | 📅 2026-03-23 - 🚀Структурированный список ресурсов для изучения Java.
 * [awesome-web-you-should-know](https://github.com/freyhill/awesome-web-you-should-know) ⭐ 166 | 🐛 4 | 📅 2022-03-06 - 🌎awesome web you should know.
 * [awesome\_dart\_frog](https://github.com/dart-frog-dev/awesome_dart_frog) ⭐ 132 | 🐛 0 | 📅 2026-02-08 - An awesome repo with Dart Frog articles, tutorials, plugins, and more!
@@ -2614,7 +2589,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [awesome-terminals](https://github.com/cdleon/awesome-terminals) ⭐ 3,069 | 🐛 77 | 📅 2026-10-19 - Terminal Emulators.
 * [awesome-git-hooks](https://github.com/aitemr/awesome-git-hooks) ⭐ 988 | 🐛 5 | 🌐 Shell | 📅 2026-01-19 - 😎 A collection of awesome Git Hooks.
-* [awesome-for-oneliner](https://github.com/sheepla/awesome-for-oneliner) ⭐ 159 | 🐛 0 | 📅 2024-08-18 - 🐚 A list of useful commands in the Unix shell one liner.
+* [awesome-for-oneliner](https://github.com/sheepla/awesome-for-oneliner) ⭐ 160 | 🐛 0 | 📅 2024-08-18 - 🐚 A list of useful commands in the Unix shell one liner.
 * [ScriptKiddy](https://github.com/ohidurbappy/ScriptKiddy) ⭐ 59 | 🐛 1 | 🌐 Python | 📅 2026-08-11 - 💻Scripts that will make you feel WOW 😍.
 * [tech-resources](https://github.com/andou/tech-resources) ⭐ 44 | 🐛 2 | 📅 2023-01-03 - 🔧 A list of useful resources for tech enthusiasts.
 * [fucking-awesome-shell](https://github.com/correia-jpv/fucking-awesome-shell) ⭐ 30 | 🐛 1 | 📅 2026-11-16 - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. With repository stars⭐ and forks🍴.
@@ -2623,16 +2598,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Binance Topic Lists
 
-* [awesome-crypto](https://github.com/itgoyo/awesome-crypto) ⭐ 1,111 | 🐛 32 | 📅 2026-10-30 - 币圈导航虚拟加密货币资源大全，手动整理的全网最全虚拟货币学习资料，涵盖了中心化交易所（如欧易OKX、币安Binance、Gate.io）、NFT市场、DeFi工具、加密钱包、巨鲸追踪和数据分析等，帮助用户轻松导航加密货币世界。涉及币圈导航、虚拟货币、交易所返佣、Web3.0等内容本指南将持续更新，力求保持最新、最全面的币圈信息，币圈导航祝各位早点财务自由。👉 [www.0xnav.com](http://www.0xnav.com).
+* [awesome-crypto](https://github.com/itgoyo/awesome-crypto) ⭐ 1,112 | 🐛 32 | 📅 2026-10-30 - 币圈导航虚拟加密货币资源大全，手动整理的全网最全虚拟货币学习资料，涵盖了中心化交易所（如欧易OKX、币安Binance、Gate.io）、NFT市场、DeFi工具、加密钱包、巨鲸追踪和数据分析等，帮助用户轻松导航加密货币世界。涉及币圈导航、虚拟货币、交易所返佣、Web3.0等内容本指南将持续更新，力求保持最新、最全面的币圈信息，币圈导航祝各位早点财务自由。👉 [www.0xnav.com](http://www.0xnav.com).
 * [awesome-crypto](https://github.com/fundgao/awesome-crypto) ⭐ 34 | 🐛 2 | 🌐 Rust | 📅 2026-03-08 - 基于starknet空投资格，现创建一个世界级项目，用于领取后面项目的空投资格。Based on the starknet air investment qualification, a world-class project is now created to receive the air investment qualification for subsequent projects.
 * [awesome-crypto](https://github.com/okay456okay/awesome-crypto) ⭐ 22 | 🐛 0 | 📅 2025-09-24 - 加密货币（币圈）资源大全，从入门到进阶，求精不求多，持续更新.
 
 ### Bioinformatics Topic Lists
 
-* [Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) ⭐ 4,384 | 🐛 66 | 📅 2026-09-27 - A curated list of awesome Bioinformatics libraries and software.
-* [awesome-single-cell](https://github.com/seandavi/awesome-single-cell) ⭐ 3,899 | 🐛 9 | 📅 2026-12-01 - Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.
-* [awesome-cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) ⭐ 900 | 🐛 36 | 📅 2024-03-15 - A curated list of Cheminformatics libraries and software.
-* [awesome-bioie](https://github.com/caufieldjh/awesome-bioie) ⭐ 477 | 🐛 8 | 📅 2026-05-26 - 🧫 A curated list of resources relevant to doing Biomedical Information Extraction (including BioNLP).
+* [Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) ⭐ 4,384 | 🐛 67 | 📅 2026-09-27 - A curated list of awesome Bioinformatics libraries and software.
+* [awesome-single-cell](https://github.com/seandavi/awesome-single-cell) ⭐ 3,898 | 🐛 8 | 📅 2026-12-01 - Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.
+* [awesome-cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) ⭐ 899 | 🐛 34 | 📅 2026-12-02 - A curated list of Cheminformatics libraries and software.
+* [awesome-bioie](https://github.com/caufieldjh/awesome-bioie) ⭐ 478 | 🐛 8 | 📅 2026-05-26 - 🧫 A curated list of resources relevant to doing Biomedical Information Extraction (including BioNLP).
 * [awesome-cancer-variant-resources](https://github.com/seandavi/awesome-cancer-variant-resources) ⭐ 344 | 🐛 2 | 📅 2026-10-24 - A community-maintained repository of cancer clinical knowledge bases and databases focused on cancer variants.
 * [Awesome-Biomolecule-Language-Cross-Modeling](https://github.com/QizhiPei/Awesome-Biomolecule-Language-Cross-Modeling) ⭐ 263 | 🐛 1 | 📅 2026-03-05 - Awesome-Biomolecule-Language-Cross-Modeling: a curated list of resources for paper "Leveraging Biomolecule and Natural Language through Multi-Modal Learning: A Survey".
 * [awesome-small-molecule-ml](https://github.com/benb111/awesome-small-molecule-ml) ⭐ 245 | 🐛 5 | 📅 2023-11-25 - A curated list of resources for machine learning for small-molecule drug discovery.
@@ -2651,12 +2626,12 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-molecular-modeling-and-drug-discovery](https://github.com/wudangt/awesome-molecular-modeling-and-drug-discovery) ⭐ 11 | 🐛 3 | 📅 2022-07-21 - A curated list of awesome Molecular Modeling And Drug Discovery 🔥.
 * [awesome-idr-prediction](https://github.com/maybebio/awesome-idr-prediction) ⭐ 7 | 🐛 0 | 📅 2025-12-12 - Curated Labs, Tools for Protein Intrinsic Disorder (IDR) prediction.
 * [awesome-bioinfo-tools](https://github.com/RipollJ/awesome-bioinfo-tools) ⭐ 5 | 🐛 0 | 📅 2020-05-06 - A curated list of awesome Bioinformatics tools.
-* [awesome-llm-biomedicine](https://github.com/infonality/awesome-llm-biomedicine) ⭐ 1 | 🐛 3 | 📅 2026-11-19 - A curated list of large language models, datasets, tools, and benchmarks for biomedical and clinical applications.
+* [awesome-llm-biomedicine](https://github.com/infonality/awesome-llm-biomedicine) ⭐ 1 | 🐛 4 | 📅 2026-12-02 - A curated list of large language models, datasets, tools, and benchmarks for biomedical and clinical applications.
 
 ### Bitcoin Topic Lists
 
-* [awesome-coins](https://github.com/Zheaoli/awesome-coins) ⭐ 4,126 | 🐛 22 | 📅 2023-07-20 - ₿ A guide (for humans!) to cryto-currencies and their algos.
-* [ultimate-defi-research-base](https://github.com/OffcierCia/ultimate-defi-research-base) ⭐ 2,244 | 🐛 3 | 📅 2026-03-14 - Here we collect and discuss the best DeFI & Blockchain researches and tools. Feel free to DM me on Twitter or open pool request.
+* [awesome-coins](https://github.com/Zheaoli/awesome-coins) ⭐ 4,129 | 🐛 22 | 📅 2023-07-20 - ₿ A guide (for humans!) to cryto-currencies and their algos.
+* [ultimate-defi-research-base](https://github.com/OffcierCia/ultimate-defi-research-base) ⭐ 2,243 | 🐛 3 | 📅 2026-03-14 - Here we collect and discuss the best DeFI & Blockchain researches and tools. Feel free to DM me on Twitter or open pool request.
 * [On-Chain-Investigations-Tools-List](https://github.com/OffcierCia/On-Chain-Investigations-Tools-List) ⭐ 1,994 | 🐛 26 | 📅 2026-06-03 - Here we discuss how one can investigate crypto hacks and security incidents, and collect all the possible tools and manuals! PRs are welcome! If any tool is missing - please open PR!
 * [web3](https://github.com/life-itself/web3) ⭐ 1,945 | 🐛 38 | 🌐 HTML | 📅 2026-08-07 - Making sense of web3 & crypto. Introduction to key concepts and ideas. Rigorous, constructive analysis of key claims pro and con. A look at the deeper hopes and aspirations.
 * [awesome-cryptoeconomics](https://github.com/jpantunes/awesome-cryptoeconomics) ⭐ 1,772 | 🐛 3 | 📅 2024-06-17 - An awesome curated list of Cryptoeconomic research and learning materials.
@@ -2683,7 +2658,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-runes](https://github.com/scrypt-inc/awesome-runes) ⭐ 11 | 🐛 0 | 📅 2024-04-25 - A curated list of awesome things related to #runes ecosystem on #bitcoin.
 * [awesome-runes](https://github.com/jade98-io/awesome-runes) ⭐ 7 | 🐛 0 | 📅 2024-04-20 - A curated list of #runes ecosystem on #bitcoin.
 * [awesome-conflux](https://github.com/jnoodle/awesome-conflux) ⭐ 6 | 🐛 0 | 📅 2020-11-19 - ⚡️ Awesome Conflux Chain Resources 收集 Conflux 公链相关资源，欢迎贡献.
-* [awesome-ark-protocol](https://github.com/aljazceru/awesome-ark-protocol) ⭐ 4 | 🐛 1 | 📅 2026-12-01 - A curated list of Ark protocol resources, libraries, tools and applications.
+* [awesome-ark-protocol](https://github.com/aljazceru/awesome-ark-protocol) ⭐ 4 | 🐛 0 | 📅 2026-12-02 - A curated list of Ark protocol resources, libraries, tools and applications.
 * [awesome-bitcloud-btdx](https://github.com/LIMXTEC/awesome-bitcloud-btdx) ⭐ 3 | 🐛 0 | 📅 2020-01-21 - A collection of awesome Bitcloud BTDX resources.
 * [awesome-txstreet](https://github.com/roman2k/awesome-txstreet) ⭐ 3 | 🐛 0 | 📅 2024-06-04 - Awesome list for TxStreet.
 * [awesome-bitcoin-layer2](https://github.com/tylev/awesome-bitcoin-layer2) ⭐ 2 | 🐛 1 | 📅 2020-02-19 - 🎇A curated list of projects, info, resources, apps and libraries for Bitcoin Layer 2.
@@ -2701,37 +2676,37 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Blockchain Topic Lists
 
-* [DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map) ⭐ 10,901 | 🐛 22 | 🌐 Python | 📅 2026-11-03 - DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references!
-* [awesome-blockchains](https://github.com/openblockchains/awesome-blockchains) ⭐ 3,780 | 🐛 7 | 🌐 Ruby | 📅 2023-02-10 - A collection about awesome blockchains - open distributed public databases w/ crypto hashes incl. git ;-). Blockchains are the new tulips :tulip::tulip::tulip:. Distributed is the new centralized.
-* [awesome-blockchain](https://github.com/yjjnls/awesome-blockchain) ⭐ 3,646 | 🐛 5 | 🌐 Go | 📅 2026-11-23 - ⚡️Curated list of resources for the development and applications of blockchain.
+* [DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map) ⭐ 10,903 | 🐛 22 | 🌐 Python | 📅 2026-11-03 - DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references!
+* [awesome-blockchains](https://github.com/openblockchains/awesome-blockchains) ⭐ 3,779 | 🐛 7 | 🌐 Ruby | 📅 2023-02-10 - A collection about awesome blockchains - open distributed public databases w/ crypto hashes incl. git ;-). Blockchains are the new tulips :tulip::tulip::tulip:. Distributed is the new centralized.
+* [awesome-blockchain](https://github.com/yjjnls/awesome-blockchain) ⭐ 3,647 | 🐛 5 | 🌐 Go | 📅 2026-11-23 - ⚡️Curated list of resources for the development and applications of blockchain.
 * [Crypto-OpSec-SelfGuard-RoadMap](https://github.com/OffcierCia/Crypto-OpSec-SelfGuard-RoadMap) ⭐ 1,905 | 🐛 3 | 📅 2026-08-16 - Here we collect and discuss the best DeFi, Blockchain and crypto-related OpSec researches and data terminals - contributions are welcome.
 * [awesome-decentralized-finance](https://github.com/ong/awesome-decentralized-finance) ⭐ 1,671 | 🐛 89 | 📅 2026-01-14 - A curated list of awesome decentralized finance projects.
 * [web3-awesome](https://github.com/fltenwall/web3-awesome) ⭐ 1,419 | 🐛 6 | 🌐 HTML | 📅 2024-11-01 - Web3百科全书👏🏻 打造 web3 全球第一中文资源.
-* [awesome-cs-cloudnative-blockchain](https://github.com/cubxxw/awesome-cs-cloudnative-blockchain) ⭐ 1,374 | 🐛 0 | 🌐 HTML | 📅 2026-11-27 - 📚 菜鸟成长手册🚀 CS系列 、云原生系列、区块链系列、web3系列🔥、Golang系列💡.
+* [awesome-cs-cloudnative-blockchain](https://github.com/cubxxw/awesome-cs-cloudnative-blockchain) ⭐ 1,375 | 🐛 0 | 🌐 HTML | 📅 2026-11-27 - 📚 菜鸟成长手册🚀 CS系列 、云原生系列、区块链系列、web3系列🔥、Golang系列💡.
 * [awesome-blockchain-ai](https://github.com/steven2358/awesome-blockchain-ai) ⭐ 1,161 | 🐛 41 | 📅 2026-02-06 - A curated list of Blockchain projects for Artificial Intelligence and Machine Learning.
 * [awesome-blockchain](https://github.com/bitmasterv/awesome-blockchain) ⭐ 1,078 | 🐛 4 | 📅 2018-12-14 - 区块链白皮书、书籍、交易所、币种、自媒体等资源汇总 💯.
-* [awesome-account-abstraction](https://github.com/4337Mafia/awesome-account-abstraction) ⭐ 1,024 | 🐛 879 | 📅 2026-06-09 - 📖 A curated list of resources dedicated to Account Abstraction (EIP-4337).
-* [awesome-list-rpc-nodes-providers](https://github.com/arddluma/awesome-list-rpc-nodes-providers) ⭐ 917 | 🐛 1,372 | 📅 2025-08-28 - A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche, KuCoin, Fuse, Harmony, Tezos, IoTeX, Arbitrum, Optimism and more :).
-* [awesome-web3](https://github.com/ahmet/awesome-web3) ⭐ 906 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-30 - A curated list of awesome Web3 resources, libraries, tools and more.
-* [awesome-internet-computer](https://github.com/dfinity/awesome-internet-computer) ⭐ 900 | 🐛 2 | 📅 2026-11-13 - A curated list of awesome projects and resources relating to the Internet Computer Protocol.
+* [awesome-account-abstraction](https://github.com/4337Mafia/awesome-account-abstraction) ⭐ 1,024 | 🐛 880 | 📅 2026-06-09 - 📖 A curated list of resources dedicated to Account Abstraction (EIP-4337).
+* [awesome-list-rpc-nodes-providers](https://github.com/arddluma/awesome-list-rpc-nodes-providers) ⭐ 917 | 🐛 1,373 | 📅 2025-08-28 - A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche, KuCoin, Fuse, Harmony, Tezos, IoTeX, Arbitrum, Optimism and more :).
+* [awesome-web3](https://github.com/ahmet/awesome-web3) ⭐ 906 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-30 - A curated list of awesome Web3 resources, libraries, tools and more.
+* [awesome-internet-computer](https://github.com/dfinity/awesome-internet-computer) ⭐ 901 | 🐛 2 | 📅 2026-11-13 - A curated list of awesome projects and resources relating to the Internet Computer Protocol.
 * [awesome-blockchain](https://github.com/imbaniac/awesome-blockchain) ⭐ 895 | 🐛 20 | 📅 2024-04-02 - Curated list of blockchain services and exchanges 🔥🏦🔥🏦🔥🏦🔥.
 * [awesome-substrate](https://github.com/polkadot-developers/awesome-substrate) ⭐ 774 | 🐛 20 | 📅 2024-04-20 - A curated list of awesome projects and resources related to the Substrate blockchain development framework.
 * [awesome-openzeppelin](https://github.com/OpenZeppelin/awesome-openzeppelin) ⭐ 764 | 🐛 4 | 📅 2023-02-08 - Blockchain educational resources curated by the OpenZeppelin team.
 * [awesome-non-financial-blockchain](https://github.com/machinomy/awesome-non-financial-blockchain) ⭐ 675 | 🐛 2 | 📅 2020-10-12 - Curated list of projects that build non-financial applications of blockchain.
-* [awesome-cosmos](https://github.com/cosmos/awesome-cosmos) ⭐ 600 | 🐛 11 | 📅 2026-04-13 - Collection of Cosmos related resources.
+* [awesome-cosmos](https://github.com/cosmos/awesome-cosmos) ⭐ 600 | 🐛 12 | 📅 2026-04-13 - Collection of Cosmos related resources.
 * [awesome-cryptokitties-bubble](https://github.com/cryptocopycats/awesome-cryptokitties-bubble) ⭐ 523 | 🐛 0 | 🌐 Ruby | 📅 2021-04-21 - Awesome CryptoKitties Bubble (Anno 2017) - Yes, Cute Little Cartoon Cats on the Blockchain! - Digital collectibles secured on a distributed public database w/ crypto hashes. Learn by Example from the Real World - Buy! Sell! Hodl! Sire!
 * [awesome-zero-knowledge](https://github.com/odradev/awesome-zero-knowledge) ⭐ 364 | 🐛 4 | 📅 2025-09-02 - A curated list of Zero Knowledge links, mostly focusing on blockchain.
 * [awesome-audits-checklists](https://github.com/tradmod/awesome-audits-checklists) ⭐ 336 | 🐛 1 | 📅 2026-02-04 - A curated list of smart contracts security audits checklists and resources.
 * [awesome-layer-2](https://github.com/Awesome-Layer-2/awesome-layer-2) ⭐ 335 | 🐛 4 | 📅 2020-09-05 - All the layer 2 projects.
 * [awesome-supply-chain](https://github.com/Funkmyster/awesome-supply-chain) ⭐ 303 | 🐛 13 | 📅 2023-10-28 - A curated list of awesome supply chain blogs, podcasts, standards, projects, and examples.
 * [Library-of-Ethereum](https://github.com/ArpitIngle/Library-of-Ethereum) ⭐ 276 | 🐛 4 | 📅 2023-12-26 - Curated Collection of Ethereum Ecosystem Resources.
-* [awesome-finance-mcp](https://github.com/blockrunai/awesome-finance-mcp) ⭐ 271 | 🐛 13 | 📅 2026-11-28 - A curated list of MCP servers for AI finance agents.
+* [awesome-finance-mcp](https://github.com/blockrunai/awesome-finance-mcp) ⭐ 272 | 🐛 15 | 📅 2026-11-28 - A curated list of MCP servers for AI finance agents.
 * [awesome-dapps](https://github.com/jasonwalsh/awesome-dapps) ⭐ 251 | 🐛 8 | 📅 2023-04-25 - A curated list of awesome decentralized applications / resources.
 * [awesome-web3.0](https://github.com/surajondev/awesome-web3.0) ⭐ 249 | 🐛 12 | 🌐 MDX | 📅 2026-04-13 - A collection of awesome resources to learn Web 3.0🚀.
 * [awesome-evm-security](https://github.com/kareniel/awesome-evm-security) ⭐ 198 | 🐛 1 | 📅 2022-06-06 - 🕶 A high-level overview of the EVM security ecosystem.
-* [awesome-stellar](https://github.com/stellar/awesome-stellar) ⭐ 193 | 🐛 17 | 📅 2026-02-23 - 👨‍🚀 A curated list of Stellar applications, blog posts, educational resources, tools, and more.
+* [awesome-stellar](https://github.com/stellar/awesome-stellar) ⭐ 193 | 🐛 18 | 📅 2026-02-23 - 👨‍🚀 A curated list of Stellar applications, blog posts, educational resources, tools, and more.
 * [awesome-desci](https://github.com/DeSciWorldDAO/awesome-desci) ⭐ 128 | 🐛 1 | 📅 2026-05-22 - A curated list of awesome DeSci resources, projects, events, articles and more.
-* [awesome-depin](https://github.com/iotexproject/awesome-depin) ⭐ 126 | 🐛 12 | 📅 2026-10-21 - A curated list of all DePIN research, projects and resources.
+* [awesome-depin](https://github.com/iotexproject/awesome-depin) ⭐ 126 | 🐛 13 | 📅 2026-10-21 - A curated list of all DePIN research, projects and resources.
 * [awesome-blockchain](https://github.com/hitripod/awesome-blockchain) ⭐ 120 | 🐛 5 | 📅 2023-03-31 - Curated list of blockchain, Awesome Awesomeness.
 * [awesome-reth](https://github.com/jmcph4/awesome-reth) ⭐ 119 | 🐛 1 | 📅 2025-04-02 - A list of awesome Reth-related resources.
 * [awesome-eip-7702](https://github.com/fireblocks-labs/awesome-eip-7702) ⭐ 105 | 🐛 4 | 📅 2025-09-28 - A curated list of content related to EIP-7702 account abstraction.
@@ -2749,7 +2724,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-parallel-blockchain](https://github.com/hsyodyssey/awesome-parallel-blockchain) ⭐ 39 | 🐛 0 | 📅 2024-01-30 - Research Collection about Parallel, Concurrent, and High-Performance Blockchain/Blockchain VMs.
 * [awesome-web3-rug-check](https://github.com/LSRFinance/awesome-web3-rug-check) ⭐ 37 | 🐛 9 | 📅 2023-10-19 - Curated list of rug checkers, token security scanners, contract vulnerability audit tools, etc.
 * [awesome-smart-contracts](https://github.com/transmute-industries/awesome-smart-contracts) ⭐ 36 | 🐛 1 | 📅 2017-07-29 - Awesome Ethereum Projects List.
-* [awesome-bitshares](https://github.com/bitshares/awesome-bitshares) ⭐ 35 | 🐛 10 | 📅 2026-11-20 - A curated list of awesome resources for the BitShares Blockchain.
+* [awesome-bitshares](https://github.com/bitshares/awesome-bitshares) ⭐ 35 | 🐛 10 | 📅 2026-12-02 - A curated list of awesome resources for the BitShares Blockchain.
 * [apprenticeship](https://github.com/WenyanLiu/apprenticeship) ⭐ 33 | 🐛 1 | 📅 2022-05-19 - A notebook of awesome privacy protection,federated learning, fairness and blockchain research materials.
 * [awesome-women-web3](https://github.com/thehapadev/awesome-women-web3) ⭐ 33 | 🐛 1 | 📅 2024-05-17 - A community list of women in web3 developers, advocates, and CTOs to inspire the next generation of incoming devs.
 * [awesome-ark](https://github.com/Guppster/awesome-ark) ⭐ 32 | 🐛 0 | 📅 2018-11-10 - A curated list of Ark blockchain projects.
@@ -2760,14 +2735,14 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-web3](https://github.com/yosriady/awesome-web3) ⭐ 28 | 🐛 25 | 📅 2026-07-13 - A curated list of awesome Web3 tools, books, courses, and more. Launch and learn on web3 faster!
 * [awesome-sgx-blockchain](https://github.com/erayack/awesome-sgx-blockchain) ⭐ 26 | 🐛 0 | 📅 2023-06-30 - Awesome SGX and TEE on Blockchain Resources.
 * [awesome-blockchain](https://github.com/iNiKe/awesome-blockchain) ⭐ 25 | 🐛 0 | 📅 2018-01-03 - Awesome of Blockchain, ICO, ₿itcoin, Cryptocurrencies.
-* [developer-resources-hub](https://github.com/madhurimarawat/developer-resources-hub) ⭐ 24 | 🐛 2 | 📅 2026-11-29 - A comprehensive collection of valuable resources for developers, covering job preparation, programming, frontend, backend, IoT, databases, and more.
+* [developer-resources-hub](https://github.com/madhurimarawat/developer-resources-hub) ⭐ 24 | 🐛 0 | 📅 2026-12-02 - A comprehensive collection of valuable resources for developers, covering job preparation, programming, frontend, backend, IoT, databases, and more.
 * [Awesome-CryptoNote](https://github.com/Lithe-Project/Awesome-CryptoNote) ⭐ 22 | 🐛 0 | 📅 2020-06-06 - A curated list of awesome CryptoNote open-source blockchains, resources, projects, and shiny other things related.
 * [awesome-hive](https://github.com/ecency/awesome-hive) ⭐ 21 | 🐛 4 | 📅 2026-10-26 - Awesome hive blockchain services, libraries, applications and resources.
 * [awesome\_eos](https://github.com/SheldonHH/awesome_eos) ⭐ 21 | 🐛 0 | 📅 2018-02-17 - General Catalog for EOS resources.
 * [Awesome-JAM](https://github.com/DrEverr/Awesome-JAM) ⭐ 18 | 🐛 0 | 📅 2026-09-25 - Awesome JAM - Curated list of JAM resources, tools, SDKs, tutorials, videos, and articles.
 * [awesome-web3-data](https://github.com/droodotfoo/awesome-web3-data) ⭐ 18 | 🐛 9 | 🌐 INI | 📅 2026-11-28 - Web3 data resources.
 * [awesome-blockchain](https://github.com/cyberFund/awesome-blockchain) ⭐ 16 | 🐛 3 | 📅 2017-05-15 - :page\_facing\_up: A curated list of blockchain projects.
-* [awesome-smart-contract-development](https://github.com/naszam/awesome-smart-contract-development) ⭐ 15 | 🐛 2 | 📅 2023-03-31 - :dark\_sunglasses: A curated list of awesome resources for ethereum smart contract development.
+* [awesome-smart-contract-development](https://github.com/naszam/awesome-smart-contract-development) ⭐ 16 | 🐛 2 | 📅 2023-03-31 - :dark\_sunglasses: A curated list of awesome resources for ethereum smart contract development.
 * [awesome-aeternity](https://github.com/aeternity/awesome-aeternity) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2024-08-12 - A curated list of resources for the æternity blockchain.
 * [awesome-digital-assets](https://github.com/larsulbricht/awesome-digital-assets) ⭐ 11 | 🐛 16 | 📅 2026-04-07 - Collection of high-quality resources on blockchain, tokenization, and DLT-based capital markets (EU-Focus).
 * [awesome-ethereum-dev](https://github.com/Shubham0850/awesome-ethereum-dev) ⭐ 10 | 🐛 0 | 📅 2023-05-04 - A curated list of resources for learning Ethereum development.
@@ -2819,7 +2794,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Bot Topic Lists
 
-* [discord-api-libs](https://github.com/apacheli/discord-api-libs) ⭐ 273 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-01 - List of open-source Discord API Libraries.
+* [discord-api-libs](https://github.com/apacheli/discord-api-libs) ⭐ 273 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-02 - List of open-source Discord API Libraries.
 * [awesome-telegram-bot](https://github.com/fwolf/awesome-telegram-bot) ⭐ 129 | 🐛 6 | 📅 2017-11-20 - Manual picked bot of Telegram.
 * [awesome-bot-telegram-indonesia](https://github.com/telegrambotindonesia/awesome-bot-telegram-indonesia) ⭐ 24 | 🐛 1 | 📅 2022-04-09 - Awesome Bot Telegram Indonesia.
 * [BotList](https://github.com/ShivangKakkar/BotList) ⭐ 20 | 🐛 0 | 📅 2025-06-10 -
@@ -2829,7 +2804,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Browser Automation Topic Lists
 
-* [untidetect-tools](https://github.com/thegp/untidetect-tools) ⭐ 2,087 | 🐛 19 | 📅 2026-10-07 - List of anti-detect and humanizing tools and browsers, including captcha solvers and sms-activation.
+* [untidetect-tools](https://github.com/thegp/untidetect-tools) ⭐ 2,090 | 🐛 19 | 📅 2026-10-07 - List of anti-detect and humanizing tools and browsers, including captcha solvers and sms-activation.
 * [awesome-jev](https://github.com/majiayu000/awesome-jev) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-11-03 - A curated list of Jev / TypeSafe System One projects, SDKs, tutorials, and evaluations. English and 简体中文.
 
 ### Browser Extension Topic Lists
@@ -2839,16 +2814,17 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Bug Bounty Topic Lists
 
-* [awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,587 | 🐛 31 | 🌐 Shell | 📅 2026-11-13 - A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more.
-* [awesome-bugbounty-tools](https://github.com/vavkamil/awesome-bugbounty-tools) ⭐ 6,515 | 🐛 2 | 📅 2026-12-01 - A curated list of various bug bounty tools.
+* [awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) ⭐ 11,597 | 🐛 32 | 🌐 Shell | 📅 2026-11-13 - A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more.
+* [awesome-bugbounty-tools](https://github.com/vavkamil/awesome-bugbounty-tools) ⭐ 6,516 | 🐛 2 | 📅 2026-12-01 - A curated list of various bug bounty tools.
 * [Awesome-Bugbounty-Writeups](https://github.com/devanshbatham/Awesome-Bugbounty-Writeups) ⭐ 6,209 | 🐛 13 | 🌐 Python | 📅 2023-08-06 - A curated list of bugbounty writeups (Bug type wise) , inspired from.
-* [WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) ⭐ 5,203 | 🐛 6 | 🌐 Ruby | 📅 2026-09-07 - ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting.
-* [awesome-vulnerable-apps](https://github.com/vavkamil/awesome-vulnerable-apps) ⭐ 1,515 | 🐛 2 | 📅 2026-10-14 - Awesome Vulnerable Applications.
-* [awesome-mcp-security](https://github.com/puliczek/awesome-mcp-security) ⭐ 754 | 🐛 4 | 📅 2026-12-01 - 🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️.
+* [WebHackersWeapons](https://github.com/hahwul/WebHackersWeapons) ⭐ 5,206 | 🐛 6 | 🌐 Ruby | 📅 2026-09-07 - ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting.
+* [awesome-vulnerable-apps](https://github.com/vavkamil/awesome-vulnerable-apps) ⭐ 1,516 | 🐛 2 | 📅 2026-10-14 - Awesome Vulnerable Applications.
+* [awesome-mcp-security](https://github.com/puliczek/awesome-mcp-security) ⭐ 754 | 🐛 9 | 📅 2026-12-01 - 🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️.
 * [awesome-cicd-attacks](https://github.com/TupleType/awesome-cicd-attacks) ⭐ 645 | 🐛 2 | 📅 2026-06-02 - Practical resources for offensive CI/CD security research. Curated the best resources I've seen since 2021.
-* [awesome-cybersec](https://github.com/dhotrey/awesome-cybersec) ⭐ 200 | 🐛 0 | 📅 2026-12-01 - A collection of awesome platforms, blogs, documents, books, resources and cool stuff about security.
+* [awesome-cybersec](https://github.com/dhotrey/awesome-cybersec) ⭐ 200 | 🐛 1 | 📅 2026-12-01 - A collection of awesome platforms, blogs, documents, books, resources and cool stuff about security.
 * [Awesome-HTTPRequestSmuggling](https://github.com/chenjj/Awesome-HTTPRequestSmuggling) ⭐ 129 | 🐛 0 | 📅 2022-09-06 - A curated list of awesome blogs and tools about HTTP request smuggling attacks. Feel free to contribute! 🍻.
 * [awesome-reference](https://github.com/agussetyar/awesome-reference) ⭐ 103 | 🐛 0 | 📅 2020-10-01 - Reference list of useful links to learn about programming, networking, hacking, cybersecurity, ctf, bounty bug write-up, and more.
+* [awesome-smartcontract-hacking](https://github.com/tamjid0x01/awesome-smartcontract-hacking) ⭐ 100 | 🐛 1 | 📅 2023-03-06 - Here we collect and discuss for Smart contract security & Blockchain researches and tools - contributions are welcome.
 * [awesome-security-repos](https://github.com/njmulsqb/awesome-security-repos) ⭐ 67 | 🐛 0 | 📅 2022-10-21 - Here's a list of cyber security related GitHub repos and tools that I believe are awesome and should be promoted and used.
 * [awesomebugbounty](https://github.com/whiteprime/awesomebugbounty) ⭐ 9 | 🐛 0 | 📅 2021-09-17 - Список источников, площадок, инструментов для Bug Bounty.
 
@@ -2858,8 +2834,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### C Topic Lists
 
-* [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 51,632 | 🐛 42 | 🌐 JavaScript | 📅 2026-12-01 - 🚀 Awesome list of open source applications for macOS.
-* [awesome-c](https://github.com/oz123/awesome-c) ⭐ 11,724 | 🐛 119 | 📅 2026-09-19 - A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-. projects out there.
+* [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 51,654 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-02 - 🚀 Awesome list of open source applications for macOS.
+* [awesome-c](https://github.com/oz123/awesome-c) ⭐ 11,727 | 🐛 119 | 📅 2026-09-19 - A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-. projects out there.
 * [awesome-quantdev-learn](https://github.com/0voice/awesome-quantdev-learn) ⭐ 1,238 | 🐛 3 | 📅 2025-07-04 - 本仓库面向所有对量化分析或开发感兴趣的量化交易从业者，提供系统性学习量化开发的技术路线，从数据获取、策略开发、回测系统到实盘部署。.
 * [awesome-n64-development](https://github.com/command-tab/awesome-n64-development) ⭐ 589 | 🐛 6 | 🌐 Python | 📅 2026-11-25 - A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more.
 * [awesome-voip](https://github.com/onmyway133/awesome-voip) ⭐ 346 | 🐛 4 | 📅 2026-11-06 - 🤙Learning VoIP, RTP, pjsip and SIP.
@@ -2885,50 +2861,50 @@ Last generated: 2026-12-01, 9458 lists.
 ### Chaos Engineering Topic Lists
 
 * [awesome-chaos-engineering](https://github.com/dastergon/awesome-chaos-engineering) ⭐ 6,708 | 🐛 79 | 📅 2023-12-28 - A curated list of Chaos Engineering resources.
-* [awesome-ai-sre](https://github.com/agamm/awesome-ai-sre) ⭐ 151 | 🐛 18 | 📅 2026-09-23 - A curated list of 100+ AI-powered tools, platforms, and resources for Site Reliability Engineering (SRE) — agents, incident management, observability, AIOps, chaos engineering, and more.
+* [awesome-ai-sre](https://github.com/agamm/awesome-ai-sre) ⭐ 153 | 🐛 18 | 📅 2026-09-23 - A curated list of 100+ AI-powered tools, platforms, and resources for Site Reliability Engineering (SRE) — agents, incident management, observability, AIOps, chaos engineering, and more.
 * [awesome-chaos-engineering](https://github.com/adriannovegil/awesome-chaos-engineering) ⭐ 48 | 🐛 1 | 🌐 Makefile | 📅 2026-10-17 - Awesome chaos engineering page.
 * [ai-chaos-awesome](https://github.com/sbalnojan/ai-chaos-awesome) ⭐ 6 | 🐛 3 | 📅 2025-08-27 - Awesome list for AI chaos engineering: experiments, evaluations, guardrails & observability for LLM/RAG.
 
 ### Chat Bot Topic Lists
 
-* [bots](https://github.com/hackerkid/bots) ⭐ 1,584 | 🐛 9 | 📅 2024-02-23 - :zap: Tools for building bots.
-* [awesome-ai-companion](https://github.com/DasterProkio/awesome-ai-companion) ⭐ 1,315 | 🐛 14 | 🌐 HTML | 📅 2026-11-30 - Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。.
+* [bots](https://github.com/hackerkid/bots) ⭐ 1,585 | 🐛 9 | 📅 2024-02-23 - :zap: Tools for building bots.
+* [awesome-ai-companion](https://github.com/DasterProkio/awesome-ai-companion) ⭐ 1,320 | 🐛 14 | 🌐 HTML | 📅 2026-12-01 - Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。.
 * [Awesome-AI-GPTs](https://github.com/EmbraceAGI/Awesome-AI-GPTs) ⭐ 1,211 | 🐛 2 | 📅 2026-08-25 - Awesome AI GPTs, OpenAI GPTs, GPT-4, ChatGPT, GPTs, Prompts, plugins, Prompts leaking.
 * [Awesome-GPTs](https://github.com/lxfater/Awesome-GPTs) ⭐ 1,155 | 🐛 1 | 📅 2023-11-21 - 1000+ GPTs and 10 categories. 80+ Leaked Prompt，Awesome，chatgpt，Ai，prompt.
-* [awesome-gpt](https://github.com/awesome-gptX/awesome-gpt) ⭐ 1,143 | 🐛 51 | 📅 2026-12-01 - 🏆 An awe-inspiring collection of resources, encompassing a wide range of tools, documents, resources, applications, and use cases related to ChatGPT.
+* [awesome-gpt](https://github.com/awesome-gptX/awesome-gpt) ⭐ 1,143 | 🐛 51 | 📅 2026-12-02 - 🏆 An awe-inspiring collection of resources, encompassing a wide range of tools, documents, resources, applications, and use cases related to ChatGPT.
 * [awesome-chatops](https://github.com/exAspArk/awesome-chatops) ⭐ 988 | 🐛 6 | 📅 2021-10-30 - :robot: A collection of awesome things about ChatOps – managing operations through a chat.
 * [awesome-ChatGPT-resource-zh](https://github.com/DeepTecher/awesome-ChatGPT-resource-zh) ⭐ 676 | 🐛 3 | 📅 2023-04-22 - 精选 OpenAI 的 \[ChatGPT]\( 资源清单, 跟随最新资源并添加中文相关Work.
-* [awesome-ai](https://github.com/hades217/awesome-ai) ⭐ 560 | 🐛 74 | 🌐 HTML | 📅 2026-12-01 - A curated list of artificial intelligence resources (Courses, Tools, App, Open Source Project).
+* [awesome-ai](https://github.com/hades217/awesome-ai) ⭐ 560 | 🐛 81 | 🌐 HTML | 📅 2026-12-02 - A curated list of artificial intelligence resources (Courses, Tools, App, Open Source Project).
 * [awesome-llm-projects](https://github.com/InfiniteAICreations/awesome-llm-projects) ⭐ 82 | 🐛 7 | 📅 2025-02-11 - 😎 A list of awesome projects related to LLM.
-* [awesome-ai-tools](https://github.com/tejasrsuthar/awesome-ai-tools) ⭐ 13 | 🐛 38 | 📅 2025-08-17 - AI Tools Knowledgebase.
+* [awesome-ai-tools](https://github.com/tejasrsuthar/awesome-ai-tools) ⭐ 13 | 🐛 40 | 📅 2025-08-17 - AI Tools Knowledgebase.
 * [awesome-chatbot](https://github.com/dalisoft/awesome-chatbot) ⭐ 6 | 🐛 0 | 📅 2026-10-24 - List of awesome AI Chat-bots.
 
 ### ChatGPT Topic Lists
 
-* [awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) ⭐ 21,397 | 🐛 131 | 🌐 Python | 📅 2025-06-23 - 🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated.
-* [awesome-prompts](https://github.com/ai-boost/awesome-prompts) ⭐ 9,357 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.
-* [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) ⭐ 8,202 | 🐛 167 | 📅 2025-10-15 - Curated list of awesome tools, demos, docs for ChatGPT and GPT-3.
-* [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,518 | 🐛 6 | 📅 2026-11-15 - 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI \[SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS].
-* [awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) ⭐ 4,820 | 🐛 8 | 📅 2023-05-03 - A list of totally open alternatives to ChatGPT.
+* [awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) ⭐ 21,400 | 🐛 130 | 🌐 Python | 📅 2025-06-23 - 🆓免费的 ChatGPT 镜像网站列表，持续更新。List of free ChatGPT mirror sites, continuously updated.
+* [awesome-prompts](https://github.com/ai-boost/awesome-prompts) ⭐ 9,373 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.
+* [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) ⭐ 8,203 | 🐛 166 | 📅 2025-10-15 - Curated list of awesome tools, demos, docs for ChatGPT and GPT-3.
+* [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,524 | 🐛 6 | 📅 2026-11-15 - 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI \[SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS].
+* [awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) ⭐ 4,821 | 🐛 8 | 📅 2023-05-03 - A list of totally open alternatives to ChatGPT.
 * [Awesome-ChatGPT](https://github.com/dalinvip/Awesome-ChatGPT) ⭐ 4,212 | 🐛 6 | 📅 2025-06-04 - ChatGPT资料汇总学习，持续更新.
-* [Awesome-LLM-Reasoning](https://github.com/atfortes/Awesome-LLM-Reasoning) ⭐ 3,717 | 🐛 33 | 📅 2026-04-20 - From Chain-of-Thought prompting to OpenAI o1 and DeepSeek-R1 🍓.
-* [awesome-llm-kg](https://github.com/rmanluo/awesome-llm-kg) ⭐ 2,618 | 🐛 5 | 📅 2025-05-02 - Awesome papers about unifying LLMs and KGs.
-* [awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) ⭐ 2,419 | 🐛 63 | 📅 2026-07-15 - 🧠 A curated list of awesome ChatGPT resources, including libraries, SDKs, APIs, and more. 🌟 Please consider supporting this project by giving it a star.
+* [Awesome-LLM-Reasoning](https://github.com/atfortes/Awesome-LLM-Reasoning) ⭐ 3,718 | 🐛 33 | 📅 2026-04-20 - From Chain-of-Thought prompting to OpenAI o1 and DeepSeek-R1 🍓.
+* [awesome-llm-kg](https://github.com/rmanluo/awesome-llm-kg) ⭐ 2,620 | 🐛 5 | 📅 2025-05-02 - Awesome papers about unifying LLMs and KGs.
+* [awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) ⭐ 2,419 | 🐛 64 | 📅 2026-07-15 - 🧠 A curated list of awesome ChatGPT resources, including libraries, SDKs, APIs, and more. 🌟 Please consider supporting this project by giving it a star.
 * [awesome-llm-powered-agent](https://github.com/hyp1231/awesome-llm-powered-agent) ⭐ 2,258 | 🐛 72 | 📅 2025-04-30 - Awesome things about LLM-powered agents. Papers / Repos / Blogs / .
-* [awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) ⭐ 2,098 | 🐛 554 | 📅 2026-06-10 - 🤖 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly.
+* [awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) ⭐ 2,099 | 🐛 553 | 📅 2026-06-10 - 🤖 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly.
 * [awesome-chatgpt](https://github.com/OpenMindClub/awesome-chatgpt) ⭐ 1,954 | 🐛 13 | 📅 2024-03-25 - ⚡ Everything about ChatGPT.
-* [awesome-gpt-prompt-engineering](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) ⭐ 1,651 | 🐛 32 | 🌐 Python | 📅 2026-02-23 - A curated list of awesome resources, tools, and other shiny things for LLM prompt engineering.
+* [awesome-gpt-prompt-engineering](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) ⭐ 1,652 | 🐛 32 | 🌐 Python | 📅 2026-02-23 - A curated list of awesome resources, tools, and other shiny things for LLM prompt engineering.
 * [awesome-gpts](https://github.com/taranjeet/awesome-gpts) ⭐ 1,379 | 🐛 5 | 📅 2024-04-21 - Collection of all the GPTs created by the community.
-* [awesome-transformer-nlp](https://github.com/cedrickchee/awesome-transformer-nlp) ⭐ 1,150 | 🐛 3 | 📅 2024-10-27 - A curated list of NLP resources focused on Transformer networks, attention mechanism, GPT, BERT, ChatGPT, LLMs, and transfer learning.
-* [awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) ⭐ 1,107 | 🐛 111 | 🌐 Python | 📅 2026-12-01 - A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More.
-* [awesome-chatgpt-dataset](https://github.com/voidful/awesome-chatgpt-dataset) ⭐ 773 | 🐛 1 | 🌐 Python | 📅 2026-10-27 - Unlock the Power of LLM: Explore These Datasets to Train Your Own ChatGPT!
-* [awesome-instruction-datasets](https://github.com/jianzhnie/awesome-instruction-datasets) ⭐ 754 | 🐛 2 | 📅 2026-06-17 - A collection of awesome-prompt-datasets, awesome-instruction-dataset, to train ChatLLM such as chatgpt 收录各种各样的指令数据集, 用于训练 ChatLLM 模型。.
+* [awesome-transformer-nlp](https://github.com/cedrickchee/awesome-transformer-nlp) ⭐ 1,151 | 🐛 3 | 📅 2024-10-27 - A curated list of NLP resources focused on Transformer networks, attention mechanism, GPT, BERT, ChatGPT, LLMs, and transfer learning.
+* [awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) ⭐ 1,114 | 🐛 126 | 🌐 Python | 📅 2026-12-02 - A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More.
+* [awesome-chatgpt-dataset](https://github.com/voidful/awesome-chatgpt-dataset) ⭐ 774 | 🐛 1 | 🌐 Python | 📅 2026-10-27 - Unlock the Power of LLM: Explore These Datasets to Train Your Own ChatGPT!
+* [awesome-instruction-datasets](https://github.com/jianzhnie/awesome-instruction-datasets) ⭐ 755 | 🐛 2 | 📅 2026-06-17 - A collection of awesome-prompt-datasets, awesome-instruction-dataset, to train ChatLLM such as chatgpt 收录各种各样的指令数据集, 用于训练 ChatLLM 模型。.
 * [awesome-chatgpt](https://github.com/eason-dev/awesome-chatgpt) ⭐ 733 | 🐛 19 | 📅 2024-04-06 - Curated list of ChatGPT related resource, tools, prompts, apps / ChatGPT 相關優質資源、工具、應用的精選清單。.
-* [Awesome-AGI](https://github.com/EmbraceAGI/Awesome-AGI) ⭐ 583 | 🐛 6 | 📅 2026-10-15 - A curated list of awesome AGI frameworks, software and resources.
+* [Awesome-AGI](https://github.com/EmbraceAGI/Awesome-AGI) ⭐ 583 | 🐛 7 | 📅 2026-10-15 - A curated list of awesome AGI frameworks, software and resources.
 * [awesome-chatgpt](https://github.com/saharmor/awesome-chatgpt) ⭐ 578 | 🐛 5 | 📅 2023-09-12 - Selected ChatGPT demos, tools, articles, and more ✨.
-* [Awesome\_Multimodel\_LLM](https://github.com/Atomic-man007/Awesome_Multimodel_LLM) ⭐ 379 | 🐛 4 | 📅 2026-11-08 - Awesome\_Multimodel is a curated GitHub repository that provides a comprehensive collection of resources for Multimodal Large Language Models (MLLM). It covers datasets, tuning techniques, in-context learning, visual reasoning, foundational models, and more. Stay updated with the latest advancement.
-* [awesome-ai-images-prompts](https://github.com/dongyubin/awesome-ai-images-prompts) ⭐ 309 | 🐛 13 | 📅 2026-10-07 - 2026年11月更新，精选适用于 GPT Image 2、2.5、Gemini Nano-banana Pro 2.1 Image Prompts、即梦、豆包 Seedream 4.0、Hunyuan 3.0、ChatGPT-4o、Grok Image、FLUX、Ideogram、Imagen、Leonardo Ai、Midjourney、Seedance 2.0等AI生图大模型的提示词.
-* [awesome-ai](https://github.com/cssmagic/awesome-ai) ⭐ 308 | 🐛 0 | 📅 2026-12-01 - 收集分享 AI 大型语言模型 (LLM)、AI 辅助编程、AI 绘画等领域的常用资料，探索生成式人工智能的应用与开发。.
+* [Awesome\_Multimodel\_LLM](https://github.com/Atomic-man007/Awesome_Multimodel_LLM) ⭐ 378 | 🐛 4 | 📅 2026-11-08 - Awesome\_Multimodel is a curated GitHub repository that provides a comprehensive collection of resources for Multimodal Large Language Models (MLLM). It covers datasets, tuning techniques, in-context learning, visual reasoning, foundational models, and more. Stay updated with the latest advancement.
+* [awesome-ai-images-prompts](https://github.com/dongyubin/awesome-ai-images-prompts) ⭐ 309 | 🐛 14 | 📅 2026-10-07 - 2026年11月更新，精选适用于 GPT Image 2、2.5、Gemini Nano-banana Pro 2.1 Image Prompts、即梦、豆包 Seedream 4.0、Hunyuan 3.0、ChatGPT-4o、Grok Image、FLUX、Ideogram、Imagen、Leonardo Ai、Midjourney、Seedance 2.0等AI生图大模型的提示词.
+* [awesome-ai](https://github.com/cssmagic/awesome-ai) ⭐ 308 | 🐛 2 | 📅 2026-12-01 - 收集分享 AI 大型语言模型 (LLM)、AI 辅助编程、AI 绘画等领域的常用资料，探索生成式人工智能的应用与开发。.
 * [awesome-gptimage2](https://github.com/xianyu110/awesome-gptimage2) ⭐ 292 | 🐛 1 | 🌐 HTML | 📅 2026-10-08 - GPT Image 2 中文提示词实战手册（本站）。最新 Images 2.5 玩法请看 awesome-gpt-image2.5：.
 * [awesome-autonomous-gpt](https://github.com/ScarletPan/awesome-autonomous-gpt) ⭐ 282 | 🐛 10 | 📅 2023-12-29 - A curated list of awesome projects and resources related to autonomous AI agents.
 * [awesome-snn](https://github.com/coderonion/awesome-snn) ⭐ 243 | 🐛 0 | 📅 2024-10-01 - 🔥🔥🔥A collection of some awesome public SNN(Spiking Neural Network) projects.
@@ -2941,11 +2917,11 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-chatgpt-zh](https://github.com/tksye/awesome-chatgpt-zh) ⭐ 38 | 🐛 1 | 📅 2023-04-23 - 各种ChatGPT资源生成力精选资源清单，以及如何更有效地使用中文与ChatGPT进行交流的方法。.
 * [awesome-gpt-image2.5](https://github.com/xianyu110/awesome-gpt-image2.5) ⭐ 20 | 🐛 0 | 🌐 HTML | 📅 2026-10-05 - 精选 ChatGPT Images 2.5 / GPT-Image-2.5（Flare · Sunburst · Sketch）好玩用法画廊、可抄 prompt 与评测 · 在线试用 gptimage2.asia.
 * [awesome-sentiment-attitude-extraction](https://github.com/nicolay-r/awesome-sentiment-attitude-extraction) ⭐ 19 | 🐛 3 | 📅 2026-03-23 - A curated list of awesome sentiment analysis studies, in which attitude corresponds to the text position conveyed by Subject towards other Object mentioned in text such as: entities, events, etc.
-* [awesome-chatgpt-apps](https://github.com/rdmgator12/awesome-chatgpt-apps) ⭐ 18 | 🐛 36 | 📅 2026-07-02 - A comprehensive directory of every app in OpenAI's official ChatGPT Apps Directory — 330 verified Apps SDK / MCP integrations, organized by category with descriptions and use cases.
+* [awesome-chatgpt-apps](https://github.com/rdmgator12/awesome-chatgpt-apps) ⭐ 18 | 🐛 37 | 📅 2026-07-02 - A comprehensive directory of every app in OpenAI's official ChatGPT Apps Directory — 330 verified Apps SDK / MCP integrations, organized by category with descriptions and use cases.
 * [awesome-chatgpt](https://github.com/Magicking/awesome-chatgpt) ⭐ 15 | 🐛 1 | 📅 2022-12-12 - Awesome ChatGPT list of projects and informations.
 * [awesome-gpt-store](https://github.com/chaozh/awesome-gpt-store) ⭐ 13 | 🐛 1 | 📅 2023-12-04 - A place to find all Custom Stores and OpenAI store for ChatGPT and related apps.
 * [awesome-open-chatgpt](https://github.com/jianzhnie/awesome-open-chatgpt) ⭐ 9 | 🐛 0 | 📅 2023-05-10 - Open efforts to implement ChatGPT-like models and beyond.
-* [awesome-ai-search](https://github.com/estevecastells/awesome-ai-search) ⭐ 7 | 🐛 11 | 📅 2026-09-26 - A curated list of tools, platforms and resources for AI Search, Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO).
+* [awesome-ai-search](https://github.com/estevecastells/awesome-ai-search) ⭐ 7 | 🐛 12 | 📅 2026-09-26 - A curated list of tools, platforms and resources for AI Search, Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO).
 * [awesome-llm-zh](https://github.com/pea3nut/awesome-llm-zh) ⭐ 7 | 🐛 0 | 📅 2024-03-08 - 大语言模型中文资源归总！.
 * [fucking-every-chatgpt-gui](https://github.com/Correia-jpv/fucking-every-chatgpt-gui) ⭐ 7 | 🐛 0 | 📅 2026-11-24 - Every front-end GUI client for ChatGPT, Claude, and other LLMs. With repository stars⭐ and forks🍴.
 * [awesome-ai-business-tools](https://github.com/manduks/awesome-ai-business-tools) ⭐ 4 | 🐛 15 | 📅 2026-03-30 - Curated list of AI tools for business — prompts, automation, marketing, sales, and productivity. Free tools + paid kits.
@@ -2957,36 +2933,36 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### ChatGPT API Topic Lists
 
-* [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) ⭐ 6,454 | 🐛 63 | 🌐 Python | 📅 2026-03-23 - Curated list of apps and tools that not only use the new ChatGPT API, but also allow users to configure their own API keys, enabling free and on-demand usage of their own quota.
+* [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) ⭐ 6,455 | 🐛 63 | 🌐 Python | 📅 2026-03-23 - Curated list of apps and tools that not only use the new ChatGPT API, but also allow users to configure their own API keys, enabling free and on-demand usage of their own quota.
 
 ### Cheat sheet Topic Lists
 
-* [awesome-cheatsheet](https://github.com/detailyang/awesome-cheatsheet) ⭐ 8,709 | 🐛 15 | 🌐 Python | 📅 2026-11-05 - :beers: awesome cheatsheet.
+* [awesome-cheatsheet](https://github.com/detailyang/awesome-cheatsheet) ⭐ 8,710 | 🐛 15 | 🌐 Python | 📅 2026-11-05 - :beers: awesome cheatsheet.
 * [awesome-redteam-cheatsheet](https://github.com/ristbs/awesome-redteam-cheatsheet) ⭐ 1,310 | 🐛 1 | 📅 2023-12-28 - Red Team Cheatsheet in constant expansion.
 * [reading-material](https://github.com/agrim123/reading-material) ⭐ 241 | 🐛 2 | 📅 2026-03-08 - List of some useful blogs, books, courses, papers etc. :books:.
 * [Awesome-AI](https://github.com/VidyasagarMSC/Awesome-AI) ⭐ 153 | 🐛 1 | 📅 2024-03-31 - The guide to master Artificial Intelligence (machine learning & deep learning) from beginner to advance.
-* [linux-commands-cheat-sheet](https://github.com/labex-labs/linux-commands-cheat-sheet) ⭐ 22 | 🐛 0 | 📅 2025-11-20 - Linux Commands Cheat Sheet: A clean and minimal guide to 491 Linux commands.
+* [linux-commands-cheat-sheet](https://github.com/labex-labs/linux-commands-cheat-sheet) ⭐ 23 | 🐛 0 | 📅 2025-11-20 - Linux Commands Cheat Sheet: A clean and minimal guide to 491 Linux commands.
 * [Awesome-GithubRepos](https://github.com/Sunilrai486/Awesome-GithubRepos) ⭐ 4 | 🐛 0 | 📅 2023-08-07 - This repo contains the list of awesome repo present in GitHub. A tribute to the freely available awesome educational resources.
 * [react-cheatsheet](https://github.com/emilioleon/react-cheatsheet) ⭐ 2 | 🐛 5 | 📅 2026-06-22 - ⚛️ A curated list of react.js resources to help you build awesome things.
 * [Awesome-Maths-Learning](https://github.com/tensorush/Awesome-Maths-Learning) - 😎 📜 Collection of the most awesome Maths learning resources in the form of notes, videos and cheatsheets.
 
 ### Chemistry Topic Lists
 
-* [awesome-materials-informatics](https://github.com/tilde-lab/awesome-materials-informatics) ⭐ 536 | 🐛 8 | 📅 2026-11-24 - Curated list of known efforts in materials informatics, i.e. in modern materials science.
+* [awesome-materials-informatics](https://github.com/tilde-lab/awesome-materials-informatics) ⭐ 535 | 🐛 9 | 📅 2026-11-24 - Curated list of known efforts in materials informatics, i.e. in modern materials science.
 * [awesome-chemical-engineering-education](https://github.com/kevingreenman/awesome-chemical-engineering-education) ⭐ 225 | 🐛 14 | 📅 2026-10-07 - A curated list of online chemical engineering education resources.
 * [awesome-chemical-data](https://github.com/neo-chem/awesome-chemical-data) ⭐ 24 | 🐛 4 | 📅 2020-12-08 - Curated list of known efforts in collecting and/or curating of chemical/materials data.
 
 ### Christianity Topic Lists
 
-* [awesome-catholic](https://github.com/servusdei2018/awesome-catholic) ⭐ 362 | 🐛 0 | 📅 2026-11-23 - A curated list of awesome open-source Catholic projects, libraries and software.
+* [awesome-catholic](https://github.com/servusdei2018/awesome-catholic) ⭐ 362 | 🐛 1 | 📅 2026-11-23 - A curated list of awesome open-source Catholic projects, libraries and software.
 * [awesome\_list\_faith\_tech\_materials](https://github.com/mpraes/awesome_list_faith_tech_materials) ⭐ 8 | 🐛 0 | 📅 2023-02-08 - This is an Awesome List with materials and resources to the developers who wants to spread the Word of God using Technology developing something useful.
 
 ### Chrome Topic Lists
 
-* [awesome-startpage](https://github.com/jnmcfly/awesome-startpage) ⭐ 1,338 | 🐛 14 | 📅 2026-10-19 - This is a carefully compiled list of remarkable projects with the focus on startpages.
+* [awesome-startpage](https://github.com/jnmcfly/awesome-startpage) ⭐ 1,339 | 🐛 14 | 📅 2026-10-19 - This is a carefully compiled list of remarkable projects with the focus on startpages.
 * [chrome-extensions](https://github.com/gendotnew/chrome-extensions) ⭐ 482 | 🐛 96 | 📅 2026-03-03 - Awesome Chrome Extensions.
 * [awesome-java-crawler](https://github.com/rockswang/awesome-java-crawler) ⭐ 326 | 🐛 0 | 📅 2020-05-27 - 本仓库收集整理爬虫相关资源，开发语言以Java为主.
-* [awesome-bookmarks](https://github.com/awesome-wiki/awesome-bookmarks) ⭐ 64 | 🐛 4 | 📅 2023-12-16 - 书签「利器」收集 🍪🍿 Wiki 在线阅读👉.
+* [awesome-bookmarks](https://github.com/awesome-wiki/awesome-bookmarks) ⭐ 64 | 🐛 5 | 📅 2023-12-16 - 书签「利器」收集 🍪🍿 Wiki 在线阅读👉.
 * [fucking-awesome-chrome-devtools](https://github.com/correia-jpv/fucking-awesome-chrome-devtools) ⭐ 24 | 🐛 1 | 📅 2026-11-16 - Awesome tooling and resources in the Chrome DevTools & DevTools Protocol ecosystem. With repository stars⭐ and forks🍴.
 * [awesome-chrome-plugins](https://github.com/yingLanNull/awesome-chrome-plugins) ⭐ 13 | 🐛 1 | 📅 2019-03-07 - Awesome Chrome Plugins.
 * [awesome](https://github.com/mxvish/awesome) ⭐ 6 | 🐛 2 | 📅 2026-10-22 - 😎Awesome projects.
@@ -3000,12 +2976,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### CI/CD Topic Lists
 
-* [awesome-ops](https://github.com/opsre/awesome-ops) ⭐ 2,116 | 🐛 21 | 🌐 Go Template | 📅 2026-10-24 - 🧰 记录每一个与运维相关的优秀项目，⚗️ 项目内表格通过 GitHub Action 自动生成，📥 当前收录项目 656 个。.
+* [awesome-ops](https://github.com/opsre/awesome-ops) ⭐ 2,117 | 🐛 21 | 🌐 Go Template | 📅 2026-10-24 - 🧰 记录每一个与运维相关的优秀项目，⚗️ 项目内表格通过 GitHub Action 自动生成，📥 当前收录项目 656 个。.
 * [awesome-cloud-native](https://github.com/cloudnativebasel/awesome-cloud-native) ⭐ 6 | 🐛 1 | 📅 2026-04-24 - Curated list of awesome things regarding Cloud Native ecosystem. ⭐.
 
 ### CircuitPython Topic Lists
 
-* [awesome-circuitpython](https://github.com/adafruit/awesome-circuitpython) ⭐ 749 | 🐛 2 | 📅 2026-11-13 - A curated list of awesome CircuitPython guides, videos, libraries, frameworks, software and resources.
+* [awesome-circuitpython](https://github.com/adafruit/awesome-circuitpython) ⭐ 750 | 🐛 2 | 📅 2026-11-13 - A curated list of awesome CircuitPython guides, videos, libraries, frameworks, software and resources.
 * [awesome-macropad](https://github.com/prcutler/awesome-macropad) ⭐ 369 | 🐛 0 | 📅 2026-07-06 - A curated list of awesome applications, macros, 3D printed cases, guides, and more for the Adafruit rp2040 MacroPad.
 
 ### Citizen science Topic Lists
@@ -3021,67 +2997,66 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Claude Topic Lists
 
-* [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) ⭐ 15,987 | 🐛 976 | 📅 2026-04-28 - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code.
-* [awesome-mcp-zh](https://github.com/yzfly/awesome-mcp-zh) ⭐ 7,880 | 🐛 211 | 📅 2026-11-14 - MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients.
-* [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) ⭐ 2,881 | 🐛 488 | 🌐 JavaScript | 📅 2026-05-12 - The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more.
-* [awesome-claude](https://github.com/webfuse-com/awesome-claude) ⭐ 1,734 | 🐛 321 | 🌐 TypeScript | 📅 2026-11-27 - A curated list of awesome things related to Anthropic Claude.
-* [awesome-ai-tools-for-ui](https://github.com/maxbogo/awesome-ai-tools-for-ui) ⭐ 1,074 | 🐛 33 | 📅 2026-11-03 - Curated list of awesome AI tools to build beautiful UI/UX.
+* [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) ⭐ 16,003 | 🐛 981 | 📅 2026-04-28 - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code.
+* [awesome-mcp-zh](https://github.com/yzfly/awesome-mcp-zh) ⭐ 7,883 | 🐛 229 | 📅 2026-11-14 - MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients.
+* [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) ⭐ 2,887 | 🐛 494 | 🌐 JavaScript | 📅 2026-05-12 - The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more.
+* [awesome-claude](https://github.com/webfuse-com/awesome-claude) ⭐ 1,736 | 🐛 320 | 🌐 TypeScript | 📅 2026-11-27 - A curated list of awesome things related to Anthropic Claude.
+* [awesome-ai-tools-for-ui](https://github.com/maxbogo/awesome-ai-tools-for-ui) ⭐ 1,077 | 🐛 33 | 📅 2026-11-03 - Curated list of awesome AI tools to build beautiful UI/UX.
 * [awesome-ralph](https://github.com/snwfdhmp/awesome-ralph) ⭐ 938 | 🐛 6 | 📅 2026-11-08 - A curated list of resources about Ralph, the AI coding technique that runs AI coding agents in automated loops until specifications are fulfilled.
-* [awesome-claude](https://github.com/JSONbored/awesome-claude) ⭐ 309 | 🐛 39 | 🌐 MDX | 📅 2026-12-01 - HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.
-* [awesome-free-ai-coding](https://github.com/mvalentsev/awesome-free-ai-coding) ⭐ 296 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.
-* [awesome-context-engineering](https://github.com/yzfly/awesome-context-engineering) ⭐ 232 | 🐛 24 | 📅 2026-11-14 - A curated collection of resources, papers, tools, and best practices for Context Engineering in AI agents and Large Language Models (LLMs).
-* [awesome-claude-code-and-skills](https://github.com/GetBindu/awesome-claude-code-and-skills) ⭐ 217 | 🐛 17 | 📅 2026-12-01 - A collection of Claude Skills.
-* [awesome-claude-skills](https://github.com/Chat2AnyLLM/awesome-claude-skills) ⭐ 154 | 🐛 10 | 🌐 Python | 📅 2026-12-01 - A curated list of awesome claude skills.
+* [awesome-claude](https://github.com/JSONbored/awesome-claude) ⭐ 309 | 🐛 6 | 🌐 MDX | 📅 2026-12-02 - HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.
+* [awesome-free-ai-coding](https://github.com/mvalentsev/awesome-free-ai-coding) ⭐ 298 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.
+* [awesome-context-engineering](https://github.com/yzfly/awesome-context-engineering) ⭐ 232 | 🐛 23 | 📅 2026-11-14 - A curated collection of resources, papers, tools, and best practices for Context Engineering in AI agents and Large Language Models (LLMs).
+* [awesome-claude-code-and-skills](https://github.com/GetBindu/awesome-claude-code-and-skills) ⭐ 219 | 🐛 18 | 📅 2026-12-02 - A collection of Claude Skills.
+* [awesome-claude-skills](https://github.com/Chat2AnyLLM/awesome-claude-skills) ⭐ 155 | 🐛 10 | 🌐 Python | 📅 2026-12-02 - A curated list of awesome claude skills.
 * [awesome-claude-plugins](https://github.com/chat2anyllm/awesome-claude-plugins) ⭐ 119 | 🐛 4 | 🌐 Shell | 📅 2026-11-09 - A curated list of awesome claude marketplaces and plugins.
-* [Awesome-MCP-Servers](https://github.com/AIAnytime/Awesome-MCP-Servers) ⭐ 91 | 🐛 148 | 🌐 Python | 📅 2026-12-01 - A curated directory of Model Context Protocol (MCP) servers, plus runnable reference implementations in Python.
+* [Awesome-MCP-Servers](https://github.com/AIAnytime/Awesome-MCP-Servers) ⭐ 91 | 🐛 166 | 🌐 Python | 📅 2026-12-01 - A curated directory of Model Context Protocol (MCP) servers, plus runnable reference implementations in Python.
 * [awesome-claude-skills](https://github.com/kenryu42/awesome-claude-skills) ⭐ 33 | 🐛 30 | 📅 2025-11-06 - Awesome list for Claude Skills — a reusable, filesystem-based resources that provide Claude with domain-specific expertise developed by Anthropic.
 * [awesome-claude-skills-zh](https://github.com/shishirui/awesome-claude-skills-zh) ⭐ 29 | 🐛 19 | 📅 2026-05-20 - 中文社区优先的 Claude skills 精选收录 · A Chinese-first curated list of Claude skills.
-* [awesome-agent-skills](https://github.com/junminhong/awesome-agent-skills) ⭐ 22 | 🐛 69 | 📅 2026-11-29 - A curated list of agent skills, resources, and tools for building customizable AI workflows (Claude Code, Codex, Kiro-CLI).
+* [awesome-agent-skills](https://github.com/junminhong/awesome-agent-skills) ⭐ 22 | 🐛 73 | 📅 2026-11-29 - A curated list of agent skills, resources, and tools for building customizable AI workflows (Claude Code, Codex, Kiro-CLI).
 * [awesome-claude-plugins](https://github.com/rdmgator12/awesome-claude-plugins) ⭐ 21 | 🐛 1 | 🌐 Python | 📅 2026-11-22 - Community-maintained directory of plugins in Anthropic's official Claude Plugins catalog — 333 plugins (skills, MCP servers, slash commands, sub-agents, hooks) for Claude Code and Cowork. Not affiliated with Anthropic.
-* [awesome-agent-skills](https://github.com/jqueryscript/awesome-agent-skills) ⭐ 16 | 🐛 9 | 📅 2026-11-30 - A curated list of high-star Agent Skills on GitHub for coding agents and AI workflows.
+* [awesome-agent-skills](https://github.com/jqueryscript/awesome-agent-skills) ⭐ 17 | 🐛 9 | 📅 2026-11-30 - A curated list of high-star Agent Skills on GitHub for coding agents and AI workflows.
 * [awesome-openclaw-roles](https://github.com/serenakeyitan/awesome-openclaw-roles) ⭐ 10 | 🐛 4 | 📅 2026-03-04 - A curated list of OpenClaw skills organized by professional role — marketing, engineering, finance, social media, design, sales, operations, and research.
-* [awesome-claude-code-hooks](https://github.com/loqimean/awesome-claude-code-hooks) ⭐ 9 | 🐛 32 | 📅 2026-11-28 - A curated list of hooks, guides, and tools for Claude Code hooks (PreToolUse, PostToolUse, SessionStart, Notification, Stop, and more).
+* [awesome-claude-code-hooks](https://github.com/loqimean/awesome-claude-code-hooks) ⭐ 9 | 🐛 33 | 📅 2026-12-02 - A curated list of hooks, guides, and tools for Claude Code hooks (PreToolUse, PostToolUse, SessionStart, Notification, Stop, and more).
 * [Awesome-MCP-Servers-directory](https://github.com/habitoai/Awesome-MCP-Servers-directory) ⭐ 7 | 🐛 38 | 📅 2025-03-24 - A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.
 * [awesome-claude-multi-agent](https://github.com/yigtwxx/awesome-claude-multi-agent) ⭐ 4 | 🐛 3 | 🌐 Shell | 📅 2026-11-23 - A curated list of frameworks, patterns, and research for orchestrating multi-agent systems built on Claude, including subagent collections and primary sources from Anthropic.
-* [awesome-geo-resources](https://github.com/yan253319066/awesome-geo-resources) ⭐ 1 | 🐛 5 | 📅 2026-07-05 - Awesome list of GEO, AI Visibility, AI Search, AEO, llms.txt, and AI citation resources.
 * [awesome-managed-agents](https://github.com/paulmeller/awesome-managed-agents) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-11-12 - A curated list of resources, tools, and community projects for Claude Managed Agents by Anthropic.
 
 ### Claude Code Topic Lists
 
-* [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) ⭐ 59,168 | 🐛 1,390 | 🌐 Python | 📅 2026-12-01 - A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins.
-* [awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) ⭐ 4,758 | 🐛 1 | 📅 2026-06-20 - Awesome Claude Design: 68 ready-to-use design system inspirations in DESIGN.md format. Drop one in, scaffold a full UI in one shot.
-* [awesome-seedance](https://github.com/learnprompt/awesome-seedance) ⭐ 2,723 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - 🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.
-* [awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) ⭐ 2,609 | 🐛 12 | 📅 2026-09-21 - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
-* [awesome-llm-skills](https://github.com/Prat011/awesome-llm-skills) ⭐ 1,892 | 🐛 252 | 🌐 Python | 📅 2026-07-14 - A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents.
-* [awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) ⭐ 1,254 | 🐛 8 | 📅 2026-04-23 - Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.
-* [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) ⭐ 1,048 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.
-* [awesome-codex-cli](https://github.com/RoggeOhta/awesome-codex-cli) ⭐ 593 | 🐛 583 | 📅 2026-09-06 - Curated list of 150+ tools, skills, subagents & plugins for OpenAI Codex CLI.
-* [awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) ⭐ 562 | 🐛 889 | 📅 2026-11-30 - A curated list of awesome tools, IDE integrations, frameworks, and other resources for developers working with Anthropic's Claude Code.
-* [awesome-jev-use-cases](https://github.com/walidboulanouar/awesome-jev-use-cases) ⭐ 502 | 🐛 22 | 📅 2026-09-26 - Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, cost and API examples. CC0.
-* [awesome-claude-code](https://github.com/LangGPT/awesome-claude-code) ⭐ 275 | 🐛 141 | 📅 2026-05-24 - Awesome Claude Code Resources, Projects、Prompts、Agents、Commands，everything about claude code! Claude Code 精选资源列表 （by 云中江树）.
-* [awesome-jev-typesafe](https://github.com/valentynkit/awesome-jev-typesafe) ⭐ 188 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-30 - Typed decisions with TypeSafe's Jev, the first System One model.
-* [awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) ⭐ 149 | 🐛 27 | 📅 2026-11-25 - A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.
+* [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) ⭐ 59,274 | 🐛 1,409 | 🌐 Python | 📅 2026-12-02 - A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins.
+* [awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) ⭐ 4,772 | 🐛 1 | 📅 2026-06-20 - Awesome Claude Design: 68 ready-to-use design system inspirations in DESIGN.md format. Drop one in, scaffold a full UI in one shot.
+* [awesome-seedance](https://github.com/learnprompt/awesome-seedance) ⭐ 2,734 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - 🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.
+* [awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) ⭐ 2,610 | 🐛 12 | 📅 2026-09-21 - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
+* [awesome-llm-skills](https://github.com/Prat011/awesome-llm-skills) ⭐ 1,895 | 🐛 254 | 🌐 Python | 📅 2026-07-14 - A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents.
+* [awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) ⭐ 1,260 | 🐛 8 | 📅 2026-04-23 - Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.
+* [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) ⭐ 1,074 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.
+* [awesome-codex-cli](https://github.com/RoggeOhta/awesome-codex-cli) ⭐ 594 | 🐛 586 | 📅 2026-09-06 - Curated list of 150+ tools, skills, subagents & plugins for OpenAI Codex CLI.
+* [awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) ⭐ 562 | 🐛 897 | 📅 2026-11-30 - A curated list of awesome tools, IDE integrations, frameworks, and other resources for developers working with Anthropic's Claude Code.
+* [awesome-jev-use-cases](https://github.com/walidboulanouar/awesome-jev-use-cases) ⭐ 504 | 🐛 22 | 📅 2026-09-26 - Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, cost and API examples. CC0.
+* [awesome-claude-code](https://github.com/LangGPT/awesome-claude-code) ⭐ 275 | 🐛 140 | 📅 2026-05-24 - Awesome Claude Code Resources, Projects、Prompts、Agents、Commands，everything about claude code! Claude Code 精选资源列表 （by 云中江树）.
+* [awesome-jev-typesafe](https://github.com/valentynkit/awesome-jev-typesafe) ⭐ 188 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-02 - Typed decisions with TypeSafe's Jev, the first System One model.
+* [awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games) ⭐ 149 | 🐛 30 | 📅 2026-11-25 - A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.
 * [awesome-claude-code-workflows](https://github.com/ithiria894/awesome-claude-code-workflows) ⭐ 139 | 🐛 30 | 📅 2026-03-28 - Curated workflow recipes that combine hooks, MCP servers, skills, agents, and CLAUDE.md to automate real Claude Code tasks.
-* [awesome-vibecoded-apps](https://github.com/levz0r/awesome-vibecoded-apps) ⭐ 62 | 🐛 1 | 🌐 Python | 📅 2026-11-15 - Real apps built with vibe coding: curated examples made with Claude Code, Cursor, Lovable and more. Live, link-checked list at vibecodedapps.dev.
-* [lit-review-agent-tools](https://github.com/brycewang-stanford/lit-review-agent-tools) ⭐ 62 | 🐛 7 | 🌐 Python | 📅 2026-11-30 - 🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。.
+* [lit-review-agent-tools](https://github.com/brycewang-stanford/lit-review-agent-tools) ⭐ 64 | 🐛 7 | 🌐 Python | 📅 2026-11-30 - 🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。.
+* [awesome-vibecoded-apps](https://github.com/levz0r/awesome-vibecoded-apps) ⭐ 63 | 🐛 1 | 🌐 Python | 📅 2026-11-15 - Real apps built with vibe coding: curated examples made with Claude Code, Cursor, Lovable and more. Live, link-checked list at vibecodedapps.dev.
 * [awesome-claude-code-security](https://github.com/efij/awesome-claude-code-security) ⭐ 41 | 🐛 38 | 📅 2026-03-12 - A awesome curated list of security resources, hardening tools, threat research, and governance frameworks specifically for Claude Code.
-* [awesome-skills-plugins-for-students](https://github.com/studentsuite/awesome-skills-plugins-for-students) ⭐ 40 | 🐛 32 | 🌐 JavaScript | 📅 2026-11-26 - A curated list of Claude Code, Cursor, and Copilot skills and plugins built for students: IB, IGCSE, college-bound, and anyone studying with an AI coding agent at their side.
+* [awesome-skills-plugins-for-students](https://github.com/studentsuite/awesome-skills-plugins-for-students) ⭐ 41 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-26 - A curated list of Claude Code, Cursor, and Copilot skills and plugins built for students: IB, IGCSE, college-bound, and anyone studying with an AI coding agent at their side.
 * [awesome-ai-media-skills-cn](https://github.com/juneyaooo/awesome-ai-media-skills-cn) ⭐ 36 | 🐛 6 | 📅 2026-11-03 - AI 视频与自媒体领域的 Claude Code skills、Openclaw skills, MCP 服务器、AI Agent 能力精选合集 — 涵盖视频生成、多平台运营、内容自动化等。.
 * [awesome-agentic-engineering](https://github.com/fatihkc/awesome-agentic-engineering) ⭐ 35 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29 - A curated guide to agentic engineering: building and shipping software by directing AI coding agents. Harnesses, context and loop engineering, spec-driven dev, evals, and real production case studies.
-* [awesome-claude-code](https://github.com/erkcet/awesome-claude-code) ⭐ 26 | 🐛 36 | 📅 2026-07-26 - A curated list of resources, tools, tips, and community projects for Claude Code — Anthropic's official CLI for Claude.
+* [awesome-claude-code](https://github.com/erkcet/awesome-claude-code) ⭐ 26 | 🐛 35 | 📅 2026-07-26 - A curated list of resources, tools, tips, and community projects for Claude Code — Anthropic's official CLI for Claude.
 * [awesome-llm-token-reduction](https://github.com/congvmit/awesome-llm-token-reduction) ⭐ 12 | 🐛 4 | 📅 2026-06-13 - A curated list of techniques, tools, and research for reducing LLM token usage. Optimize context for Claude Code, Copilot, Cursor, and Aider.
 * [awesome-claude-code](https://github.com/onmyway133/awesome-claude-code) ⭐ 8 | 🐛 9 | 📅 2026-09-14 - Awesome tools, skills, scripts to use with Claude Code.
-* [awesome-claude-code](https://github.com/hztbuaa/awesome-claude-code) ⭐ 5 | 🐛 9 | 📅 2026-02-20 - A curated list of awesome tools, skills, MCP servers, tips, and resources for Claude Code.
+* [awesome-claude-code](https://github.com/hztbuaa/awesome-claude-code) ⭐ 5 | 🐛 10 | 📅 2026-02-20 - A curated list of awesome tools, skills, MCP servers, tips, and resources for Claude Code.
 * [awesome-agent-workspaces](https://github.com/jimy-r/awesome-agent-workspaces) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-16 - A curated list of tools, patterns and resources for durable agent workspaces - memory, context, evaluation, verification, oversight.
 * [awesome-joingonka](https://github.com/unameisfine/awesome-joingonka) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-22 - Awesome list of SDKs, frameworks and coding agents that run on JoinGonka Gateway — a cheap, OpenAI- and Anthropic-compatible API for decentralized Gonka AI inference.
 * [awesome-ai-rules](https://github.com/shumatsumonobu/awesome-ai-rules) ⭐ 1 | 🐛 0 | 📅 2026-07-16 - Curated AI editor rule files from real-world projects — compare how top repos configure Cursor, Claude Code, Copilot & more.
-* [awesome-ai-coding-kr](https://github.com/hgko1207/awesome-ai-coding-kr) ⭐ 0 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - 직접 써본 AI 코딩 도구를 솔직한 한국어 평과 함께 모은, 자동으로 안 썩게 관리되는 큐레이션.
+* [awesome-ai-coding-kr](https://github.com/hgko1207/awesome-ai-coding-kr) ⭐ 0 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - 직접 써본 AI 코딩 도구를 솔직한 한국어 평과 함께 모은, 자동으로 안 썩게 관리되는 큐레이션.
 
 ### Command-line interface Topic Lists
 
 * [nodejs-cli-apps-best-practices](https://github.com/lirantal/nodejs-cli-apps-best-practices) ⭐ 4,152 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-21 - The largest Node.js CLI Apps best practices list ✨.
-* [awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv) ⭐ 2,690 | 🐛 473 | 🌐 Python | 📅 2026-11-10 - The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files.
-* [awesome-cli-frameworks](https://github.com/shadawck/awesome-cli-frameworks) ⭐ 1,220 | 🐛 8 | 🌐 HTML | 📅 2026-08-14 - Collection of tools to build beautiful command line interface in different languages.
+* [awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv) ⭐ 2,692 | 🐛 479 | 🌐 Python | 📅 2026-11-10 - The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files.
+* [awesome-cli-frameworks](https://github.com/shadawck/awesome-cli-frameworks) ⭐ 1,219 | 🐛 8 | 🌐 HTML | 📅 2026-08-14 - Collection of tools to build beautiful command line interface in different languages.
 * [awesome-fetch](https://github.com/beucismis/awesome-fetch) ⭐ 607 | 🐛 11 | 🌐 Python | 📅 2026-10-04 - A curated collection of command-line fetch tools.
 * [awesome-toolkits](https://github.com/reyronald/awesome-toolkits) ⭐ 551 | 🐛 3 | 📅 2019-12-22 - A curated list of open source, high-quality, popular and well maintained "zero-configuration" (#0CJS) toolkits.
 * [awesome-cli](https://github.com/Kikobeats/awesome-cli) ⭐ 357 | 🐛 10 | 📅 2026-01-24 - A curated list of awesome resources for building immersive CLI experiences.
@@ -3098,14 +3073,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Climate change Topic Lists
 
-* [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) ⭐ 2,593 | 🐛 100 | 📅 2026-12-01 - A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.
+* [open-sustainable-technology](https://github.com/protontypes/open-sustainable-technology) ⭐ 2,594 | 🐛 100 | 📅 2026-12-01 - A directory and analysis of the open source ecosystem in the areas of climate change, sustainable energy, biodiversity and natural resources.
 * [awesome-earth](https://github.com/philsturgeon/awesome-earth) ⭐ 1,425 | 🐛 24 | 🌐 JavaScript | 📅 2026-01-30 - "What can I do about the climate crisis?" Here are 326 things you can do.
 * [awesome-sustainability-jobs](https://github.com/pogopaule/awesome-sustainability-jobs) ⭐ 516 | 🐛 3 | 🌐 Python | 📅 2026-10-13 - Dev jobs in the sustainability sector - be part of the solution, not the problem.
 * [awesome-clean-tech](https://github.com/nglgzz/awesome-clean-tech) ⭐ 479 | 🐛 19 | 📅 2026-03-13 - A community curated list of awesome clean tech companies.
 * [awesome-forests](https://github.com/blutjens/awesome-forests) ⭐ 387 | 🐛 10 | 📅 2025-08-01 - 🌳 A curated list of ground-truth forest datasets for the machine learning and forestry community.
 * [awesome-sustainable-finance](https://github.com/open-risk/awesome-sustainable-finance) ⭐ 87 | 🐛 2 | 📅 2026-11-27 - A curated list of sustainable finance resources (software, data and more).
 * [awesome-arctic-data](https://github.com/arctic-risk/awesome-arctic-data) ⭐ 14 | 🐛 0 | 📅 2023-10-09 - A curated list on data sources related to climate change in the arctic.
-* [awesome-electric-vehicles](https://github.com/saimj7/awesome-electric-vehicles) ⭐ 8 | 🐛 2 | 📅 2023-05-17 - Awesome list of Electric Vehicles and Resources for EV enthusiasts like yourself!
 * [awesome-cambio-para-el-clima](https://github.com/adriamarcet/awesome-cambio-para-el-clima) ⭐ 6 | 🐛 0 | 📅 2020-11-26 - Listado de recursos que nos ayuden a cambiar nuestro día a día a favor de la ecología y el clima.
 
 ### Clojure Topic Lists
@@ -3116,14 +3090,15 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Cloudflare Topic Lists
 
-* [awesome-cloudflare-selfhosted](https://github.com/theoephraim/awesome-cloudflare-selfhosted) ⭐ 1,375 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-01 - 🍊☁️ Open-source\* apps that replace SaaS product + tools, running in your own Cloudflare account.
-* [awesome-cloudflare](https://github.com/irazasyed/awesome-cloudflare) ⭐ 1,292 | 🐛 69 | 📅 2026-01-29 - ⛅️ Curated list of awesome Cloudflare worker recipes, open-source projects, guides, blogs and other resources.
+* [awesome-cloudflare-selfhosted](https://github.com/theoephraim/awesome-cloudflare-selfhosted) ⭐ 1,380 | 🐛 49 | 🌐 JavaScript | 📅 2026-12-01 - 🍊☁️ Open-source\* apps that replace SaaS product + tools, running in your own Cloudflare account.
+* [awesome-cloudflare](https://github.com/irazasyed/awesome-cloudflare) ⭐ 1,293 | 🐛 69 | 📅 2026-01-29 - ⛅️ Curated list of awesome Cloudflare worker recipes, open-source projects, guides, blogs and other resources.
 
 ### Content Management System Topic Lists
 
-* [awesome-open-source-systems](https://github.com/ishanvyas22/awesome-open-source-systems) ⭐ 689 | 🐛 18 | 📅 2026-06-04 - :sunglasses: A curated list of awesome Free Open Source Softwares(FOSS).
+* [awesome-startup-tools-list](https://github.com/ibexoft/awesome-startup-tools-list) ⭐ 1,110 | 🐛 1 | 📅 2026-12-02 - List of all tools startups should use.
+* [awesome-open-source-systems](https://github.com/ishanvyas22/awesome-open-source-systems) ⭐ 690 | 🐛 20 | 📅 2026-06-04 - :sunglasses: A curated list of awesome Free Open Source Softwares(FOSS).
 * [awesome-headless-cms](https://github.com/n370/awesome-headless-cms) ⭐ 238 | 🐛 21 | 📅 2026-04-06 - An awesome list of headless / decoupled CMS resources.
-* [awesome-grav](https://github.com/getgrav/awesome-grav) ⭐ 134 | 🐛 0 | 📅 2019-03-09 - A curated list of awesome stuff to do with Grav.
+* [awesome-grav](https://github.com/getgrav/awesome-grav) ⭐ 135 | 🐛 0 | 📅 2019-03-09 - A curated list of awesome stuff to do with Grav.
 * [noPress](https://github.com/CodinCat/noPress) ⭐ 105 | 🐛 0 | 📅 2024-01-10 - A collection of CMSs and Static Site Generators.
 * [awesome-textpattern](https://github.com/drmonkeyninja/awesome-textpattern) ⭐ 88 | 🐛 4 | 📅 2020-10-05 - A curated list of Textpattern plugins and resources.
 * [awesome-twill](https://github.com/area17/awesome-twill) ⭐ 77 | 🐛 0 | 📅 2024-03-27 - A curated list of bookmarks, packages, tutorials, videos and other cool resources from the Twill community.
@@ -3132,8 +3107,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Code Topic Lists
 
-* [Awesome-Deepfakes-Detection](https://github.com/Daisy-Zhang/Awesome-Deepfakes-Detection) ⭐ 1,857 | 🐛 18 | 📅 2025-09-02 - A list of tools, papers and code related to Deepfake Detection.
-* [awesome-CARLA](https://github.com/Amin-Tgz/awesome-CARLA) ⭐ 915 | 🐛 0 | 📅 2026-09-28 - 👉 CARLA resources such as tutorial, blog, code and etc.
+* [Awesome-Deepfakes-Detection](https://github.com/Daisy-Zhang/Awesome-Deepfakes-Detection) ⭐ 1,859 | 🐛 18 | 📅 2025-09-02 - A list of tools, papers and code related to Deepfake Detection.
+* [awesome-CARLA](https://github.com/Amin-Tgz/awesome-CARLA) ⭐ 914 | 🐛 0 | 📅 2026-09-28 - 👉 CARLA resources such as tutorial, blog, code and etc.
 * [awesome-woocommerce](https://github.com/lukecav/awesome-woocommerce) ⭐ 447 | 🐛 10 | 📅 2022-11-16 - Plugins and code snippets to improve your WooCommerce store.
 * [fake-news-detection](https://github.com/ICTMCG/fake-news-detection) ⭐ 255 | 🐛 1 | 📅 2022-05-07 - This repo is a collection of AWESOME things about fake news detection, including papers, code, etc.
 * [awesome-ecommerce](https://github.com/zachary/awesome-ecommerce) ⭐ 78 | 🐛 7 | 📅 2024-01-08 - Collect and develop Open Source or Free Projects for building ecommerce platform easy and fast and free.
@@ -3142,15 +3117,15 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Code quality Topic Lists
 
-* [static-analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,937 | 🐛 0 | 🌐 Rust | 📅 2026-11-30 - ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
-* [awesome-guidelines](https://github.com/Kristories/awesome-guidelines) ⭐ 11,303 | 🐛 0 | 📅 2026-11-28 - Programming style, best practices, and coding conventions.
-* [fucking-static-analysis](https://github.com/correia-jpv/fucking-static-analysis) ⭐ 27 | 🐛 3 | 🌐 Rust | 📅 2026-11-30 - ⚙️ A curated list of static analysis (SAST) tools for all programming languages, config files, build tools, and more. With repository stars⭐ and forks🍴.
+* [static-analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,938 | 🐛 1 | 🌐 Rust | 📅 2026-11-30 - ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
+* [awesome-guidelines](https://github.com/Kristories/awesome-guidelines) ⭐ 11,304 | 🐛 0 | 📅 2026-11-28 - Programming style, best practices, and coding conventions.
+* [fucking-static-analysis](https://github.com/correia-jpv/fucking-static-analysis) ⭐ 27 | 🐛 3 | 🌐 Rust | 📅 2026-12-02 - ⚙️ A curated list of static analysis (SAST) tools for all programming languages, config files, build tools, and more. With repository stars⭐ and forks🍴.
 * [fucking-awesome-guidelines](https://github.com/Correia-jpv/fucking-awesome-guidelines) ⭐ 16 | 🐛 1 | 📅 2026-11-28 - A curated list of high quality coding style conventions and standards. With repository stars⭐ and forks🍴.
 
 ### Code review Topic Lists
 
-* [awesome-code-review](https://github.com/joho/awesome-code-review) ⭐ 5,200 | 🐛 104 | 📅 2024-09-09 - An "Awesome" list of code review resources - articles, papers, tools, etc.
-* [awesome-ai-code-review](https://github.com/kodustech/awesome-ai-code-review) ⭐ 54 | 🐛 49 | 📅 2026-06-28 - Awesome list of AI Code Review agents, copilots, and research papers.
+* [awesome-code-review](https://github.com/joho/awesome-code-review) ⭐ 5,203 | 🐛 105 | 📅 2024-09-09 - An "Awesome" list of code review resources - articles, papers, tools, etc.
+* [awesome-ai-code-review](https://github.com/kodustech/awesome-ai-code-review) ⭐ 54 | 🐛 50 | 📅 2026-06-28 - Awesome list of AI Code Review agents, copilots, and research papers.
 
 ### CodeChef Topic Lists
 
@@ -3158,9 +3133,9 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Common Lisp Topic Lists
 
-* [awesome-cl](https://github.com/CodyReichert/awesome-cl) ⭐ 3,000 | 🐛 50 | 🌐 Makefile | 📅 2026-11-24 - A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.
-* [awesome-cl-software](https://github.com/azzamsa/awesome-cl-software) ⭐ 400 | 🐛 2 | 📅 2026-06-20 - List of awesome application software built with Common Lisp.
-* [awesome-common-lisp-learning](https://github.com/GustavBertram/awesome-common-lisp-learning) ⭐ 249 | 🐛 1 | 📅 2023-10-04 - A curated list of awesome Common Lisp learning resources.
+* [awesome-cl](https://github.com/CodyReichert/awesome-cl) ⭐ 3,001 | 🐛 50 | 🌐 Makefile | 📅 2026-11-24 - A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.
+* [awesome-cl-software](https://github.com/azzamsa/awesome-cl-software) ⭐ 401 | 🐛 2 | 📅 2026-06-20 - List of awesome application software built with Common Lisp.
+* [awesome-common-lisp-learning](https://github.com/GustavBertram/awesome-common-lisp-learning) ⭐ 251 | 🐛 1 | 📅 2023-10-04 - A curated list of awesome Common Lisp learning resources.
 
 ### Community Driven Topic Lists
 
@@ -3169,8 +3144,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Compiler Topic Lists
 
-* [awesome-compilers](https://github.com/aalhour/awesome-compilers) ⭐ 9,975 | 🐛 71 | 📅 2024-05-26 - :sunglasses: Curated list of awesome resources on Compilers, Interpreters and Runtimes.
-* [awesome-tensor-compilers](https://github.com/merrymercy/awesome-tensor-compilers) ⭐ 2,799 | 🐛 5 | 📅 2024-10-19 - A list of awesome compiler projects and papers for tensor computation and deep learning.
+* [awesome-compilers](https://github.com/aalhour/awesome-compilers) ⭐ 9,975 | 🐛 72 | 📅 2024-05-26 - :sunglasses: Curated list of awesome resources on Compilers, Interpreters and Runtimes.
+* [awesome-tensor-compilers](https://github.com/merrymercy/awesome-tensor-compilers) ⭐ 2,800 | 🐛 5 | 📅 2024-10-19 - A list of awesome compiler projects and papers for tensor computation and deep learning.
 * [awesome-machine-learning-in-compilers](https://github.com/zwang4/awesome-machine-learning-in-compilers) ⭐ 1,708 | 🐛 0 | 📅 2026-08-26 - Must read research papers and links to tools and datasets that are related to using machine learning for compilers and systems optimisation.
 * [awesome-typescript-compilers](https://github.com/JohnDeved/awesome-typescript-compilers) ⭐ 62 | 🐛 0 | 📅 2026-11-14 - A curated list of awesome TypeScript compilers, transpilers and runtimes.
 * [awesome-compilers](https://github.com/hummanta/awesome-compilers) ⭐ 30 | 🐛 0 | 📅 2026-11-24 - An opinionated list of awesome compiler frameworks, libraries, software and resources.
@@ -3183,13 +3158,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Computer science Topic Lists
 
-* [computer-science](https://github.com/ossu/computer-science) ⭐ 211,734 | 🐛 33 | 🌐 HTML | 📅 2026-11-09 - 🎓 Path to a free self-taught education in Computer Science!
-* [papers-we-love](https://github.com/papers-we-love/papers-we-love) ⭐ 112,027 | 🐛 4 | 🌐 Shell | 📅 2026-10-28 - Papers from the computer science community to read and discuss.
-* [awesome-courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,305 | 🐛 67 | 📅 2023-05-04 - :books: List of awesome university courses for learning Computer Science!
-* [software-papers](https://github.com/facundoolano/software-papers) ⭐ 6,636 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - 📚 A curated list of papers for Software Engineers.
+* [computer-science](https://github.com/ossu/computer-science) ⭐ 211,859 | 🐛 34 | 🌐 HTML | 📅 2026-11-09 - 🎓 Path to a free self-taught education in Computer Science!
+* [papers-we-love](https://github.com/papers-we-love/papers-we-love) ⭐ 112,060 | 🐛 4 | 🌐 Shell | 📅 2026-10-28 - Papers from the computer science community to read and discuss.
+* [awesome-courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,341 | 🐛 67 | 📅 2023-05-04 - :books: List of awesome university courses for learning Computer Science!
+* [software-papers](https://github.com/facundoolano/software-papers) ⭐ 6,637 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - 📚 A curated list of papers for Software Engineers.
 * [computer-book-list](https://github.com/Kalmaegi/computer-book-list) ⭐ 1,956 | 🐛 2 | 📅 2022-10-21 - 一个综合了豆瓣，goodreads综合评分的计算机书籍书单.
 * [awesome-naming](https://github.com/gruhn/awesome-naming) ⭐ 1,464 | 🐛 0 | 📅 2026-11-22 - A curated list for when naming things is done right.
-* [awesome-theoretical-computer-science](https://github.com/mostafatouny/awesome-theoretical-computer-science) ⭐ 1,247 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - Math & CS awesome List, distinguished by proof and logic technique.
+* [awesome-theoretical-computer-science](https://github.com/mostafatouny/awesome-theoretical-computer-science) ⭐ 1,248 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - Math & CS awesome List, distinguished by proof and logic technique.
 * [my-cs-degree](https://github.com/logancyang/my-cs-degree) ⭐ 879 | 🐛 0 | 📅 2021-06-23 - A CS degree with a focus on full-stack ML engineering, 2020.
 * [awesome-thesis](https://github.com/awesome-thesis/awesome-thesis) ⭐ 664 | 🐛 8 | 📅 2026-03-05 - A curated list of practical tips and tricks to help you achieve an awesome CS master thesis \[WIP] - contributions are welcome.
 * [awesome-full-stack-machine-learning-courses](https://github.com/leehanchung/awesome-full-stack-machine-learning-courses) ⭐ 537 | 🐛 9 | 🌐 JavaScript | 📅 2026-06-22 - Curated list of publicly accessible machine learning engineering courses from CalTech, Columbia, Berkeley, MIT, and Stanford.
@@ -3218,7 +3193,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [full-stack-dev-career-path](https://github.com/fractal-academy/full-stack-dev-career-path) ⭐ 8 | 🐛 0 | 📅 2021-07-08 - 🔥 Детальна інструкція для тих, хто хоче увійти в ІТ самостійно та стати full stack розробником.
 * [awesome-computer-science](https://github.com/Hypervision-UPES/awesome-computer-science) ⭐ 7 | 🐛 0 | 📅 2019-09-12 - A curated list of computer science related courses, resources, libraries and frameworks.
 * [frontend-development-resources](https://github.com/NarendraKoya999/frontend-development-resources) ⭐ 5 | 🐛 1 | 📅 2026-03-17 - A complete collection of frontend development resources for beginners to advanced developers. Covers HTML, CSS, JavaScript, React, tools, interview prep, and career roadmap.
-* [awesome-6GL](https://github.com/cyberlytics/awesome-6GL) ⭐ 3 | 🐛 3 | 📅 2026-12-01 - Awesome 6GL.
+* [awesome-6GL](https://github.com/cyberlytics/awesome-6GL) ⭐ 3 | 🐛 3 | 📅 2026-12-02 - Awesome 6GL.
 * [awesome-bdccai-tools](https://github.com/cyberlytics/awesome-bdccai-tools) ⭐ 3 | 🐛 0 | 📅 2026-11-12 - Werkzeuge für Big Data und Cloud-Computing für KI.
 * [awesome-msa](https://github.com/kennethanceyer/awesome-msa) ⭐ 3 | 🐛 0 | 📅 2023-03-25 - Awesome list of MSA.
 * [awesome-cs-kids](https://github.com/cyberlytics/awesome-cs-kids) ⭐ 0 | 🐛 0 | 📅 2026-11-12 - Awesome CS Kids.
@@ -3230,26 +3205,26 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-self-supervised-learning](https://github.com/jason718/awesome-self-supervised-learning) ⭐ 6,446 | 🐛 3 | 📅 2026-02-24 - A curated list of awesome self-supervised methods.
 * [Awesome-Transformer-Attention](https://github.com/cmhungsteve/Awesome-Transformer-Attention) ⭐ 5,048 | 🐛 24 | 📅 2024-07-30 - An ultimately comprehensive paper list of Vision Transformer/Attention, including papers, codes, and related websites.
 * [awesome\_3DReconstruction\_list](https://github.com/openMVG/awesome_3DReconstruction_list) ⭐ 4,443 | 🐛 6 | 📅 2021-10-12 - A curated list of papers & resources linked to 3D reconstruction from images.
-* [awesome-industrial-anomaly-detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) ⭐ 3,877 | 🐛 1 | 📅 2026-11-05 - Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。.
+* [awesome-industrial-anomaly-detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) ⭐ 3,879 | 🐛 2 | 📅 2026-11-05 - Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。.
 * [awesome-hand-pose-estimation](https://github.com/xinghaochen/awesome-hand-pose-estimation) ⭐ 3,423 | 🐛 7 | 🌐 Python | 📅 2026-06-28 - Awesome work on hand pose estimation/tracking.
-* [Awesome-Crowd-Counting](https://github.com/gjy3035/Awesome-Crowd-Counting) ⭐ 2,619 | 🐛 17 | 📅 2026-01-24 - Awesome Crowd Counting.
+* [Awesome-Crowd-Counting](https://github.com/gjy3035/Awesome-Crowd-Counting) ⭐ 2,618 | 🐛 17 | 📅 2026-01-24 - Awesome Crowd Counting.
 * [awesome-human-pose-estimation](https://github.com/cbsudux/awesome-human-pose-estimation) ⭐ 2,479 | 🐛 7 | 📅 2022-10-12 - A collection of awesome resources in Human Pose estimation.
 * [awesome-autonomous-vehicles](https://github.com/manfreddiaz/awesome-autonomous-vehicles) ⭐ 2,398 | 🐛 4 | 📅 2024-03-15 - Curated List of Self-Driving Cars and Autonomous Vehicles Resources.
-* [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) ⭐ 2,306 | 🐛 0 | 📅 2026-12-01 - Collect some World Models for Autonomous Driving (and Robotic, etc.) papers.
-* [Awesome-FL](https://github.com/youngfish42/Awesome-FL) ⭐ 2,021 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Comprehensive and timely academic information on federated learning (papers, frameworks, datasets, tutorials, workshops).
+* [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) ⭐ 2,307 | 🐛 1 | 📅 2026-12-01 - Collect some World Models for Autonomous Driving (and Robotic, etc.) papers.
+* [Awesome-FL](https://github.com/youngfish42/Awesome-FL) ⭐ 2,023 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Comprehensive and timely academic information on federated learning (papers, frameworks, datasets, tutorials, workshops).
 * [Awesome-Interaction-aware-Trajectory-Prediction](https://github.com/jiachenli94/Awesome-Interaction-aware-Trajectory-Prediction) ⭐ 1,697 | 🐛 2 | 🌐 TeX | 📅 2026-08-24 - A selection of state-of-the-art research materials on trajectory prediction.
 * [Awesome-Implicit-NeRF-Robotics](https://github.com/zubair-irshad/Awesome-Implicit-NeRF-Robotics) ⭐ 1,570 | 🐛 2 | 📅 2025-07-12 - A comprehensive list of Implicit Representations and NeRF papers relating to Robotics/RL domain, including papers, codes, and related websites.
 * [iOS\_ML](https://github.com/alexsosn/iOS_ML) ⭐ 1,426 | 🐛 2 | 📅 2018-07-30 - List of Machine Learning, AI, NLP solutions for iOS. The most recent version of this article can be found on my blog.
 * [awesome-vlm-architectures](https://github.com/gokayfem/awesome-vlm-architectures) ⭐ 1,372 | 🐛 1 | 🌐 Markdown | 📅 2026-10-27 - Curated visual catalog of 155+ vision-language model (VLM/MLLM) architectures: papers, diagrams, training recipes, datasets, and a release timeline for multimodal AI agents.
-* [awesome-attention-mechanism-in-cv](https://github.com/pprp/awesome-attention-mechanism-in-cv) ⭐ 1,290 | 🐛 1 | 🌐 Python | 📅 2023-05-11 - Awesome List of Attention Modules and Plug\&Play Modules in Computer Vision.
+* [awesome-attention-mechanism-in-cv](https://github.com/pprp/awesome-attention-mechanism-in-cv) ⭐ 1,291 | 🐛 1 | 🌐 Python | 📅 2023-05-11 - Awesome List of Attention Modules and Plug\&Play Modules in Computer Vision.
 * [Awesome-Image-Colorization](https://github.com/MarkMoHR/Awesome-Image-Colorization) ⭐ 1,167 | 🐛 6 | 📅 2026-11-27 - :books: A collection of Deep Learning based Image Colorization and Video Colorization papers.
 * [awesome-grounding](https://github.com/TheShadow29/awesome-grounding) ⭐ 1,133 | 🐛 5 | 📅 2026-10-16 - Awesome grounding: A curated list of research papers in visual grounding.
 * [awesome-ai-awesomeness](https://github.com/amusi/awesome-ai-awesomeness) ⭐ 1,010 | 🐛 9 | 📅 2023-08-31 - A curated list of awesome awesomeness about artificial intelligence.
 * [awesome-capsule-networks](https://github.com/sekwiatkowski/awesome-capsule-networks) ⭐ 973 | 🐛 7 | 📅 2020-02-24 - A curated list of awesome resources related to capsule networks.
-* [awesome-autonomous-vehicle](https://github.com/DeepTecher/awesome-autonomous-vehicle) ⭐ 908 | 🐛 1 | 📅 2021-10-04 - 无人驾驶的资源列表中文版.
+* [awesome-autonomous-vehicle](https://github.com/DeepTecher/awesome-autonomous-vehicle) ⭐ 907 | 🐛 1 | 📅 2021-10-04 - 无人驾驶的资源列表中文版.
 * [awesome-6d-object](https://github.com/ZhongqunZHANG/awesome-6d-object) ⭐ 891 | 🐛 1 | 📅 2024-07-29 - Awesome work on object 6 DoF pose estimation.
 * [awesome-multi-task-learning](https://github.com/thuml/awesome-multi-task-learning) ⭐ 842 | 🐛 2 | 📅 2026-03-03 - A curated list of DATASETS, CODEBASES and PAPERS on Multi-Task Learning (MTL), from Machine Learning perspective.
-* [Awesome-3D-Object-Detection](https://github.com/vvincenttttt/Awesome-3D-Object-Detection) ⭐ 697 | 🐛 2 | 📅 2025-09-17 - Papers, code and datasets about deep learning for 3D Object Detection.
+* [Awesome-3D-Object-Detection](https://github.com/vvincenttttt/Awesome-3D-Object-Detection) ⭐ 696 | 🐛 2 | 📅 2025-09-17 - Papers, code and datasets about deep learning for 3D Object Detection.
 * [Awesome-Skeleton-based-Action-Recognition](https://github.com/niais/Awesome-Skeleton-based-Action-Recognition) ⭐ 685 | 🐛 3 | 🌐 HTML | 📅 2023-04-18 - Skeleton-based Action Recognition.
 * [awesome-holistic-3d](https://github.com/holistic-3d/awesome-holistic-3d) ⭐ 652 | 🐛 1 | 📅 2021-02-20 - A list of papers and resources (data,code,etc) for holistic 3D reconstruction in computer vision.
 * [awesome-panoptic-segmentation](https://github.com/Angzz/awesome-panoptic-segmentation) ⭐ 558 | 🐛 2 | 📅 2020-08-25 - Panoptic Segmentation Resources List.
@@ -3266,21 +3241,19 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-egocentric-vision](https://github.com/Sid2697/awesome-egocentric-vision) ⭐ 352 | 🐛 4 | 📅 2026-09-21 - A curated list of egocentric (first-person) vision and related area resources.
 * [awesome-ml-blogs](https://github.com/antoinebrl/awesome-ml-blogs) ⭐ 348 | 🐛 5 | 📅 2025-09-16 - Curated list of technical blogs on machine learning · AI/ML/DL/CV/NLP/MLOps.
 * [Awesome-Human-Interaction-Motion-Generation](https://github.com/soraproducer/Awesome-Human-Interaction-Motion-Generation) ⭐ 327 | 🐛 3 | 📅 2025-10-21 - This repository collects papers on Human-Interaction-Motion-Generation applications. We will update new papers irregularly.
-* [awesome-mvs](https://github.com/krahets/awesome-mvs) ⭐ 281 | 🐛 1 | 📅 2022-08-29 - A curated list of tutorials, papers, software related to multi-view stereo.
+* [awesome-mvs](https://github.com/krahets/awesome-mvs) ⭐ 280 | 🐛 1 | 📅 2022-08-29 - A curated list of tutorials, papers, software related to multi-view stereo.
 * [awesome-visual-representation-learning-with-transformers](https://github.com/alohays/awesome-visual-representation-learning-with-transformers) ⭐ 271 | 🐛 2 | 📅 2021-07-31 - Awesome Transformers (self-attention) in Computer Vision.
 * [awesome-adversarial-examples-dl](https://github.com/Safe-Intelligence-Lab/awesome-adversarial-examples-dl) ⭐ 268 | 🐛 0 | 📅 2026-10-29 - A curated list of awesome resources for adversarial examples in deep learning.
 * [awesome-tensorlayer](https://github.com/tensorlayer/awesome-tensorlayer) ⭐ 267 | 🐛 1 | 📅 2020-01-15 - A curated list of dedicated resources and applications.
 * [Awesome-Vision-Transformer-Collection](https://github.com/GuanRunwei/Awesome-Vision-Transformer-Collection) ⭐ 259 | 🐛 4 | 📅 2022-07-16 - Variants of Vision Transformer and its downstream tasks.
 * [Awesome-Low-Level-Vision-Research-Groups](https://github.com/Kobaayyy/Awesome-Low-Level-Vision-Research-Groups) ⭐ 249 | 🐛 0 | 📅 2026-04-15 - A Collection of Low Level Vision Research Groups.
 * [awesome-video-object-detection](https://github.com/zhanghengdev/awesome-video-object-detection) ⭐ 245 | 🐛 0 | 📅 2019-07-01 - This is a list of awesome articles about object detection from video.
-* [awesome-yolov8-models](https://github.com/keremberke/awesome-yolov8-models) ⭐ 233 | 🐛 0 | 🌐 HTML | 📅 2023-02-27 - Easy-to-use finetuned YOLOv8 models.
 * [awesome-human-activity-recognition](https://github.com/Leooo-Huang/awesome-human-activity-recognition) ⭐ 231 | 🐛 1 | 🌐 Python | 📅 2026-11-25 - Always up-to-date, most comprehensive HAR resource — continuously scanned and auto-updated from Papers with Code. 53 datasets integrated across all modalities.
 * [Awesome-Person-Re-Identification](https://github.com/FDU-VTS/Awesome-Person-Re-Identification) ⭐ 205 | 🐛 0 | 📅 2021-12-15 - Awesome Person Re-Identification.
 * [awesome-video-self-supervised-learning](https://github.com/Malitha123/awesome-video-self-supervised-learning) ⭐ 176 | 🐛 0 | 🌐 HTML | 📅 2026-11-29 - A curated list of awesome self-supervised learning methods in videos.
 * [Awesome-Mixup](https://github.com/Westlake-AI/Awesome-Mixup) ⭐ 170 | 🐛 0 | 📅 2024-10-14 - \[Survey] Awesome List of Mixup Augmentation and Beyond (.
 * [awesome-holography](https://github.com/bchao1/awesome-holography) ⭐ 152 | 🐛 2 | 📅 2023-03-04 - A curated list of resources on holographic displays.
 * [awesome-papers](https://github.com/murufeng/awesome-papers) ⭐ 144 | 🐛 0 | 📅 2020-07-08 - 机器学习，深度学习，自然语言处理，计算机视觉方面的顶级期刊会议论文集.
-* [awesome-yolo](https://github.com/srebroa/awesome-yolo) ⭐ 111 | 🐛 0 | 📅 2026-02-14 - :rocket: :star: The list of the most popular YOLO algorithms - awesome YOLO.
 * [SecondaryAwesomeCollection](https://github.com/DeepTecher/SecondaryAwesomeCollection) ⭐ 95 | 🐛 0 | 📅 2019-07-14 - 收集深度学习相关的awesome 资源列表,欢迎补充.
 * [awesome-visual-localization-papers](https://github.com/Dylancer1998/awesome-visual-localization-papers) ⭐ 94 | 🐛 0 | 📅 2022-09-20 - The relocalization task aims to estimate the 6-DoF pose of a novel (unseen) frame in the coordinate system given by the prior model of the world.
 * [awesome-medical-imaging-agents](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) ⭐ 92 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Awesome list for medical imaging agents: radiology agents, pathology agents, segmentation agents, medical VLM agents, self-evolving agents, benchmarks, datasets, tools, and papers.
@@ -3291,7 +3264,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [Visual-Transformer-Paper-Summary](https://github.com/AIprogrammer/Visual-Transformer-Paper-Summary) ⭐ 59 | 🐛 1 | 📅 2021-08-07 - Summary of Transformer applications for computer vision tasks.
 * [awesome-visual-localization](https://github.com/youkely/awesome-visual-localization) ⭐ 58 | 🐛 1 | 📅 2022-07-12 - Literature review of visual localization.
 * [awesome-Transformers-For-Segmentation](https://github.com/Syeda-Farhat/awesome-Transformers-For-Segmentation) ⭐ 46 | 🐛 0 | 📅 2026-01-20 - Semantic segmentation is an important job in computer vision, and its applications have grown in popularity over the last decade.We grouped the publications that used various forms of segmentation in this repository. Particularly, every paper is built on a transformer.
-* [awesome-lists-machine-learning](https://github.com/abonte/awesome-lists-machine-learning) ⭐ 38 | 🐛 1 | 📅 2026-03-18 - A curated list of awesome lists on Machine Learning.
+* [awesome-lists-machine-learning](https://github.com/abonte/awesome-lists-machine-learning) ⭐ 38 | 🐛 2 | 📅 2026-03-18 - A curated list of awesome lists on Machine Learning.
 * [awesome-fiducial-marker](https://github.com/alitourani/awesome-fiducial-marker) ⭐ 29 | 🐛 0 | 📅 2024-05-03 - A curated list of awesome fiducial marker resources for Computer Vision, Robotics, and Augmented Reality.
 * [awesome-vision-models](https://github.com/umitkacar/awesome-vision-models) ⭐ 29 | 🐛 0 | 🌐 Makefile | 📅 2025-11-10 - Vision Foundation Models: SAM, ViT, CLIP, DINOv2, object detection, segmentation, and multimodal AI for computer vision.
 * [AwesomeMLForDigitalMedia](https://github.com/DDreher/AwesomeMLForDigitalMedia) ⭐ 29 | 🐛 0 | 📅 2022-08-14 - A curated list of awesome machine learning resources in the context of digital media and (interactive) computer graphics.
@@ -3320,7 +3293,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### ComputerCraft Topic Lists
 
-* [awesome-computercraft](https://github.com/tomodachi94/awesome-computercraft) ⭐ 326 | 🐛 4 | 🌐 Just | 📅 2026-11-01 - Useful libraries, programs, literature, and mods for ComputerCraft and its forks.
+* [awesome-computercraft](https://github.com/tomodachi94/awesome-computercraft) ⭐ 326 | 🐛 4 | 🌐 Just | 📅 2026-12-02 - Useful libraries, programs, literature, and mods for ComputerCraft and its forks.
 
 ### Conan Topic Lists
 
@@ -3332,17 +3305,17 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### configuration Topic Lists
 
-* [vim-keybindings-everywhere-the-ultimate-list](https://github.com/erikw/vim-keybindings-everywhere-the-ultimate-list) ⭐ 2,631 | 🐛 0 | 🌐 Shell | 📅 2026-11-24 - The ultimate list of which programs support Vim-like keybindings natively, or how they can be added with extensions. A collaborative project.
+* [vim-keybindings-everywhere-the-ultimate-list](https://github.com/erikw/vim-keybindings-everywhere-the-ultimate-list) ⭐ 2,630 | 🐛 0 | 🌐 Shell | 📅 2026-11-24 - The ultimate list of which programs support Vim-like keybindings natively, or how they can be added with extensions. A collaborative project.
 * [awesome-mysql-performance](https://github.com/Releem/awesome-mysql-performance) ⭐ 544 | 🐛 5 | 📅 2026-11-21 - 🔥 A curated list of awesome links related to MySQL / MariaDB / Percona performance tuning.
 * [42-resources](https://github.com/jotavare/42-resources) ⭐ 0 | 🐛 0 | 📅 2026-10-10 - My curated 42 school resource collection. The good, the bad and the ugly.
 
 ### Continuous Delivery (CD) Topic Lists
 
-* [awesome-argo](https://github.com/akuity/awesome-argo) ⭐ 2,513 | 🐛 4 | 📅 2026-11-27 - A curated list of awesome projects and resources related to Argo (a CNCF graduated project).
+* [awesome-argo](https://github.com/akuity/awesome-argo) ⭐ 2,514 | 🐛 5 | 📅 2026-11-27 - A curated list of awesome projects and resources related to Argo (a CNCF graduated project).
 
 ### Continuous integration Topic Lists
 
-* [awesome-ci](https://github.com/ligurio/awesome-ci) ⭐ 4,190 | 🐛 34 | 📅 2026-10-06 - The list of continuous integration services and tools.
+* [awesome-ci](https://github.com/ligurio/awesome-ci) ⭐ 4,189 | 🐛 35 | 📅 2026-10-06 - The list of continuous integration services and tools.
 * [awesome-bazel](https://github.com/jin/awesome-bazel) ⭐ 1,242 | 🐛 14 | 📅 2024-11-13 - A curated list of Bazel rules, tooling and resources.
 
 ### Coq Topic Lists
@@ -3370,11 +3343,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### C++ Topic Lists
 
-* [awesome-modern-cpp](https://github.com/rigtorp/awesome-modern-cpp) ⭐ 13,200 | 🐛 0 | 🌐 HTML | 📅 2026-10-05 - A collection of resources on modern C++.
-* [MultiplayerNetworkingResources](https://github.com/0xFA11/MultiplayerNetworkingResources) ⭐ 8,807 | 🐛 6 | 🌐 C | 📅 2026-08-27 - A curated list of Multiplayer Game Network Programming Resources.
-* [awesome-quant](https://github.com/thuquant/awesome-quant) ⭐ 5,755 | 🐛 44 | 📅 2026-12-01 - 中国的Quant相关资源索引.
-* [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) ⭐ 3,932 | 🐛 16 | 📅 2023-11-20 - Tooling for professional robotic development in C++ and Python with a touch of ROS, autonomous driving and aerospace.
-* [awesome-distributed-system-projects](https://github.com/roma-glushko/awesome-distributed-system-projects) ⭐ 1,148 | 🐛 5 | 📅 2024-04-30 - 🚀 List of distributed system projects for inspiration and learning to build distributed services from real world examples.
+* [awesome-modern-cpp](https://github.com/rigtorp/awesome-modern-cpp) ⭐ 13,201 | 🐛 0 | 🌐 HTML | 📅 2026-10-05 - A collection of resources on modern C++.
+* [MultiplayerNetworkingResources](https://github.com/0xFA11/MultiplayerNetworkingResources) ⭐ 8,808 | 🐛 6 | 🌐 C | 📅 2026-08-27 - A curated list of Multiplayer Game Network Programming Resources.
+* [awesome-quant](https://github.com/thuquant/awesome-quant) ⭐ 5,756 | 🐛 46 | 📅 2026-12-02 - 中国的Quant相关资源索引.
+* [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) ⭐ 3,933 | 🐛 16 | 📅 2023-11-20 - Tooling for professional robotic development in C++ and Python with a touch of ROS, autonomous driving and aerospace.
+* [awesome-distributed-system-projects](https://github.com/roma-glushko/awesome-distributed-system-projects) ⭐ 1,149 | 🐛 5 | 📅 2024-04-30 - 🚀 List of distributed system projects for inspiration and learning to build distributed services from real world examples.
 * [awesome-mojo](https://github.com/ego/awesome-mojo) ⭐ 238 | 🐛 1 | 🌐 Python | 📅 2026-08-19 - Awesome Mojo🔥.
 * [awesome-symbian](https://github.com/hstsethi/awesome-symbian) ⭐ 155 | 🐛 1 | 🌐 Java | 📅 2026-11-15 - An Awesome List about everything related to Symbian OS. Documentation, academic papers, tutorials, communities, IDEs, SDKs, emulators, apps, video games.
 * [awesome-tello](https://github.com/Matthias84/awesome-tello) ⭐ 78 | 🐛 0 | 📅 2024-10-23 - A list of Free Software to interact with Ryzen / DJI Tello drones.
@@ -3388,32 +3361,33 @@ Last generated: 2026-12-01, 9458 lists.
 ### Crawler Topic Lists
 
 * [awesome-crawler](https://github.com/BruceDone/awesome-crawler) ⭐ 7,377 | 🐛 41 | 📅 2024-06-16 - A collection of awesome web crawler,spider in different languages.
-* [awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) ⭐ 1,043 | 🐛 1 | 📅 2026-09-29 - Ai reverse 逆向一把梭.
+* [awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) ⭐ 1,045 | 🐛 1 | 📅 2026-09-29 - Ai reverse 逆向一把梭.
 * [awesome-digital-preservation](https://github.com/ruarxive/awesome-digital-preservation) ⭐ 39 | 🐛 1 | 📅 2026-10-22 - Awesome list dedicated to digital and data preservation tools, sources, services and so on.
 
 ### Cryptocurrency Topic Lists
 
-* [financial-machine-learning](https://github.com/firmai/financial-machine-learning) ⭐ 8,851 | 🐛 18 | 🌐 Python | 📅 2025-01-03 - A curated list of practical financial machine learning tools and applications.
+* [financial-machine-learning](https://github.com/firmai/financial-machine-learning) ⭐ 8,852 | 🐛 18 | 🌐 Python | 📅 2025-01-03 - A curated list of practical financial machine learning tools and applications.
 * [awesome-deep-trading](https://github.com/cbailes/awesome-deep-trading) ⭐ 2,069 | 🐛 16 | 📅 2023-08-08 - List of awesome resources for machine learning-based algorithmic trading.
+* [awesome-smart-contracts](https://github.com/overtorment/awesome-smart-contracts) ⭐ 463 | 🐛 1 | 📅 2022-11-25 - 🕶 List of awesome platforms for smart contracts.
 * [awesome\_osint\_blockchain\_analysis](https://github.com/aaarghhh/awesome_osint_blockchain_analysis) ⭐ 374 | 🐛 7 | 📅 2026-11-02 - A list of useful Crypto resources for OSINT investigations.
 * [awesome-cryptoeconomics](https://github.com/L4ventures/awesome-cryptoeconomics) ⭐ 344 | 🐛 0 | 📅 2018-07-31 - 📚 A curated collection of links for cryptoeconomists.
 * [learn-crypto-trading.github.io](https://github.com/learn-crypto-trading/learn-crypto-trading.github.io) ⭐ 231 | 🐛 8 | 🌐 JavaScript | 📅 2023-04-12 - Valuable sources for TA, FA, Algorithmic \ Quant Trading.
-* [Awesome](https://github.com/Am0rphous/Awesome) ⭐ 181 | 🐛 11 | 🌐 Shell | 📅 2026-11-27 - Awesome collection of resources 😎 Work in progress🔥.
+* [Awesome](https://github.com/Am0rphous/Awesome) ⭐ 181 | 🐛 3 | 🌐 Shell | 📅 2026-12-02 - Awesome collection of resources 😎 Work in progress🔥.
 * [awesome-cryptocurrency](https://github.com/nntaoli/awesome-cryptocurrency) ⭐ 175 | 🐛 5 | 📅 2026-10-30 - 收集加密货币相关的项目资源列表(Collect a list of resources related to cryptocurrency open-source projects）).
 * [awesome-airdrops](https://github.com/tpoonach/awesome-airdrops) ⭐ 29 | 🐛 0 | 📅 2018-03-12 - Referral Free Airdrop Links for Getting free Crypto Coins.
 * [banano-awesome](https://github.com/zh/banano-awesome) ⭐ 25 | 🐛 0 | 📅 2026-03-09 - BANANO currency related resources - documents, sites, projects etc.
 
 ### Cryptography Topic Lists
 
-* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) ⭐ 7,226 | 🐛 91 | 📅 2026-07-15 - A curated list of cryptography resources and links.
+* [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) ⭐ 7,227 | 🐛 93 | 📅 2026-07-15 - A curated list of cryptography resources and links.
 * [awesome-crypto-papers](https://github.com/pFarb/awesome-crypto-papers) ⭐ 2,117 | 🐛 4 | 📅 2024-10-17 - A curated list of cryptography papers, articles, tutorials and howtos.
 * [awesome-he](https://github.com/jonaschn/awesome-he) ⭐ 1,262 | 🐛 10 | 📅 2025-03-25 - ✨ Awesome - A curated list of amazing Homomorphic Encryption libraries, software and resources.
-* [awesome-ctf-resources](https://github.com/devploit/awesome-ctf-resources) ⭐ 823 | 🐛 2 | 📅 2026-11-20 - Awesome CTF resources: curated list of Capture The Flag tools, platforms, frameworks, writeups and courses for beginner and experienced players 🚩.
-* [awesome-post-quantum](https://github.com/veorq/awesome-post-quantum) ⭐ 571 | 🐛 1 | 📅 2026-11-01 - A curated list of resources about post-quantum cryptography.
-* [awesome-zama](https://github.com/zama-ai/awesome-zama) ⭐ 461 | 🐛 1 | 📅 2026-11-20 - A curated list of amazing Fully Homomorphic Encryption (FHE) resources created by the team at Zama.
+* [awesome-ctf-resources](https://github.com/devploit/awesome-ctf-resources) ⭐ 822 | 🐛 2 | 📅 2026-11-20 - Awesome CTF resources: curated list of Capture The Flag tools, platforms, frameworks, writeups and courses for beginner and experienced players 🚩.
+* [awesome-post-quantum](https://github.com/veorq/awesome-post-quantum) ⭐ 573 | 🐛 5 | 📅 2026-11-01 - A curated list of resources about post-quantum cryptography.
+* [awesome-zama](https://github.com/zama-ai/awesome-zama) ⭐ 461 | 🐛 1 | 📅 2026-12-02 - A curated list of amazing Fully Homomorphic Encryption (FHE) resources created by the team at Zama.
 * [awesome-infosec](https://github.com/0xedward/awesome-infosec) ⭐ 106 | 🐛 1 | 📅 2020-05-27 - A curated list of awesome infosec blog posts, courses, books and more!
 * [awesome-risc0](https://github.com/inversebrah/awesome-risc0) ⭐ 94 | 🐛 1 | 📅 2024-05-26 - A community-maintained curated list of awesome resources of RISC Zero.
-* [Awesome-PQC-Resources](https://github.com/bro256/Awesome-PQC-Resources) ⭐ 53 | 🐛 1 | 📅 2026-11-24 - A curated list of PQC (Post Quantum Cryptography) resources.
+* [Awesome-PQC-Resources](https://github.com/bro256/Awesome-PQC-Resources) ⭐ 53 | 🐛 2 | 📅 2026-11-24 - A curated list of PQC (Post Quantum Cryptography) resources.
 * [awesome-position-based-quantum-cryptography](https://github.com/rellaner/awesome-position-based-quantum-cryptography) ⭐ 29 | 🐛 0 | 📅 2026-11-10 - A curated list of papers relating to position-based quantum cryptography (PBQC).
 * [awesome-anonymity-papers](https://github.com/secdr/awesome-anonymity-papers) ⭐ 26 | 🐛 0 | 🌐 SCSS | 📅 2026-06-24 - 🔐 A list of anonymity papers published from 2012 to 2026.
 * [awesome-rust-security-guide](https://github.com/ianonymous3000/awesome-rust-security-guide) ⭐ 23 | 🐛 0 | 🌐 Rust | 📅 2026-10-05 - Where Rust's safety guarantees stop, and how to secure Rust code, dependencies, builds and services. Every claim sourced, every example compiled in CI.
@@ -3423,24 +3397,24 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### C# Topic Lists
 
-* [awesome-roslyn](https://github.com/ironcev/awesome-roslyn) ⭐ 734 | 🐛 14 | 📅 2024-01-16 - Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators.
+* [awesome-roslyn](https://github.com/ironcev/awesome-roslyn) ⭐ 733 | 🐛 14 | 📅 2024-01-16 - Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators.
 * [awesome-maui](https://github.com/MahmudX/awesome-maui) ⭐ 260 | 🐛 2 | 📅 2024-10-31 - A collection of awesome libraries, tools, frameworks, and samples for DotNet MAUI.
 * [dotnet-ai-resources](https://github.com/jmatthiesen/dotnet-ai-resources) ⭐ 145 | 🐛 3 | 📅 2025-02-14 - A collection of resources available to .NET developers working with AI.
-* [RSCG\_Examples](https://github.com/ignatandrei/RSCG_Examples) ⭐ 129 | 🐛 30 | 🌐 HTML | 📅 2026-11-30 - Roslyn Source Code Generators with Examples.
+* [RSCG\_Examples](https://github.com/ignatandrei/RSCG_Examples) ⭐ 129 | 🐛 30 | 🌐 HTML | 📅 2026-12-01 - Roslyn Source Code Generators with Examples.
 * [awesome-mixed-reality](https://github.com/saurabhchalke/awesome-mixed-reality) ⭐ 86 | 🐛 0 | 📅 2025-03-07 - 🌟 A curated list of awesome resources for Mixed Reality development.
 
 ### CSS Topic Lists
 
 * [Front-End-Performance-Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) ⭐ 17,395 | 🐛 2 | 📅 2026-12-01 - 🎮 The only Front-End Performance Checklist that runs faster than the others.
-* [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss) ⭐ 15,239 | 🐛 0 | 📅 2026-10-27 - 😎 Awesome things related to Tailwind CSS.
+* [awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss) ⭐ 15,240 | 🐛 0 | 📅 2026-10-27 - 😎 Awesome things related to Tailwind CSS.
 * [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) ⭐ 9,606 | 🐛 4 | 🌐 CSS | 📅 2026-11-07 - List of awesome CSS frameworks in 2026.
 * [frontend-case-studies](https://github.com/andrew--r/frontend-case-studies) ⭐ 7,436 | 🐛 16 | 🌐 Astro | 📅 2026-11-15 - 💼 A curated list of talks and articles about real world frontend development.
-* [awesome-css](https://github.com/awesome-css-group/awesome-css) ⭐ 5,674 | 🐛 36 | 📅 2026-11-24 - :art: A curated contents of amazing CSS :).
+* [awesome-css](https://github.com/awesome-css-group/awesome-css) ⭐ 5,674 | 🐛 37 | 📅 2026-11-24 - :art: A curated contents of amazing CSS :).
 * [must-watch-css](https://github.com/AllThingsSmitty/must-watch-css) ⭐ 4,876 | 🐛 0 | 📅 2026-09-24 - CSS talks you have to see covering CSS Grid, flexbox, custom variables, performance, frameworks, tooling, and more! 📺.
 * [channels](https://github.com/andrew--r/channels) ⭐ 4,479 | 🐛 4 | 📅 2021-10-01 - 📺 A collection of useful YouTube channels for JavaScript developers and web designers.
 * [awesome-css-learning](https://github.com/micromata/awesome-css-learning) ⭐ 3,889 | 🐛 11 | 📅 2026-02-01 - A tiny list limited to the best CSS Learning Resources.
 * [Awesome-JavaScript-Interviews](https://github.com/rohan-paul/Awesome-JavaScript-Interviews) ⭐ 3,743 | 🐛 12 | 🌐 JavaScript | 📅 2024-02-29 - Popular JavaScript / React / Node / Mongo stack Interview questions and their answers. Many of them, I faced in actual interviews and ultimately got my first full-stack Dev job :).
-* [frontendDaily](https://github.com/kujian/frontendDaily) ⭐ 2,382 | 🐛 1,618 | 🌐 HTML | 📅 2026-08-11 - 前端开发博客，分享互联网最精彩的前端技术，欢迎关注我微信公众号：前端开发博客，回复 1024，领取前端进阶资料包，回复 加群，与大神一起交流学习。.
+* [frontendDaily](https://github.com/kujian/frontendDaily) ⭐ 2,382 | 🐛 1,619 | 🌐 HTML | 📅 2026-08-11 - 前端开发博客，分享互联网最精彩的前端技术，欢迎关注我微信公众号：前端开发博客，回复 1024，领取前端进阶资料包，回复 加群，与大神一起交流学习。.
 * [awesome-made-by-brazilians](https://github.com/felipefialho/awesome-made-by-brazilians) ⭐ 1,894 | 🐛 3 | 📅 2026-09-08 - 🇧🇷 A collection of amazing open source projects built by brazilian developers.
 * [awesome-spinners](https://github.com/yangshun/awesome-spinners) ⭐ 1,424 | 🐛 2 | 🌐 JavaScript | 📅 2022-02-07 - 💫 A curated collection of dazzling web spinners.
 * [awesome-flexbox](https://github.com/afonsopacifer/awesome-flexbox) ⭐ 1,264 | 🐛 4 | 📅 2023-09-07 - :eyeglasses: A curated list of CSS Flexible Box Layout Module or only Flexbox.
@@ -3448,7 +3422,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-frontend-dev](https://github.com/filimonovalexey/awesome-frontend-dev) ⭐ 600 | 🐛 8 | 📅 2025-05-06 - Подборка полезных материалов для начинающих веб-разработчиков!
 * [expert-css](https://github.com/Allyhere/expert-css) ⭐ 328 | 🐛 0 | 📅 2023-03-09 - Repositório contendo materiais de estudo de CSS avançado.
 * [awesome-bitrix](https://github.com/awesomebitrix/awesome-bitrix) ⭐ 301 | 🐛 7 | 📅 2023-04-12 - Потрясающий Битрикс - полезные статьи о настройке и разработке 1C-Bitrix и Bitrix 24, а также компоненты и модули, php и JavaScript библиотеки.
-* [awesome-web-development](https://github.com/nepaul/awesome-web-development) ⭐ 208 | 🐛 15 | 📅 2025-03-22 - 🧡 A curated list of awesome web development resources.
+* [awesome-web-development](https://github.com/nepaul/awesome-web-development) ⭐ 209 | 🐛 15 | 📅 2025-03-22 - 🧡 A curated list of awesome web development resources.
 * [self-taught-developer](https://github.com/SyedUmairCodes/self-taught-developer) ⭐ 179 | 🐛 0 | 📅 2025-07-13 - Free and high-quality resources for self-taught developers!
 * [TreehouseShow](https://github.com/MHM5000/TreehouseShow) ⭐ 169 | 🐛 0 | 📅 2020-09-06 - TeamTreeHouse's Weekly show notes.
 * [fe-awesome-demos](https://github.com/awesome-vault/fe-awesome-demos) ⭐ 147 | 🐛 18 | 🌐 JavaScript | 📅 2023-01-03 - ✨前端入门demos集合.
@@ -3459,7 +3433,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-resources](https://github.com/meet59patel/awesome-resources) ⭐ 42 | 🐛 1 | 📅 2021-02-25 - 🔥Awesome Resources, Bookmarks, Websites and Stars of the Web! 😎🔥.
 * [cssehfoda](https://github.com/marcelabomfim/cssehfoda) ⭐ 42 | 🐛 1 | 📅 2022-07-22 - Lista de links fodas sobre css.
 * [awesome-frontend-resources](https://github.com/baspinarenes/awesome-frontend-resources) ⭐ 35 | 🐛 1 | 📅 2023-06-05 - A list of awesome Frontend resources.
-* [awesome-project-ideas](https://github.com/GoldenIdeas/awesome-project-ideas) ⭐ 29 | 🐛 0 | 📅 2022-02-27 - A Collection of Really Good App Ideas For Web Developers.
 * [awesome-frontend-learning-resource](https://github.com/Jacky-Summer/awesome-frontend-learning-resource) ⭐ 27 | 🐛 0 | 📅 2023-03-02 - 📒 收集整理前端优质文章、学习工具与网站、优质信息源推荐，持续更新.
 * [fucking-awesome-tailwindcss](https://github.com/correia-jpv/fucking-awesome-tailwindcss) ⭐ 24 | 🐛 2 | 📅 2026-11-16 - 😎 Awesome things related to Tailwind CSS. With repository stars⭐ and forks🍴.
 * [awesome](https://github.com/mdn/awesome) ⭐ 21 | 🐛 0 | 📅 2025-11-18 - A curated list of awesome projects powered by (and powering) MDN Web Docs.
@@ -3476,42 +3449,42 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### CSV Topic Lists
 
-* [awesomeCSV](https://github.com/secretGeek/awesomeCSV) ⭐ 962 | 🐛 35 | 🌐 PowerShell | 📅 2026-06-11 - 🕶️A curated list of awesome tools for dealing with CSV.
+* [awesomeCSV](https://github.com/secretGeek/awesomeCSV) ⭐ 962 | 🐛 40 | 🌐 PowerShell | 📅 2026-06-11 - 🕶️A curated list of awesome tools for dealing with CSV.
 
 ### CUDA Topic Lists
 
 * [awesome-llm-and-aigc](https://github.com/coderonion/awesome-llm-and-aigc) ⭐ 820 | 🐛 14 | 📅 2025-08-01 - 🚀🚀🚀A collection of some awesome public projects about Large Language Model(LLM), Vision Language Model(VLM), Vision Language Action(VLA), AI Generated Content(AIGC), the related Datasets and Applications.
-* [awesome-cuda-and-hpc](https://github.com/coderonion/awesome-cuda-and-hpc) ⭐ 529 | 🐛 8 | 📅 2025-08-02 - 🚀🚀🚀 This repository lists some awesome public CUDA, cuda-python, cuBLAS, cuDNN, CUTLASS, TensorRT, TensorRT-LLM, Triton, TVM, MLIR, PTX and High Performance Computing (HPC) projects.
+* [awesome-cuda-and-hpc](https://github.com/coderonion/awesome-cuda-and-hpc) ⭐ 530 | 🐛 8 | 📅 2025-08-02 - 🚀🚀🚀 This repository lists some awesome public CUDA, cuda-python, cuBLAS, cuDNN, CUTLASS, TensorRT, TensorRT-LLM, Triton, TVM, MLIR, PTX and High Performance Computing (HPC) projects.
 
 ### Cursor Topic Lists
 
-* [awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) ⭐ 2,329 | 🐛 322 | 📅 2026-12-01 - A curated list of AI-powered coding tools.
-* [awesome-devtools](https://github.com/devtoolsd/awesome-devtools) ⭐ 693 | 🐛 330 | 📅 2025-10-12 - A curated list of awesome developer tools and services — from cloud platforms and IDEs to AI-powered coding assistants and productivity utilities.
+* [awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) ⭐ 2,332 | 🐛 341 | 📅 2026-12-01 - A curated list of AI-powered coding tools.
+* [awesome-devtools](https://github.com/devtoolsd/awesome-devtools) ⭐ 693 | 🐛 334 | 📅 2025-10-12 - A curated list of awesome developer tools and services — from cloud platforms and IDEs to AI-powered coding assistants and productivity utilities.
 * [awesome-grok-bot-plugins](https://github.com/rdmgator12/awesome-grok-bot-plugins) - A directory of plugins in Grok Bot's in-app marketplace: 219 Cursor Marketplace listings from the 2026-08-12 catalog capture, organized by category with descriptions and use cases.
 
 ### Common Vulnerabilities and Exposures (CVE) Topic Lists
 
-* [awesome-csirt](https://github.com/Spacial/awesome-csirt) ⭐ 661 | 🐛 17 | 🌐 C | 📅 2026-11-13 - Awesome CSIRT is an curated list of links and resources in security and CSIRT daily activities.
+* [awesome-csirt](https://github.com/Spacial/awesome-csirt) ⭐ 661 | 🐛 18 | 🌐 C | 📅 2026-11-13 - Awesome CSIRT is an curated list of links and resources in security and CSIRT daily activities.
 
 ### Cybersecurity Topic Lists
 
-* [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,625 | 🐛 125 | 📅 2026-11-26 - A curated list of tools for incident response.
-* [osint\_stuff\_tool\_collection](https://github.com/cipher387/osint_stuff_tool_collection) ⭐ 9,306 | 🐛 1 | 📅 2026-12-01 - A collection of several hundred online tools for OSINT.
-* [awesome-security-hardening](https://github.com/decalage2/awesome-security-hardening) ⭐ 6,629 | 🐛 153 | 📅 2026-11-24 - A collection of awesome security hardening guides, tools and other resources.
+* [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,630 | 🐛 130 | 📅 2026-11-26 - A curated list of tools for incident response.
+* [osint\_stuff\_tool\_collection](https://github.com/cipher387/osint_stuff_tool_collection) ⭐ 9,316 | 🐛 4 | 📅 2026-12-01 - A collection of several hundred online tools for OSINT.
+* [awesome-security-hardening](https://github.com/decalage2/awesome-security-hardening) ⭐ 6,631 | 🐛 153 | 📅 2026-11-24 - A collection of awesome security hardening guides, tools and other resources.
 * [Awesome-GPT-Agents](https://github.com/fr0gger/Awesome-GPT-Agents) ⭐ 6,610 | 🐛 28 | 📅 2024-07-21 - A curated list of GPT agents for cybersecurity.
 * [awesome-cybersecurity-blueteam](https://github.com/fabacab/awesome-cybersecurity-blueteam) ⭐ 5,692 | 🐛 95 | 📅 2024-07-15 - :computer:🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.
-* [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) ⭐ 4,804 | 🐛 7 | 📅 2026-05-30 - 🚗 A curated list of resources for learning about vehicle security and car hacking.
-* [awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) ⭐ 4,361 | 🐛 43 | 🌐 Shell | 📅 2026-08-29 - OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.
-* [awesome-list](https://github.com/0xor0ne/awesome-list) ⭐ 4,312 | 🐛 10 | 📅 2026-11-28 - Cybersecurity oriented awesome list.
-* [awesome-nodejs-security](https://github.com/lirantal/awesome-nodejs-security) ⭐ 3,066 | 🐛 14 | 📅 2026-10-18 - Awesome Node.js Security resources.
-* [cybersources](https://github.com/bst04/cybersources) ⭐ 2,503 | 🐛 11 | 📅 2026-12-01 - A curated list of cybersecurity tools and resources.
+* [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) ⭐ 4,808 | 🐛 8 | 📅 2026-05-30 - 🚗 A curated list of resources for learning about vehicle security and car hacking.
+* [awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) ⭐ 4,385 | 🐛 45 | 🌐 Shell | 📅 2026-08-29 - OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.
+* [awesome-list](https://github.com/0xor0ne/awesome-list) ⭐ 4,315 | 🐛 10 | 📅 2026-11-28 - Cybersecurity oriented awesome list.
+* [awesome-nodejs-security](https://github.com/lirantal/awesome-nodejs-security) ⭐ 3,066 | 🐛 15 | 📅 2026-10-18 - Awesome Node.js Security resources.
+* [cybersources](https://github.com/bst04/cybersources) ⭐ 2,504 | 🐛 11 | 📅 2026-12-01 - A curated list of cybersecurity tools and resources.
 * [awesome-cloud-security](https://github.com/teamssix/awesome-cloud-security) ⭐ 2,131 | 🐛 3 | 📅 2024-10-28 - Awesome cloud security 收集一些国内外不错的云安全资源，该项目主要面向国内的安全人员.
-* [Awesome-Cybersecurity-Datasets](https://github.com/shramos/Awesome-Cybersecurity-Datasets) ⭐ 2,110 | 🐛 16 | 📅 2024-03-02 - A curated list of amazingly awesome Cybersecurity datasets.
-* [awesome-soc](https://github.com/cyb3rxp/awesome-soc) ⭐ 1,946 | 🐛 24 | 📅 2026-12-01 - A curated knowledge base to build, run and mature a SOC (including CSIRT).
-* [awesome-executable-packing](https://github.com/packing-box/awesome-executable-packing) ⭐ 1,648 | 🐛 0 | 📅 2026-11-29 - A curated list of awesome resources related to executable packing.
-* [awesome-security-newsletters](https://github.com/TalEliyahu/awesome-security-newsletters) ⭐ 1,376 | 🐛 8 | 📅 2026-11-13 - Periodic cyber security newsletters that capture the latest news, summaries of conference talks, research, best practices, tools, events, vulnerabilities, and analysis of trending threats and attacks.
+* [Awesome-Cybersecurity-Datasets](https://github.com/shramos/Awesome-Cybersecurity-Datasets) ⭐ 2,111 | 🐛 16 | 📅 2024-03-02 - A curated list of amazingly awesome Cybersecurity datasets.
+* [awesome-soc](https://github.com/cyb3rxp/awesome-soc) ⭐ 1,949 | 🐛 25 | 📅 2026-12-01 - A curated knowledge base to build, run and mature a SOC (including CSIRT).
+* [awesome-executable-packing](https://github.com/packing-box/awesome-executable-packing) ⭐ 1,649 | 🐛 0 | 📅 2026-11-29 - A curated list of awesome resources related to executable packing.
+* [awesome-security-newsletters](https://github.com/TalEliyahu/awesome-security-newsletters) ⭐ 1,376 | 🐛 9 | 📅 2026-11-13 - Periodic cyber security newsletters that capture the latest news, summaries of conference talks, research, best practices, tools, events, vulnerabilities, and analysis of trending threats and attacks.
 * [awesome-anti-forensic](https://github.com/shadawck/awesome-anti-forensic) ⭐ 1,060 | 🐛 6 | 🌐 HTML | 📅 2023-11-27 - Tools and packages that are used for countering forensic activities, including encryption, steganography, and anything that modify attributes. This all includes tools to work with anything in general that makes changes to a system for the purposes of hiding information.
-* [awesome-cybersecurity-blueteam-cn](https://github.com/satan1a/awesome-cybersecurity-blueteam-cn) ⭐ 982 | 🐛 0 | 🌐 HTML | 📅 2023-12-03 - 网络安全 · 攻防对抗 · 蓝队清单，中文版.
+* [awesome-cybersecurity-blueteam-cn](https://github.com/satan1a/awesome-cybersecurity-blueteam-cn) ⭐ 983 | 🐛 0 | 🌐 HTML | 📅 2023-12-03 - 网络安全 · 攻防对抗 · 蓝队清单，中文版.
 * [Awesome-AI-Security](https://github.com/TalEliyahu/Awesome-AI-Security) ⭐ 924 | 🐛 63 | 📅 2026-07-18 - Curated resources, research, and tools for securing AI systems.
 * [awesome-ios-security](https://github.com/Cy-clon3/awesome-ios-security) ⭐ 678 | 🐛 6 | 📅 2024-01-05 - A curated list of awesome iOS application security resources.
 * [All-In-One-CyberSecurity-Resources](https://github.com/vatsalgupta67/All-In-One-CyberSecurity-Resources) ⭐ 618 | 🐛 3 | 📅 2024-08-09 - List of CyberSecurity Resources and some different Sub-Domains of CyberSecurity.
@@ -3520,13 +3493,13 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-laws](https://github.com/threekiii/awesome-laws) ⭐ 259 | 🐛 0 | 📅 2026-01-05 - 一个网络安全相关法律法规、安全政策、国家标准、行业标准知识库。A knowledge base of cybersecurity policies, laws, guidelines, and technical standards.
 * [awesome-sec-challenges](https://github.com/mikeprivette/awesome-sec-challenges) ⭐ 216 | 🐛 1 | 📅 2024-11-06 - A curated list of Awesome Security Challenges.
 * [awesome-recon-tools](https://github.com/servicelogon/awesome-recon-tools) ⭐ 187 | 🐛 15 | 📅 2026-08-22 - A compiled list of tools for reconnaissance and footprinting.
-* [awesome-cybersecurity-learning-resources](https://github.com/jassics/awesome-cybersecurity-learning-resources) ⭐ 174 | 🐛 13 | 📅 2026-10-11 - Learning resources for cybersecurity including YouTube, GitHub, books, videos, courses, labs, articles etc. at one place.
+* [awesome-cybersecurity-learning-resources](https://github.com/jassics/awesome-cybersecurity-learning-resources) ⭐ 176 | 🐛 14 | 📅 2026-10-11 - Learning resources for cybersecurity including YouTube, GitHub, books, videos, courses, labs, articles etc. at one place.
 * [recommendations-for-engineers](https://github.com/pyxelr/recommendations-for-engineers) ⭐ 164 | 🐛 0 | 📅 2026-10-13 - 📚 All of my recommendations for aspiring engineers in a single place, coming from various areas of interest.
 * [awesome-cybersecurity](https://github.com/Annsec/awesome-cybersecurity) ⭐ 159 | 🐛 3 | 📅 2026-10-07 - Curated list of awesome cybersecurity companies and solutions.
 * [awesome-security-feed](https://github.com/mrtouch93/awesome-security-feed) ⭐ 151 | 🐛 4 | 📅 2022-11-20 - A semi-curated list of Security Feeds.
 * [awesome-deception](https://github.com/tracebit-com/awesome-deception) ⭐ 134 | 🐛 0 | 📅 2026-11-24 - An awesome collection of articles, papers, conferences, guides, and tools relating to deception in cybersecurity.
-* [awesome-compliance](https://github.com/getprobo/awesome-compliance) ⭐ 119 | 🐛 60 | 🌐 Astro | 📅 2026-01-15 - A curated list of tools, frameworks, and resources for IT compliance, security standards, and regulatory requirements.
-* [awesome-cyber](https://github.com/landoncrabtree/awesome-cyber) ⭐ 114 | 🐛 3 | 📅 2024-12-20 - A curated list of tools useful within the field of cyber security, for both blue and red team operations.
+* [awesome-compliance](https://github.com/getprobo/awesome-compliance) ⭐ 119 | 🐛 59 | 🌐 Astro | 📅 2026-01-15 - A curated list of tools, frameworks, and resources for IT compliance, security standards, and regulatory requirements.
+* [awesome-cyber](https://github.com/landoncrabtree/awesome-cyber) ⭐ 115 | 🐛 3 | 📅 2024-12-20 - A curated list of tools useful within the field of cyber security, for both blue and red team operations.
 * [awesome-openbsd-desktop](https://github.com/raffaelschneider/awesome-openbsd-desktop) ⭐ 102 | 🐛 1 | 📅 2026-01-02 - A curated list of awesome applications, software, tools, and resources for using OpenBSD as a daily driver.
 * [awesome-practice-projects](https://github.com/labex-labs/awesome-practice-projects) ⭐ 90 | 🐛 0 | 📅 2026-07-01 - Guided programming projects for practical skill building by LabEx.
 * [awesome-iot-and-hardware-security](https://github.com/kayranfatih/awesome-iot-and-hardware-security) ⭐ 80 | 🐛 0 | 📅 2026-11-27 - A collection of awesome tools, books, resources, software, documents and cool stuff about IoT and HW security.
@@ -3551,27 +3524,27 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Dart Topic Lists
 
-* [awesome-dart](https://github.com/yissachar/awesome-dart) ⭐ 2,506 | 🐛 40 | 📅 2026-05-24 - A curated list of awesome Dart frameworks, libraries, and software.
-* [awesome-flutter-talks](https://github.com/Rahiche/awesome-flutter-talks) ⭐ 340 | 🐛 0 | 📅 2020-10-05 - A list of Flutter related talks.
+* [awesome-dart](https://github.com/yissachar/awesome-dart) ⭐ 2,506 | 🐛 41 | 📅 2026-05-24 - A curated list of awesome Dart frameworks, libraries, and software.
+* [awesome-flutter-talks](https://github.com/Rahiche/awesome-flutter-talks) ⭐ 341 | 🐛 0 | 📅 2020-10-05 - A list of Flutter related talks.
 * [awesome-flutter-linux](https://github.com/jpnurmi/awesome-flutter-linux) ⭐ 213 | 🐛 2 | 📅 2024-06-27 - A curated list of awesome Linux-specific Flutter packages and projects.
 * [awesome-dart-pad](https://github.com/divyanshub024/awesome-dart-pad) ⭐ 136 | 🐛 8 | 📅 2021-03-15 - A curated list of awesome Flutter Dart Pad samples.
 * [awesome-pubdev](https://github.com/polilluminato/awesome-pubdev) ⭐ 117 | 🐛 0 | 📅 2024-03-25 - A curated list of awesome packages on pub.dev.
 
 ### data Topic Lists
 
-* [awesome-bigdata](https://github.com/oxnr/awesome-bigdata) ⭐ 14,751 | 🐛 1 | 📅 2026-11-13 - A curated list of awesome big data frameworks, ressources and other awesomeness.
-* [awesome-public-real-time-datasets](https://github.com/bytewax/awesome-public-real-time-datasets) ⭐ 3,001 | 🐛 23 | 📅 2026-10-22 - A list of publicly available datasets with real-time data maintained by the team at bytewax.io.
-* [akhub](https://github.com/akfamily/akhub) ⭐ 722 | 🐛 0 | 📅 2026-12-01 - AKHub：金融与经济数据工具、数据源、量化投研框架和学习资源合集 | A curated hub of financial data tools, data sources, quant research frameworks and learning resources.
-* [urban-and-regional-planning-resources](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources) ⭐ 376 | 🐛 6 | 📅 2026-11-25 - Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️.
+* [awesome-bigdata](https://github.com/oxnr/awesome-bigdata) ⭐ 14,754 | 🐛 1 | 📅 2026-11-13 - A curated list of awesome big data frameworks, ressources and other awesomeness.
+* [awesome-public-real-time-datasets](https://github.com/bytewax/awesome-public-real-time-datasets) ⭐ 3,001 | 🐛 11 | 📅 2026-12-02 - A list of publicly available datasets with real-time data maintained by the team at bytewax.io.
+* [akhub](https://github.com/akfamily/akhub) ⭐ 725 | 🐛 1 | 📅 2026-12-01 - AKHub：金融与经济数据工具、数据源、量化投研框架和学习资源合集 | A curated hub of financial data tools, data sources, quant research frameworks and learning resources.
+* [urban-and-regional-planning-resources](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources) ⭐ 376 | 🐛 7 | 📅 2026-11-25 - Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️.
 * [awesome-colour](https://github.com/colour-science/awesome-colour) ⭐ 325 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - Curated list of awesome colour science resources 😎.
 * [awesome-opendata-rus](https://github.com/infoculture/awesome-opendata-rus) ⭐ 228 | 🐛 2 | 📅 2021-12-16 - Opendata resources in Russian / Открытые данные на русском языке.
-* [awesome-brazil-data](https://github.com/juliohm/awesome-brazil-data) ⭐ 212 | 🐛 1 | 📅 2026-10-25 - Curated list of Brazilian datasets for anyone interested in studying the country.
+* [awesome-brazil-data](https://github.com/juliohm/awesome-brazil-data) ⭐ 212 | 🐛 0 | 📅 2026-12-01 - Curated list of Brazilian datasets for anyone interested in studying the country.
 * [awesome-zarr](https://github.com/dahnj/awesome-zarr) ⭐ 95 | 🐛 2 | 📅 2024-06-14 - 🎀 Awesome Zarr resources.
 * [data-tools](https://github.com/victorcouste/data-tools) ⭐ 90 | 🐛 8 | 📅 2023-08-22 - Data Tools Subjective List.
 * [awesome-democracy-data](https://github.com/andrewcstewart/awesome-democracy-data) ⭐ 89 | 🐛 27 | 🌐 HTML | 📅 2022-02-17 - A curated list of awesome data sources related to elections, electoral reforms, and democratic political systems.
 * [awesome-qlik](https://github.com/ambster-public/awesome-qlik) ⭐ 80 | 🐛 1 | 📅 2019-11-15 - A curated list of awesome Qlik extensions and resources for Qlik Sense and QlikView.
-* [awesome-data-journalism](https://github.com/jwyg/awesome-data-journalism) ⭐ 75 | 🐛 11 | 📅 2024-03-03 - List of publicly available, free/open source and open access resources for learning and doing data journalism.
-* [awesome-geospatial-data-sources](https://github.com/iamtekson/awesome-geospatial-data-sources) ⭐ 75 | 🐛 8 | 📅 2026-11-23 - This is the repo for open source geospatial data download sites.
+* [awesome-geospatial-data-sources](https://github.com/iamtekson/awesome-geospatial-data-sources) ⭐ 76 | 🐛 8 | 📅 2026-11-23 - This is the repo for open source geospatial data download sites.
+* [awesome-data-journalism](https://github.com/jwyg/awesome-data-journalism) ⭐ 75 | 🐛 12 | 📅 2024-03-03 - List of publicly available, free/open source and open access resources for learning and doing data journalism.
 * [run-a-data-team](https://github.com/sbalnojan/run-a-data-team) ⭐ 67 | 🐛 0 | 📅 2024-05-07 - A guide for leading a data (engineering) team.
 * [awesome-datasets](https://github.com/kili-technology/awesome-datasets) ⭐ 40 | 🐛 0 | 📅 2022-07-08 - A comprehensive list of annotated training datasets classified by use case.
 * [awesome-feeds](https://github.com/DongjunLee/awesome-feeds) ⭐ 40 | 🐛 2 | 📅 2024-12-28 - A curated list of tech, machine learning, biz and etc. feeds.
@@ -3586,7 +3559,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Data analysis Topic Lists
 
-* [Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) ⭐ 5,405 | 🐛 36 | 📅 2026-11-18 - Long list of geospatial tools and resources.
+* [Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) ⭐ 5,405 | 🐛 37 | 📅 2026-11-18 - Long list of geospatial tools and resources.
 * [awesome-business-intelligence](https://github.com/thenaturalist/awesome-business-intelligence) ⭐ 2,338 | 🐛 34 | 📅 2024-08-21 - Actively curated list of awesome BI tools. PRs welcome!
 * [awesome-data-agents](https://github.com/hkustdial/awesome-data-agents) ⭐ 807 | 🐛 0 | 🌐 Python | 📅 2026-11-08 - Continuously updated paper list on advancements in Data Agents. Companion repo to our paper "A Survey of Data Agents: Emerging Paradigm or Overstated Hype?".
 * [awesome-scientific-python](https://github.com/rossant/awesome-scientific-python) ⭐ 365 | 🐛 9 | 🌐 Python | 📅 2024-08-31 - A curated list of awesome scientific Python resources.
@@ -3601,9 +3574,9 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Data Science Topic Lists
 
-* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,385 | 🐛 3 | 📅 2026-11-27 - :memo: An awesome Data Science repository to learn and apply for real world problems.
-* [awesome-jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,704 | 🐛 19 | 📅 2026-12-01 - A curated list of awesome Jupyter projects, libraries and resources.
-* [football\_analytics](https://github.com/eddwebster/football_analytics) ⭐ 2,876 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-10-09 - 📊⚽ A collection of football analytics projects, data, and analysis by Edd Webster (@eddwebster), including a curated list of publicly available resources published by the football analytics community.
+* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,386 | 🐛 1 | 📅 2026-12-02 - :memo: An awesome Data Science repository to learn and apply for real world problems.
+* [awesome-jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,704 | 🐛 19 | 📅 2026-12-02 - A curated list of awesome Jupyter projects, libraries and resources.
+* [football\_analytics](https://github.com/eddwebster/football_analytics) ⭐ 2,877 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2025-10-09 - 📊⚽ A collection of football analytics projects, data, and analysis by Edd Webster (@eddwebster), including a curated list of publicly available resources published by the football analytics community.
 * [awesome-fraud-detection-papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) ⭐ 1,846 | 🐛 3 | 🌐 Python | 📅 2026-01-05 - A curated list of data mining papers about fraud detection.
 * [StarryDivineSky](https://github.com/wuwenjie1992/StarryDivineSky) ⭐ 956 | 🐛 0 | 📅 2026-11-01 - 精选了10K+项目，包括机器学习、深度学习、NLP、GNN、推荐系统、生物医药、机器视觉、前后端开发等内容。Selected more than 10k+ projects, including machine learning, deep learning, NLP, GNN, recommendation system, biomedicine, machine vision, etc. Let more excellent projects be discovered by people. Continue to update! Welcome to star!
 * [awesome-learn-datascience](https://github.com/siboehm/awesome-learn-datascience) ⭐ 804 | 🐛 9 | 📅 2024-06-07 - :chart\_with\_upwards\_trend: Curated list of resources to help you get started with Data Science.
@@ -3613,7 +3586,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [Data-Science](https://github.com/ElizaLo/Data-Science) ⭐ 413 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-11-07 - Projects and awesome list for all Data Science fields.
 * [awesome-h2o](https://github.com/h2oai/awesome-h2o) ⭐ 394 | 🐛 2 | 📅 2023-05-18 - A curated list of research, applications and projects built using the H2O Machine Learning platform.
 * [awesome-arcgis-developers](https://github.com/Esri/awesome-arcgis-developers) ⭐ 340 | 🐛 9 | 📅 2026-04-14 - A curated list of resources to help you with ArcGIS development, APIs, SDKs, tools, and location services.
-* [Data-Engineering-Roadmap](https://github.com/ErdemOzgen/Data-Engineering-Roadmap) ⭐ 268 | 🐛 7 | 🌐 Java | 📅 2026-07-01 - Roadmap for Data Engineering.
+* [Data-Engineering-Roadmap](https://github.com/ErdemOzgen/Data-Engineering-Roadmap) ⭐ 269 | 🐛 7 | 🌐 Java | 📅 2026-07-01 - Roadmap for Data Engineering.
 * [awesome-code-benchmark](https://github.com/tongye98/awesome-code-benchmark) ⭐ 251 | 🐛 1 | 📅 2026-09-16 - A comprehensive code domain benchmark review of LLM researches.
 * [awesome-kubeflow](https://github.com/terrytangyuan/awesome-kubeflow) ⭐ 232 | 🐛 0 | 📅 2026-09-18 - A curated list of awesome projects and resources related to Kubeflow (a CNCF incubating project).
 * [awesome-data-contracts](https://github.com/AltimateAI/awesome-data-contracts) ⭐ 205 | 🐛 12 | 📅 2026-07-09 - A curated list of awesome blogs, videos, tools and resources about Data Contracts.
@@ -3627,14 +3600,13 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-python-videos](https://github.com/acharles7/awesome-python-videos) ⭐ 46 | 🐛 1 | 📅 2024-04-17 - Learn and watch python, machine learning, and data science videos from conferences (PyCon, PyData, SciPy, PyBay, EuroPython).
 * [awesome-fair](https://github.com/Materials-Data-Science-and-Informatics/awesome-fair) ⭐ 38 | 🐛 7 | 📅 2026-04-01 - A curated list of awesome stuff around the FAIR principles for (scientific) data, i.e that data is findable, accessable, interoperable and re-usable.
 * [awesome-machine-learning-datascience\_resources](https://github.com/rohan-paul/awesome-machine-learning-datascience_resources) ⭐ 35 | 🐛 0 | 📅 2021-02-11 - Curated Collection of Online and Free Resources for serious learning of Machine Learning and Data Science.
-* [awesome-pdf](https://github.com/OneOffTech/awesome-pdf) ⭐ 33 | 🐛 132 | 📅 2026-07-26 - A curated list of amazingly libraries, services and resources to work with PDF files.
-* [Python-Guide](https://github.com/mikeroyal/Python-Guide) ⭐ 33 | 🐛 1 | 🌐 Python | 📅 2022-01-03 - Python Guide.
+* [awesome-pdf](https://github.com/OneOffTech/awesome-pdf) ⭐ 34 | 🐛 134 | 📅 2026-07-26 - A curated list of amazingly libraries, services and resources to work with PDF files.
 * [awesome-stem-academy](https://github.com/tapyu/awesome-stem-academy) ⭐ 27 | 🐛 0 | 📅 2026-10-06 - An awesome list of academic resources for STEM (Science, Technology, Engineering, Mathematics) organized by subjects.
 * [awesome-data-science](https://github.com/m-muecke/awesome-data-science) ⭐ 22 | 🐛 0 | 📅 2026-03-14 - Data science and programming resources for daily work.
-* [fucking-awesome-machine-learning](https://github.com/correia-jpv/fucking-awesome-machine-learning) ⭐ 18 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - A curated list of awesome Machine Learning frameworks, libraries and software. With repository stars⭐ and forks🍴.
+* [fucking-awesome-machine-learning](https://github.com/correia-jpv/fucking-awesome-machine-learning) ⭐ 18 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - A curated list of awesome Machine Learning frameworks, libraries and software. With repository stars⭐ and forks🍴.
 * [data-engineering-collection](https://github.com/exajobs/data-engineering-collection) ⭐ 17 | 🐛 0 | 📅 2022-01-20 - A collection of awesome software, libraries, Learning Tutorials, documents, books, resources and interesting stuff about Big Data Science & Engineering.
 * [awesome-data-science](https://github.com/sayantansatpati/awesome-data-science) ⭐ 16 | 🐛 2 | 📅 2022-11-29 - Laundry List of Data Science / ML /AI resources available online.
-* [fucking-awesome-datascience](https://github.com/correia-jpv/fucking-awesome-datascience) ⭐ 14 | 🐛 2 | 📅 2026-11-28 - 📝 An awesome Data Science repository to learn and apply for real world problems. With repository stars⭐ and forks🍴.
+* [fucking-awesome-datascience](https://github.com/correia-jpv/fucking-awesome-datascience) ⭐ 14 | 🐛 2 | 📅 2026-12-02 - 📝 An awesome Data Science repository to learn and apply for real world problems. With repository stars⭐ and forks🍴.
 * [awesome-ml](https://github.com/PetroIvaniuk/awesome-ml) ⭐ 13 | 🐛 0 | 📅 2023-05-09 - List of interesting links about ML Algorithms, Data Science, Network Analysis, and others.
 * [awesome-resources](https://github.com/corralm/awesome-resources) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2025-04-22 - 🤓 My curated lists of awesome data science books and resources.
 * [awesome-italian-public-datasets](https://github.com/mariaclaudia/awesome-italian-public-datasets) ⭐ 10 | 🐛 2 | 📅 2018-06-06 - A selection of interesting Open dataset from the Italian Public Administration and Civic Data use cases.
@@ -3642,16 +3614,15 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-AI-resources](https://github.com/zelalemgetahun9374/Awesome-AI-resources) ⭐ 9 | 🐛 1 | 📅 2021-07-16 - Different kinds of resources useful for learning artificial intelligence including maths and statistics.
 * [awesome-dataviz-color](https://github.com/SuperMayo/awesome-dataviz-color) ⭐ 9 | 🐛 0 | 📅 2020-12-11 - Tools & guides to master colors in your dataviz.
 * [awesome-ai-datascience](https://github.com/ahmedbelgacem/awesome-ai-datascience) ⭐ 7 | 🐛 0 | 📅 2025-05-06 - A curated list of awesome python, machine learning, computer vision and data science resources, articles, guides, courses and books.
-* [awesome-automated-ai](https://github.com/jbogocz/awesome-automated-ai) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - A curated, weekly-refreshed catalog of tools for Automated AI/ML - from hyperparameter optimization to autonomous AI agents.
+* [awesome-automated-ai](https://github.com/jbogocz/awesome-automated-ai) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A curated, weekly-refreshed catalog of tools for Automated AI/ML - from hyperparameter optimization to autonomous AI agents.
 * [awesome-data-science-and-engineering](https://github.com/Dineshkarthik/awesome-data-science-and-engineering) ⭐ 4 | 🐛 0 | 📅 2019-06-21 - A curated list of Data Science and Engineering frameworks, tools, libraries and related list of tutorials.
 * [free-data-science-resources](https://github.com/getvmio/free-data-science-resources) ⭐ 3 | 🐛 0 | 📅 2025-05-01 - Data Science Free Resources | This repo collects 50 of free resources for Data Science. 📊 Uncover insights from data with our Data Science Lab repository! Offering a comprehensive collection of free resources and an interactive online Playground, this is your research center for mastering data an.
-* [data-science-practice-projects](https://github.com/labex-labs/data-science-practice-projects) ⭐ 2 | 🐛 0 | 📅 2026-07-01 - Data Science programming projects with guided practice by LabEx.
 * [resources](https://github.com/DataKind-BLR/resources) ⭐ 2 | 🐛 0 | 📅 2022-02-10 - A bunch of collated useful resources.
 
 ### Data structures Topic Lists
 
-* [awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) ⭐ 18,154 | 🐛 28 | 🌐 Java | 📅 2026-06-06 - Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.
-* [awesome-algorithms-education](https://github.com/gaerae/awesome-algorithms-education) ⭐ 914 | 🐛 5 | 📅 2026-10-28 - A curated list of courses, online judges, visualizations, books and competitions for learning and practicing algorithms. English and Korean.
+* [awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) ⭐ 18,160 | 🐛 28 | 🌐 Java | 📅 2026-06-06 - Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.
+* [awesome-algorithms-education](https://github.com/gaerae/awesome-algorithms-education) ⭐ 914 | 🐛 6 | 📅 2026-10-28 - A curated list of courses, online judges, visualizations, books and competitions for learning and practicing algorithms. English and Korean.
 * [awesome-python-resources](https://github.com/HanXinzi-AI/awesome-python-resources) ⭐ 181 | 🐛 112 | 📅 2024-06-06 - A collection of awesome Python open-source libraries & tools. 热门实用的Python开源库和工具集合.
 * [You-Dont-Know-X](https://github.com/ythecombinator/You-Dont-Know-X) ⭐ 158 | 🐛 0 | 📅 2019-06-27 - 🙈 curated list of inspiring resources which show you don't know that much about something you thought you knew.
 * [awesome-dsa](https://github.com/otabek-kholmirzaev/awesome-dsa) ⭐ 69 | 🐛 0 | 📅 2025-03-07 - A 𝗿𝗼𝗮𝗱𝗺𝗮𝗽 for data structures and algorithms with comprehensive tutorials & practice resources.
@@ -3675,18 +3646,18 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Database Topic Lists
 
-* [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,199 | 🐛 161 | 📅 2026-12-01 - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql.
-* [awesome-database-learning](https://github.com/pingcap/awesome-database-learning) ⭐ 11,275 | 🐛 18 | 📅 2024-08-29 - A list of learning materials to understand databases internals.
-* [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) ⭐ 5,375 | 🐛 221 | 📅 2026-10-03 - Everything that makes working with databases easier.
+* [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12,202 | 🐛 161 | 📅 2026-12-01 - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql.
+* [awesome-database-learning](https://github.com/pingcap/awesome-database-learning) ⭐ 11,276 | 🐛 18 | 📅 2024-08-29 - A list of learning materials to understand databases internals.
+* [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) ⭐ 5,376 | 🐛 222 | 📅 2026-10-03 - Everything that makes working with databases easier.
 * [awesome-dbdev](https://github.com/huachaohuang/awesome-dbdev) ⭐ 1,646 | 🐛 0 | 📅 2026-11-08 - Awesome materials about database development.
 * [Awesome-LLM-based-Text2SQL](https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL) ⭐ 1,382 | 🐛 2 | 📅 2026-08-03 - \[TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL.
-* [game-datasets](https://github.com/leomaurodesenv/game-datasets) ⭐ 1,147 | 🐛 8 | 📅 2026-11-28 - :video\_game: A curated list of awesome game datasets, and tools to artificial intelligence in games.
-* [awesome-database-design](https://github.com/sujeet-agrahari/awesome-database-design) ⭐ 849 | 🐛 6 | 📅 2026-10-04 - :zap: A collection of resources and tutorials to design a better database schema.
+* [game-datasets](https://github.com/leomaurodesenv/game-datasets) ⭐ 1,148 | 🐛 10 | 📅 2026-11-28 - :video\_game: A curated list of awesome game datasets, and tools to artificial intelligence in games.
+* [awesome-database-design](https://github.com/sujeet-agrahari/awesome-database-design) ⭐ 850 | 🐛 6 | 📅 2026-10-04 - :zap: A collection of resources and tutorials to design a better database schema.
 * [awesome-wp-speed-up](https://github.com/lukecav/awesome-wp-speed-up) ⭐ 675 | 🐛 6 | 📅 2025-04-08 - Plugins and resources to speed up and optimize your WordPress site.
-* [free-domains](https://github.com/harys722/free-domains) ⭐ 207 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - A curated collection of free subdomains ideal for personal websites, open-source projects, portfolio showcases, and innovative online ventures.
+* [free-domains](https://github.com/harys722/free-domains) ⭐ 208 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - A curated collection of free subdomains ideal for personal websites, open-source projects, portfolio showcases, and innovative online ventures.
 * [awesome-database-testing](https://github.com/zhangysh1995/awesome-database-testing) ⭐ 170 | 🐛 0 | 📅 2025-06-23 - 数据库测试资料 This repo is a collection of resources on testing database systems.
-* [awesome-olap](https://github.com/samber/awesome-olap) ⭐ 154 | 🐛 12 | 🌐 Astro | 📅 2026-11-14 - 🧊 A curated list of OLAP databases, data lake tools, columnar engines, and analytics frameworks for data engineers.
-* [awesome-olap-paper](https://github.com/Wind-Gone/awesome-olap-paper) ⭐ 132 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Paper related to OLAP database systems.
+* [awesome-olap](https://github.com/samber/awesome-olap) ⭐ 155 | 🐛 7 | 🌐 Astro | 📅 2026-12-01 - 🧊 A curated list of OLAP databases, data lake tools, columnar engines, and analytics frameworks for data engineers.
+* [awesome-olap-paper](https://github.com/Wind-Gone/awesome-olap-paper) ⭐ 132 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Paper related to OLAP database systems.
 * [SQL-NoSQL-Guide](https://github.com/mikeroyal/SQL-NoSQL-Guide) ⭐ 78 | 🐛 0 | 🌐 Go | 📅 2024-01-04 - SQL/NoSQL DB Guide. Learn about SQL/NoSQL databases & Distributed Systems.
 * [awesome-databases](https://github.com/penberg/awesome-databases) ⭐ 61 | 🐛 3 | 📅 2023-03-27 - Databases are awesome! 🕶.
 * [free-database-resources](https://github.com/getvmio/free-database-resources) ⭐ 5 | 🐛 0 | 📅 2025-05-01 - Database Free Resources | This repo collects 38 of free resources for Database. 🗃️ Dive into the world of data management with our Database Explorer repository! Offering a curated collection of free courses and resources, along with an interactive online playground, this is your compass for navig.
@@ -3700,20 +3671,20 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### dataset Topic Lists
 
-* [awesome-project-ideas](https://github.com/NirantK/awesome-project-ideas) ⭐ 9,396 | 🐛 7 | 📅 2023-03-13 - Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas.
+* [awesome-project-ideas](https://github.com/NirantK/awesome-project-ideas) ⭐ 9,397 | 🐛 7 | 📅 2023-03-13 - Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas.
 * [awesome\_chinese\_medical\_nlp](https://github.com/ganjinzero/awesome_chinese_medical_nlp) ⭐ 2,666 | 🐛 2 | 📅 2024-01-17 - 中文医学NLP公开资源整理：术语集/语料库/词向量/预训练模型/知识图谱/命名实体识别/QA/信息抽取/模型/论文/etc.
 * [awesome-radar-perception](https://github.com/ZHOUYI1023/awesome-radar-perception) ⭐ 1,902 | 🐛 10 | 📅 2025-04-05 - A curated list of radar datasets, detection, tracking and fusion.
-* [awesome-biomechanics](https://github.com/modenaxe/awesome-biomechanics) ⭐ 1,038 | 🐛 218 | 📅 2026-04-10 - A curated, public list of resources for biomechanics and human motion analysis: datasets, processing tools, software for simulation, educational videos, lectures, etc.
+* [awesome-biomechanics](https://github.com/modenaxe/awesome-biomechanics) ⭐ 1,040 | 🐛 220 | 📅 2026-04-10 - A curated, public list of resources for biomechanics and human motion analysis: datasets, processing tools, software for simulation, educational videos, lectures, etc.
 * [awesome-segmentation-saliency-dataset](https://github.com/lartpang/awesome-segmentation-saliency-dataset) ⭐ 645 | 🐛 2 | 📅 2026-11-29 - A collection of some datasets for segmentation / saliency detection. Welcome to PR.:smile:.
 * [Awesome-Traffic-Agent-Trajectory-Prediction](https://github.com/Psychic-DL/Awesome-Traffic-Agent-Trajectory-Prediction) ⭐ 534 | 🐛 1 | 📅 2025-12-30 - This is a list of papers related to traffic agent trajectory prediction.
 * [Vehicle\_reID-Collection](https://github.com/layumi/Vehicle_reID-Collection) ⭐ 518 | 🐛 2 | 📅 2025-03-13 - :red\_car: the collection of vehicle re-ID papers, datasets. :red\_car:.
 * [awesome-msr](https://github.com/dspinellis/awesome-msr) ⭐ 496 | 🐛 0 | 📅 2026-06-01 - A curated repository of software engineering repository mining data sets.
-* [awesome-italian-public-datasets](https://github.com/italia/awesome-italian-public-datasets) ⭐ 337 | 🐛 13 | 📅 2023-10-16 - A selection of interesting Open dataset from the Italian Public Administration and Civic Data use cases.
+* [awesome-italian-public-datasets](https://github.com/italia/awesome-italian-public-datasets) ⭐ 337 | 🐛 11 | 📅 2023-10-16 - A selection of interesting Open dataset from the Italian Public Administration and Civic Data use cases.
 * [awesome-hungarian-nlp](https://github.com/oroszgy/awesome-hungarian-nlp) ⭐ 287 | 🐛 0 | 📅 2026-10-21 - A curated list of NLP resources for Hungarian.
 * [Awesome-InverseRendering](https://github.com/tkuri/Awesome-InverseRendering) ⭐ 237 | 🐛 0 | 📅 2026-10-10 - List of awesome papers on Intrinsic Decomposition & Inverse Rendering.
 * [turkish-nlp-resources](https://github.com/agmmnn/turkish-nlp-resources) ⭐ 192 | 🐛 2 | 📅 2026-11-18 - 🔡 List of Tools, Libraries, Models, Datasets and other resources for Turkish Natural Language Processing.
-* [Awesome-TCM-LLM](https://github.com/tyang816/Awesome-TCM-LLM) ⭐ 150 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - 开源中医大模型、数据、新闻、专利合集 (Open-source Traditional Chinese Medical Large Language Models, Datasets, News and Patents hub.).
-* [awesome-satellite-network](https://github.com/liuwei-network/awesome-satellite-network) ⭐ 128 | 🐛 2 | 🌐 SCSS | 📅 2026-11-30 - A curated collection of papers, open-source systems, datasets, testbeds, and tools for satellite networking and non-terrestrial networks.
+* [Awesome-TCM-LLM](https://github.com/tyang816/Awesome-TCM-LLM) ⭐ 150 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - 开源中医大模型、数据、新闻、专利合集 (Open-source Traditional Chinese Medical Large Language Models, Datasets, News and Patents hub.).
+* [awesome-satellite-network](https://github.com/liuwei-network/awesome-satellite-network) ⭐ 129 | 🐛 2 | 🌐 SCSS | 📅 2026-11-30 - A curated collection of papers, open-source systems, datasets, testbeds, and tools for satellite networking and non-terrestrial networks.
 * [awesome-scene-text-detection](https://github.com/Charmve/awesome-scene-text-detection) ⭐ 91 | 🐛 0 | 📅 2024-05-27 - Tracking the latest progress in Scene Text Detection and Recognition: Must-read papers well organized with code and dataset.
 * [publicsectornl](https://github.com/j535d165/publicsectornl) ⭐ 39 | 🐛 4 | 🌐 Makefile | 📅 2020-11-18 - Open Source in the public sector in the Netherlands.
 * [nepali-devblogs](https://github.com/yankeexe/nepali-devblogs) ⭐ 36 | 🐛 0 | 🌐 HTML | 📅 2026-09-06 - Collection of blogs/publications by Nepali devs.
@@ -3728,33 +3699,33 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Deep learning Topic Lists
 
-* [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,249 | 🐛 90 | 📅 2025-05-26 - A curated list of awesome Deep Learning tutorials, projects and communities.
-* [Machine-Learning-Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials) ⭐ 18,397 | 🐛 48 | 📅 2024-06-12 - Machine learning and deep learning tutorials, articles and other resources.
+* [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,253 | 🐛 91 | 📅 2025-05-26 - A curated list of awesome Deep Learning tutorials, projects and communities.
+* [Machine-Learning-Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials) ⭐ 18,405 | 🐛 48 | 📅 2024-06-12 - Machine learning and deep learning tutorials, articles and other resources.
 * [awesome-data-labeling](https://github.com/humansignal/awesome-data-labeling) ⭐ 4,452 | 🐛 58 | 📅 2024-06-17 - A curated list of awesome data labeling tools.
-* [awesome-RLHF](https://github.com/opendilab/awesome-RLHF) ⭐ 4,436 | 🐛 12 | 📅 2026-05-20 - A curated list of reinforcement learning with human feedback resources (continually updated).
-* [Awesome-Quant-Machine-Learning-Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) ⭐ 4,162 | 🐛 27 | 📅 2025-05-21 - Quant/Algorithm trading resources with an emphasis on Machine Learning.
+* [awesome-RLHF](https://github.com/opendilab/awesome-RLHF) ⭐ 4,437 | 🐛 12 | 📅 2026-05-20 - A curated list of reinforcement learning with human feedback resources (continually updated).
+* [Awesome-Quant-Machine-Learning-Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) ⭐ 4,163 | 🐛 27 | 📅 2025-05-21 - Quant/Algorithm trading resources with an emphasis on Machine Learning.
 * [awesome-knowledge-distillation](https://github.com/dkozlov/awesome-knowledge-distillation) ⭐ 3,920 | 🐛 2 | 📅 2026-11-22 - Awesome Knowledge Distillation.
-* [awesome-ml-courses](https://github.com/luspr/awesome-ml-courses) ⭐ 3,121 | 🐛 5 | 📅 2024-12-12 - Awesome free machine learning and AI courses with video lectures.
-* [awesome-deep-learning-music](https://github.com/ybayle/awesome-deep-learning-music) ⭐ 3,005 | 🐛 10 | 🌐 TeX | 📅 2023-12-15 - List of articles related to deep learning applied to music.
+* [awesome-ml-courses](https://github.com/luspr/awesome-ml-courses) ⭐ 3,124 | 🐛 5 | 📅 2024-12-12 - Awesome free machine learning and AI courses with video lectures.
+* [awesome-deep-learning-music](https://github.com/ybayle/awesome-deep-learning-music) ⭐ 3,006 | 🐛 10 | 🌐 TeX | 📅 2023-12-15 - List of articles related to deep learning applied to music.
 * [awesome-anomaly-detection](https://github.com/hoya012/awesome-anomaly-detection) ⭐ 2,926 | 🐛 10 | 📅 2022-09-20 - A curated list of awesome anomaly detection resources.
 * [awesome-knowledge-distillation](https://github.com/flhonker/awesome-knowledge-distillation) ⭐ 2,698 | 🐛 7 | 📅 2023-05-30 - Awesome Knowledge-Distillation. 分类整理的知识蒸馏paper(2014-2021)。.
 * [Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) ⭐ 2,639 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - Awesome Deep Learning papers for industrial Search, Recommendation and Advertisement. They focus on Embedding, Matching, Pre-Ranking, Ranking, Post Ranking, Relevance, LLM and RL. Please cite our paper "Deep Learning to Rank in Industrial Search Engines, Recommender Systems, and Online Advertising - An Overview and New Perspectives" (TOIS 2026).
 * [Awesome-AutoDL](https://github.com/D-X-Y/Awesome-AutoDL) ⭐ 2,351 | 🐛 2 | 🌐 Python | 📅 2022-09-26 - Automated Deep Learning: Neural Architecture Search Is Not the End (a curated list of AutoDL resources and an in-depth analysis).
 * [Awesome-Graph-Neural-Networks](https://github.com/TrustAGI-Lab/Awesome-Graph-Neural-Networks) ⭐ 2,313 | 🐛 7 | 📅 2023-12-29 - Paper Lists for Graph Neural Networks.
-* [Awesome-Rust-MachineLearning](https://github.com/vaaaaanquish/Awesome-Rust-MachineLearning) ⭐ 2,265 | 🐛 13 | 🌐 JavaScript | 📅 2023-09-25 - This repository is a list of machine learning libraries written in Rust. It's a compilation of GitHub repositories, blogs, books, movies, discussions, papers, etc. 🦀.
+* [Awesome-Rust-MachineLearning](https://github.com/vaaaaanquish/Awesome-Rust-MachineLearning) ⭐ 2,264 | 🐛 13 | 🌐 JavaScript | 📅 2023-09-25 - This repository is a list of machine learning libraries written in Rust. It's a compilation of GitHub repositories, blogs, books, movies, discussions, papers, etc. 🦀.
 * [awesome-jax](https://github.com/n2cholas/awesome-jax) ⭐ 2,182 | 🐛 25 | 📅 2026-01-20 - JAX - A curated list of resources.
 * [awesome-world-models](https://github.com/leofan90/awesome-world-models) ⭐ 2,070 | 🐛 2 | 🌐 Python | 📅 2026-11-25 - A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites.
 * [Awesome-Dataset-Distillation](https://github.com/Guang000/Awesome-Dataset-Distillation) ⭐ 1,986 | 🐛 2 | 🌐 HTML | 📅 2026-11-19 - A curated list of awesome papers on dataset distillation and related applications.
-* [awesome-diarization](https://github.com/wq2012/awesome-diarization) ⭐ 1,917 | 🐛 12 | 📅 2026-10-26 - A curated list of awesome Speaker Diarization papers, libraries, datasets, and other resources.
+* [awesome-diarization](https://github.com/wq2012/awesome-diarization) ⭐ 1,916 | 🐛 13 | 📅 2026-10-26 - A curated list of awesome Speaker Diarization papers, libraries, datasets, and other resources.
 * [awesome-deep-learning-resources](https://github.com/guillaume-chevalier/awesome-deep-learning-resources) ⭐ 1,820 | 🐛 14 | 📅 2024-01-18 - Rough list of my favorite deep learning resources, useful for revisiting topics or for reference. I have got through all of the content listed there, carefully. - Guillaume Chevalier.
 * [awesome-AIOps](https://github.com/linjinjin123/awesome-AIOps) ⭐ 1,753 | 🐛 14 | 📅 2024-05-27 - AIOps学习资料汇总，欢迎一起补全这个仓库，欢迎star.
 * [awesome-self-supervised-gnn](https://github.com/ChandlerBang/awesome-self-supervised-gnn) ⭐ 1,728 | 🐛 1 | 🌐 Python | 📅 2024-02-02 - Papers about pretraining and self-supervised learning on Graph Neural Networks (GNN).
 * [awesome-AI-for-time-series-papers](https://github.com/qingsongedu/awesome-AI-for-time-series-papers) ⭐ 1,636 | 🐛 3 | 📅 2024-04-06 - A professional list of Papers, Tutorials, and Surveys on AI for Time Series in top AI conferences and journals.
-* [awesome-neural-ode](https://github.com/Zymrael/awesome-neural-ode) ⭐ 1,552 | 🐛 3 | 📅 2024-09-13 - A collection of resources regarding the interplay between differential equations, deep learning, dynamical systems, control and numerical methods.
-* [awesome-document-understanding](https://github.com/tstanislawek/awesome-document-understanding) ⭐ 1,544 | 🐛 16 | 📅 2023-06-02 - A curated list of resources for Document Understanding (DU) topic.
-* [awesome-imbalanced-learning](https://github.com/ZhiningLiu1998/awesome-imbalanced-learning) ⭐ 1,531 | 🐛 2 | 📅 2026-06-09 - 😎 Everything about class-imbalanced/long-tail learning: papers, codes, frameworks, and libraries | 有关类别不平衡/长尾学习的一切：论文、代码、框架与库.
+* [awesome-neural-ode](https://github.com/Zymrael/awesome-neural-ode) ⭐ 1,553 | 🐛 3 | 📅 2024-09-13 - A collection of resources regarding the interplay between differential equations, deep learning, dynamical systems, control and numerical methods.
+* [awesome-document-understanding](https://github.com/tstanislawek/awesome-document-understanding) ⭐ 1,545 | 🐛 16 | 📅 2023-06-02 - A curated list of resources for Document Understanding (DU) topic.
+* [awesome-imbalanced-learning](https://github.com/ZhiningLiu1998/awesome-imbalanced-learning) ⭐ 1,532 | 🐛 2 | 📅 2026-06-09 - 😎 Everything about class-imbalanced/long-tail learning: papers, codes, frameworks, and libraries | 有关类别不平衡/长尾学习的一切：论文、代码、框架与库.
 * [awesome-graph-self-supervised-learning](https://github.com/LirongWu/awesome-graph-self-supervised-learning) ⭐ 1,432 | 🐛 0 | 📅 2024-08-15 - Code for TKDE paper "Self-supervised learning on graphs: Contrastive, generative, or predictive".
-* [Awesome-TensorFlow-Chinese](https://github.com/fendouai/Awesome-TensorFlow-Chinese) ⭐ 1,384 | 🐛 0 | 🌐 Python | 📅 2026-07-28 - Awesome-TensorFlow-Chinese，TensorFlow 中文资源精选，官方网站，安装教程，入门教程，视频教程，实战项目，学习路径。QQ群：167122861，公众号：磐创AI，微信群二维码：.
+* [Awesome-TensorFlow-Chinese](https://github.com/fendouai/Awesome-TensorFlow-Chinese) ⭐ 1,385 | 🐛 0 | 🌐 Python | 📅 2026-07-28 - Awesome-TensorFlow-Chinese，TensorFlow 中文资源精选，官方网站，安装教程，入门教程，视频教程，实战项目，学习路径。QQ群：167122861，公众号：磐创AI，微信群二维码：.
 * [awesome-seml](https://github.com/SE-ML/awesome-seml) ⭐ 1,376 | 🐛 9 | 📅 2024-03-26 - A curated list of articles that cover the software engineering best practices for building machine learning applications.
 * [awesome-face](https://github.com/becauseofAI/awesome-face) ⭐ 1,291 | 🐛 3 | 🌐 HTML | 📅 2022-06-03 - An awesome face technology repository.
 * [awesome-relation-extraction](https://github.com/roomylee/awesome-relation-extraction) ⭐ 1,226 | 🐛 3 | 📅 2022-01-27 - 📖 A curated list of awesome resources dedicated to Relation Extraction, one of the most important tasks in Natural Language Processing (NLP).
@@ -3763,12 +3734,12 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-active-learning](https://github.com/SupeRuier/awesome-active-learning) ⭐ 1,014 | 🐛 2 | 📅 2026-03-16 - Everything you need about Active Learning (AL).
 * [awesome-zero-shot-learning](https://github.com/sbharadwajj/awesome-zero-shot-learning) ⭐ 935 | 🐛 8 | 📅 2021-07-28 - A curated list of papers, code and resources pertaining to zero shot learning.
 * [awesome-graph-transformer](https://github.com/wehos/awesome-graph-transformer) ⭐ 933 | 🐛 0 | 📅 2025-03-19 - Papers about graph transformers.
-* [Awesome-Spiking-Neural-Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) ⭐ 862 | 🐛 3 | 📅 2026-11-05 - A paper list of spiking neural networks, including papers, codes, and related websites. 本仓库收集脉冲神经网络相关的顶会顶刊以及CNS论文和代码，正在持续更新中。.
+* [Awesome-Spiking-Neural-Networks](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) ⭐ 863 | 🐛 3 | 📅 2026-11-05 - A paper list of spiking neural networks, including papers, codes, and related websites. 本仓库收集脉冲神经网络相关的顶会顶刊以及CNS论文和代码，正在持续更新中。.
 * [awesome-uncertainty-deeplearning](https://github.com/ensta-u2is-ai/awesome-uncertainty-deeplearning) ⭐ 829 | 🐛 2 | 📅 2026-11-29 - This repository contains a collection of surveys, datasets, papers, and codes, for predictive uncertainty estimation in deep learning models.
 * [Awesome-RGBT-Fusion](https://github.com/yuanmaoxun/Awesome-RGBT-Fusion) ⭐ 783 | 🐛 0 | 📅 2026-10-15 - A collection of deep learning based RGB-T-Fusion methods, codes, and datasets. The main directions involved are Multispectral Pedestrian Detection, RGB-T Aerial Object Detection, RGB-T Semantic Segmentation, RGB-T Crowd Counting, RGB-T Fusion Tracking.
 * [awesome-emdl](https://github.com/csarron/awesome-emdl) ⭐ 767 | 🐛 3 | 📅 2023-03-14 - Embedded and mobile deep learning research resources.
 * [awesome-ai-summerschool](https://github.com/hazratali/awesome-ai-summerschool) ⭐ 755 | 🐛 0 | 📅 2026-11-30 - An awesome list of summer schools on Artificial Intelligence, Machine Learning, and Healthcare.
-* [awesome-monte-carlo-tree-search-papers](https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers) ⭐ 717 | 🐛 0 | 🌐 Python | 📅 2026-01-13 - A curated list of Monte Carlo tree search papers with implementations.
+* [awesome-monte-carlo-tree-search-papers](https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers) ⭐ 718 | 🐛 0 | 🌐 Python | 📅 2026-01-13 - A curated list of Monte Carlo tree search papers with implementations.
 * [Awesome-DynamicGraphLearning](https://github.com/SpaceLearner/Awesome-DynamicGraphLearning) ⭐ 713 | 🐛 3 | 🌐 Shell | 📅 2025-06-04 - Awesome papers about machine learning (deep learning) on dynamic (temporal) graphs (networks / knowledge graphs).
 * [awesome-nlp-sentiment-analysis](https://github.com/haiker2011/awesome-nlp-sentiment-analysis) ⭐ 696 | 🐛 0 | 📅 2020-11-06 - :book: 收集NLP领域相关的数据集、论文、开源实现，尤其是情感分析、情绪原因识别、评价对象和评价词抽取方面。.
 * [awesome-question-answering](https://github.com/dapurv5/awesome-question-answering) ⭐ 686 | 🐛 0 | 📅 2023-03-17 - Resources, datasets, papers on Question Answering.
@@ -3785,7 +3756,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-very-deep-learning](https://github.com/daviddao/awesome-very-deep-learning) ⭐ 455 | 🐛 1 | 📅 2020-10-13 - ♾A curated list of papers and code about very deep neural networks.
 * [awesome-deepfakes-materials](https://github.com/datamllab/awesome-deepfakes-materials) ⭐ 445 | 🐛 3 | 📅 2023-02-07 - A curated list of awesome Deepfakes materials.
 * [Awesome-Shadow-Removal](https://github.com/GuoLanqing/Awesome-Shadow-Removal) ⭐ 402 | 🐛 12 | 📅 2025-04-22 - Collection of recent shadow removal works, including papers, codes, datasets, and metrics.
-* [awesome-trustworthy-deep-learning](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) ⭐ 394 | 🐛 0 | 📅 2026-12-01 - A curated list of trustworthy deep learning papers. Continually updating.
+* [awesome-trustworthy-deep-learning](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) ⭐ 394 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - A curated list of trustworthy deep learning papers. Continually updating.
 * [NLP101](https://github.com/Huffon/NLP101) ⭐ 393 | 🐛 1 | 📅 2021-05-12 - NLP 101: a resource repository for Deep Learning and Natural Language Processing.
 * [awesome-self-supervised-learning-for-graphs](https://github.com/SXKDZ/awesome-self-supervised-learning-for-graphs) ⭐ 391 | 🐛 0 | 📅 2022-10-25 - A curated list for awesome self-supervised learning for graphs.
 * [embedded-ai.bi-weekly](https://github.com/ysh329/embedded-ai.bi-weekly) ⭐ 385 | 🐛 6 | 📅 2022-07-01 - Weekly report and awesome list of embedded-ai.
@@ -3802,12 +3773,12 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-Earth-Artificial-Intelligence](https://github.com/ESIPFed/Awesome-Earth-Artificial-Intelligence) ⭐ 255 | 🐛 4 | 📅 2026-10-13 - A curated list of Earth Science's Artificial Intelligence (AI) tutorials, notebooks, software, datasets, courses, books, video lectures and papers. Contributions most welcome.
 * [Awesome-Decision-Making-Reinforcement-Learning](https://github.com/jiachenli94/Awesome-Decision-Making-Reinforcement-Learning) ⭐ 244 | 🐛 0 | 📅 2020-08-26 - A selection of state-of-the-art research materials on decision making and motion planning.
 * [Awesome-Implicit-Neural-Representations-in-Medical-imaging](https://github.com/xmindflow/Awesome-Implicit-Neural-Representations-in-Medical-imaging) ⭐ 241 | 🐛 1 | 📅 2023-12-06 - \[ICCV 2023] A curated list of resources on implicit neural representations in Medical Imaging.
-* [Awesome-Text-to-Speech](https://github.com/ishandutta2007/Awesome-Text-to-Speech) ⭐ 236 | 🐛 23 | 📅 2026-11-07 - 🎤 A curated list of the latest and most influential tools, models, and resources in the Text-to-Speech sector. 🌟 Star if you like it! 🌟.
+* [Awesome-Text-to-Speech](https://github.com/ishandutta2007/Awesome-Text-to-Speech) ⭐ 235 | 🐛 23 | 📅 2026-11-07 - 🎤 A curated list of the latest and most influential tools, models, and resources in the Text-to-Speech sector. 🌟 Star if you like it! 🌟.
 * [awesome-foundation-models-on-graphs](https://github.com/zehong-wang/awesome-foundation-models-on-graphs) ⭐ 234 | 🐛 0 | 📅 2025-07-10 - A collection of graph foundation models including papers, codes, and datasets.
 * [Awesome-model-inversion-attack](https://github.com/AndrewZhou924/Awesome-model-inversion-attack) ⭐ 225 | 🐛 0 | 📅 2026-08-25 - \[arXiv:2411.10023] "Model Inversion Attacks: A Survey of Approaches and Countermeasures".
 * [awesome-diffusion](https://github.com/cobanov/awesome-diffusion) ⭐ 220 | 🐛 1 | 📅 2026-11-14 - A curated list of awesome Diffusion notebooks, tools, software, tutorials and resources.
 * [awesome-self-supervised-learning-for-tabular-data](https://github.com/wwweiwei/awesome-self-supervised-learning-for-tabular-data) ⭐ 214 | 🐛 0 | 📅 2026-04-13 - A collection of research materials on SSL for non-sequential tabular data (SSL4NSTD).
-* [awesome-deep-time-series-representations](https://github.com/itouchz/awesome-deep-time-series-representations) ⭐ 211 | 🐛 0 | 📅 2026-08-16 - \[ACM CSUR] A curated list of papers on universal representation learning for time series.
+* [awesome-deep-time-series-representations](https://github.com/itouchz/awesome-deep-time-series-representations) ⭐ 212 | 🐛 0 | 📅 2026-08-16 - \[ACM CSUR] A curated list of papers on universal representation learning for time series.
 * [awesome-affective-computing](https://github.com/AmrMKayid/awesome-affective-computing) ⭐ 196 | 🐛 1 | 📅 2019-11-15 - A curated list of awesome affective computing 🤖❤️ papers, software, open-source projects, and resources.
 * [Awesome-Coreset-Selection](https://github.com/PatrickZH/Awesome-Coreset-Selection) ⭐ 183 | 🐛 2 | 📅 2024-06-30 - Awesome coreset/core-set/subset/sample selection works.
 * [awesome-ai-cancer](https://github.com/cbailes/awesome-ai-cancer) ⭐ 172 | 🐛 4 | 📅 2022-10-21 - Awesome artificial intelligence in cancer diagnostics and oncology.
@@ -3818,10 +3789,10 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-graph-representation-learning](https://github.com/zlpure/awesome-graph-representation-learning) ⭐ 151 | 🐛 0 | 📅 2022-11-22 - A curated list for awesome graph representation learning resources.
 * [awesome-active-learning](https://github.com/yongjin-shin/awesome-active-learning) ⭐ 150 | 🐛 1 | 📅 2024-04-23 - Awesome Active Learning Paper List.
 * [awesome-distribution-shift](https://github.com/weitianxin/awesome-distribution-shift) ⭐ 131 | 🐛 1 | 📅 2023-08-05 - A curated list of papers and resources about the distribution shift in machine learning.
-* [Awesome-EdgeAI](https://github.com/wangxb96/Awesome-EdgeAI) ⭐ 122 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Resources of our survey paper "Optimizing Edge AI: A Comprehensive Survey on Data, Model, and System Strategies".
+* [Awesome-EdgeAI](https://github.com/wangxb96/Awesome-EdgeAI) ⭐ 123 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Resources of our survey paper "Optimizing Edge AI: A Comprehensive Survey on Data, Model, and System Strategies".
 * [marbert](https://github.com/UBC-NLP/marbert) ⭐ 120 | 🐛 4 | 📅 2021-09-02 - UBC ARBERT and MARBERT Deep Bidirectional Transformers for Arabic.
 * [awesome\_style\_transfer](https://github.com/neuralchen/awesome_style_transfer) ⭐ 111 | 🐛 0 | 📅 2022-09-06 - The style transfer paper collection in International CV conference.
-* [awesome-openai-whisper](https://github.com/ancs21/awesome-openai-whisper) ⭐ 110 | 🐛 42 | 📅 2026-11-16 - A curated list of awesome OpenAI's Whisper.
+* [awesome-openai-whisper](https://github.com/ancs21/awesome-openai-whisper) ⭐ 110 | 🐛 43 | 📅 2026-11-16 - A curated list of awesome OpenAI's Whisper.
 * [Aweome-Heathcare-Federated-Learning](https://github.com/monk1337/Aweome-Heathcare-Federated-Learning) ⭐ 106 | 🐛 0 | 📅 2026-02-09 - A curated list of Federated Learning papers/articles and recent advancements.
 * [awesome-graph-research-iclr2024](https://github.com/azminewasi/awesome-graph-research-iclr2024) ⭐ 101 | 🐛 0 | 📅 2024-11-16 - It is a comprehensive resource hub compiling all graph papers accepted at the International Conference on Learning Representations (ICLR) in 2024.
 * [awesome-speech-emotion-recognition](https://github.com/abikaki/awesome-speech-emotion-recognition) ⭐ 101 | 🐛 1 | 📅 2024-12-24 - 😎 Awesome lists about Speech Emotion Recognition.
@@ -3861,7 +3832,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [fucking-awesome-deep-learning](https://github.com/correia-jpv/fucking-awesome-deep-learning) ⭐ 18 | 🐛 0 | 📅 2026-11-16 - A curated list of awesome Deep Learning tutorials, projects and communities. With repository stars⭐ and forks🍴.
 * [Awesome-AI-Engineering](https://github.com/Eric-LLMs/Awesome-AI-Engineering) ⭐ 17 | 🐛 4 | 📅 2026-09-22 - A full-stack AI engineering playbook — model foundations, post-training, AI infrastructure, RAG, agents, memory, MCP, evaluation, and production.
 * [awesome-deep-learning-materials](https://github.com/hggeorgiev/awesome-deep-learning-materials) ⭐ 16 | 🐛 0 | 📅 2017-12-05 - Curated materials from Centroida's Deep Learning team.
-* [awesome-ai-robotics](https://github.com/tc-huang/awesome-ai-robotics) ⭐ 15 | 🐛 1 | 📅 2026-11-06 - A list of awesome AI Robotics resources.
+* [awesome-ai-robotics](https://github.com/tc-huang/awesome-ai-robotics) ⭐ 15 | 🐛 2 | 📅 2026-11-06 - A list of awesome AI Robotics resources.
 * [awesome-fastai](https://github.com/iam-Shashank/awesome-fastai) ⭐ 15 | 🐛 0 | 📅 2019-10-02 - Collection of fastai resources: blog posts, twitter threads etc.
 * [awesome-deep-learning-for-noobs](https://github.com/JasonShin/awesome-deep-learning-for-noobs) ⭐ 14 | 🐛 3 | 📅 2018-10-05 - Curated list of awesome deep learning resources for complete noobs like you and myself lol!
 * [awesome-geospatial-super-resolution](https://github.com/khlaifiabilel/awesome-geospatial-super-resolution) ⭐ 14 | 🐛 1 | 📅 2026-08-03 - A curated list of algorithms, datasets, models, code, and papers for super-resolution of geospatial and remote sensing data (Sentinel-2 and beyond).
@@ -3883,7 +3854,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-Learning-with-Label-Noise](https://github.com/subeeshvasu/Awesome-Learning-with-Label-Noise) ⭐ 2,716 | 🐛 3 | 📅 2025-05-03 - A curated list of resources for Learning with Noisy Labels.
 * [Awesome-Speech-Enhancement](https://github.com/nanahou/Awesome-Speech-Enhancement) ⭐ 842 | 🐛 5 | 🌐 MATLAB | 📅 2020-12-01 - A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the world’s resources for speech enhancement and make them universally accessible and useful.
 * [awesome-deep-neuroevolution](https://github.com/Alro10/awesome-deep-neuroevolution) ⭐ 229 | 🐛 1 | 📅 2021-04-20 - A collection of Deep Neuroevolution resources or evolutionary algorithms applying in Deep Learning (constantly updating).
-* [awesome-deep-reinforcement-learning](https://github.com/jgvictores/awesome-deep-reinforcement-learning) ⭐ 209 | 🐛 3 | 📅 2026-11-17 - Curated list for Deep Reinforcement Learning (DRL): software frameworks, models, datasets, gyms, baselines.
+* [awesome-deep-reinforcement-learning](https://github.com/jgvictores/awesome-deep-reinforcement-learning) ⭐ 209 | 🐛 4 | 📅 2026-11-17 - Curated list for Deep Reinforcement Learning (DRL): software frameworks, models, datasets, gyms, baselines.
 * [awesome-tensorial-neural-networks](https://github.com/tnbar/awesome-tensorial-neural-networks) ⭐ 159 | 🐛 0 | 📅 2026-07-15 - A thoroughly investigated survey for tensorial neural networks.
 * [awesome-optimizers](https://github.com/tianshijing/awesome-optimizers) - This repository is a meticulously assembled anthology of optimization algorithms, meticulously implemented in PyTorch, designed to cater to the diverse needs of the machine learning research community.
 
@@ -3906,7 +3877,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Dependency management Topic Lists
 
-* [awesome-software-supply-chain-security](https://github.com/bureado/awesome-software-supply-chain-security) ⭐ 385 | 🐛 111 | 📅 2026-06-07 - A compilation of resources in the software supply chain security domain, with emphasis on open source.
+* [awesome-software-supply-chain-security](https://github.com/bureado/awesome-software-supply-chain-security) ⭐ 385 | 🐛 112 | 📅 2026-06-07 - A compilation of resources in the software supply chain security domain, with emphasis on open source.
 
 ### Deployment Topic Lists
 
@@ -3916,8 +3887,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Design system Topic Lists
 
-* [awesome-design-md](https://github.com/voltagent/awesome-design-md) ⭐ 130,194 | 🐛 304 | 📅 2026-10-28 - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-* [awesome-design](https://github.com/gztchan/awesome-design) ⭐ 17,849 | 🐛 81 | 📅 2024-07-04 - 🌟 Curated design resources from all over the world.
+* [awesome-design-md](https://github.com/voltagent/awesome-design-md) ⭐ 131,286 | 🐛 303 | 📅 2026-12-02 - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+* [awesome-design](https://github.com/gztchan/awesome-design) ⭐ 17,853 | 🐛 81 | 📅 2024-07-04 - 🌟 Curated design resources from all over the world.
 * [awesome-design-language-system](https://github.com/DragorWW/awesome-design-language-system) ⭐ 127 | 🐛 1 | 📅 2024-01-30 - List of awesome resources about digital design system.
 * [awesome-russian-design-systems](https://github.com/unchase/awesome-russian-design-systems) ⭐ 20 | 🐛 0 | 📅 2022-01-21 - :blue\_book: Список отечественных и русскоязычных дизайн-систем.
 
@@ -3933,13 +3904,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Detection engineering Topic Lists
 
-* [awesome-lists](https://github.com/mthcht/awesome-lists) ⭐ 1,994 | 🐛 41 | 🌐 YARA | 📅 2026-12-01 - Awesome Security lists for SOC/CERT/CTI.
-* [awesome-detection-engineering](https://github.com/infosecB/awesome-detection-engineering) ⭐ 1,407 | 🐛 5 | 📅 2026-11-23 - Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.
-* [ThreatHunting-Keywords](https://github.com/mthcht/ThreatHunting-Keywords) ⭐ 695 | 🐛 2 | 🌐 PowerShell | 📅 2026-11-23 - Awesome list of keywords and artifacts for Threat Hunting sessions.
+* [awesome-lists](https://github.com/mthcht/awesome-lists) ⭐ 1,995 | 🐛 42 | 🌐 YARA | 📅 2026-12-02 - Awesome Security lists for SOC/CERT/CTI.
+* [awesome-detection-engineering](https://github.com/infosecB/awesome-detection-engineering) ⭐ 1,408 | 🐛 5 | 📅 2026-11-23 - Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.
+* [ThreatHunting-Keywords](https://github.com/mthcht/ThreatHunting-Keywords) ⭐ 696 | 🐛 2 | 🌐 PowerShell | 📅 2026-11-23 - Awesome list of keywords and artifacts for Threat Hunting sessions.
 
 ### Developer experience Topic Lists
 
-* [awesome-devcontainers](https://github.com/manekinekko/awesome-devcontainers) ⭐ 523 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-09 - A curated list of awesome tools and resources about dev containers for common programming languages and technology stacks to boost your developer productivity 🚀.
+* [awesome-devcontainers](https://github.com/manekinekko/awesome-devcontainers) ⭐ 524 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-09 - A curated list of awesome tools and resources about dev containers for common programming languages and technology stacks to boost your developer productivity 🚀.
 * [awesome-technical-communication](https://github.com/lilin90/awesome-technical-communication) ⭐ 299 | 🐛 7 | 📅 2026-11-07 - 😎 A curated list of awesome resources about technical communication.
 * [awesome-dev-advocacy](https://github.com/dmitryvinn/awesome-dev-advocacy) ⭐ 263 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-29 - About A curated list of 900+ resources for developer advocates — books, blogs, videos, podcasts, tools, and communities.
 * [awesome-developer-experience](https://github.com/prokopsimek/awesome-developer-experience) ⭐ 79 | 🐛 2 | 📅 2025-05-07 - A curated list of Developer Experience resources and tools.
@@ -3948,15 +3919,15 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Development Topic Lists
 
-* [awesome-http-benchmark](https://github.com/denji/awesome-http-benchmark) ⭐ 3,793 | 🐛 18 | 📅 2026-11-17 - HTTP(S) benchmark tools, testing/debugging, & restAPI (RESTful).
-* [Awesome-independent-tools](https://github.com/yaolifeng0629/Awesome-independent-tools) ⭐ 2,497 | 🐛 160 | 📅 2026-11-18 - 收录独立开发、AI出海领域最新、最实用的工具与资源（Build Faster with Better Tools）.
-* [bookmarks](https://github.com/SansGuidon/bookmarks) ⭐ 568 | 🐛 5 | 🌐 Go | 📅 2026-06-14 - :warning: Mirrored from ! :bookmark: +5K awesome resources for geeks and software crafters :beer:.
+* [awesome-http-benchmark](https://github.com/denji/awesome-http-benchmark) ⭐ 3,794 | 🐛 18 | 📅 2026-11-17 - HTTP(S) benchmark tools, testing/debugging, & restAPI (RESTful).
+* [Awesome-independent-tools](https://github.com/yaolifeng0629/Awesome-independent-tools) ⭐ 2,498 | 🐛 163 | 📅 2026-11-18 - 收录独立开发、AI出海领域最新、最实用的工具与资源（Build Faster with Better Tools）.
+* [bookmarks](https://github.com/SansGuidon/bookmarks) ⭐ 568 | 🐛 6 | 🌐 Go | 📅 2026-06-14 - :warning: Mirrored from ! :bookmark: +5K awesome resources for geeks and software crafters :beer:.
 * [awesome-standard](https://github.com/standard/awesome-standard) ⭐ 408 | 🐛 1 | 📅 2023-09-16 - Documenting the explosion of packages in the standard ecosystem!
 * [awesome-development-jobs](https://github.com/neutraltone/awesome-development-jobs) ⭐ 251 | 🐛 16 | 📅 2024-01-31 - :office: A collection of links to various job listings websites and helpful resources.
 * [awesome-dev-discord](https://github.com/ljosberinn/awesome-dev-discord) ⭐ 207 | 🐛 1 | 📅 2025-09-15 - A curated list of official, development-related Discord server.
 * [awesome-podcasts](https://github.com/Ghosh/awesome-podcasts) ⭐ 185 | 🐛 7 | 🌐 JavaScript | 📅 2023-05-26 - 🎙 Curated podcasts for designers, developers, product managers, entrepreneurs and hustlers.
 * [awesome-azure-sql](https://github.com/Azure-Samples/awesome-azure-sql) ⭐ 152 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-11 - An awesome list of Azure SQL samples for Developers of any Language and Platform.
-* [awesome-mud](https://github.com/mudcoders/awesome-mud) ⭐ 147 | 🐛 0 | 📅 2026-04-07 - 🖥 A curated list of bookmarks, tools, tutorials, and other cool resources for text-based game developers.
+* [awesome-mud](https://github.com/mudcoders/awesome-mud) ⭐ 148 | 🐛 0 | 📅 2026-04-07 - 🖥 A curated list of bookmarks, tools, tutorials, and other cool resources for text-based game developers.
 * [awesome](https://github.com/lencx/awesome) ⭐ 145 | 🐛 1 | 📅 2025-06-12 - 😎 Awesome lists about all kinds of interesting topics.
 * [awesome-shopify](https://github.com/LeCoupa/awesome-shopify) ⭐ 135 | 🐛 10 | 🌐 Shell | 📅 2022-12-30 - 👩‍🎓👨‍🎓 Must-read articles, videos and books for store owners, app and theme developers.
 * [awesome-inspiration](https://github.com/shsfwork/awesome-inspiration) ⭐ 117 | 🐛 1 | 🌐 HTML | 📅 2026-12-01 - A curated collection of the best resources for designers and developers to elevate their projects. Explore inspiration for landing pages, SaaS, components, UX patterns, and much more.
@@ -3977,16 +3948,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### DevOps Topic Lists
 
-* [awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,868 | 🐛 0 | 📅 2026-10-22 - A curated list of amazingly awesome open-source sysadmin resources.
-* [awesome-devops](https://github.com/wmariuss/awesome-devops) ⭐ 4,478 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-01 - A curated list of awesome DevOps platforms, tools, practices and resources.
+* [awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) ⭐ 35,878 | 🐛 0 | 📅 2026-10-22 - A curated list of amazingly awesome open-source sysadmin resources.
+* [awesome-devops](https://github.com/wmariuss/awesome-devops) ⭐ 4,478 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-02 - A curated list of awesome DevOps platforms, tools, practices and resources.
 * [awesome-ssh](https://github.com/moul/awesome-ssh) ⭐ 2,882 | 🐛 55 | 📅 2023-08-10 - :computer: A curated list of SSH resources.
-* [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) ⭐ 1,532 | 🐛 61 | 📅 2026-10-26 - A curated list of Site Reliability and Production Engineering Tools.
-* [awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) ⭐ 702 | 🐛 0 | 📅 2026-11-30 - ⭐️ A curated list of companies that offer their services for free to Open Source projects.
-* [awesome-platform-engineering-tools](https://github.com/seifrajhi/awesome-platform-engineering-tools) ⭐ 680 | 🐛 48 | 🌐 HTML | 📅 2026-09-03 - A curated list of Platform Engineering Tools.
+* [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) ⭐ 1,532 | 🐛 65 | 📅 2026-10-26 - A curated list of Site Reliability and Production Engineering Tools.
+* [awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) ⭐ 702 | 🐛 1 | 📅 2026-11-30 - ⭐️ A curated list of companies that offer their services for free to Open Source projects.
+* [awesome-platform-engineering-tools](https://github.com/seifrajhi/awesome-platform-engineering-tools) ⭐ 680 | 🐛 49 | 🌐 HTML | 📅 2026-09-03 - A curated list of Platform Engineering Tools.
 * [awesome-devops-telegram](https://github.com/palark/awesome-devops-telegram) ⭐ 302 | 🐛 0 | 📅 2026-08-24 - Telegram channels & groups about DevOps, SRE, and Platform Engineering.
 * [awesome-ops-system](https://github.com/yjq635/awesome-ops-system) ⭐ 278 | 🐛 2 | 📅 2022-03-18 - 收集了一些运维管理系统.
 * [awesome-pulumi](https://github.com/pulumiverse/awesome-pulumi) ⭐ 265 | 🐛 7 | 📅 2026-10-22 - Curated list of resources on Pulumi.
-* [awesome-opentofu](https://github.com/virtualroot/awesome-opentofu) ⭐ 220 | 🐛 4 | 🌐 SCSS | 📅 2026-11-30 - A curated list of OpenTofu tools, resources, and related projects.
+* [awesome-opentofu](https://github.com/virtualroot/awesome-opentofu) ⭐ 220 | 🐛 5 | 🌐 SCSS | 📅 2026-11-30 - A curated list of OpenTofu tools, resources, and related projects.
 * [awesome-devops-br](https://github.com/devops-br/awesome-devops-br) ⭐ 190 | 🐛 5 | 📅 2020-10-23 - Lista de recursos (links, livros, Q\&A) discutidos no canal do Telegram Devops-BR (.
 * [awesome-istio](https://github.com/mstrYoda/awesome-istio) ⭐ 147 | 🐛 1 | 📅 2026-04-24 - A curated list of Istio related tools, frameworks and articles.
 * [awesome-ai-sre](https://github.com/pavangudiwada/awesome-ai-sre) ⭐ 85 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - AI SRE tools for RCA, Incident Response, Cost-Saving, Infra management, DevOps and more.
@@ -4010,10 +3981,10 @@ Last generated: 2026-12-01, 9458 lists.
 ### DevSecOps Topic Lists
 
 * [DevSecOps](https://github.com/sottlmarek/DevSecOps) ⭐ 6,977 | 🐛 49 | 📅 2026-08-12 - Ultimate DevSecOps library.
-* [awesome-devsecops](https://github.com/devsecops/awesome-devsecops) ⭐ 5,528 | 🐛 106 | 📅 2024-05-11 - An authoritative list of awesome devsecops tools with the help from community experiments and contributions.
+* [awesome-devsecops](https://github.com/devsecops/awesome-devsecops) ⭐ 5,528 | 🐛 107 | 📅 2024-05-11 - An authoritative list of awesome devsecops tools with the help from community experiments and contributions.
 * [DevSecOps](https://github.com/hahwul/DevSecOps) ⭐ 2,188 | 🐛 10 | 🌐 Just | 📅 2026-10-25 - ♾️ Collection and Roadmap for everyone who wants DevSecOps. Hope your DevOps are more safe 😎.
 * [awesome-threat-modelling](https://github.com/hysnsec/awesome-threat-modelling) ⭐ 1,844 | 🐛 25 | 🌐 Dockerfile | 📅 2024-08-02 - A curated list of threat modeling resources (Books, courses - free and paid, videos, tools, tutorials and workshops to practice on ) for learning Threat modeling and initial phases of security review.
-* [awesome-devsecops](https://github.com/jakob-pennington/awesome-devsecops) ⭐ 1,765 | 🐛 51 | 📅 2024-08-02 - Curating the best DevSecOps resources and tooling.
+* [awesome-devsecops](https://github.com/jakob-pennington/awesome-devsecops) ⭐ 1,765 | 🐛 52 | 📅 2024-08-02 - Curating the best DevSecOps resources and tooling.
 * [awesome-devsecops-russia](https://github.com/Swordfish-Security/awesome-devsecops-russia) ⭐ 364 | 🐛 3 | 📅 2023-09-14 - Awesome DevSecOps на русском языке.
 * [awesome-policy-as-code](https://github.com/hysnsec/awesome-policy-as-code) ⭐ 211 | 🐛 10 | 📅 2023-12-06 - A curated list of policy-as-code resources like blogs, videos, and tools to practice on for learning Policy-as-Code.
 * [awesome-containerized-security](https://github.com/koslib/awesome-containerized-security) ⭐ 152 | 🐛 4 | 📅 2024-05-26 - A collection of tools to improve your containerized apps security posture.
@@ -4024,8 +3995,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Digital forensics Topic Lists
 
-* [awesome-forensics](https://github.com/Cugu/awesome-forensics) ⭐ 5,272 | 🐛 18 | 📅 2026-11-24 - ⭐️ A curated list of awesome forensic analysis tools and resources.
-* [ForensicsTools](https://github.com/mesquidar/ForensicsTools) ⭐ 2,648 | 🐛 6 | 📅 2026-10-30 - A list of free and open forensics analysis tools and other resources.
+* [awesome-forensics](https://github.com/Cugu/awesome-forensics) ⭐ 5,274 | 🐛 20 | 📅 2026-11-24 - ⭐️ A curated list of awesome forensic analysis tools and resources.
+* [ForensicsTools](https://github.com/mesquidar/ForensicsTools) ⭐ 2,649 | 🐛 4 | 📅 2026-12-02 - A list of free and open forensics analysis tools and other resources.
 * [awesome-memory-forensics](https://github.com/digitalisx/awesome-memory-forensics) ⭐ 582 | 🐛 0 | 📅 2026-10-20 - A curated list of awesome Memory Forensics for DFIR.
 * [awesome-forensicstools](https://github.com/ivbeg/awesome-forensicstools) ⭐ 566 | 🐛 4 | 📅 2020-11-16 - Awesome list of digital forensic tools.
 * [fucking-awesome-incident-response](https://github.com/Correia-jpv/fucking-awesome-incident-response) ⭐ 274 | 🐛 4 | 📅 2026-11-28 - A curated list of tools for incident response. With repository stars⭐ and forks🍴.
@@ -4038,6 +4009,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [awesome-discord](https://github.com/jacc/awesome-discord) ⭐ 543 | 🐛 43 | 📅 2026-05-11 - 🕹 A curated list of awesome things on Discord.
 * [awesome-latam](https://github.com/gophers-latam/awesome-latam) ⭐ 131 | 🐛 1 | 📅 2026-11-27 - Colección de contenidos y recursos en Español para desarrolladores de Golang. Awesome oficial:.
+* [awesome-discord-growth](https://github.com/communityone-io/awesome-discord-growth) ⭐ 48 | 🐛 8 | 📅 2026-04-15 - Curated tools, bots, analytics, and playbooks for growing Discord communities.
 * [awesome-discord-activities](https://github.com/NoPlagiarism/awesome-discord-activities) ⭐ 46 | 🐛 2 | 📅 2026-03-06 - List of external Discord RPC.
 * [AwesomeEsports](https://github.com/Rodeoclash/AwesomeEsports) ⭐ 5 | 🐛 2 | 📅 2026-11-20 - A list of esports related resources, mostly focused on things that useful to me in building esports related tools.
 * [communities](https://github.com/awesome-german/communities) ⭐ 0 | 🐛 0 | 📅 2026-10-06 - Online and offline German learning communities for discussion, support, and collaboration.
@@ -4045,7 +4017,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Django Topic Lists
 
-* [awesome-django](https://github.com/shahraizali/awesome-django) ⭐ 1,921 | 🐛 12 | 📅 2026-03-22 - The Best Django Resource, Awesome Django for mature packages.
+* [awesome-django](https://github.com/shahraizali/awesome-django) ⭐ 1,921 | 🐛 13 | 📅 2026-03-22 - The Best Django Resource, Awesome Django for mature packages.
 * [awesome-django-cn](https://github.com/haiiiiiyun/awesome-django-cn) ⭐ 1,806 | 🐛 2 | 📅 2021-04-07 - Django 优秀资源大全。.
 * [awesome-python-resources](https://github.com/DjangoEx/awesome-python-resources) ⭐ 1,470 | 🐛 14 | 📅 2026-10-16 - Awesome Python Resources.
 * [awesome-django-admin](https://github.com/originalankur/awesome-django-admin) ⭐ 1,234 | 🐛 2 | 📅 2026-02-24 - Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.
@@ -4053,7 +4025,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [Python-developer-roadmap](https://github.com/ErdemOzgen/Python-developer-roadmap) ⭐ 415 | 🐛 3 | 🌐 Python | 📅 2026-07-01 - Roadmap for becoming Python developer.
 * [awesome-mlops](https://github.com/pythondeveloper6/awesome-mlops) ⭐ 381 | 🐛 6 | 📅 2024-05-07 - All the available resources to master MLOPS from scratch.
 * [awesome-django-blogs](https://github.com/theArjun/awesome-django-blogs) ⭐ 115 | 🐛 4 | 📅 2023-12-19 - List of blogs about Django and related technologies.
-* [awesome-django-articles](https://github.com/matagus/awesome-django-articles) ⭐ 59 | 🐛 0 | 📅 2026-09-11 - 📚 Articles explaining topics about Django like admin, ORM, views, forms, scaling, performance, testing, deployments, APIs, and more!
 * [awesome-dj](https://github.com/endormi/awesome-dj) ⭐ 25 | 🐛 5 | 🌐 Python | 📅 2026-01-01 - List of reasons why django is awesome for web development & django bootstrap boilerplate.
 * [awesome-django](https://github.com/kupleron/awesome-django) ⭐ 16 | 🐛 0 | 📅 2018-02-22 - Repository mirror of GitLab:.
 * [best-django-resource](https://github.com/iamfoysal/best-django-resource) ⭐ 4 | 🐛 0 | 📅 2024-10-15 - A curated list of the best and most useful packages, models, and resources for Django development.
@@ -4062,15 +4033,15 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Docker Topic Lists
 
-* [awesome-docker](https://github.com/veggiemonk/awesome-docker) ⭐ 37,325 | 🐛 102 | 📅 2026-11-26 - :whale: A curated list of Docker resources and projects.
-* [dashy](https://github.com/Lissy93/dashy) ⭐ 27,120 | 🐛 15 | 🌐 Vue | 📅 2026-12-01 - 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
-* [awesome-privilege-escalation](https://github.com/m0nad/awesome-privilege-escalation) ⭐ 1,640 | 🐛 1 | 📅 2026-03-23 - A curated list of awesome privilege escalation.
+* [awesome-docker](https://github.com/veggiemonk/awesome-docker) ⭐ 37,332 | 🐛 105 | 📅 2026-12-02 - :whale: A curated list of Docker resources and projects.
+* [dashy](https://github.com/Lissy93/dashy) ⭐ 27,133 | 🐛 16 | 🌐 Vue | 📅 2026-12-01 - 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
+* [awesome-privilege-escalation](https://github.com/m0nad/awesome-privilege-escalation) ⭐ 1,641 | 🐛 1 | 📅 2026-03-23 - A curated list of awesome privilege escalation.
 * [k8s\_awesome\_document](https://github.com/0voice/k8s_awesome_document) ⭐ 1,633 | 🐛 4 | 📅 2024-05-20 - 【2021年新鲜出炉】K8s（Kubernetes）的工程师资料合辑，书籍推荐，面试题，精选文章，开源项目，PPT，视频，大厂资料.
-* [awesome-swarm](https://github.com/BretFisher/awesome-swarm) ⭐ 753 | 🐛 11 | 📅 2026-08-19 - All the awesome tools, docs, and training on Docker and Mirantis Swarm Mode (SwarmKit).
+* [awesome-swarm](https://github.com/BretFisher/awesome-swarm) ⭐ 754 | 🐛 11 | 📅 2026-08-19 - All the awesome tools, docs, and training on Docker and Mirantis Swarm Mode (SwarmKit).
 * [awesome-cloud-native-security](https://github.com/Metarget/awesome-cloud-native-security) ⭐ 328 | 🐛 6 | 📅 2023-11-04 - Awesome resources about cloud native security 🐿.
-* [awesome-container-security](https://github.com/kai5263499/awesome-container-security) ⭐ 253 | 🐛 1 | 📅 2026-11-29 - Awesome list of resources related to container security.
+* [awesome-container-security](https://github.com/kai5263499/awesome-container-security) ⭐ 254 | 🐛 1 | 📅 2026-11-29 - Awesome list of resources related to container security.
 * [awesome-testcontainers](https://github.com/collabnix/awesome-testcontainers) ⭐ 67 | 🐛 6 | 📅 2025-11-14 - A Curated List of Testcontainers Resources.
-* [awesome-huzhi](https://github.com/lanzhiwang/awesome-huzhi) ⭐ 63 | 🐛 0 | 🌐 Python | 📅 2025-07-20 - 学习心得，笔记，资源汇总等.
+* [awesome-huzhi](https://github.com/lanzhiwang/awesome-huzhi) ⭐ 62 | 🐛 0 | 🌐 Python | 📅 2025-07-20 - 学习心得，笔记，资源汇总等.
 * [awesome-cloud-native](https://github.com/cubxxw/awesome-cloud-native) ⭐ 53 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-31 - 各种 CS 的必备技能，Go 语言、云原生、kubernetes、docker以及开源社区的记录，学习笔记.
 * [awesome-nas](https://github.com/AwesomeDog/awesome-nas) ⭐ 52 | 🐛 4 | 📅 2026-11-29 - A curated awesome list of NAS (Network Attached Storage) resources and open-source projects — NAS operating systems, self-hosted media servers, backup & sync, Docker apps, homelab and data-hoarding tools for TrueNAS, Unraid, Synology, Proxmox and openmediavault.
 * [awesome-react-redux-saga-boilerplate](https://github.com/prabaprakash/awesome-react-redux-saga-boilerplate) ⭐ 31 | 🐛 18 | 🌐 JavaScript | 📅 2023-03-02 - Well Architect-ed React-Redux-Saga Boilerplate with pre-configured CI/CD & BDD & Unit/E2E Testing for Standard Product Development.
@@ -4078,17 +4049,16 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-docker](https://github.com/arch3rpro/awesome-docker) ⭐ 20 | 🐛 2 | 📅 2025-05-30 - A collection of Docker resources, including comprehensive tools and best practices for container management, monitoring, security, automation, etc.
 * [awesome-mirrors](https://github.com/pengisgood/awesome-mirrors) ⭐ 18 | 🐛 0 | 📅 2020-11-30 - :cn: Mirrors for developers behind the wall.Mirrors for developers behind the wall. Here are the mirrors, including but not limited to Docker, Node.js, Python, Java, Goproxy, Ruby, Alpine apk, Centos yum, Debian apt, Ubuntu apt, Homebrew, iOS, Git.
 * [awesome](https://github.com/kevinpollet/awesome) ⭐ 10 | 🐛 0 | 📅 2023-06-02 - A curated and updated list of awesome links on the interesting topics and things I have met in my endless developer journey.
-* [docker-free-tutorials](https://github.com/labex-labs/docker-free-tutorials) ⭐ 5 | 🐛 0 | 📅 2025-05-23 - Practice Docker Free Tutorials | This repo collects 41 of free tutorials for Docker. Docker is revolutionizing application deployment and scaling. This Skill Tree offers a systematic way to learn containerization with Docker. Ideal for DevOps beginners, it provides a clear roadmap for understandi.
 * [free-docker-resources](https://github.com/getvmio/free-docker-resources) ⭐ 3 | 🐛 0 | 📅 2025-05-01 - Docker Free Resources | This repo collects 14 of free resources for Docker. 🐳 Containerize your applications with our Docker Dock repository! Featuring a comprehensive collection of free Docker resources and an interactive online playground, this is your harbor for learning how to build, ship, an.
 
 ### Documentation Topic Lists
 
 * [lemonade-stand](https://github.com/nayafia/lemonade-stand) ⭐ 7,708 | 🐛 16 | 📅 2025-08-06 - A handy guide to financial support for open source.
-* [awesome-gbdev](https://github.com/gbdev/awesome-gbdev) ⭐ 4,559 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-19 - A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.
+* [awesome-gbdev](https://github.com/gbdev/awesome-gbdev) ⭐ 4,558 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-19 - A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.
 * [awesome-technical-writing](https://github.com/BolajiAyodeji/awesome-technical-writing) ⭐ 2,335 | 🐛 40 | 📅 2026-07-22 - :books: A curated list of awesome resources: articles, books, videos, tools, podcasts about technical writing.
 * [awesome-magento2](https://github.com/run-as-root/awesome-magento2) ⭐ 1,180 | 🐛 1 | 🌐 PHP | 📅 2026-12-01 - Curated list of awesome Magento 2 Extensions, Resources and other Highlights.
 * [awesome-writing](https://github.com/jenniferlynparsons/awesome-writing) ⭐ 700 | 🐛 4 | 📅 2021-10-08 - An awesome list of information to help developers write better, kinder, more helpful documentation and learning materials.
-* [awesome-documentation](https://github.com/pengqun/awesome-documentation) ⭐ 193 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-11 - 📃 A curated and up-to-date list of resources on software documentation templates, tools, guides, examples, etc.
+* [awesome-documentation](https://github.com/pengqun/awesome-documentation) ⭐ 194 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-11 - 📃 A curated and up-to-date list of resources on software documentation templates, tools, guides, examples, etc.
 * [awesome-emu-resources](https://github.com/marethyu/awesome-emu-resources) ⭐ 164 | 🐛 0 | 📅 2024-09-03 - A curated list of emulator development resources.
 * [awesome-oss-docs](https://github.com/saintmalik/awesome-oss-docs) ⭐ 127 | 🐛 2 | 🌐 JavaScript | 📅 2023-11-08 - 📚 A curated list of awesome open source documentation for people whole love contributing to docs (Documentarians).
 * [awesome-wsdev](https://github.com/WonderfulToolchain/awesome-wsdev) ⭐ 97 | 🐛 0 | 🌐 Assembly | 📅 2026-11-10 - A curated list of WonderSwan development resources.
@@ -4140,27 +4110,27 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### DeepSeek Harness Topic Lists
 
-* [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) ⭐ 1,511 | 🐛 60 | 🌐 Python | 📅 2026-12-01 - DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物.
-* [awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro) ⭐ 536 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01 - DSH 插件精选专业版：核实真插件，剔除蹭标签和非插件项目，提供场景分类、精选推荐、热度排行与可订阅数据。.
-* [awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness) ⭐ 450 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh.
-* [awesome-deepseek-harness-plugins](https://github.com/imsai-sh/awesome-deepseek-harness-plugins) ⭐ 416 | 🐛 133 | 🌐 JavaScript | 📅 2026-12-01 - DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com.
-* [dsh-suite](https://github.com/whyihaveyou/dsh-suite) ⭐ 69 | 🐛 180 | 🌐 HTML | 📅 2026-12-01 - The living DeepSeek Harness plugin directory — refreshed hourly, compat-tested daily, with an in-app plugin store and scaffolder. DSH 插件活目录：每小时刷新，每日兼容实测，内置插件商店与脚手架。.
+* [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) ⭐ 1,512 | 🐛 64 | 🌐 Python | 📅 2026-12-02 - DSH Plugin Radar — open-source ecosystem radar for DeepSeek Harness plugins: continuous discovery (21k+ candidates), k8s runtime validation (13k+ tests), 15-min snapshots; the catalog is a generated artifact — 开源 DSH 插件生态雷达：持续发现 2.1 万+ 候选、k8s 运行级实测 1.3 万+、15 分钟快照；插件目录为自动生成的产物.
+* [awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro) ⭐ 537 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02 - DSH 插件精选专业版：核实真插件，剔除蹭标签和非插件项目，提供场景分类、精选推荐、热度排行与可订阅数据。.
+* [awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness) ⭐ 452 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-02 - A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh.
+* [awesome-deepseek-harness-plugins](https://github.com/imsai-sh/awesome-deepseek-harness-plugins) ⭐ 419 | 🐛 133 | 🌐 JavaScript | 📅 2026-12-02 - DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com.
+* [dsh-suite](https://github.com/whyihaveyou/dsh-suite) ⭐ 69 | 🐛 181 | 🌐 HTML | 📅 2026-12-02 - The living DeepSeek Harness plugin directory — refreshed hourly, compat-tested daily, with an in-app plugin store and scaffolder. DSH 插件活目录：每小时刷新，每日兼容实测，内置插件商店与脚手架。.
 * [dsh-meme-hub](https://github.com/the-beating-light-of-the-nail/dsh-meme-hub) ⭐ 43 | 🐛 2 | 📅 2026-11-26 - 🐋 The meme side of DeepSeek Harness — 贪玩蓝鲸/QQ2006/whale girls/mini-games · A curated tour of the wildest dsh plugins.
-* [awesome-deepseek-harness-plugins](https://github.com/vvlife/awesome-deepseek-harness-plugins) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - A curated list of plugins, tools, skins, and extensions for DeepSeek Harness (DSH).
-* [dsh-hub](https://github.com/coderPerseus/dsh-hub) ⭐ 4 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-30 - Discover The Best DSH plugins.
+* [awesome-deepseek-harness-plugins](https://github.com/vvlife/awesome-deepseek-harness-plugins) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - A curated list of plugins, tools, skins, and extensions for DeepSeek Harness (DSH).
+* [dsh-hub](https://github.com/coderPerseus/dsh-hub) ⭐ 4 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-01 - Discover The Best DSH plugins.
 
 ### DeepSeek Harness Plugins Topic Lists
 
-* [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ⭐ 26,012 | 🐛 461 | 🌐 JavaScript | 📅 2026-12-01 - A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表.
-* [awesome-DSH-plugin](https://github.com/Alex-Yanggg/awesome-DSH-plugin) ⭐ 103 | 🐛 130 | 🌐 Python | 📅 2026-08-15 - A meticulously curated list of useful plugins, extensions, tools and development resources built for DSH, covering productivity enhancement, functional expansion, debugging utilities and custom development modules.
-* [awesome-dsh-plugin](https://github.com/billLiao/awesome-dsh-plugin) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A curated list of plugins for DeepSeek Harness (dsh) — 精选 DeepSeek Harness 插件列表.
-* [awesome-dsh-plugins](https://github.com/cccakeee/awesome-dsh-plugins) ⭐ 11 | 🐛 15 | 🌐 Python | 📅 2026-12-01 - A curated, evidence-led directory of DeepSeek Harness (DSH) plugins: verified loadable extensions, skills, and permission-aware installation guidance.
-* [dsh-plugins-hub](https://github.com/TYEclipse/dsh-plugins-hub) ⭐ 2 | 🐛 7 | 📅 2026-11-30 - Independent plugin index for DeepSeek Harness (dsh) — curated directory of community plugins, updated daily.
+* [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ⭐ 26,092 | 🐛 423 | 🌐 JavaScript | 📅 2026-12-02 - A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表.
+* [awesome-DSH-plugin](https://github.com/Alex-Yanggg/awesome-DSH-plugin) ⭐ 104 | 🐛 133 | 🌐 Python | 📅 2026-08-15 - A meticulously curated list of useful plugins, extensions, tools and development resources built for DSH, covering productivity enhancement, functional expansion, debugging utilities and custom development modules.
+* [awesome-dsh-plugin](https://github.com/billLiao/awesome-dsh-plugin) ⭐ 25 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - A curated list of plugins for DeepSeek Harness (dsh) — 精选 DeepSeek Harness 插件列表.
+* [awesome-dsh-plugins](https://github.com/cccakeee/awesome-dsh-plugins) ⭐ 11 | 🐛 15 | 🌐 Python | 📅 2026-12-02 - A curated, evidence-led directory of DeepSeek Harness (DSH) plugins: verified loadable extensions, skills, and permission-aware installation guidance.
+* [dsh-plugins-hub](https://github.com/TYEclipse/dsh-plugins-hub) ⭐ 2 | 🐛 7 | 📅 2026-12-02 - Independent plugin index for DeepSeek Harness (dsh) — curated directory of community plugins, updated daily.
 
 ### eBPF Topic Lists
 
-* [awesome-ebpf](https://github.com/qmonnet/awesome-ebpf) ⭐ 5,209 | 🐛 12 | 📅 2026-12-01 - A curated list of awesome projects related to eBPF.
-* [awesome-aya](https://github.com/aya-rs/awesome-aya) ⭐ 204 | 🐛 10 | 📅 2026-08-04 - A curated list of awesome eBPF 🐝 projects using aya-rs and Rust 🦀.
+* [awesome-ebpf](https://github.com/qmonnet/awesome-ebpf) ⭐ 5,209 | 🐛 13 | 📅 2026-12-01 - A curated list of awesome projects related to eBPF.
+* [awesome-aya](https://github.com/aya-rs/awesome-aya) ⭐ 204 | 🐛 11 | 📅 2026-08-04 - A curated list of awesome eBPF 🐝 projects using aya-rs and Rust 🦀.
 * [awesome-ebpf-zh](https://github.com/eunomia-bpf/awesome-ebpf-zh) ⭐ 134 | 🐛 0 | 🌐 Python | 📅 2025-08-23 - 与 eBPF 相关的精选项目的中文清单 （自动翻译自.
 * [awesome-cilium](https://github.com/seifrajhi/awesome-cilium) ⭐ 106 | 🐛 0 | 📅 2024-10-22 - A curated list of awesome projects related to cilium.
 * [awesome-gadgets](https://github.com/mqasimsarfraz/awesome-gadgets) ⭐ 1 | 🐛 0 | 📅 2026-05-15 - A curated list of awesome resources related to gadgets!
@@ -4176,7 +4146,7 @@ Last generated: 2026-12-01, 9458 lists.
 ### Edge Computing & AIoT Topic Lists
 
 * [Awesome-Quantization-Papers](https://github.com/Zhen-Dong/Awesome-Quantization-Papers) ⭐ 856 | 🐛 8 | 📅 2025-03-27 - List of papers related to neural network quantization in recent AI conferences and journals.
-* [awesome-edge-computing](https://github.com/qijianpeng/awesome-edge-computing) ⭐ 535 | 🐛 3 | 📅 2026-11-13 - A curated list of awesome edge computing, including Frameworks, Simulators, Tools, etc.
+* [awesome-edge-computing](https://github.com/qijianpeng/awesome-edge-computing) ⭐ 536 | 🐛 3 | 📅 2026-11-13 - A curated list of awesome edge computing, including Frameworks, Simulators, Tools, etc.
 * [awesome-edge-intelligence-collections](https://github.com/fangvv/awesome-edge-intelligence-collections) ⭐ 61 | 🐛 0 | 📅 2021-05-17 - About DNN compression and acceleration on Edge Devices.
 * [awesome-mobile-ai](https://github.com/umitkacar/awesome-mobile-ai) ⭐ 13 | 🐛 2 | 🌐 Python | 📅 2025-11-10 - Mobile AI: iOS CoreML, Android TFLite, on-device inference, ONNX, TensorRT, and ML deployment for smartphones.
 
@@ -4186,33 +4156,33 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Education Topic Lists
 
-* [functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon) ⭐ 18,745 | 🐛 28 | 🌐 JavaScript | 📅 2026-10-04 - Jargon from the functional programming world in simple terms!
-* [js-must-watch](https://github.com/bolshchikov/js-must-watch) ⭐ 13,659 | 🐛 0 | 📅 2022-01-20 - Must-watch videos about JavaScript.
+* [functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon) ⭐ 18,746 | 🐛 28 | 🌐 JavaScript | 📅 2026-10-04 - Jargon from the functional programming world in simple terms!
+* [js-must-watch](https://github.com/bolshchikov/js-must-watch) ⭐ 13,660 | 🐛 0 | 📅 2022-01-20 - Must-watch videos about JavaScript.
 * [books](https://github.com/gendotnew/books) ⭐ 7,812 | 🐛 17 | 📅 2026-03-04 - Awesome Books.
 * [courses](https://github.com/gendotnew/courses) ⭐ 1,299 | 🐛 4 | 📅 2022-02-24 - Awesome Courses.
-* [awesome-educational-games](https://github.com/yrgo/awesome-educational-games) ⭐ 1,209 | 🐛 26 | 📅 2024-04-08 - A curated list of awesome educational games to learn editors, languages, programming, etc.
-* [awesome-matlab-students](https://github.com/mathworks/awesome-matlab-students) ⭐ 781 | 🐛 0 | 🌐 MATLAB | 📅 2026-11-17 - An awesome list of helpful resources for students learning MATLAB & Simulink. List includes tips & tricks, tutorials, videos, cheat sheets, and opportunities to learn MATLAB & Simulink.
-* [Awesome-Laravel-Education](https://github.com/fukuball/Awesome-Laravel-Education) ⭐ 398 | 🐛 4 | 🌐 PHP | 📅 2022-09-03 - A curated list of resources for learning about the Laravel PHP Framework.
+* [awesome-educational-games](https://github.com/yrgo/awesome-educational-games) ⭐ 1,209 | 🐛 27 | 📅 2024-04-08 - A curated list of awesome educational games to learn editors, languages, programming, etc.
+* [awesome-matlab-students](https://github.com/mathworks/awesome-matlab-students) ⭐ 783 | 🐛 0 | 🌐 MATLAB | 📅 2026-12-01 - An awesome list of helpful resources for students learning MATLAB & Simulink. List includes tips & tricks, tutorials, videos, cheat sheets, and opportunities to learn MATLAB & Simulink.
+* [Awesome-Laravel-Education](https://github.com/fukuball/Awesome-Laravel-Education) ⭐ 399 | 🐛 4 | 🌐 PHP | 📅 2022-09-03 - A curated list of resources for learning about the Laravel PHP Framework.
 * [awesome-symfony-education](https://github.com/pehapkari/awesome-symfony-education) ⭐ 316 | 🐛 1 | 📅 2020-10-08 - Useful sources around Symfony - articles, series and books (not Bundles).
 * [awesome-agent-learning](https://github.com/artnitolog/awesome-agent-learning) ⭐ 165 | 🐛 13 | 📅 2025-06-15 - Guides, courses & reading lists for learning to build autonomous LLM agents.
-* [awesome-opensource-school](https://github.com/zefanja/awesome-opensource-school) ⭐ 134 | 🐛 8 | 📅 2026-10-22 - Awesome free and open source software (FOSS) for schools.
-* [awesome-learning-collections](https://github.com/johnpaulada/awesome-learning-collections) ⭐ 115 | 🐛 6 | 📅 2023-05-08 - ✨ A curated list of awesome learning collections on various topics.
+* [awesome-opensource-school](https://github.com/zefanja/awesome-opensource-school) ⭐ 135 | 🐛 9 | 📅 2026-10-22 - Awesome free and open source software (FOSS) for schools.
+* [awesome-learning-collections](https://github.com/johnpaulada/awesome-learning-collections) ⭐ 115 | 🐛 7 | 📅 2023-05-08 - ✨ A curated list of awesome learning collections on various topics.
 * [awesome-programming-books](https://github.com/greyblake/awesome-programming-books) ⭐ 109 | 🐛 1 | 📅 2021-09-21 - List of good programming books for beginners and professionals.
 * [awesome-calculus](https://github.com/donovanglover/awesome-calculus) ⭐ 103 | 🐛 3 | 📅 2021-10-10 - :tropical\_drink: A list of awesome resources I used to study Calculus.
 * [awesome-tagged-templates](https://github.com/kay-is/awesome-tagged-templates) ⭐ 98 | 🐛 0 | 📅 2024-10-05 - A list of libraries and learning resources for ES2015 tagged template literals.
 * [artificial-intelligence-library](https://github.com/nikit0ns/artificial-intelligence-library) ⭐ 78 | 🐛 8 | 📅 2024-03-14 - Artificial Intelligence Library — a meticulously curated library featuring over 320 top-tier AI platforms across 16 distinct categories.
-* [awesome-educate](https://github.com/mercer/awesome-educate) ⭐ 51 | 🐛 6 | 📅 2022-11-04 - 😎 A curated list of awesome education resources online.
+* [awesome-educate](https://github.com/mercer/awesome-educate) ⭐ 51 | 🐛 7 | 📅 2022-11-04 - 😎 A curated list of awesome education resources online.
 * [awesome-numerics](https://github.com/comp-physics/awesome-numerics) ⭐ 48 | 🐛 0 | 🌐 Makefile | 📅 2023-10-19 - Resources for learning about numerical methods.
 * [awesome-python-learning](https://github.com/skupriienko/awesome-python-learning) ⭐ 47 | 🐛 4 | 📅 2024-06-26 - Python Learning Library.
 * [awesome-deved](https://github.com/kamranayub/awesome-deved) ⭐ 42 | 🐛 2 | 📅 2024-12-21 - DevEd with umami. Awesome List of developer education covering blogs, tutorials, academies, visual essays, games, and more.
 * [awesome-student-resources](https://github.com/studentsuite/awesome-student-resources) ⭐ 42 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-29 - A curated list of software, tools, textbooks, channels, and resources for students anywhere. Exam and subject study material lives in awesome-study-resources.
-* [awesome-study-resources](https://github.com/studentsuite/awesome-study-resources) ⭐ 41 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-27 - A curated list of the best exam prep, subject study, and learning-tool resources for students. IB, IGCSE, GCSE, A-Level, AP, SAT, ACT: every entry tagged free, freemium, paid, or open source.
+* [awesome-study-resources](https://github.com/studentsuite/awesome-study-resources) ⭐ 41 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-27 - A curated list of the best exam prep, subject study, and learning-tool resources for students. IB, IGCSE, GCSE, A-Level, AP, SAT, ACT: every entry tagged free, freemium, paid, or open source.
 * [awesome-moodle](https://github.com/moosensei/awesome-moodle) ⭐ 32 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - 🎓 A comprehensive, curated collection of high-quality Moodle resources for educators, developers, and administrators. Features essential plugins, professional themes, development tools, official documentation, and community forums. Designed to support the entire Moodle lifecycle—from installation and customization to deployment and maintenance. 🚀.
 * [awesome-rse-education](https://github.com/hifis-net/awesome-rse-education) ⭐ 18 | 🐛 0 | 📅 2026-11-25 - An awesome list of educational resources for Research Software Engineers and Engineering (RSE).
 * [awesome-study-tools](https://github.com/studyarena-com/awesome-study-tools) ⭐ 9 | 🐛 27 | 🌐 Python | 📅 2026-08-18 - A global, community-curated directory of study and learning tools, organized by category and region.
 * [Awesome-Python-Simulator](https://github.com/panhaiqi/Awesome-Python-Simulator) ⭐ 7 | 🐛 0 | 📅 2025-05-30 - Awesome Python Simulator & Electronic Design Tools(work in progress).
 * [cs-learning-path](https://github.com/Ahmed-Hamdy101/cs-learning-path) ⭐ 2 | 🐛 0 | 📅 2025-11-29 - This Source of High Quality Educations Including Version of Reverse-engineering that would be publish soon.
-* [Interactive-Learning](https://github.com/BlueBoxWare/Interactive-Learning) ⭐ 2 | 🐛 0 | 📅 2026-11-19 - Websites, tutorials and software which allow you to learn tech and science stuff by experimenting, playing and/or interacting.
+* [Interactive-Learning](https://github.com/BlueBoxWare/Interactive-Learning) ⭐ 2 | 🐛 1 | 📅 2026-11-19 - Websites, tutorials and software which allow you to learn tech and science stuff by experimenting, playing and/or interacting.
 * [game-dev-news](https://github.com/teamgravitydev/game-dev-news) ⭐ 1 | 🐛 1 | 📅 2024-11-05 - Curated list of gaming forums and news sources to keep you updated on industry trends, discussions, and developments.
 * [education](https://github.com/krp/education) ⭐ 0 | 🐛 0 | 📅 2022-09-06 - Repository with useful links for teaching & learning various topics.
 * [practice-hadoop-programming-projects](https://github.com/labex-labs/practice-hadoop-programming-projects) - \[Practice Hadoop Programming Projects] This repository collects 2 of programming projects for Hadoop. Unlock the power of Hadoop and learn to handle big data across clusters efficiently. Our Skill Tree guides you from Hadoop basics like HDFS and MapReduce to advanced topics such as YARN and Apach.
@@ -4221,7 +4191,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### EEG Topic Lists
 
-* [awesome-neuroscience](https://github.com/analyticalmonk/awesome-neuroscience) ⭐ 1,750 | 🐛 13 | 📅 2026-06-24 - A curated list of awesome neuroscience libraries, software and any content related to the domain.
+* [awesome-neuroscience](https://github.com/analyticalmonk/awesome-neuroscience) ⭐ 1,751 | 🐛 13 | 📅 2026-06-24 - A curated list of awesome neuroscience libraries, software and any content related to the domain.
 
 ### Effector Topic Lists
 
@@ -4243,7 +4213,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-fp-jobs](https://github.com/ad-si/awesome-fp-jobs) ⭐ 94 | 🐛 2 | 📅 2026-11-02 - A curated list of awesome functional programming jobs.
 * [awesome-beam-monitoring](https://github.com/opencensus-beam/awesome-beam-monitoring) ⭐ 62 | 🐛 0 | 📅 2019-05-20 - Curated list of awesome BEAM monitoring libraries and resources.
 * [beamtoolbox](https://github.com/szTheory/beamtoolbox) ⭐ 29 | 🐛 0 | 📅 2024-01-23 - Curated BEAM language libraries by category.
-* [awesome-beam](https://github.com/krot3232/awesome-beam) ⭐ 0 | 🐛 0 | 📅 2026-12-01 - A curated list of awesome packages for Erlang, Elixir, and Gleam.
+* [awesome-beam](https://github.com/krot3232/awesome-beam) ⭐ 0 | 🐛 0 | 📅 2026-12-02 - A curated list of awesome packages for Erlang, Elixir, and Gleam.
 
 ### Elm Topic Lists
 
@@ -4267,11 +4237,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Emoji Topic Lists
 
-* [awesome-typography](https://github.com/Jolg42/awesome-typography) ⭐ 1,554 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - ✏︎ Curated list about digital typography 🔥.
+* [awesome-typography](https://github.com/Jolg42/awesome-typography) ⭐ 1,555 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - ✏︎ Curated list about digital typography 🔥.
 
 ### Emulator Topic Lists
 
-* [awesome-emulators](https://github.com/DerekTurtleRoe/awesome-emulators) ⭐ 785 | 🐛 9 | 📅 2026-11-02 - An awesome list of emulators!
+* [awesome-emulators](https://github.com/DerekTurtleRoe/awesome-emulators) ⭐ 787 | 🐛 9 | 📅 2026-11-02 - An awesome list of emulators!
 * [awesome-emulators](https://github.com/alnacle/awesome-emulators) ⭐ 495 | 🐛 7 | 📅 2021-11-25 - A curated list of awesome open source emulators.
 * [awesome-chip-8](https://github.com/tobiasvl/awesome-chip-8) ⭐ 259 | 🐛 4 | 📅 2022-12-26 - List of CHIP-8 resources.
 * [awesome-emulators-simulators](https://github.com/mcicolella/awesome-emulators-simulators) ⭐ 219 | 🐛 16 | 📅 2024-10-30 - A curated list of software emulators and simulators of PCs, home computers, mainframes, consoles, robots and much more.
@@ -4279,7 +4249,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### End-to-End Encryption Topic Lists
 
-* [awesome-storage](https://github.com/dalisoft/awesome-storage) ⭐ 271 | 🐛 0 | 📅 2026-11-30 - List of cloud storage providers for individuals and family sorted by minimal plan price.
+* [awesome-storage](https://github.com/dalisoft/awesome-storage) ⭐ 271 | 🐛 0 | 📅 2026-12-01 - List of cloud storage providers for individuals and family sorted by minimal plan price.
 
 ### Entity resolution Topic Lists
 
@@ -4298,25 +4268,21 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-erlang](https://github.com/erlang-punch/awesome-erlang) ⭐ 82 | 🐛 6 | 🌐 Erlang | 📅 2026-11-22 - An (accurate) list of awesome Erlang resources.
 * [awesome-tsung](https://github.com/aliesbelik/awesome-tsung) ⭐ 23 | 🐛 1 | 📅 2026-12-01 - A collection of resources covering all aspects of Tsung usage for load testing.
 
-### ESLint Topic Lists
-
-* [awesome-vue-cli3-example](https://github.com/nicejade/awesome-vue-cli3-example) ⭐ 167 | 🐛 23 | 🌐 Vue | 📅 2022-12-10 - 🦅 Awesome example for rapid Vue.js development using vue-cli3 .
-
 ### Esolang Topic Lists
 
-* [awesome-esolangs](https://github.com/angrykoala/awesome-esolangs) ⭐ 607 | 🐛 20 | 📅 2026-09-29 - Curated list of awesome Esoteric languages and resources.
+* [awesome-esolangs](https://github.com/angrykoala/awesome-esolangs) ⭐ 608 | 🐛 20 | 📅 2026-09-29 - Curated list of awesome Esoteric languages and resources.
 * [awesome-esoasm](https://github.com/helvm/awesome-esoasm) ⭐ 3 | 🐛 0 | 📅 2023-09-12 - List of awesome esoteric assembler languages.
 
 ### ESP32 Topic Lists
 
-* [awesome-esp32](https://github.com/s0lness/awesome-esp32) ⭐ 761 | 🐛 3 | 📅 2026-11-30 - Hand-picked ESP32 projects worth building, copying, or watching run.
+* [awesome-esp32](https://github.com/s0lness/awesome-esp32) ⭐ 762 | 🐛 3 | 📅 2026-11-30 - Hand-picked ESP32 projects worth building, copying, or watching run.
 * [Awesome\_Micropython](https://github.com/ikuamike/Awesome_Micropython) ⭐ 16 | 🐛 0 | 📅 2019-06-15 - :books: :page\_facing\_up: List of Awesome Micropython Resources and Tutorials :fire: :tada:.
 
 ### Ethereum Topic Lists
 
 * [awesome-ethereum-security](https://github.com/crytic/awesome-ethereum-security) ⭐ 1,485 | 🐛 44 | 📅 2024-08-20 - A curated list of awesome Ethereum security references.
 * [awesome-solidity-gas-optimization](https://github.com/0xisk/awesome-solidity-gas-optimization) ⭐ 1,188 | 🐛 0 | 🌐 Solidity | 📅 2023-05-12 - Best resources for Solidity gas optimizations ⛽.
-* [awesome-ethereum](https://github.com/bekatom/awesome-ethereum) ⭐ 909 | 🐛 52 | 📅 2026-11-21 - :zap: Awesome Ethereum Resources.
+* [awesome-ethereum](https://github.com/bekatom/awesome-ethereum) ⭐ 909 | 🐛 51 | 📅 2026-11-21 - :zap: Awesome Ethereum Resources.
 * [SmartContracts-audit-checklist](https://github.com/tamjid0x01/SmartContracts-audit-checklist) ⭐ 800 | 🐛 3 | 📅 2023-10-02 - A checklist of things to look for when auditing Solidity smart contracts.
 * [Awesome-MEV](https://github.com/0xemperor/Awesome-MEV) ⭐ 637 | 🐛 1 | 📅 2023-09-02 - A list of MEV resources with a focus on past research papers/talks.
 * [awesome-uniswap-hooks](https://github.com/fewwwww/awesome-uniswap-hooks) ⭐ 636 | 🐛 17 | 📅 2026-09-15 - A curated list of awesome Uniswap v4 hooks resources.
@@ -4334,7 +4300,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Exploit Topic Lists
 
-* [awesome-redteam](https://github.com/threekiii/awesome-redteam) ⭐ 4,418 | 🐛 4 | 🌐 Python | 📅 2026-06-23 - 一个攻防知识库。A knowledge base for red teaming and offensive security.
+* [awesome-redteam](https://github.com/threekiii/awesome-redteam) ⭐ 4,419 | 🐛 4 | 🌐 Python | 📅 2026-06-23 - 一个攻防知识库。A knowledge base for red teaming and offensive security.
 * [awesome-vm-escape](https://github.com/winmin/awesome-vm-escape) ⭐ 620 | 🐛 0 | 📅 2026-03-18 - Share some useful archives about vm and qemu escape exploit.
 * [awesome-uefi-security](https://github.com/river-li/awesome-uefi-security) ⭐ 240 | 🐛 0 | 📅 2025-09-04 - 👓A collection of papers/tools/exploits for UEFI security.
 * [awesome-iot-security-resource](https://github.com/f1tao/awesome-iot-security-resource) ⭐ 79 | 🐛 2 | 📅 2024-07-15 - Awesome iot exploit resource.
@@ -4363,20 +4329,20 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### FFmpeg (Fast Forward Moving Picture Experts Group) Topic Lists
 
-* [awesome-ffmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) ⭐ 1,203 | 🐛 35 | 📅 2026-12-01 - 👻 A curated list of awesome FFmpeg resources.
+* [awesome-ffmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) ⭐ 1,203 | 🐛 36 | 📅 2026-12-01 - 👻 A curated list of awesome FFmpeg resources.
 * [awesome-live-stream](https://github.com/liwf616/awesome-live-stream) ⭐ 471 | 🐛 1 | 📅 2022-06-16 - Webrtc && Nginx && DASH && Quic 学习资料收集，持续更新中.
 * [awesome-ai-shorts](https://github.com/nicolaigaina/awesome-ai-shorts) ⭐ 4 | 🐛 20 | 📅 2026-06-09 - A curated list of AI tools, libraries, and resources for creating short-form video content (TikTok, Instagram Reels, YouTube Shorts) from long-form videos and podcasts.
 
 ### Figma Topic Lists
 
-* [awesome-figma](https://github.com/react-figma/awesome-figma) ⭐ 437 | 🐛 13 | 📅 2024-05-30 - 💡 A curated list of delightful Figma resources.
+* [awesome-figma](https://github.com/react-figma/awesome-figma) ⭐ 438 | 🐛 13 | 📅 2024-05-30 - 💡 A curated list of delightful Figma resources.
 
 ### Finance Topic Lists
 
 * [awesome-financial-nlp](https://github.com/icoxfog417/awesome-financial-nlp) ⭐ 440 | 🐛 3 | 📅 2020-02-01 - Researches for Natural Language Processing for Financial Domain.
-* [awesome-beancount](https://github.com/siddhantgoel/awesome-beancount) ⭐ 391 | 🐛 1 | 🌐 HTML | 📅 2026-11-11 - Awesome Beancount Resources.
+* [awesome-beancount](https://github.com/siddhantgoel/awesome-beancount) ⭐ 391 | 🐛 1 | 🌐 HTML | 📅 2026-12-01 - Awesome Beancount Resources.
 * [awesome-cloud-cost-control](https://github.com/Funkmyster/awesome-cloud-cost-control) ⭐ 45 | 🐛 3 | 📅 2023-10-28 - A curated list of awesome cloud cost control blogs, podcasts, standards, projects, and examples.
-* [awesome-sec-filings](https://github.com/vibeyclaw/awesome-sec-filings) ⭐ 42 | 🐛 33 | 📅 2026-07-04 - A curated list of tools, data sources, libraries, and resources for working with SEC filings (13F, 10-K, 10-Q, 8-K).
+* [awesome-sec-filings](https://github.com/vibeyclaw/awesome-sec-filings) ⭐ 42 | 🐛 34 | 📅 2026-07-04 - A curated list of tools, data sources, libraries, and resources for working with SEC filings (13F, 10-K, 10-Q, 8-K).
 * [awesome-banking-tech](https://github.com/gtonic/awesome-banking-tech) ⭐ 24 | 🐛 4 | 📅 2022-11-25 - A curated list of banking technologies and resources.
 * [fintech-algorithms-awesome](https://github.com/islambaraka90/fintech-algorithms-awesome) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-22 - Awesome FinTech Algorithms — curated index of the whole library —.
 * [awesome-value-investing](https://github.com/henu-wang/awesome-value-investing) - A curated list of awesome value investing resources, tools, and frameworks. Includes KeepRule (keeprule.com) for AI-powered investment discipline.
@@ -4402,7 +4368,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### friendly interactive shell Topic Lists
 
-* [awsm.fish](https://github.com/jorgebucaran/awsm.fish) ⭐ 5,131 | 🐛 19 | 📅 2026-11-18 - A curation of prompts, plugins & other Fish treasures 🐚💎.
+* [awsm.fish](https://github.com/jorgebucaran/awsm.fish) ⭐ 5,133 | 🐛 18 | 📅 2026-11-18 - A curation of prompts, plugins & other Fish treasures 🐚💎.
 
 ### Flask Topic Lists
 
@@ -4410,7 +4376,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Flatpak Topic Lists
 
-* [awesome-atomic](https://github.com/malix-labs/awesome-atomic) ⭐ 1,260 | 🐛 27 | 📅 2026-10-13 - An awesome curated knowledge-base about atomic systems.
+* [awesome-atomic](https://github.com/malix-labs/awesome-atomic) ⭐ 1,261 | 🐛 27 | 📅 2026-10-13 - An awesome curated knowledge-base about atomic systems.
 * [Pop\_OS-Guide](https://github.com/mikeroyal/Pop_OS-Guide) ⭐ 332 | 🐛 2 | 🌐 Rust | 📅 2024-01-04 - Pop!\_OS Guide. Pop!\_OS is an Operating System developed by System76.
 * [awesome-flatpak](https://github.com/akvadrako/awesome-flatpak) ⭐ 34 | 🐛 0 | 📅 2023-06-25 - A currated list of resources for the flatpak packaging system.
 
@@ -4420,19 +4386,19 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### flight-simulator Topic Lists
 
-* [awesome-dcs-world](https://github.com/dakerboul/awesome-dcs-world) ⭐ 37 | 🐛 3 | 📅 2026-11-07 - A curated list of tools, resources, guides, and communities for DCS World.
+* [awesome-dcs-world](https://github.com/dakerboul/awesome-dcs-world) ⭐ 37 | 🐛 2 | 📅 2026-12-02 - A curated list of tools, resources, guides, and communities for DCS World.
 
 ### Flipper Zero Topic Lists
 
-* [awesome-flipperzero-withModules](https://github.com/RogueMaster/awesome-flipperzero-withModules) ⭐ 2,064 | 🐛 3 | 🌐 C | 📅 2026-11-28 - A collection of awesome resources & modules for the Flipper Zero device. Best used with Rogue Master Flipper Zero Custom Firmware.
+* [awesome-flipperzero-withModules](https://github.com/RogueMaster/awesome-flipperzero-withModules) ⭐ 2,066 | 🐛 2 | 🌐 C | 📅 2026-11-28 - A collection of awesome resources & modules for the Flipper Zero device. Best used with Rogue Master Flipper Zero Custom Firmware.
 
 ### Fluent Design System Topic Lists
 
-* [WinUI-Apps-List](https://github.com/jishnu-kv/WinUI-Apps-List) ⭐ 810 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - A curated collection of over 1000+ apps that embrace the WinUI Design.
+* [WinUI-Apps-List](https://github.com/jishnu-kv/WinUI-Apps-List) ⭐ 809 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - A curated collection of over 1000+ apps that embrace the WinUI Design.
 
 ### Flutter Topic Lists
 
-* [awesome-flutter](https://github.com/Solido/awesome-flutter) ⭐ 62,085 | 🐛 49 | 🌐 Dart | 📅 2026-09-03 - An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.
+* [awesome-flutter](https://github.com/Solido/awesome-flutter) ⭐ 62,094 | 🐛 50 | 🌐 Dart | 📅 2026-09-03 - An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.
 * [awesome-flutter-desktop](https://github.com/leanflutter/awesome-flutter-desktop) ⭐ 1,715 | 🐛 2 | 📅 2025-03-30 - A curated list of awesome things related to Flutter desktop.
 * [awesome-flame](https://github.com/flame-engine/awesome-flame) ⭐ 1,399 | 🐛 0 | 📅 2026-11-28 - An awesome list that curates the best Flame games, projects, libraries, tools, tutorials, articles and more.
 * [awesome-flutter](https://github.com/basarozcan/awesome-flutter) ⭐ 200 | 🐛 2 | 📅 2024-06-21 - Curated list of bookmarks, packages, tutorials, videos and other cool resources from Google's Flutter.
@@ -4443,7 +4409,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Font Topic Lists
 
-* [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) ⭐ 14,896 | 🐛 148 | 🌐 Ruby | 📅 2026-02-11 - :city\_sunrise: A collection of links for free stock photography, video and Illustration websites.
+* [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) ⭐ 14,902 | 🐛 148 | 🌐 Ruby | 📅 2026-02-11 - :city\_sunrise: A collection of links for free stock photography, video and Illustration websites.
 * [awesome-product-design](https://github.com/ttt30ga/awesome-product-design) ⭐ 2,777 | 🐛 28 | 📅 2025-09-22 - A collection of bookmarks, resources, articles for product designers.
 * [font-awesome-pro](https://github.com/hung1001/font-awesome-pro) ⭐ 217 | 🐛 3 | 🌐 CSS | 📅 2025-03-05 - CDN free for Font Awesome 5 Pro.
 * [typophilia](https://github.com/subidit/typophilia) ⭐ 129 | 🐛 1 | 📅 2025-04-07 - 💝 Trivia about typefaces.
@@ -4465,7 +4431,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-ui-component-library](https://github.com/anubhavsrivastava/awesome-ui-component-library) ⭐ 1,733 | 🐛 28 | 🌐 JavaScript | 📅 2026-11-07 - Curated list of framework component libraries for UI styles/toolkit.
 * [awesome-haxe-gamedev](https://github.com/Dvergar/awesome-haxe-gamedev) ⭐ 419 | 🐛 0 | 🌐 Haxe | 📅 2023-11-17 - Resources for game development on haxe.
 * [awesome-seed-rs](https://github.com/seed-rs/awesome-seed-rs) ⭐ 232 | 🐛 0 | 📅 2025-01-11 - A curated list of awesome things related to Seed.
-* [web-development-resources](https://github.com/milanaryal/web-development-resources) ⭐ 221 | 🐛 25 | 📅 2024-08-10 - A list of open source front-end tools and resources for web designers and developers.
+* [web-development-resources](https://github.com/milanaryal/web-development-resources) ⭐ 222 | 🐛 25 | 📅 2024-08-10 - A list of open source front-end tools and resources for web designers and developers.
 * [awesome-framework](https://github.com/framewiki/awesome-framework) ⭐ 146 | 🐛 4 | 📅 2023-10-19 - A COMPLETELY UNOFFICIAL curated list of projects, tools, documentation and resources related to the Framework Laptop.
 * [fucking-awesome-nextjs](https://github.com/correia-jpv/fucking-awesome-nextjs) ⭐ 130 | 🐛 5 | 📅 2026-11-16 - 📔 📚 A curated list of awesome resources : books, videos, articles about using Next.js With repository stars⭐ and forks🍴.
 * [awesome-dotnet-core-cn](https://github.com/AvensLab/awesome-dotnet-core-cn) ⭐ 16 | 🐛 0 | 📅 2018-07-14 - .Net Core 类库，工具，框架，软件汇总.
@@ -4474,13 +4440,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Front end Topic Lists
 
-* [alternative-front-ends](https://github.com/mendel5/alternative-front-ends) ⭐ 9,269 | 🐛 112 | 📅 2024-08-18 - Overview of alternative open source front-ends for popular internet platforms (e.g. YouTube, Twitter, etc.).
+* [alternative-front-ends](https://github.com/mendel5/alternative-front-ends) ⭐ 9,272 | 🐛 112 | 📅 2024-08-18 - Overview of alternative open source front-ends for popular internet platforms (e.g. YouTube, Twitter, etc.).
 * [must-watch-javascript](https://github.com/allthingssmitty/must-watch-javascript) ⭐ 7,141 | 🐛 0 | 📅 2026-10-23 - JavaScript talks you have to see 👀 on functional programming, performance, frameworks, React, debugging, leveling up, and more!
 * [frontend-development](https://github.com/codingknite/frontend-development) ⭐ 2,344 | 🐛 19 | 📅 2024-03-04 - A curated list of resources for Frontend development.
 * [awesome-frontend](https://github.com/syaning/awesome-frontend) ⭐ 702 | 🐛 6 | 📅 2025-04-15 - Awesome frontend, also my collections.
 * [awesome-fe-study-source](https://github.com/KieSun/awesome-fe-study-source) ⭐ 523 | 🐛 0 | 📅 2019-07-02 - :octocat: 获取前端学习资料，随时充电。加入前端学习小组，尽在公众号「前端真好玩」！.
-* [frontend-awesome](https://github.com/felipefialho/frontend-awesome) ⭐ 474 | 🐛 21 | 📅 2026-11-09 - A curated, community-maintained list of tools and resources for building for the web.
-* [frontend-design-resources](https://github.com/megh-bari/frontend-design-resources) ⭐ 308 | 🐛 11 | 📅 2025-08-31 - All-in-one resource kit for frontend devs & designer.
+* [frontend-awesome](https://github.com/felipefialho/frontend-awesome) ⭐ 474 | 🐛 24 | 📅 2026-11-09 - A curated, community-maintained list of tools and resources for building for the web.
+* [frontend-design-resources](https://github.com/megh-bari/frontend-design-resources) ⭐ 309 | 🐛 11 | 📅 2025-08-31 - All-in-one resource kit for frontend devs & designer.
 * [oss](https://github.com/frontend-id/oss) ⭐ 111 | 🐛 5 | 📅 2022-07-30 - Open Source Software list.
 * [awesome-frontend](https://github.com/AlicanteFrontend/awesome-frontend) ⭐ 91 | 🐛 1 | 📅 2018-01-06 - Curated list of awesome frontend resources :star::sunglasses:.
 * [awesome-frontend-security](https://github.com/rustcohlnikov/awesome-frontend-security) ⭐ 74 | 🐛 1 | 📅 2022-07-29 - ☔️A curated list of tools, articles & resources to help take your frontend security to the next level. Feel free to contribute!
@@ -4502,10 +4468,10 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Functional programming Topic Lists
 
-* [awesome-functional-python](https://github.com/sfermigier/awesome-functional-python) ⭐ 2,565 | 🐛 8 | 📅 2026-11-30 - A curated list of awesome things related to functional programming in Python.
+* [awesome-functional-python](https://github.com/sfermigier/awesome-functional-python) ⭐ 2,566 | 🐛 8 | 📅 2026-11-30 - A curated list of awesome things related to functional programming in Python.
 * [awesome-haskell-videos](https://github.com/andys8/awesome-haskell-videos) ⭐ 47 | 🐛 0 | 🌐 TypeScript | 📅 2023-06-26 - A collection of awesome Haskell videos. Inspired by awesome projects line.
 * [awesome-talks](https://github.com/paulopez78/awesome-talks) ⭐ 22 | 🐛 0 | 📅 2018-11-18 - Awesome talks about event sourcing, cqrs, microservices, funcional programming .
-* [racket-fingerpost](https://github.com/gramian/racket-fingerpost) ⭐ 10 | 🐛 0 | 📅 2021-01-05 - A list of links about the Racket programming language.
+* [racket-fingerpost](https://github.com/gramian/racket-fingerpost) ⭐ 11 | 🐛 0 | 📅 2021-01-05 - A list of links about the Racket programming language.
 * [fucking-awesome-fp-js](https://github.com/correia-jpv/fucking-awesome-fp-js) ⭐ 6 | 🐛 0 | 📅 2026-11-16 - 😎 A curated list of awesome functional programming stuff in js. With repository stars⭐ and forks🍴.
 * [free-functional-programming-resources](https://github.com/getvmio/free-functional-programming-resources) ⭐ 1 | 🐛 0 | 📅 2025-05-01 - Functional Programming Free Resources | This repo collects 32 of free resources for Functional Programming. λ Embrace the elegance of Functional Programming with our dedicated repository! Featuring a comprehensive collection of free resources, courses, and an interactive online Playground, this i.
 
@@ -4513,7 +4479,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [Awesome-Vulnerability-Research](https://github.com/sergey-pronin/Awesome-Vulnerability-Research) ⭐ 1,388 | 🐛 3 | 📅 2020-12-07 - 🦄 A curated list of the awesome resources about the Vulnerability Research.
 * [awesome-fuzzing](https://github.com/cpuu/awesome-fuzzing) ⭐ 1,029 | 🐛 2 | 🌐 Python | 📅 2026-09-14 - A curated list of awesome Fuzzing(or Fuzz Testing) for software security.
-* [awesome-rtc-hacking](https://github.com/EnableSecurity/awesome-rtc-hacking) ⭐ 566 | 🐛 1 | 📅 2026-06-30 - A list of awesome resources related to security and hacking of VoIP, WebRTC and VoLTE.
+* [awesome-rtc-hacking](https://github.com/EnableSecurity/awesome-rtc-hacking) ⭐ 567 | 🐛 1 | 📅 2026-06-30 - A list of awesome resources related to security and hacking of VoIP, WebRTC and VoLTE.
 * [fuzzing-tutorial](https://github.com/secnotes/fuzzing-tutorial) ⭐ 406 | 🐛 0 | 🌐 Python | 📅 2026-11-17 - Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, commonly used fuzzing tools, and resources that can help us use fuzzer easily.
 * [evm-fuzzing-resources](https://github.com/perimetersec/evm-fuzzing-resources) ⭐ 257 | 🐛 0 | 📅 2026-07-21 - A curated collection of tools, articles, research, and guides for fuzzing smart contracts on the Ethereum Virtual Machine (EVM).
 * [security-study-tutorial](https://github.com/mykings/security-study-tutorial) ⭐ 93 | 🐛 1 | 📅 2019-11-29 - Summary of online learning materials.
@@ -4521,19 +4487,19 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Game Development Topic Lists
 
-* [awesome-gamedev](https://github.com/calinou/awesome-gamedev) ⭐ 3,241 | 🐛 53 | 📅 2026-08-25 - A collection of free software and free culture resources for making amazing games. (mirror).
-* [Unreal-Engine-Guide](https://github.com/mikeroyal/Unreal-Engine-Guide) ⭐ 1,534 | 🐛 2 | 🌐 C++ | 📅 2025-06-27 - Unreal Engine 5 Guide. Learn to develop games for Windows, Linux, macOS, iOS, Android, Xbox Series X|S, PlayStation 5, Nintendo Switch.
-* [awesome-game-engine-dev](https://github.com/stevinz/awesome-game-engine-dev) ⭐ 1,457 | 🐛 1 | 📅 2026-12-01 - Awesome list of resources for Game Engine Development.
-* [Awesome-Game-Analysis](https://github.com/OTFCG/Awesome-Game-Analysis) ⭐ 1,179 | 🐛 1 | 🌐 Python | 📅 2026-04-19 - A comprehensive collection of video game tech analysis resources.
+* [awesome-gamedev](https://github.com/calinou/awesome-gamedev) ⭐ 3,245 | 🐛 53 | 📅 2026-08-25 - A collection of free software and free culture resources for making amazing games. (mirror).
+* [Unreal-Engine-Guide](https://github.com/mikeroyal/Unreal-Engine-Guide) ⭐ 1,533 | 🐛 2 | 🌐 C++ | 📅 2025-06-27 - Unreal Engine 5 Guide. Learn to develop games for Windows, Linux, macOS, iOS, Android, Xbox Series X|S, PlayStation 5, Nintendo Switch.
+* [awesome-game-engine-dev](https://github.com/stevinz/awesome-game-engine-dev) ⭐ 1,457 | 🐛 0 | 📅 2026-12-02 - Awesome list of resources for Game Engine Development.
+* [Awesome-Game-Analysis](https://github.com/OTFCG/Awesome-Game-Analysis) ⭐ 1,180 | 🐛 1 | 🌐 Python | 📅 2026-04-19 - A comprehensive collection of video game tech analysis resources.
 * [awesome-ebitengine](https://github.com/sedyh/awesome-ebitengine) ⭐ 1,002 | 🐛 1 | 📅 2026-11-17 - A curated list of awesome Ebitengine frameworks, libraries and software.
-* [awesome-jsgames](https://github.com/proyecto26/awesome-jsgames) ⭐ 997 | 🐛 37 | 📅 2026-10-25 - A curated list of awesome JavaScript Games 🎮.
-* [awesome-game-design](https://github.com/roobyx/awesome-game-design) ⭐ 724 | 🐛 63 | 📅 2026-10-23 - A comprehensive list of Game Design related learning materials, examples and tools.
-* [Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev) ⭐ 704 | 🐛 39 | 📅 2026-06-18 - A curated collection of resources to game development.
+* [awesome-jsgames](https://github.com/proyecto26/awesome-jsgames) ⭐ 998 | 🐛 38 | 📅 2026-10-25 - A curated list of awesome JavaScript Games 🎮.
+* [awesome-game-design](https://github.com/roobyx/awesome-game-design) ⭐ 724 | 🐛 64 | 📅 2026-10-23 - A comprehensive list of Game Design related learning materials, examples and tools.
+* [Awesome-Gamedev](https://github.com/FronkonGames/Awesome-Gamedev) ⭐ 705 | 🐛 39 | 📅 2026-06-18 - A curated collection of resources to game development.
 * [awesome-renpy](https://github.com/methanoliver/awesome-renpy) ⭐ 394 | 🐛 7 | 📅 2026-10-28 - A curated list of awesome goodies for RenPy visual novel engine. Inspired by the numerous awesome-lists everywhere.
-* [Awesome-IDEs](https://github.com/zeelsheladiya/Awesome-IDEs) ⭐ 254 | 🐛 2 | 🌐 Markdown | 📅 2026-11-14 - A curated list of Integrated Development Environments (IDEs) and related tools that can enhance your coding experience and boost your productivity.
-* [awesome-game-production](https://github.com/vhladiienko/awesome-game-production) ⭐ 242 | 🐛 1 | 📅 2026-05-04 - A curated list of awesome resources, related to game production process: books, articles, tools, project management stuff etc.
+* [Awesome-IDEs](https://github.com/zeelsheladiya/Awesome-IDEs) ⭐ 255 | 🐛 3 | 🌐 Markdown | 📅 2026-11-14 - A curated list of Integrated Development Environments (IDEs) and related tools that can enhance your coding experience and boost your productivity.
+* [awesome-game-production](https://github.com/vhladiienko/awesome-game-production) ⭐ 242 | 🐛 0 | 📅 2026-12-01 - A curated list of awesome resources, related to game production process: books, articles, tools, project management stuff etc.
 * [awesome-level-design](https://github.com/bytecauldron/awesome-level-design) ⭐ 187 | 🐛 0 | 📅 2026-04-13 - A curated list of awesome resources and tools for game level design.
-* [awesome-game-mashups](https://github.com/bailo167/awesome-game-mashups) ⭐ 145 | 🐛 3 | 🌐 Python | 📅 2026-11-09 - Curated list of games rebuilt inside other games — cross-game mechanics, engine/runtime mashups, playable ports, and verified viral projects.
+* [awesome-game-mashups](https://github.com/bailo167/awesome-game-mashups) ⭐ 146 | 🐛 3 | 🌐 Python | 📅 2026-11-09 - Curated list of games rebuilt inside other games — cross-game mechanics, engine/runtime mashups, playable ports, and verified viral projects.
 * [awesome-construct](https://github.com/ConstructCommunity/awesome-construct) ⭐ 97 | 🐛 0 | 📅 2025-06-17 - A curated list of tools, tutorials, examples, and much more, for the awesome game development engines Construct 2 and Construct 3.
 * [awesome-game-generation](https://github.com/jingyechen/awesome-game-generation) ⭐ 93 | 🐛 1 | 📅 2026-03-16 - 🕹️ Explore cutting-edge techniques in game generation.
 * [awesome-gamejam](https://github.com/wujood/awesome-gamejam) ⭐ 79 | 🐛 4 | 📅 2024-04-11 - This is a curated list that contains helpful links and resources for game jams and game development.
@@ -4553,36 +4519,31 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-entity-component-system](https://github.com/jslee02/awesome-entity-component-system) ⭐ 703 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - :sunglasses: A curated list of Entity-Component-System (ECS) libraries and resources.
 * [awesome-graphics-libraries](https://github.com/jslee02/awesome-graphics-libraries) ⭐ 551 | 🐛 3 | 🌐 Python | 📅 2026-11-26 - :sunglasses: A curated list of 3D graphics libraries and resources.
 * [awesome-babylonjs](https://github.com/Symbitic/awesome-babylonjs) ⭐ 359 | 🐛 0 | 📅 2026-10-08 - A curated list of awesome things related to Babylon.js.
-* [awesome-rust-gamedev](https://github.com/nightswatchgames/awesome-rust-gamedev) ⭐ 114 | 🐛 3 | 📅 2026-09-08 - A collection about rust gamedev resources.
+* [awesome-rust-gamedev](https://github.com/nightswatchgames/awesome-rust-gamedev) ⭐ 114 | 🐛 2 | 📅 2026-09-08 - A collection about rust gamedev resources.
 
 ### GameMaker Studio Topic Lists
 
 * [awesome-gamemaker](https://github.com/bytecauldron/awesome-gamemaker) ⭐ 516 | 🐛 2 | 📅 2026-10-13 - A curated list of awesome libraries, snippets, guides, and projects for GameMaker.
 
-### gatsby Topic Lists
-
-* [awesome-gatsby](https://github.com/prayash/awesome-gatsby) ⭐ 997 | 🐛 5 | 📅 2023-02-15 - ⚛️ 📄 🚀 Awesome list for the mighty Gatsby.js, a blazing fast React static site generator.
-
 ### Generative Adversarial Network Topic Lists
 
-* [Awesome-Text-to-Image](https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image) ⭐ 2,444 | 🐛 1 | 📅 2026-11-03 - (ෆ\`꒳´ෆ) A Survey on Text-to-Image Generation/Synthesis.
+* [Awesome-Text-to-Image](https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image) ⭐ 2,445 | 🐛 1 | 📅 2026-11-03 - (ෆ\`꒳´ෆ) A Survey on Text-to-Image Generation/Synthesis.
 * [awesome-gan-for-medical-imaging](https://github.com/xinario/awesome-gan-for-medical-imaging) ⭐ 2,363 | 🐛 2 | 📅 2022-05-29 - Awesome GAN for Medical Imaging.
 * [awesome-DGM-papers](https://github.com/liang-hou/awesome-DGM-papers) ⭐ 4 | 🐛 0 | 📅 2021-12-22 - Awesome deep generative models papers.
 
 ### Generative AI Topic Lists
 
-* [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) ⭐ 30,464 | 🐛 9 | 🌐 HTML | 📅 2026-11-02 - A one stop repository for generative AI research updates, interview resources, notebooks and much more!
-* [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) ⭐ 12,876 | 🐛 1,442 | 📅 2026-11-20 - A curated list of modern Generative Artificial Intelligence projects and services.
-* [awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) ⭐ 3,582 | 🐛 450 | 📅 2025-12-18 - A curated list of Generative AI tools, works, models, and references.
+* [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) ⭐ 30,480 | 🐛 10 | 🌐 HTML | 📅 2026-11-02 - A one stop repository for generative AI research updates, interview resources, notebooks and much more!
+* [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) ⭐ 12,882 | 🐛 1,439 | 📅 2026-11-20 - A curated list of modern Generative Artificial Intelligence projects and services.
+* [awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) ⭐ 3,581 | 🐛 455 | 📅 2025-12-18 - A curated list of Generative AI tools, works, models, and references.
 * [awesome-japanese-llm](https://github.com/llm-jp/awesome-japanese-llm) ⭐ 1,450 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 - 日本語LLMまとめ - Overview of Japanese LLMs.
-* [Awesome-Resource-Efficient-LLM-Papers](https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers) ⭐ 168 | 🐛 2 | 📅 2026-11-23 - A curated list of high-quality papers on resource-efficient LLMs 🌱.
-* [awesome-generative-ui](https://github.com/narrowin/awesome-generative-ui) ⭐ 162 | 🐛 19 | 📅 2026-10-26 - A curated list of resources for AI-generated user interfaces — systems where LLMs dynamically create, compose, and render UI components.
-* [generative-engine-optimization-tools](https://github.com/izak-fisher/generative-engine-optimization-tools) ⭐ 120 | 🐛 43 | 📅 2026-11-11 - Awesome list of generative engine optimization tools.
+* [awesome-generative-ui](https://github.com/narrowin/awesome-generative-ui) ⭐ 164 | 🐛 19 | 📅 2026-10-26 - A curated list of resources for AI-generated user interfaces — systems where LLMs dynamically create, compose, and render UI components.
+* [generative-engine-optimization-tools](https://github.com/izak-fisher/generative-engine-optimization-tools) ⭐ 120 | 🐛 46 | 📅 2026-11-11 - Awesome list of generative engine optimization tools.
 * [awesome-ai-image-models](https://github.com/Anil-matcha/awesome-ai-image-models) ⭐ 94 | 🐛 9 | 📅 2026-11-19 - The most complete, up-to-date comparison of AI image generation models — which model, via which API, at what price.
 * [Awesome-Efficient-Video-Generation](https://github.com/oahzxl/Awesome-Efficient-Video-Generation) ⭐ 75 | 🐛 1 | 📅 2025-10-07 - A curated list of recent efficient video generation methods.
 * [awesome-vibecoded-saas](https://github.com/Anil-matcha/awesome-vibecoded-saas) ⭐ 58 | 🐛 1 | 🌐 Python | 📅 2026-10-14 - Open-source alternatives to the SaaS tools people pay for.
-* [awesome-generative-ai](https://github.com/chaosreactor/awesome-generative-ai) ⭐ 55 | 🐛 21 | 📅 2024-06-04 - An awesome list of low- and no-code generative AI resources.
-* [awesome-video-generation](https://github.com/backblaze-labs/awesome-video-generation) ⭐ 47 | 🐛 3 | 📅 2026-12-01 - A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.
+* [awesome-generative-ai](https://github.com/chaosreactor/awesome-generative-ai) ⭐ 55 | 🐛 22 | 📅 2024-06-04 - An awesome list of low- and no-code generative AI resources.
+* [awesome-video-generation](https://github.com/backblaze-labs/awesome-video-generation) ⭐ 48 | 🐛 5 | 📅 2026-12-01 - A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.
 * [awesome-gemini-omni](https://github.com/cnemri/awesome-gemini-omni) ⭐ 34 | 🐛 1 | 📅 2026-05-31 - A curated list of awesome Google Gemini Omni prompt guides, interactive platforms, and creative showcases.
 * [awesome-comfyui](https://github.com/umitkacar/awesome-comfyui) ⭐ 20 | 🐛 3 | 🌐 Python | 📅 2025-11-10 - ComfyUI Workflows: Stable Diffusion, Flux, SDXL, ControlNet, image generation, AI art, and custom node-based diffusion pipelines.
 * [Awesome-Diffusion-Models-for-NLP](https://github.com/StevenYuan666/Awesome-Diffusion-Models-for-NLP) ⭐ 20 | 🐛 1 | 📅 2024-06-21 - 📰 Must-read papers on Diffusion Models for Text Generation 🔥.
@@ -4591,11 +4552,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Geocaching Topic Lists
 
-* [awesome-geocaching](https://github.com/FoxFil/awesome-geocaching) ⭐ 46 | 🐛 0 | 📅 2026-01-27 - 🌍 Websites, applications, and other resources for Geocaching.
+* [awesome-geocaching](https://github.com/FoxFil/awesome-geocaching) ⭐ 47 | 🐛 0 | 📅 2026-01-27 - 🌍 Websites, applications, and other resources for Geocaching.
 
 ### GeoJSON Topic Lists
 
-* [awesome-geojson](https://github.com/tmcw/awesome-geojson) ⭐ 2,558 | 🐛 1 | 📅 2026-11-12 - GeoJSON utilities that will make your life easier.
+* [awesome-geojson](https://github.com/tmcw/awesome-geojson) ⭐ 2,559 | 🐛 1 | 📅 2026-11-12 - GeoJSON utilities that will make your life easier.
 
 ### Ghidra Topic Lists
 
@@ -4608,23 +4569,23 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Geographic Information System Topic Lists
 
-* [awesome-gis](https://github.com/sshuair/awesome-gis) ⭐ 5,648 | 🐛 156 | 📅 2026-07-21 - 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference & communities, news, massive open online course, some amazing map sites, and more.
+* [awesome-gis](https://github.com/sshuair/awesome-gis) ⭐ 5,650 | 🐛 158 | 📅 2026-07-21 - 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference & communities, news, massive open online course, some amazing map sites, and more.
 * [Awesome-GEE](https://github.com/opengeos/Awesome-GEE) ⭐ 1,267 | 🐛 0 | 📅 2026-11-14 - A curated list of Google Earth Engine resources.
 * [awesome-spectral-indices](https://github.com/awesome-spectral-indices/awesome-spectral-indices) ⭐ 1,215 | 🐛 25 | 🌐 Python | 📅 2026-12-01 - A ready-to-use curated list of Spectral Indices for Remote Sensing applications.
 * [awesome-geospatial-companies](https://github.com/chrieke/awesome-geospatial-companies) ⭐ 899 | 🐛 11 | 🌐 Python | 📅 2026-07-09 - :globe\_with\_meridians: List & Map of 800+ companies for geospatial jobs (GIS, Earth Observation, UAV, Satellite, Digital Farming, .).
-* [awesome-geo](https://github.com/luka2chat/awesome-geo) ⭐ 134 | 🐛 82 | 📅 2026-10-14 - 🚀 A curated list of awesome resources for Generative Engine Optimization (GEO) - optimizing content for AI search engines like ChatGPT, Perplexity, Claude, and Google AI Overviews.
-* [awesome-civil-engineering](https://github.com/quantumnovice/awesome-civil-engineering) ⭐ 126 | 🐛 19 | 🌐 Python | 📅 2026-11-24 - Awesome civil engineering software and programming reosurces.
+* [awesome-geo](https://github.com/luka2chat/awesome-geo) ⭐ 134 | 🐛 87 | 📅 2026-10-14 - 🚀 A curated list of awesome resources for Generative Engine Optimization (GEO) - optimizing content for AI search engines like ChatGPT, Perplexity, Claude, and Google AI Overviews.
+* [awesome-civil-engineering](https://github.com/quantumnovice/awesome-civil-engineering) ⭐ 126 | 🐛 20 | 🌐 Python | 📅 2026-11-24 - Awesome civil engineering software and programming reosurces.
 * [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) ⭐ 124 | 🐛 1 | 🌐 HTML | 📅 2026-11-22 - Historic(al) Maps: Meta guidance, tools, repositories, databases, search engines, and online resources for the exploration of Historic and Historical Maps.
 * [awesome-maps](https://github.com/drushadrusha/awesome-maps) ⭐ 27 | 🐛 21 | 🌐 Shell | 📅 2026-10-10 - 🗺️ A curated list of awesome interactive maps. #EI9901.
 * [awesome-ASI](https://github.com/awesome-spectral-indices/awesome-ASI) ⭐ 22 | 🐛 0 | 📅 2023-12-17 - A curated list of Awesome Spectral Indices (ASI) resources.
-* [awesome-cesium](https://github.com/reed-soul/awesome-cesium) ⭐ 16 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-22 - A curated list of awesome CesiumJS resources, libraries, tools, and integrations for 3D geospatial app.
+* [awesome-cesium](https://github.com/reed-soul/awesome-cesium) ⭐ 16 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-22 - A curated list of awesome CesiumJS resources, libraries, tools, and integrations for 3D geospatial app.
 * [awesome-gis](https://github.com/geographybg/awesome-gis) ⭐ 9 | 🐛 2 | 📅 2022-10-09 - Колекция от бази данни, обучителни материали, инструменти, карти и други полезни ресурси свързани с географска тематика.
 * [awesome-earth-observation-instruments](https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A machine-readable catalogue of Earth observation instruments with spectral, spatial, temporal, and operational characteristics.
 * [awesome-maps-examples](https://github.com/naranyala/awesome-maps-examples) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2026-07-06 - The ultimate playbook for building stunning, interactive 2D-focused geospatial applications.
 
 ### Git Topic Lists
 
-* [awesome-git](https://github.com/dictcp/awesome-git) ⭐ 2,985 | 🐛 142 | 📅 2026-10-23 - A curated list of amazingly awesome Git tools, resources and shiny things.
+* [awesome-git](https://github.com/dictcp/awesome-git) ⭐ 2,986 | 🐛 143 | 📅 2026-10-23 - A curated list of amazingly awesome Git tools, resources and shiny things.
 * [awesome-git-cn](https://github.com/esmadrider/awesome-git-cn) ⭐ 65 | 🐛 0 | 📅 2019-04-28 - :dragon\_face: 收集整理一些常用 Git 教程、工具 の 资源库，以便在工作中迅速的查找所需.
 * [awesome-vcs-tools](https://github.com/postpdm/awesome-vcs-tools) ⭐ 17 | 🐛 3 | 📅 2026-05-27 - A curated list of awesome Version control tools - clients, diffs etc.
 * [python-workshop-8](https://github.com/anishLearnsToCode/python-workshop-8) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2021-01-03 - Python 🐍 Workshop on Language Basics, Constructs and introduction in Data Structures & Algorithms 👨‍💻 @ What After College 🎓.
@@ -4639,15 +4600,14 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### GitHub Topic Lists
 
-* [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ⭐ 31,708 | 🐛 778 | 📅 2026-09-11 - 😎 A curated list of awesome GitHub Profile which updates in real time.
+* [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ⭐ 31,719 | 🐛 779 | 📅 2026-09-11 - 😎 A curated list of awesome GitHub Profile which updates in real time.
 * [awesome-github](https://github.com/antbranch/awesome-github) ⭐ 2,189 | 🐛 8 | 📅 2026-03-12 - A curated list of awesome GitHub guides, articles, sites, tools, projects and resources. 收集这个列表，只是为了更好地使用GitHub,欢迎提交pr和issue。.
 * [awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) ⭐ 503 | 🐛 1 | 📅 2026-11-28 - :neckbeard: Awesome list GitHub Wikis.
 * [awesome-developer-first-channels](https://github.com/fmerian/awesome-developer-first-channels) ⭐ 181 | 🐛 1 | 📅 2026-11-30 - Hand-picked places to promote your developer-first product.
-* [awesome-indonesia](https://github.com/indopensource/awesome-indonesia) ⭐ 95 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Awesome list of Indonesian open source projects listing on and.
 * [jimsghstars](https://github.com/jimbrig/jimsghstars) ⭐ 88 | 🐛 4 | 🌐 R | 📅 2025-11-16 - A curated application for browsing my GitHub stars! ⭐.
 * [awesome-starred](https://github.com/almereyda/awesome-starred) ⭐ 45 | 🐛 0 | 📅 2023-11-12 - A curated list of my GitHub stars!
 * [awesome-orgs](https://github.com/beansource/awesome-orgs) ⭐ 30 | 🐛 4 | 🌐 JavaScript | 📅 2024-04-09 - 🥰 List of awesome GitHub organizations.
-* [awesome](https://github.com/divitmittal/awesome) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Personal Awesome list.
+* [awesome](https://github.com/divitmittal/awesome) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Personal Awesome list.
 * [awesome-github-readme-tools](https://github.com/henrylok0/awesome-github-readme-tools) ⭐ 19 | 🐛 7 | 📅 2026-09-05 - A curated collection of awesome tools and resources to create stunning GitHub README files - badges, stats, generators, widgets, and more!
 * [impressive-profile-readmes](https://github.com/MrSmart0401/impressive-profile-readmes) ⭐ 17 | 🐛 0 | 🌐 Svelte | 📅 2024-03-17 - About Get inspired to make your GitHub Profile stand out! Check out our gallery of Impressive Profile READMEs and take your profile to the next level.
 * [Awesome-GithubProfile-README](https://github.com/suryachaitanya0/Awesome-GithubProfile-README) ⭐ 10 | 🐛 0 | 📅 2020-08-12 - 🚀 Your beginner GitHubProfile-README Guide. A guide to creating an awesome profile-README.
@@ -4679,7 +4639,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-go-blogs](https://github.com/wangrenjun/awesome-go-blogs) ⭐ 35 | 🐛 0 | 📅 2021-02-20 - A curated list of Gopher Blogs.
 * [GO-SIMPLE](https://github.com/Gitart/GO-SIMPLE) ⭐ 28 | 🐛 2 | 🌐 Go | 📅 2025-06-04 - These are simple examples for useful daily use in your projects.
 * [awesome-go-processed](https://github.com/kaxap/awesome-go-processed) ⭐ 16 | 🐛 2 | 🌐 Python | 📅 2018-07-09 - This is an augmented copy of avelino/awesome-go.
-* [awesome-go](https://github.com/brandonhimpfen/awesome-go) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Go resources and tips to help you become a more productive and proficient Go developer.
+* [awesome-go](https://github.com/awelist/awesome-go) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Go resources and tips to help you become a more productive and proficient Go developer.
 * [awesomeLibrary](https://github.com/Abeautifulsnow/awesomeLibrary) ⭐ 6 | 🐛 2 | 🌐 Markdown | 📅 2026-10-26 - 目前主要收集Go、Python、Typescript、JavaScript、Rust等High star库。The currently main goal is to collect high star libraries that were developed by Go、Python、Typescript、JavaScript、Rust and etc. (You are very welcome to update this repo.欢迎各位补充).
 * [free-go-resources](https://github.com/getvmio/free-go-resources) ⭐ 2 | 🐛 0 | 📅 2025-05-01 - Go Free Resources | This repo collects 29 of free resources for Go. 🐹 Embrace simplicity and efficiency with our Go Playground repository! Discover a rich collection of free resources for learning and mastering Go programming. With its focus on simplicity and powerful concurrency support, this re.
 * [awesome\_golang\_learning](https://github.com/0voice/awesome_golang_learning) - 🔥 Golang 一站式学习神器！从零基础小白极速入门，到进阶高手必备指南，大厂高频面试题+实战项目全覆盖，帮你少走弯路高效掌握 Go 语言。.
@@ -4699,20 +4659,20 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Google Apps Script Topic Lists
 
-* [google-apps-script-awesome-list](https://github.com/oshliaer/google-apps-script-awesome-list) ⭐ 2,098 | 🐛 16 | 📅 2026-04-26 - The usual list of links to interesting resources for Google Apps Script.
+* [google-apps-script-awesome-list](https://github.com/oshliaer/google-apps-script-awesome-list) ⭐ 2,099 | 🐛 16 | 📅 2026-04-26 - The usual list of links to interesting resources for Google Apps Script.
 
 ### Google Cloud Platform (GCP) Topic Lists
 
-* [awesome-spanner](https://github.com/rakyll/awesome-spanner) ⭐ 95 | 🐛 1 | 📅 2020-04-19 - A curated list of awesome Google Cloud Spanner references, tools, libraries and more.
-* [awesome-agent-payments-protocol](https://github.com/tsubasakong/awesome-agent-payments-protocol) ⭐ 16 | 🐛 87 | 🌐 HTML | 📅 2026-09-30 - 🚀 Curated resources for Google's Agent Payments Protocol (AP2), A2A & x402 — blogs, videos, repos & specs. Contributions welcome!
+* [awesome-spanner](https://github.com/rakyll/awesome-spanner) ⭐ 95 | 🐛 2 | 📅 2020-04-19 - A curated list of awesome Google Cloud Spanner references, tools, libraries and more.
+* [awesome-agent-payments-protocol](https://github.com/tsubasakong/awesome-agent-payments-protocol) ⭐ 16 | 🐛 90 | 🌐 HTML | 📅 2026-09-30 - 🚀 Curated resources for Google's Agent Payments Protocol (AP2), A2A & x402 — blogs, videos, repos & specs. Contributions welcome!
 
 ### GNU General Public License Topic Lists
 
-* [awesome-free-software](https://github.com/johnjago/awesome-free-software) ⭐ 2,996 | 🐛 65 | 📅 2025-04-29 - Curated list of open-source, free as in freedom software.
+* [awesome-free-software](https://github.com/johnjago/awesome-free-software) ⭐ 2,997 | 🐛 65 | 📅 2025-04-29 - Curated list of open-source, free as in freedom software.
 
 ### Grafana Topic Lists
 
-* [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) ⭐ 8,276 | 🐛 48 | 🌐 Astro | 📅 2026-11-14 - 🚨 Collection of Prometheus alerting rules.
+* [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) ⭐ 8,279 | 🐛 32 | 🌐 Astro | 📅 2026-12-02 - 🚨 Collection of Prometheus alerting rules.
 
 ### Graphic Design Topic Lists
 
@@ -4720,7 +4680,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### GraphQL Topic Lists
 
-* [awesome-graphql](https://github.com/chentsulin/awesome-graphql) ⭐ 15,177 | 🐛 11 | 📅 2026-11-27 - Awesome list of GraphQL.
+* [awesome-graphql](https://github.com/chentsulin/awesome-graphql) ⭐ 15,178 | 🐛 11 | 📅 2026-12-02 - Awesome list of GraphQL.
 * [awesome-react-graphql](https://github.com/hasura/awesome-react-graphql) ⭐ 747 | 🐛 3 | 📅 2020-12-22 - A curated collection of resources, clients and tools that make working with `GraphQL and React/React Native` awesome.
 * [awesome-prisma](https://github.com/catalinmiron/awesome-prisma) ⭐ 663 | 🐛 17 | 📅 2024-05-23 - A collection of awesome things regarding Prisma ecosystem.
 * [awesome-aws-appsync](https://github.com/dabit3/awesome-aws-appsync) ⭐ 616 | 🐛 1 | 📅 2024-01-23 - Curated list of AWS AppSync Resources.
@@ -4730,8 +4690,8 @@ Last generated: 2026-12-01, 9458 lists.
 * [36-graphql-concepts](https://github.com/Novvum/36-graphql-concepts) ⭐ 247 | 🐛 15 | 🌐 CSS | 📅 2023-01-03 - 📜 36 concepts every GraphQL developer should know.
 * [awesome-hasura](https://github.com/aaronhayes/awesome-hasura) ⭐ 229 | 🐛 0 | 📅 2022-10-24 - A curated list of awesome things relating to the hasura ecosystem.
 * [Awesome-Dgraph](https://github.com/OpenDgraph/Awesome-Dgraph) ⭐ 23 | 🐛 0 | 📅 2021-01-30 - A list of media, code and info about Dgraph.
+* [fucking-awesome-graphql](https://github.com/correia-jpv/fucking-awesome-graphql) ⭐ 7 | 🐛 0 | 📅 2026-11-28 - Awesome list of GraphQL. With repository stars⭐ and forks🍴.
 * [awesome-developer-apis](https://github.com/ibrahimpelumi6142/awesome-developer-apis) ⭐ 6 | 🐛 8 | 📅 2025-12-15 - A comprehensive, curated collection of the best APIs for developers.
-* [fucking-awesome-graphql](https://github.com/correia-jpv/fucking-awesome-graphql) ⭐ 6 | 🐛 0 | 📅 2026-11-28 - Awesome list of GraphQL. With repository stars⭐ and forks🍴.
 
 ### Groovy Topic Lists
 
@@ -4744,7 +4704,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### GTFS Topic Lists
 
-* [awesome-transit](https://github.com/MobilityData/awesome-transit) ⭐ 1,873 | 🐛 49 | 📅 2026-11-26 - Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam\_locomotive:.
+* [awesome-transit](https://github.com/MobilityData/awesome-transit) ⭐ 1,873 | 🐛 46 | 📅 2026-12-02 - Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam\_locomotive:.
 * [awesome-transit](https://codeberg.org/kanishka-reading-list/awesome-transit) - Copy of.
 
 ### GTK Topic Lists
@@ -4757,19 +4717,19 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Hackathon Topic Lists
 
-* [awesome-hackathon](https://github.com/dribdat/awesome-hackathon) ⭐ 318 | 🐛 10 | 📅 2026-10-08 - Platforms, tools, and guides for critical organizers 🌆.
+* [awesome-hackathon](https://github.com/dribdat/awesome-hackathon) ⭐ 318 | 🐛 9 | 📅 2026-10-08 - Platforms, tools, and guides for critical organizers 🌆.
 * [awesome-hackathon](https://github.com/happyhackingspace/awesome-hackathon) ⭐ 97 | 🐛 16 | 🌐 HTML | 📅 2026-11-24 - Tools and resources to help you build, design, and win hackathons! 🏆.
 
 ### Hacking Topic Lists
 
-* [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 127,098 | 🐛 53 | 📅 2026-10-27 - A collection of various awesome lists for hackers, pentesters and security researchers.
-* [awesome-hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,623 | 🐛 72 | 📅 2024-06-02 - A curated list of awesome Hacking tutorials, tools and resources.
-* [movies-for-hackers](https://github.com/k4m4/movies-for-hackers) ⭐ 12,032 | 🐛 122 | 🌐 Shell | 📅 2024-08-01 - 🎬 A curated list of movies every hacker & cyberpunk must watch.
-* [awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,375 | 🐛 31 | 📅 2026-10-29 - A list of web application security.
-* [awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) ⭐ 4,252 | 🐛 2 | 📅 2026-02-17 - A collected list of awesome security talks.
-* [Awesome-Cellular-Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,160 | 🐛 0 | 📅 2026-11-03 - Awesome-Cellular-Hacking.
-* [awesome-ethical-hacking-resources](https://github.com/husnainfareed/awesome-ethical-hacking-resources) ⭐ 3,853 | 🐛 3 | 📅 2026-04-18 - 😎 🔗 Awesome list about all kinds of resources for learning Ethical Hacking and Penetration Testing.
-* [awesome-cyber-security](https://github.com/fabionoth/awesome-cyber-security) ⭐ 1,990 | 🐛 33 | 📅 2026-08-20 - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
+* [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 127,197 | 🐛 53 | 📅 2026-10-27 - A collection of various awesome lists for hackers, pentesters and security researchers.
+* [awesome-hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,631 | 🐛 72 | 📅 2024-06-02 - A curated list of awesome Hacking tutorials, tools and resources.
+* [movies-for-hackers](https://github.com/k4m4/movies-for-hackers) ⭐ 12,034 | 🐛 122 | 🌐 Shell | 📅 2024-08-01 - 🎬 A curated list of movies every hacker & cyberpunk must watch.
+* [awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,379 | 🐛 31 | 📅 2026-10-29 - A list of web application security.
+* [awesome-sec-talks](https://github.com/PaulSec/awesome-sec-talks) ⭐ 4,253 | 🐛 2 | 📅 2026-02-17 - A collected list of awesome security talks.
+* [Awesome-Cellular-Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,164 | 🐛 0 | 📅 2026-11-03 - Awesome-Cellular-Hacking.
+* [awesome-ethical-hacking-resources](https://github.com/husnainfareed/awesome-ethical-hacking-resources) ⭐ 3,855 | 🐛 3 | 📅 2026-04-18 - 😎 🔗 Awesome list about all kinds of resources for learning Ethical Hacking and Penetration Testing.
+* [awesome-cyber-security](https://github.com/fabionoth/awesome-cyber-security) ⭐ 1,991 | 🐛 33 | 📅 2026-08-20 - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
 * [Offensive-OSINT-Tools](https://github.com/wddadk/Offensive-OSINT-Tools) ⭐ 1,339 | 🐛 1 | 📅 2026-11-28 - OffSec OSINT Pentest/RedTeam Tools.
 * [awesome-drone-hacking](https://github.com/nicholasaleks/awesome-drone-hacking) ⭐ 229 | 🐛 1 | 📅 2026-09-15 - A list of awesome drone hacking tools & resources.
 * [Pentest-Bookmarkz](https://github.com/SofianeHamlaoui/Pentest-Bookmarkz) ⭐ 181 | 🐛 0 | 📅 2025-06-06 - A collection of useful links for Pentesters.
@@ -4787,7 +4747,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-haskell](https://github.com/albohlabs/awesome-haskell) ⭐ 194 | 🐛 1 | 📅 2022-09-28 - A curated list of amazingly awesome Haskell articles and talks for beginners.
 * [awesome-cabal](https://github.com/kowainik/awesome-cabal) ⭐ 122 | 🐛 2 | 📅 2023-12-06 - 💫 A curated list of awesome resources for the Haskell Cabal build tool.
 * [awesome-haskell-sponsorship](https://github.com/kowainik/awesome-haskell-sponsorship) ⭐ 47 | 🐛 0 | 📅 2021-10-28 - 💝 Haskell profiles to sponsor.
-* [awesome-haskell](https://github.com/brandonhimpfen/awesome-haskell) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Haskell resources and tips.
 * [free-haskell-resources](https://github.com/getvmio/free-haskell-resources) ⭐ 0 | 🐛 0 | 📅 2025-05-01 - Haskell Free Resources | This repo collects 12 of free resources for Haskell. λ Explore the elegance of functional programming with our Haskell Haven repository! Discover free Haskell resources and courses to master this powerful and expressive language. Perfect for those seeking a pure functiona.
 
 ### Haxe Topic Lists
@@ -4796,7 +4755,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Home Assistant Topic Lists
 
-* [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) ⭐ 8,733 | 🐛 36 | 🌐 Python | 📅 2026-11-30 - A curated list of amazingly awesome Home Assistant resources.
+* [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) ⭐ 8,738 | 🐛 36 | 🌐 Python | 📅 2026-11-30 - A curated list of amazingly awesome Home Assistant resources.
 * [awesome-poe-smarthome](https://github.com/zacs/awesome-poe-smarthome) ⭐ 83 | 🐛 0 | 📅 2026-11-05 - A list of smarthome devices designed to be PoE-first.
 * [awesome-rhasspy](https://github.com/koenvervloesem/awesome-rhasspy) ⭐ 65 | 🐛 0 | 📅 2022-02-05 - Carefully curated list of projects and resources for the voice assistant Rhasspy.
 * [awesome-physical-access-control](https://github.com/tctlrd/awesome-physical-access-control) ⭐ 21 | 🐛 0 | 📅 2026-11-25 - Documenting open source systems for physical access control of buildings. Add anything we are missing with a PR. Use discussions here to develop and improve the scene of FOSS / Open Hardware for physical access control.
@@ -4807,8 +4766,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### HTML Topic Lists
 
-* [awesome-resume-for-chinese](https://github.com/dyweb/awesome-resume-for-chinese) ⭐ 8,816 | 🐛 9 | 📅 2026-10-19 - :page\_facing\_up: 适合中文的简历模板收集（LaTeX，HTML/JS and so on）由 @hoochanlon 维护.
-* [awesome-emails](https://github.com/jonathandion/awesome-emails) ⭐ 2,778 | 🐛 63 | 📅 2024-10-03 - ✉️ An awesome list of resources to build better emails.
+* [awesome-resume-for-chinese](https://github.com/dyweb/awesome-resume-for-chinese) ⭐ 8,821 | 🐛 9 | 📅 2026-10-19 - :page\_facing\_up: 适合中文的简历模板收集（LaTeX，HTML/JS and so on）由 @hoochanlon 维护.
+* [awesome-emails](https://github.com/jonathandion/awesome-emails) ⭐ 2,780 | 🐛 63 | 📅 2024-10-03 - ✉️ An awesome list of resources to build better emails.
 * [awesome-os](https://github.com/zriyansh/awesome-os) ⭐ 551 | 🐛 3 | 📅 2023-10-21 - A collection of all big and small open-source clones of Linux, Windows, and macOS operating system and their software.
 * [awesome-html-css](https://github.com/zedix/awesome-html-css) ⭐ 10 | 🐛 0 | 📅 2026-11-14 - Resources on the super power of HTML and modern CSS.
 * [Channels](https://github.com/Sonukr/Channels) ⭐ 6 | 🐛 0 | 📅 2018-07-11 - 💻 A collection of useful YouTube channels and some other prime resources for JavaScript developers and web designers. 👨‍💻 👩‍💻.
@@ -4832,25 +4791,24 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Icon font Topic Lists
 
-* [awesome-fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,117 | 🐛 0 | 📅 2026-12-01 - Curated list of fonts and everything.
-* [awesome-icons](https://github.com/vkarampinis/awesome-icons) ⭐ 1,584 | 🐛 5 | 📅 2026-11-01 - A curated list of awesome Web Font Icons.
+* [awesome-fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,118 | 🐛 0 | 📅 2026-12-02 - Curated list of fonts and everything.
+* [awesome-icons](https://github.com/vkarampinis/awesome-icons) ⭐ 1,584 | 🐛 6 | 📅 2026-11-01 - A curated list of awesome Web Font Icons.
 * [awesome-iconjar](https://github.com/pluwen/awesome-iconjar) ⭐ 275 | 🐛 0 | 📅 2026-08-12 - 44 Collect free icon sets for iconjar. 收集免费的图标包，iconjar 格式（44套）。.
 
 ### IIIF Topic Lists
 
-* [awesome-iiif](https://github.com/IIIF/awesome-iiif) ⭐ 565 | 🐛 10 | 📅 2026-11-30 - Awesome IIIF-related resources.
+* [awesome-iiif](https://github.com/IIIF/awesome-iiif) ⭐ 566 | 🐛 10 | 📅 2026-11-30 - Awesome IIIF-related resources.
 
 ### Image Topic Lists
 
-* [awesome-virtual-try-on](https://github.com/minar09/awesome-virtual-try-on) ⭐ 3,235 | 🐛 6 | 📅 2026-11-29 - A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.
+* [awesome-virtual-try-on](https://github.com/minar09/awesome-virtual-try-on) ⭐ 3,236 | 🐛 6 | 📅 2026-12-02 - A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.
 * [awesome-image-registration](https://github.com/Awesome-Image-Registration-Organization/awesome-image-registration) ⭐ 1,559 | 🐛 0 | 📅 2026-10-17 - Image registration related books, papers, videos, and toolboxes.
 * [Awesome-Deepfakes](https://github.com/Daisy-Zhang/Awesome-Deepfakes) ⭐ 214 | 🐛 1 | 📅 2021-12-22 - A list of datasets, tools, papers and code related to Deepfakes.
 * [Awesome-ICCV2023-Low-Level-Vision](https://github.com/DarrenPan/Awesome-ICCV2023-Low-Level-Vision) ⭐ 192 | 🐛 0 | 📅 2024-01-10 - A Collection of Papers and Codes in ICCV2023/2021 about low level vision.
 
 ### Image processing Topic Lists
 
-* [Awesome-diffusion-model-for-image-processing](https://github.com/lixinustc/Awesome-diffusion-model-for-image-processing) ⭐ 955 | 🐛 8 | 📅 2026-04-08 - One summary of diffusion-based image processing, including restoration, enhancement, coding, quality assessment.
-* [awesome-web-tool](https://github.com/shahedbd/awesome-web-tool) ⭐ 1 | 🐛 3 | 📅 2026-07-28 - Awesome Web Tool.
+* [Awesome-diffusion-model-for-image-processing](https://github.com/lixinustc/Awesome-diffusion-model-for-image-processing) ⭐ 954 | 🐛 9 | 📅 2026-04-08 - One summary of diffusion-based image processing, including restoration, enhancement, coding, quality assessment.
 
 ### Integration testing Topic Lists
 
@@ -4862,16 +4820,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Interview Topic Lists
 
-* [awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) ⭐ 28,333 | 🐛 82 | 🌐 Java | 📅 2026-08-19 - Learn Low Level Design (LLD) and prepare for interviews using free resources.
-* [awesome-system-design](https://github.com/madd86/awesome-system-design) ⭐ 12,673 | 🐛 38 | 📅 2026-11-24 - A curated list of awesome System Design (A.K.A. Distributed Systems) resources.
+* [awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) ⭐ 28,343 | 🐛 82 | 🌐 Java | 📅 2026-08-19 - Learn Low Level Design (LLD) and prepare for interviews using free resources.
+* [awesome-system-design](https://github.com/madd86/awesome-system-design) ⭐ 12,675 | 🐛 38 | 📅 2026-11-24 - A curated list of awesome System Design (A.K.A. Distributed Systems) resources.
 * [Product-Management-and-Leadership](https://github.com/ElizaLo/Product-Management-and-Leadership) ⭐ 211 | 🐛 0 | 📅 2023-05-05 - Product Management and Leadership Guide.
-* [awesome-robotics-system-design](https://github.com/mjyc/awesome-robotics-system-design) ⭐ 154 | 🐛 1 | 📅 2025-10-27 - Stuff I read to learn about robotics system design and more.
-* [awesome-user-research](https://github.com/samber/awesome-user-research) ⭐ 32 | 🐛 17 | 🌐 Astro | 📅 2026-11-03 - 🫟 A curated list of tools for Product Managers and UX Researchers: surveys, session recording, analytics, experimentation, interviews, and more.
+* [awesome-robotics-system-design](https://github.com/mjyc/awesome-robotics-system-design) ⭐ 154 | 🐛 2 | 📅 2025-10-27 - Stuff I read to learn about robotics system design and more.
+* [awesome-user-research](https://github.com/samber/awesome-user-research) ⭐ 32 | 🐛 6 | 🌐 Astro | 📅 2026-12-01 - 🫟 A curated list of tools for Product Managers and UX Researchers: surveys, session recording, analytics, experimentation, interviews, and more.
 
 ### IoC (Disambiguation) Topic Lists
 
 * [awesome-yara](https://github.com/pedramamini/awesome-yara) ⭐ 4,329 | 🐛 6 | 📅 2026-06-15 - A curated list of awesome YARA rules, tools, and people.
-* [awesome-iocs](https://github.com/sroberts/awesome-iocs) ⭐ 1,038 | 🐛 14 | 🌐 Shell | 📅 2026-10-01 - Curated sources of indicators of compromise, detection signatures and IOC tools.
+* [awesome-iocs](https://github.com/sroberts/awesome-iocs) ⭐ 1,039 | 🐛 14 | 🌐 Shell | 📅 2026-10-01 - Curated sources of indicators of compromise, detection signatures and IOC tools.
 
 ### Ionic Topic Lists
 
@@ -4883,9 +4841,9 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### iOS Topic Lists
 
-* [awesome-arkit](https://github.com/olucurious/awesome-arkit) ⭐ 7,993 | 🐛 8 | 🌐 Swift | 📅 2024-05-09 - A curated list of awesome ARKit projects and resources. Feel free to contribute!
+* [awesome-arkit](https://github.com/olucurious/awesome-arkit) ⭐ 7,992 | 🐛 8 | 🌐 Swift | 📅 2024-05-09 - A curated list of awesome ARKit projects and resources. Feel free to contribute!
 * [awesome-ios-architecture](https://github.com/onmyway133/awesome-ios-architecture) ⭐ 5,270 | 🐛 2 | 📅 2023-11-29 - :japanese\_castle: Better ways to structure iOS apps.
-* [awesome-scriptable](https://github.com/dersvenhesse/awesome-scriptable) ⭐ 1,671 | 🐛 2 | 📅 2025-11-15 - A curated list of awesome Scriptable scripts and widgets.
+* [awesome-scriptable](https://github.com/dersvenhesse/awesome-scriptable) ⭐ 1,672 | 🐛 2 | 📅 2025-11-15 - A curated list of awesome Scriptable scripts and widgets.
 * [awesome-ios-books](https://github.com/bystritskiy/awesome-ios-books) ⭐ 744 | 🐛 0 | 📅 2026-10-22 - 📚 Directory of iOS books.
 * [ios-apps](https://github.com/gendotnew/ios-apps) ⭐ 120 | 🐛 36 | 📅 2026-07-02 - Awesome iOS apps.
 * [awesome-combine](https://github.com/riteshhgupta/awesome-combine) ⭐ 64 | 🐛 0 | 📅 2020-01-22 - A collaborative list of awesome Combine resources and libraries. Feel free to contribute!
@@ -4900,22 +4858,22 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Internet of things Topic Lists
 
-* [awesome-iot](https://github.com/phodal/awesome-iot) ⭐ 4,638 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - Awesome IoT. A collaborative list of great resources about IoT Framework, Library, OS, Platform.
-* [awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) ⭐ 2,545 | 🐛 4 | 📅 2023-10-17 - A curated list of awesome embedded and IoT security resources.
+* [awesome-iot](https://github.com/phodal/awesome-iot) ⭐ 4,638 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - Awesome IoT. A collaborative list of great resources about IoT Framework, Library, OS, Platform.
+* [awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) ⭐ 2,547 | 🐛 4 | 📅 2023-10-17 - A curated list of awesome embedded and IoT security resources.
 * [awesome-iot-hacks](https://github.com/nebgnahz/awesome-iot-hacks) ⭐ 2,452 | 🐛 3 | 📅 2020-05-16 - A Collection of Hacks in IoT Space so that we can address them (hopefully).
 * [awesome-smarthome](https://github.com/pfalcon/awesome-smarthome) ⭐ 564 | 🐛 5 | 📅 2022-06-15 - Curated list of awesome SmartHome/Home Automation things (open and leaving users in control).
-* [awesome-mechatronics](https://github.com/engyasin/awesome-mechatronics) ⭐ 238 | 🐛 4 | 📅 2026-08-08 - A list of awesome mechatronics books, courses and software.
+* [awesome-mechatronics](https://github.com/engyasin/awesome-mechatronics) ⭐ 238 | 🐛 5 | 📅 2026-08-08 - A list of awesome mechatronics books, courses and software.
 * [awesome-thingsboard](https://github.com/devaskim/awesome-thingsboard) ⭐ 210 | 🐛 0 | 📅 2025-12-18 - A curated list of awesome Thingsboard widgets, widget bundles, dashboards, rule chains and custom rule nodes.
-* [awesome-meshcore](https://github.com/meshcore-ita/awesome-meshcore) ⭐ 65 | 🐛 0 | 📅 2026-11-30 - Clients, firmware, SDKs, tools, maps and communities for MeshCore off-grid LoRa mesh messaging.
+* [awesome-meshcore](https://github.com/meshcore-ita/awesome-meshcore) ⭐ 67 | 🐛 0 | 📅 2026-11-30 - Clients, firmware, SDKs, tools, maps and communities for MeshCore off-grid LoRa mesh messaging.
 * [awesome-meshtastic](https://github.com/SignalGap/awesome-meshtastic) ⭐ 53 | 🐛 2 | 📅 2026-11-25 - A curated list of useful resources, tools, tutorials, projects, and community contributions related to the Meshtastic open-source mesh communication project. Whether you're a beginner or advanced user, this list helps you explore and get the most out of your Meshtastic devices.
 
 ### IPFS Topic Lists
 
-* [awesome-ipfs](https://github.com/ipfs/awesome-ipfs) ⭐ 4,634 | 🐛 18 | 🌐 JavaScript | 📅 2025-11-13 - Community list of awesome projects, apps, tools, pinning services and more related to IPFS.
+* [awesome-ipfs](https://github.com/ipfs/awesome-ipfs) ⭐ 4,634 | 🐛 19 | 🌐 JavaScript | 📅 2025-11-13 - Community list of awesome projects, apps, tools, pinning services and more related to IPFS.
 
 ### IRC Topic Lists
 
-* [awesome-irc](https://github.com/davisonio/awesome-irc) ⭐ 1,350 | 🐛 6 | 📅 2026-11-04 - A curated list of awesome IRC resources.
+* [awesome-irc](https://github.com/davisonio/awesome-irc) ⭐ 1,350 | 🐛 7 | 📅 2026-11-04 - A curated list of awesome IRC resources.
 
 ### Jamstack Topic Lists
 
@@ -4948,12 +4906,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### JavaScript Topic Lists
 
-* [jstips](https://github.com/loverajoel/jstips) ⭐ 12,402 | 🐛 9 | 📅 2025-04-26 - This is about useful JS tips!
-* [awesome-front-end-system-design](https://github.com/greatfrontend/awesome-front-end-system-design) ⭐ 8,656 | 🐛 1 | 📅 2026-11-10 - Curated front end system design resources for interviews and learning.
+* [jstips](https://github.com/loverajoel/jstips) ⭐ 12,403 | 🐛 9 | 📅 2025-04-26 - This is about useful JS tips!
+* [awesome-front-end-system-design](https://github.com/greatfrontend/awesome-front-end-system-design) ⭐ 8,654 | 🐛 1 | 📅 2026-11-10 - Curated front end system design resources for interviews and learning.
 * [awesome-javascript-learning](https://github.com/micromata/awesome-javascript-learning) ⭐ 5,888 | 🐛 11 | 📅 2026-02-01 - A tiny list limited to the best JavaScript Learning Resources.
 * [awesome-charting](https://github.com/zingchart/awesome-charting) ⭐ 2,122 | 🐛 14 | 📅 2026-11-30 - A curated list of the best charting and dataviz resources that developers may find useful, including the best JavaScript charting libraries.
-* [awesome-canvas](https://github.com/raphamorim/awesome-canvas) ⭐ 1,879 | 🐛 37 | 🌐 Markdown | 📅 2026-06-14 - A curated list of awesome HTML5 Canvas with examples, related articles and posts.
-* [awesome-wasm-runtimes](https://github.com/appcypher/awesome-wasm-runtimes) ⭐ 1,563 | 🐛 12 | 📅 2024-10-22 - A list of webassemby runtimes.
+* [awesome-canvas](https://github.com/raphamorim/awesome-canvas) ⭐ 1,879 | 🐛 39 | 🌐 Markdown | 📅 2026-06-14 - A curated list of awesome HTML5 Canvas with examples, related articles and posts.
+* [awesome-wasm-runtimes](https://github.com/appcypher/awesome-wasm-runtimes) ⭐ 1,564 | 🐛 12 | 📅 2024-10-22 - A list of webassemby runtimes.
 * [awesome-mad-science](https://github.com/feross/awesome-mad-science) ⭐ 1,227 | 🐛 11 | 📅 2022-05-01 - Delightful npm packages that make you say "wow, didn't know that was possible!".
 * [awesome-react-framer-x](https://github.com/davo/awesome-react-framer-x) ⭐ 913 | 🐛 2 | 📅 2021-02-16 - A collection of awesome links to learn React, ES6 & Framer X.
 * [awesome-js-tooling-in-rust](https://github.com/karimould/awesome-js-tooling-in-rust) ⭐ 420 | 🐛 1 | 📅 2025-01-08 - A curated list of JavaScript tooling written in Rust.
@@ -4994,7 +4952,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Jetpack Compose Topic Lists
 
-* [jetpack-compose-awesome](https://github.com/jetpack-compose/jetpack-compose-awesome) ⭐ 2,623 | 🐛 40 | 🌐 Kotlin | 📅 2026-10-18 - 📝 A curated list of awesome Jetpack Compose libraries, projects, articles and resources.
+* [jetpack-compose-awesome](https://github.com/jetpack-compose/jetpack-compose-awesome) ⭐ 2,623 | 🐛 41 | 🌐 Kotlin | 📅 2026-10-18 - 📝 A curated list of awesome Jetpack Compose libraries, projects, articles and resources.
 * [Awesome-Jetpack-Compose](https://github.com/Naveentp/Awesome-Jetpack-Compose) ⭐ 294 | 🐛 1 | 📅 2022-06-17 - A collaborative list of awesome jetpack compose resources.
 
 ### jQuery Topic Lists
@@ -5027,8 +4985,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Kernel Topic Lists
 
-* [awesome-os](https://github.com/jubalh/awesome-os) ⭐ 2,329 | 🐛 5 | 📅 2026-12-01 - A list of operating systems and stuff.
-* [Awesome-Bootkits-Rootkits-Development](https://github.com/TheMalwareGuardian/Awesome-Bootkits-Rootkits-Development) ⭐ 291 | 🐛 0 | 🌐 HTML | 📅 2026-08-16 - A curated compilation of extensive resources dedicated to bootkit and rootkit development.
+* [awesome-os](https://github.com/jubalh/awesome-os) ⭐ 2,330 | 🐛 1 | 📅 2026-12-02 - A list of operating systems and stuff.
+* [Awesome-Bootkits-Rootkits-Development](https://github.com/TheMalwareGuardian/Awesome-Bootkits-Rootkits-Development) ⭐ 292 | 🐛 0 | 🌐 HTML | 📅 2026-08-16 - A curated compilation of extensive resources dedicated to bootkit and rootkit development.
 * [awesome-kernelsu](https://github.com/fynks/awesome-kernelsu) ⭐ 129 | 🐛 0 | 📅 2026-11-23 - A curated list of KernelSU & its forks, tools, modules, and documentation.
 * [awesome-unikernels](https://github.com/infoslack/awesome-unikernels) ⭐ 117 | 🐛 1 | 📅 2023-09-14 - A list about Unikernels.
 * [awesome](https://github.com/dennishilk/awesome) ⭐ 0 | 🐛 0 | 📅 2026-10-03 - A curated collection of weird hardware, operating systems, reverse engineering, retro computing, and experiments that make you ask: “Why does this even run?”.
@@ -5051,7 +5009,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-learn](https://github.com/csantanapr/awesome-learn) ⭐ 219 | 🐛 0 | 📅 2022-10-13 - Cloud Native Learning Path.
 * [awesome-dapr](https://github.com/mstrYoda/awesome-dapr) ⭐ 112 | 🐛 2 | 📅 2025-03-20 - A cruated list of awesome Dapr application runtime related tools.
 * [awesome-kubernetes](https://github.com/lukecav/awesome-kubernetes) ⭐ 72 | 🐛 2 | 📅 2022-04-24 - A collection of tools for Kubernetes.
-* [kubernetes-free-tutorials](https://github.com/labex-labs/kubernetes-free-tutorials) ⭐ 10 | 🐛 0 | 📅 2025-05-23 - Practice Kubernetes Free Tutorials | This repo collects 44 of free tutorials for Kubernetes. Kubernetes is the leading container orchestration platform. This Skill Tree provides a comprehensive learning path to master Kubernetes. Ideal for DevOps beginners, it offers a clear roadmap to understand.
 * [awesome-dok](https://github.com/spron-in/awesome-dok) ⭐ 3 | 🐛 0 | 📅 2024-02-22 - A curated list of Data on Kubernetes solutions and projects.
 * [awesome-ai-infrastructure](https://github.com/edwardtay/awesome-ai-infrastructure) ⭐ 2 | 🐛 0 | 📅 2026-11-14 - A curated list of AI infrastructure: GPU clouds and inference servers, cluster orchestration, distributed training and compute, workflow engines, serverless and observability.
 * [awesome-statefun](https://github.com/kzmlabs/awesome-statefun) ⭐ 1 | 🐛 0 | 📅 2026-05-03 - A curated list of resources, libraries, runtimes, SDKs, and learning material for Apache Stateful Functions and stateful actor frameworks on Apache Flink.
@@ -5074,7 +5031,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### LaTeX Topic Lists
 
-* [awesome-tikz](https://github.com/xiaohanyu/awesome-tikz) ⭐ 1,823 | 🐛 0 | 📅 2026-07-14 - A curated list of awesome TikZ documentations, libraries and resources.
+* [awesome-tikz](https://github.com/xiaohanyu/awesome-tikz) ⭐ 1,824 | 🐛 0 | 📅 2026-07-14 - A curated list of awesome TikZ documentations, libraries and resources.
 * [latexfetish](https://github.com/nahkampf/latexfetish) ⭐ 7 | 🐛 2 | 📅 2024-10-31 - A comprehensive list of latex clothing designers, models, photographers etc.
 
 ### League of Legends Topic Lists
@@ -5086,21 +5043,21 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [awesome-katas](https://github.com/gamontal/awesome-katas) ⭐ 3,183 | 🐛 1 | 📅 2026-07-16 - A curated list of code katas.
 * [awesome-visual-slam](https://github.com/tzutalin/awesome-visual-slam) ⭐ 2,434 | 🐛 3 | 📅 2022-05-10 - :books: The list of vision-based SLAM / Visual Odometry open source, blogs, and papers.
-* [awesome-economics](https://github.com/antontarasenko/awesome-economics) ⭐ 1,787 | 🐛 13 | 📅 2023-08-26 - A curated collection of links for economists.
-* [awesome-learning](https://github.com/mfaisalkhatri/awesome-learning) ⭐ 1,303 | 🐛 6 | 📅 2026-11-28 - A curated list of awesome learning resources for a Software Test Automation Engineer.
+* [awesome-economics](https://github.com/antontarasenko/awesome-economics) ⭐ 1,788 | 🐛 13 | 📅 2023-08-26 - A curated collection of links for economists.
+* [awesome-learning](https://github.com/mfaisalkhatri/awesome-learning) ⭐ 1,303 | 🐛 4 | 📅 2026-12-02 - A curated list of awesome learning resources for a Software Test Automation Engineer.
 * [curated-lists](https://github.com/gendotnew/curated-lists) ⭐ 953 | 🐛 2 | 📅 2023-11-13 - Curated lists on various topics.
 * [awesome-learn-by-playing](https://github.com/lmammino/awesome-learn-by-playing) ⭐ 895 | 🐛 4 | 📅 2025-08-11 - A collection of tech resources that allow you to learn new things by playing games.
-* [awesome-fsrs](https://github.com/open-spaced-repetition/awesome-fsrs) ⭐ 791 | 🐛 6 | 📅 2026-11-30 - A curated list of awesome FSRS implementations, papers and resources.
+* [awesome-fsrs](https://github.com/open-spaced-repetition/awesome-fsrs) ⭐ 791 | 🐛 7 | 📅 2026-11-30 - A curated list of awesome FSRS implementations, papers and resources.
 * [awesome4girls](https://github.com/cristianoliveira/awesome4girls) ⭐ 665 | 🐛 6 | 🌐 Ruby | 📅 2024-05-17 - A curated list of inclusive events/projects/initiatives for women in the tech area. :gift\_heart:.
-* [Awesome-Embodied-AI](https://github.com/haoranD/Awesome-Embodied-AI) ⭐ 541 | 🐛 7 | 📅 2025-06-03 - A curated list of awesome papers on Embodied AI and related research/industry-driven resources.
+* [Awesome-Embodied-AI](https://github.com/haoranD/Awesome-Embodied-AI) ⭐ 541 | 🐛 8 | 📅 2025-06-03 - A curated list of awesome papers on Embodied AI and related research/industry-driven resources.
 * [command-line-tools](https://github.com/gendotnew/command-line-tools) ⭐ 506 | 🐛 29 | 📅 2026-08-16 - Awesome Command Line Utilities.
 * [safari-extensions](https://github.com/gendotnew/safari-extensions) ⭐ 401 | 🐛 5 | 📅 2022-06-30 - Awesome Safari extensions.
 * [programming-languages](https://github.com/gendotnew/programming-languages) ⭐ 335 | 🐛 3 | 📅 2024-07-09 - Awesome Programming Languages.
 * [awesome-particle-physics-for-non-physicists](https://github.com/SwapneelM/awesome-particle-physics-for-non-physicists) ⭐ 153 | 🐛 0 | 📅 2018-09-04 - A curated list of introductory resources to Particle Physics (Quantum Field Theory, QED, QCD, Standard Model, Colliders) for people without a formal background in Physics.
 * [awesome-by-example](https://github.com/b0o/awesome-by-example) ⭐ 152 | 🐛 1 | 📅 2025-12-25 - 😎 A curated list of example-based learning resources.
 * [awesome-software-engineer-topics](https://github.com/voxsim/awesome-software-engineer-topics) ⭐ 120 | 🐛 0 | 📅 2016-10-12 - A list of useful articles and videos generated from my Instapaper archived list on Software Design, Testing, Public Speaking, etc.
-* [LearningResources](https://github.com/zhravan/LearningResources) ⭐ 116 | 🐛 10 | 📅 2026-11-10 - A centralised hub for learner around the globe from A-Z. You can find collections of manuals, blogs, hacks, one liners, courses, other free learning-resources and more.
-* [podcasts](https://github.com/linsa-io/podcasts) ⭐ 95 | 🐛 1 | 📅 2023-04-07 - Awesome Podcasts.
+* [LearningResources](https://github.com/zhravan/LearningResources) ⭐ 117 | 🐛 11 | 📅 2026-11-10 - A centralised hub for learner around the globe from A-Z. You can find collections of manuals, blogs, hacks, one liners, courses, other free learning-resources and more.
+* [podcasts](https://github.com/gendotnew/podcasts) ⭐ 95 | 🐛 1 | 📅 2023-04-07 - Awesome Podcasts.
 * [newsletters](https://github.com/gendotnew/newsletters) ⭐ 89 | 🐛 14 | 📅 2025-07-09 - Awesome Newsletters.
 * [documentaries](https://github.com/gendotnew/documentaries) ⭐ 81 | 🐛 1 | 📅 2020-10-03 - Awesome Documentaries.
 * [awesome-language-learning](https://github.com/jqhoogland/awesome-language-learning) ⭐ 72 | 🐛 62 | 🌐 Python | 📅 2025-05-27 - Awesome resources for learning languages.
@@ -5127,7 +5084,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [awesome-golang](https://github.com/ewriq/awesome-golang) ⭐ 66 | 🐛 1 | 📅 2025-07-24 - A curated list of awesome libraries, tools, and resources for the Go programming language.
 * [design-books](https://github.com/robleto/design-books) ⭐ 11 | 🐛 0 | 🌐 JavaScript | 📅 2026-01-06 - A curated list of books related to all facets of design.
-* [Awesome](https://github.com/natnew/Awesome) ⭐ 1 | 🐛 1 | 📅 2021-11-01 - An awesome list of resources about topics to do with the AEC industry.
+* [Awesome](https://github.com/natnew/Awesome) ⭐ 1 | 🐛 0 | 📅 2021-11-01 - An awesome list of resources about topics to do with the AEC industry.
 
 ### LineageOS Topic Lists
 
@@ -5135,23 +5092,23 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Linux Topic Lists
 
-* [awesome-ricing](https://github.com/fosslife/awesome-ricing) ⭐ 4,621 | 🐛 20 | 📅 2026-09-28 - A curated list of awesome tools and technology to help you out with ricing on linux.
+* [awesome-ricing](https://github.com/fosslife/awesome-ricing) ⭐ 4,625 | 🐛 20 | 📅 2026-09-28 - A curated list of awesome tools and technology to help you out with ricing on linux.
 * [awesome-linux-rootkits](https://github.com/milabs/awesome-linux-rootkits) ⭐ 2,118 | 🐛 2 | 📅 2026-02-15 - Awesome-linux-rootkits.
-* [awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) ⭐ 1,808 | 🐛 5 | 🌐 Makefile | 📅 2026-11-29 - \[mirror] A list of software and resources for professional audio/video/live events production on Linux.
-* [awesome-linux-ricing](https://github.com/avtzis/awesome-linux-ricing) ⭐ 1,405 | 🐛 4 | 📅 2026-11-01 - 🎨 Curated list of awesome themes, tools and apps for customizing the Linux environment.
+* [awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) ⭐ 1,809 | 🐛 5 | 🌐 Makefile | 📅 2026-11-29 - \[mirror] A list of software and resources for professional audio/video/live events production on Linux.
+* [awesome-linux-ricing](https://github.com/avtzis/awesome-linux-ricing) ⭐ 1,406 | 🐛 4 | 📅 2026-11-01 - 🎨 Curated list of awesome themes, tools and apps for customizing the Linux environment.
 * [awesome-kde](https://github.com/francoism90/awesome-kde) ⭐ 895 | 🐛 3 | 📅 2026-11-22 - A curated list of awesome apps, extensions, modules, themes and tools for the KDE Desktop Environment.
 * [awesome-linux-customization](https://github.com/myugan/awesome-linux-customization) ⭐ 361 | 🐛 4 | 📅 2023-10-05 - :books: An awesome list of customization tools for your UN\*X/Linux desktop.
 * [awesome-linux-dev](https://github.com/madbob/awesome-linux-dev) ⭐ 339 | 🐛 4 | 📅 2026-10-22 - A collection of awesome Linux applications and tools for developers.
 * [awesome-raspberry-pi-zh](https://github.com/1021683053/awesome-raspberry-pi-zh) ⭐ 329 | 🐛 1 | 📅 2022-04-26 - 树莓派工具，镜像，教程，文章.
 * [awesome-linux-minimalism](https://github.com/MindPatch/awesome-linux-minimalism) ⭐ 315 | 🐛 3 | 📅 2025-03-04 - Awesome linux minimalism suggestions.
-* [awesome-linux-apps](https://github.com/cuongtk8/awesome-linux-apps) ⭐ 269 | 🐛 49 | 📅 2026-10-16 - 🚀 A list of awesome applications for 🐧 Linux distributions.
+* [awesome-linux-apps](https://github.com/cuongtk8/awesome-linux-apps) ⭐ 270 | 🐛 50 | 📅 2026-10-16 - 🚀 A list of awesome applications for 🐧 Linux distributions.
 * [awesome-guix](https://github.com/franzos/awesome-guix) ⭐ 154 | 🐛 1 | 📅 2026-10-03 - Docs, Channels, example configs and more - Guix is Awesome.
 * [Awesome-Server-Side-Swift](https://github.com/Jinxiansen/Awesome-Server-Side-Swift) ⭐ 137 | 🐛 1 | 📅 2019-08-24 - Swift 服务端开发 Perfect、Vapor资料。.
 * [awesome-linux-zh](https://github.com/cdoco/awesome-linux-zh) ⭐ 122 | 🐛 0 | 📅 2018-07-10 - 🐧 适用于 Linux 下的应用程序，软件，工具和其他材料.
 * [awesome-puppy-linux](https://github.com/puppylinux-woof-CE/awesome-puppy-linux) ⭐ 53 | 🐛 7 | 📅 2020-11-25 - A list of awesome applications, software, tools and other materials for Puppy Linux.
 * [useful-sites](https://github.com/cdoco/useful-sites) ⭐ 49 | 🐛 0 | 📅 2018-06-25 - :maple\_leaf: 一名 phper 的网站收藏。.
 * [awesome-initramfs](https://github.com/LaszloGombos/awesome-initramfs) ⭐ 36 | 🐛 1 | 📅 2025-04-25 - Awesome initramfs.
-* [awesome-flipper-one](https://github.com/hypery11/awesome-flipper-one) ⭐ 20 | 🐛 1 | 📅 2026-12-01 - Curated resources for Flipper One — the open-source portable Linux multi-tool from Flipper Devices.
+* [awesome-flipper-one](https://github.com/hypery11/awesome-flipper-one) ⭐ 20 | 🐛 1 | 📅 2026-12-02 - Curated resources for Flipper One — the open-source portable Linux multi-tool from Flipper Devices.
 * [awesome-linux-tray](https://github.com/ItsZariep/awesome-linux-tray) ⭐ 12 | 🐛 0 | 📅 2026-11-22 - A curated list of programs for Linux that mainly runs on tray.
 * [awesome-linux-desktop](https://github.com/inhishonor/awesome-linux-desktop) ⭐ 10 | 🐛 1 | 📅 2025-08-08 - An awesome list of the best desktop environments for Linux.
 * [free-linux-resources](https://github.com/getvmio/free-linux-resources) ⭐ 6 | 🐛 0 | 📅 2025-05-01 - Linux Free Resources | This repo collects 54 of free resources for Linux. 🐧 Embark on your Linux journey with our Linux Laboratory repository! Featuring an extensive library of free resources and an interactive online Playground, this is your command center for mastering the world's most popular .
@@ -5170,61 +5127,59 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Large Language Model Topic Lists
 
-* [awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) ⭐ 9,117 | 🐛 79 | 📅 2026-11-29 - 🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.
-* [awesome-llm-strawberry](https://github.com/hijkzzz/awesome-llm-strawberry) ⭐ 6,899 | 🐛 30 | 📅 2025-12-17 - A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 🍓 and reasoning techniques.
+* [awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) ⭐ 9,123 | 🐛 81 | 📅 2026-11-29 - 🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.
+* [awesome-llm-strawberry](https://github.com/hijkzzz/awesome-llm-strawberry) ⭐ 6,898 | 🐛 30 | 📅 2025-12-17 - A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 🍓 and reasoning techniques.
 * [awesome-agent-papers](https://github.com/luo-junyu/awesome-agent-papers) ⭐ 2,879 | 🐛 33 | 📅 2026-11-12 - \[Up-to-date] Large Language Model Agent: A Survey on Methodology, Applications and Challenges.
 * [awesome-jev](https://github.com/yibie/awesome-jev) ⭐ 2,665 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - A curated list of public projects, integrations, and discussions built on Jev — TypeSafe AI's System One model for typed decisions.
 * [KG-LLM-Papers](https://github.com/zjukg/KG-LLM-Papers) ⭐ 2,242 | 🐛 10 | 📅 2026-03-02 - \[Paper List] Papers integrating knowledge graphs (KGs) and large language models (LLMs).
 * [Awesome-LLM-Long-Context-Modeling](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) ⭐ 2,192 | 🐛 1 | 📅 2026-11-27 - 📰 Must-read papers and blogs on LLM based Long Context Modeling 🔥.
 * [Awesome-Efficient-LLM](https://github.com/horseee/Awesome-Efficient-LLM) ⭐ 2,052 | 🐛 14 | 🌐 Python | 📅 2025-06-17 - A curated list for Efficient Large Language Models.
-* [awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) ⭐ 1,927 | 🐛 1 | 📅 2026-11-29 - A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.
-* [awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) ⭐ 1,725 | 🐛 327 | 📅 2025-08-20 - A curation of awesome tools, documents and projects about LLM Security.
-* [Awesome-LLM-for-RecSys](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) ⭐ 1,568 | 🐛 5 | 📅 2026-10-26 - Survey: A collection of AWESOME papers and resources on the large language model (LLM) related recommender system topics.
+* [awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) ⭐ 1,928 | 🐛 1 | 📅 2026-11-29 - A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.
+* [awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) ⭐ 1,725 | 🐛 324 | 📅 2025-08-20 - A curation of awesome tools, documents and projects about LLM Security.
 * [Awesome-Knowledge-Distillation-of-LLMs](https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs) ⭐ 1,320 | 🐛 5 | 📅 2025-03-09 - This repository collects papers for "A Survey on Knowledge Distillation of Large Language Models". We break down KD into Knowledge Elicitation and Distillation Algorithms, and explore the Skill & Vertical Distillation of LLMs.
 * [awesome-language-agents](https://github.com/ysymyth/awesome-language-agents) ⭐ 1,269 | 🐛 9 | 🌐 TeX | 📅 2025-01-16 - List of language agents based on paper "Cognitive Architectures for Language Agents".
-* [Awesome-MCP-Servers](https://github.com/YuzeHao2023/Awesome-MCP-Servers) ⭐ 1,096 | 🐛 821 | 📅 2026-11-13 - A curated list of Model Context Protocol (MCP) servers.
-* [awesome-evals](https://github.com/benchflow-ai/awesome-evals) ⭐ 1,054 | 🐛 98 | 📅 2026-11-04 - A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.
-* [awesome-on-policy-distillation](https://github.com/chrisliu298/awesome-on-policy-distillation) ⭐ 927 | 🐛 10 | 📅 2026-10-06 - A curated collection of papers, technical reports, frameworks, and tools for on-policy distillation (OPD) of large language models.
-* [awesome-data-llm](https://github.com/OpenDataBox/awesome-data-llm) ⭐ 839 | 🐛 1 | 📅 2026-10-25 - Official Repository of "LLM × DATA" Survey Paper.
-* [Awesome-LLM4RS-Papers](https://github.com/nancheng58/Awesome-LLM4RS-Papers) ⭐ 765 | 🐛 1 | 📅 2026-11-16 - Large Language Model-enhanced Recommender System Papers.
-* [awesome-decision-models](https://github.com/AnotiaWang/awesome-decision-models) ⭐ 758 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.
-* [Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models) ⭐ 664 | 🐛 14 | 📅 2026-09-03 - ✨✨Latest Papers and Benchmarks in Reasoning with Foundation Models.
+* [Awesome-MCP-Servers](https://github.com/YuzeHao2023/Awesome-MCP-Servers) ⭐ 1,096 | 🐛 846 | 📅 2026-11-13 - A curated list of Model Context Protocol (MCP) servers.
+* [awesome-evals](https://github.com/benchflow-ai/awesome-evals) ⭐ 1,055 | 🐛 101 | 📅 2026-11-04 - A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.
+* [awesome-on-policy-distillation](https://github.com/chrisliu298/awesome-on-policy-distillation) ⭐ 927 | 🐛 11 | 📅 2026-10-06 - A curated collection of papers, technical reports, frameworks, and tools for on-policy distillation (OPD) of large language models.
+* [awesome-data-llm](https://github.com/OpenDataBox/awesome-data-llm) ⭐ 839 | 🐛 0 | 📅 2026-12-02 - Official Repository of "LLM × DATA" Survey Paper.
+* [Awesome-LLM4RS-Papers](https://github.com/nancheng58/Awesome-LLM4RS-Papers) ⭐ 766 | 🐛 1 | 📅 2026-11-16 - Large Language Model-enhanced Recommender System Papers.
+* [awesome-decision-models](https://github.com/AnotiaWang/awesome-decision-models) ⭐ 761 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.
+* [Awesome-Reasoning-Foundation-Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models) ⭐ 665 | 🐛 14 | 📅 2026-09-03 - ✨✨Latest Papers and Benchmarks in Reasoning with Foundation Models.
 * [awesome-llm-unlearning](https://github.com/chrisliu298/awesome-llm-unlearning) ⭐ 640 | 🐛 1 | 📅 2026-10-06 - A resource repository for machine unlearning in large language models.
-* [awesome-jev](https://github.com/kydlikebtc/awesome-jev) ⭐ 605 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - Launch what you built on Jev, TypeSafe AI's System One decision model: a weekly board where makers launch and people vote, over an index of public Jev examples by decision pattern, with source citations, dated link checks and call-site text checks; runtime and performance are not independently tested here. EN/中文, JSON schema, platform matrix.
+* [awesome-jev](https://github.com/kydlikebtc/awesome-jev) ⭐ 605 | 🐛 5 | 🌐 Python | 📅 2026-12-02 - Launch what you built on Jev, TypeSafe AI's System One decision model: a weekly board where makers launch and people vote, over an index of public Jev examples by decision pattern, with source citations, dated link checks and call-site text checks; runtime and performance are not independently tested here. EN/中文, JSON schema, platform matrix.
 * [Awesome-LLM-On-Policy-Distillation](https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation) ⭐ 600 | 🐛 10 | 🌐 Python | 📅 2026-11-28 - A curated collection of papers and resources on On-Policy Distillation for Large Language Models.
-* [awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) ⭐ 544 | 🐛 228 | 📅 2026-04-14 - A curated guide to Generative Engine Optimization (GEO) resources: guides, tools & research to boost visibility in AI-powered search engines.
-* [awesome-jev-gallery](https://github.com/OmniJev/awesome-jev-gallery) ⭐ 495 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - 🔥🔥 Awesome Jev: open-source models, projects, benchmarks, and independent evaluations for Jev and System One models.
+* [awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) ⭐ 544 | 🐛 231 | 📅 2026-04-14 - A curated guide to Generative Engine Optimization (GEO) resources: guides, tools & research to boost visibility in AI-powered search engines.
+* [awesome-jev-gallery](https://github.com/OmniJev/awesome-jev-gallery) ⭐ 495 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 🔥🔥 Awesome Jev: open-source models, projects, benchmarks, and independent evaluations for Jev and System One models.
 * [Awesome-LLM-Survey](https://github.com/AiHubCN/Awesome-LLM-Survey) ⭐ 446 | 🐛 1 | 📅 2025-05-25 - An Awesome Collection for LLM Survey.
 * [Awesome-LLM-Watermark](https://github.com/hzy312/Awesome-LLM-Watermark) ⭐ 376 | 🐛 4 | 📅 2024-12-12 - UP-TO-DATE LLM Watermark paper. 🔥🔥🔥.
-* [awesome-ai-agents-2026](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026) ⭐ 359 | 🐛 134 | 🌐 TypeScript | 📅 2026-11-27 - ✨ Awesome AI Agents for 2026 ⭐ Star it.
+* [awesome-ai-agents-2026](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026) ⭐ 359 | 🐛 138 | 🌐 TypeScript | 📅 2026-11-27 - ✨ Awesome AI Agents for 2026 ⭐ Star it.
 * [awesome-recommend-system-pretraining-papers](https://github.com/archersama/awesome-recommend-system-pretraining-papers) ⭐ 353 | 🐛 0 | 📅 2026-03-19 - Paper List for Recommend-system PreTrained Models.
-* [voiceai](https://github.com/mahimairaja/voiceai) ⭐ 347 | 🐛 17 | 🌐 Astro | 📅 2026-10-28 - Set of 📝 with 🔗 to help those building Voice AI agents 🎙️🤖.
+* [voiceai](https://github.com/mahimairaja/voiceai) ⭐ 347 | 🐛 18 | 🌐 Astro | 📅 2026-10-28 - Set of 📝 with 🔗 to help those building Voice AI agents 🎙️🤖.
 * [Awesome-Repo-Level-Code-Generation](https://github.com/YerbaPage/Awesome-Repo-Level-Code-Generation) ⭐ 341 | 🐛 3 | 📅 2026-11-22 - Must-read papers on Repository-level Code Generation & Issue Resolution 🔥.
-* [awesome-ai4molconformation-md](https://github.com/aspirincode/awesome-ai4molconformation-md) ⭐ 311 | 🐛 0 | 📅 2026-12-01 - List of molecules (small molecules, RNA, peptide, protein, enzymes, antibody, and PPIs) conformations and molecular dynamics (force fields) using generative artificial intelligence and deep learning.
+* [awesome-ai4molconformation-md](https://github.com/aspirincode/awesome-ai4molconformation-md) ⭐ 311 | 🐛 0 | 📅 2026-12-02 - List of molecules (small molecules, RNA, peptide, protein, enzymes, antibody, and PPIs) conformations and molecular dynamics (force fields) using generative artificial intelligence and deep learning.
 * [Awesome-Interleaving-Reasoning](https://github.com/Osilly/Awesome-Interleaving-Reasoning) ⭐ 283 | 🐛 2 | 📅 2026-06-05 - Interleaving Reasoning: Next-Generation Reasoning Systems for AGI.
 * [Awesome-LLM-Healthcare](https://github.com/mingze-yuan/Awesome-LLM-Healthcare) ⭐ 279 | 🐛 0 | 📅 2023-12-23 - The paper list of the review on LLMs in medicine - "Large Language Models Illuminate a Progressive Pathway to Artificial Healthcare Assistant: A Review".
-* [Awesome-LLM-Quantitative-Trading-Papers](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ⭐ 265 | 🐛 3 | 📅 2026-07-24 - 🚀 A curated collection of papers focusing on LLM-based quantitative trading.
 * [Awesome-Human-Agent-Collaboration-Interaction-Systems](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems) ⭐ 244 | 🐛 6 | 📅 2026-07-23 - \[ACL 2026] LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey | Awesome Human-Agent Collaboration | Human-AI Collaboration.
 * [awesome-llm-reasoning-failures](https://github.com/peiyang-song/awesome-llm-reasoning-failures) ⭐ 224 | 🐛 0 | 📅 2026-12-01 - Repo for "Large Language Model Reasoning Failures".
-* [awesome-code-agents](https://github.com/euniai/awesome-code-agents) ⭐ 172 | 🐛 70 | 🌐 Python | 📅 2026-11-30 - A living collection of frontier research on code agents, from the code we build to the worlds we act in.
+* [awesome-code-agents](https://github.com/euniai/awesome-code-agents) ⭐ 173 | 🐛 70 | 🌐 Python | 📅 2026-11-30 - A living collection of frontier research on code agents, from the code we build to the worlds we act in.
 * [Awesome-Diffusion-LLM](https://github.com/yczhou001/Awesome-Diffusion-LLM) ⭐ 170 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2026-01-19 - Paper list, tutorial, and nano code snippet for Diffusion Large Language Models.
 * [awesome-llm-os](https://github.com/bilalonur/awesome-llm-os) ⭐ 170 | 🐛 4 | 📅 2026-02-08 - A curated list of awesome resources, tools, research papers, and projects related to the concept of Large Language Model Operating Systems (LLM-OS).
-* [awesome-ai-gateway](https://github.com/cuihuan/awesome-ai-gateway) ⭐ 164 | 🐛 8 | 🌐 Python | 📅 2026-12-01 - ⚡ Awesome AI Gateway — pick an AI gateway from 240+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, see what consolidated in 2026, learn how they actually work from an 8-chapter handbook, and verify every number yourself. Reproducible benchmarks, bilingual; stars & releases refreshed daily.
+* [awesome-ai-gateway](https://github.com/cuihuan/awesome-ai-gateway) ⭐ 164 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - ⚡ Awesome AI Gateway — pick an AI gateway from 240+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, see what consolidated in 2026, learn how they actually work from an 8-chapter handbook, and verify every number yourself. Reproducible benchmarks, bilingual; stars & releases refreshed daily.
 * [awesome-representation-engineering](https://github.com/chrisliu298/awesome-representation-engineering) ⭐ 161 | 🐛 5 | 📅 2024-11-14 - A resource repository for representation engineering in large language models.
 * [awesome-llm4math](https://github.com/tongyx361/awesome-llm4math) ⭐ 160 | 🐛 2 | 📅 2024-07-12 - Curation of resources for LLM mathematical reasoning, most of which are screened by @tongyx361 to ensure high quality and accompanied with elaborately-written concise descriptions to help readers get the gist as quickly as possible.
 * [Awesome-Personalized-LLM](https://github.com/AiHubCN/Awesome-Personalized-LLM) ⭐ 148 | 🐛 3 | 📅 2024-09-23 - This repo aims to record resource of role-playing abilities in LLMs, including dataset, paper, application, etc.
 * [awesome-selfhosted-ai](https://github.com/glincker/awesome-selfhosted-ai) ⭐ 147 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-11 - Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.
 * [awesome-activation-engineering](https://github.com/ZFancy/awesome-activation-engineering) ⭐ 140 | 🐛 3 | 📅 2025-10-02 - A curated list of resources for activation engineering.
-* [awesome-ai-eval](https://github.com/vvkmnn/awesome-ai-eval) ⭐ 129 | 🐛 32 | 📅 2026-11-01 - Assessing the reliability, accuracy, and safety of large language models, RAG pipelines, and AI agents.
+* [awesome-ai-eval](https://github.com/vvkmnn/awesome-ai-eval) ⭐ 129 | 🐛 33 | 📅 2026-11-01 - Assessing the reliability, accuracy, and safety of large language models, RAG pipelines, and AI agents.
 * [Awesome-Tool-Learning](https://github.com/luban-agi/Awesome-Tool-Learning) ⭐ 124 | 🐛 3 | 📅 2023-12-27 - A curated list of papers and applications on tool learning.
 * [awesome-LLMs-finetuning](https://github.com/pdaicode/awesome-LLMs-finetuning) ⭐ 123 | 🐛 3 | 📅 2025-01-12 - Collection of resources for finetuning Large Language Models (LLMs).
-* [awesome-llm-agent-papers](https://github.com/js-lee-ai/awesome-llm-agent-papers) ⭐ 122 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - LLM agents: curated papers on planning, memory, tool use, multi-agent systems, evaluation, and safety.
+* [awesome-llm-agent-papers](https://github.com/js-lee-ai/awesome-llm-agent-papers) ⭐ 122 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - LLM agents: curated papers on planning, memory, tool use, multi-agent systems, evaluation, and safety.
 * [awesome-ai-guardrails](https://github.com/enguard-ai/awesome-ai-guardrails) ⭐ 121 | 🐛 6 | 🌐 Python | 📅 2026-07-30 - A curated list of materials on AI guardrails.
 * [awesome-agentic-engineering](https://github.com/jordimas/awesome-agentic-engineering) ⭐ 119 | 🐛 14 | 📅 2026-06-27 - A curated list of practical resources for Agentic Engineering.
 * [awesome-data-contamination](https://github.com/lyy1994/awesome-data-contamination) ⭐ 118 | 🐛 1 | 📅 2026-09-28 - The Paper List on Data Contamination for Large Language Models Evaluation.
-* [awesome-agentos](https://github.com/Egv2/awesome-agentos) ⭐ 112 | 🐛 25 | 📅 2026-09-30 - A curated list of awesome open source projects for creating agentic operating systems, AI agents, and tools for the future of autonomous computing.
+* [awesome-agentos](https://github.com/Egv2/awesome-agentos) ⭐ 113 | 🐛 25 | 📅 2026-12-02 - A curated list of awesome open source projects for creating agentic operating systems, AI agents, and tools for the future of autonomous computing.
 * [awesome-pydantic-ai](https://github.com/vstorm-co/awesome-pydantic-ai) ⭐ 111 | 🐛 4 | 📅 2026-11-08 - An opinionated list of awesome Pydantic-AI frameworks, libraries, software and resources.
-* [llm-misinformation-survey](https://github.com/llm-misinformation/llm-misinformation-survey) ⭐ 107 | 🐛 0 | 📅 2024-11-09 - Paper list for the survey "Combating Misinformation in the Age of LLMs: Opportunities and Challenges" and the initiative "LLMs Meet Misinformation", accepted by AI Magazine 2024.
+* [llm-misinformation-survey](https://github.com/llm-misinformation/llm-misinformation-survey) ⭐ 106 | 🐛 0 | 📅 2024-11-09 - Paper list for the survey "Combating Misinformation in the Age of LLMs: Opportunities and Challenges" and the initiative "LLMs Meet Misinformation", accepted by AI Magazine 2024.
 * [awesome-agents](https://github.com/scottcjn/awesome-agents) ⭐ 104 | 🐛 35 | 📅 2026-09-19 - A curated list of AI agent platforms, frameworks, protocols, tools, and resources.
 * [awesome-genai-security](https://github.com/jassics/awesome-genai-security) ⭐ 93 | 🐛 17 | 📅 2026-10-26 - Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to GenAI and LLM Security.
 * [Awesome-LLM-reasoning](https://github.com/luban-agi/Awesome-LLM-reasoning) ⭐ 90 | 🐛 2 | 📅 2024-03-04 - A curated paper list on LLM reasoning.
@@ -5232,40 +5187,39 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-LLM-Empathy](https://github.com/JhCircle/Awesome-LLM-Empathy) ⭐ 83 | 🐛 0 | 📅 2026-10-08 - Papers list of empathy in LMs: theory, modeling, systems, emotion, evaluation.
 * [awesomemultimodel](https://github.com/km1994/awesomemultimodel) ⭐ 82 | 🐛 0 | 📅 2025-04-26 - 【AIGC 实战入门笔记 —— AIGC 摩天大楼】分享 大语言模型（LLMs），大模型高效微调（SFT）,检索增强生成（RAG），智能体（Agent），PPT自动生成, 角色扮演，文生图（Stable Diffusion） ，图像文字识别（OCR），语音识别（ASR），语音合成（TTS），人像分割（SA），多模态（VLM），Ai 换脸(Face Swapping), 文生视频(VD)，图生视频（SVD），Ai 动作迁移，Ai 虚拟试衣，数字人，全模态理解（Omni），Ai音乐生成 干货学习 等 实战与经验。.
 * [awesome-llm4tr](https://github.com/tongnie/awesome-llm4tr) ⭐ 79 | 🐛 0 | 📅 2025-07-15 - Exploring the Roles of Large Language Models in Reshaping Transportation Systems: A Survey, Framework, and Roadmap.
-* [awesome-agent-memory](https://github.com/OpenDataBox/awesome-agent-memory) ⭐ 65 | 🐛 3 | 📅 2026-12-01 - Paper List of Agent Memory Systems along Four Axes.
+* [awesome-agent-memory](https://github.com/OpenDataBox/awesome-agent-memory) ⭐ 66 | 🐛 2 | 📅 2026-12-02 - Paper List of Agent Memory Systems along Four Axes.
 * [awesome-coding-assistants](https://github.com/dremeika/awesome-coding-assistants) ⭐ 57 | 🐛 6 | 📅 2024-04-12 - Awesome curated list of coding assistants and related resources.
 * [Awesome-AI-LLMs-in-Radiology](https://github.com/openlifescience-ai/Awesome-AI-LLMs-in-Radiology) ⭐ 53 | 🐛 2 | 📅 2024-08-07 - A curated list of awesome resources, papers, datasets, and tools related to AI in radiology. This repository aims to provide a comprehensive collection of materials to facilitate research, learning, and development in the field of AI-powered radiology.
-* [awesome-llm-security](https://github.com/beyefendi/awesome-llm-security) ⭐ 51 | 🐛 10 | 📅 2026-11-28 - Awesome LLM security tools, research, and documents.
+* [awesome-geo-cn](https://github.com/llm-x-factorer/awesome-geo-cn) ⭐ 51 | 🐛 1 | 📅 2026-11-30 - 中文 GEO（生成式引擎优化）资源列表 — 覆盖豆包、元宝、千问、文心、Kimi、DeepSeek 等中文 AI 搜索生态.
+* [awesome-llm-security](https://github.com/beyefendi/awesome-llm-security) ⭐ 51 | 🐛 11 | 📅 2026-11-28 - Awesome LLM security tools, research, and documents.
 * [awesome-speculative-decoding](https://github.com/geralt-targaryen/awesome-speculative-decoding) ⭐ 51 | 🐛 2 | 📅 2026-06-02 - Reading notes on Speculative Decoding papers.
-* [awesome-geo-cn](https://github.com/llm-x-factorer/awesome-geo-cn) ⭐ 50 | 🐛 1 | 📅 2026-11-30 - 中文 GEO（生成式引擎优化）资源列表 — 覆盖豆包、元宝、千问、文心、Kimi、DeepSeek 等中文 AI 搜索生态.
 * [awesome-mistral](https://github.com/samouraiworld/awesome-mistral) ⭐ 49 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - A curated list of awesome resources, tools, libraries, and projects for the Mistral AI ecosystem.
 * [awesome-transformer-visualization](https://github.com/ki-seki/awesome-transformer-visualization) ⭐ 34 | 🐛 2 | 📅 2024-12-01 - Explore visualization tools for understanding Transformer-based large language models (LLMs).
-* [awesome-ai-coding-sandboxes](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) ⭐ 33 | 🐛 16 | 🌐 Python | 📅 2026-11-23 - Security-posture-first list of sandboxes for running AI coding agents' code, ranked by isolation, egress control and secrets handling.
-* [awesome-data-quality](https://github.com/MigoXLab/awesome-data-quality) ⭐ 31 | 🐛 3 | 📅 2026-11-29 - A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimodal data, and more. Essential reference for researchers and practitioners in data-centric AI.
+* [awesome-ai-coding-sandboxes](https://github.com/fhiltscher/awesome-ai-coding-sandboxes) ⭐ 33 | 🐛 17 | 🌐 Python | 📅 2026-11-23 - Security-posture-first list of sandboxes for running AI coding agents' code, ranked by isolation, egress control and secrets handling.
+* [awesome-data-quality](https://github.com/MigoXLab/awesome-data-quality) ⭐ 31 | 🐛 4 | 📅 2026-12-02 - A comprehensive collection of data quality resources, tools, papers, and projects across various data types including traditional data, LLM pretraining/fine-tuning data, multimodal data, and more. Essential reference for researchers and practitioners in data-centric AI.
 * [awesome-llm](https://github.com/sanjibnarzary/awesome-llm) ⭐ 27 | 🐛 1 | 📅 2023-07-16 - Curated list of open source and openly accessible large language models.
 * [awesome-zig-llm](https://github.com/andrew-velox/awesome-zig-llm) ⭐ 20 | 🐛 0 | 📅 2026-09-25 - ⚡ A curated list of awesome Large Language Model (LLM), Machine Learning, and AI projects, libraries, and resources built with the Zig programming language.
 * [awesome-llm-systems](https://github.com/romitjain/awesome-llm-systems) ⭐ 18 | 🐛 1 | 📅 2026-08-03 - This repository aims to consolidate resources for learning about systems for LLM.
-* [awesome-jev-prompts](https://github.com/vicfei/awesome-jev-prompts) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Question patterns, anti-patterns & calibration notes for Jev (TypeSafe AI) — the prompt engineering of typed decisions. 51 entries, 9 categories (incl. embodied & multimodal). EN/中文.
+* [awesome-jev-prompts](https://github.com/vicfei/awesome-jev-prompts) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Question patterns, anti-patterns & calibration notes for Jev (TypeSafe AI) — the prompt engineering of typed decisions. 51 entries, 9 categories (incl. embodied & multimodal). EN/中文.
+* [awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - 🔥🔥 Research papers on Jev, TypeSafe's System One model, and the open models built in its shape.
 * [awesome-llm-cost](https://github.com/ankitvirdi4/awesome-llm-cost) ⭐ 14 | 🐛 3 | 📅 2026-10-04 - Tools, libraries, papers, and patterns for reducing the cost of running large language models in production.
-* [awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - 🔥🔥 Research papers on Jev, TypeSafe's System One model, and the open models built in its shape.
 * [awesome-compound-ai](https://github.com/flitternie/awesome-compound-ai) ⭐ 12 | 🐛 0 | 📅 2024-10-09 - List of awesome papers on compound AI.
-* [awesome-straico](https://github.com/ivopereira/awesome-straico) ⭐ 12 | 🐛 0 | 📅 2024-12-27 - 🏆 A curated list of awesome Straico resources, tools, articles and more.
 * [awesome-open-weight-models](https://github.com/phlx0/awesome-open-weight-models) ⭐ 12 | 🐛 0 | 📅 2026-04-20 - The practitioner's guide to open-weight LLMs — benchmarks, licensing, hardware, deployment, fine-tuning.
+* [awesome-straico](https://github.com/ivopereira/awesome-straico) ⭐ 12 | 🐛 0 | 📅 2024-12-27 - 🏆 A curated list of awesome Straico resources, tools, articles and more.
 * [awesome-vlms-strawberry](https://github.com/thomasvonwu/awesome-vlms-strawberry) ⭐ 11 | 🐛 1 | 📅 2024-11-16 - A collection of VLMs papers, blogs, and projects, with a focus on VLMs in Autonomous Driving and related reasoning techniques.
 * [Awesome-Long-Context-Language-Modeling](https://github.com/davendw49/Awesome-Long-Context-Language-Modeling) ⭐ 10 | 🐛 1 | 📅 2024-03-28 - Papers of Long Context Language Model.
 * [Awesome-LLM-VLM-Foundation-Models](https://github.com/srebroa/Awesome-LLM-VLM-Foundation-Models) ⭐ 9 | 🐛 0 | 📅 2026-11-24 - 🚀⭐⭐⭐ Awesome curated list of LLM, VLM and other Foundation Models.
-* [awesome-weight-space-programming](https://github.com/sajjadpsavoji/awesome-weight-space-programming) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A curated list of weight-space programming: LLMs that read, edit and write the weights of other neural networks directly. Updated daily.
-* [jev-in-the-wild](https://github.com/Jessie-QingYu/jev-in-the-wild) ⭐ 9 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30 - Real-world Jev use cases, open-source projects, benchmarks and criticism — what people actually build with TypeSafe AI's Jev, and where it fails. Machine-readable, updated daily.
+* [awesome-weight-space-programming](https://github.com/sajjadpsavoji/awesome-weight-space-programming) ⭐ 9 | 🐛 2 | 🌐 Python | 📅 2026-12-02 - A curated list of weight-space programming: LLMs that read, edit and write the weights of other neural networks directly. Updated daily.
+* [jev-in-the-wild](https://github.com/Jessie-QingYu/jev-in-the-wild) ⭐ 9 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01 - Real-world Jev use cases, open-source projects, benchmarks and criticism — what people actually build with TypeSafe AI's Jev, and where it fails. Machine-readable, updated daily.
 * [awesome-ai-agents-2026](https://github.com/Supersynergy/awesome-ai-agents-2026) ⭐ 6 | 🐛 15 | 📅 2026-11-13 - Complete directory of AI agents, frameworks, platforms, and tools — March 2026 Edition. Covers 100+ tools across coding agents, multi-agent patterns, MCP/A2A protocols, memory, observability, security.
 * [awesome-r1](https://github.com/kaicheng001/awesome-r1) ⭐ 5 | 🐛 0 | 📅 2025-07-02 - A curated list of research papers, models, and resources related to R1-style reasoning models following DeepSeek-R1's breakthrough in January 2025.
 * [awesome-agent-collaborate-tools](https://github.com/masstensor/awesome-agent-collaborate-tools) ⭐ 3 | 🐛 4 | 📅 2026-04-02 - A curated list of tools for AI agent-to-agent communication, coordination, and collaboration.
 * [awesome-llm](https://github.com/umitkacar/awesome-llm) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-11-10 - Large Language Models (LLMs): GPT, Claude, Llama, Gemini, fine-tuning, RAG, prompt engineering, and AI agents for GenAI apps.
 * [awesome-ag-ui](https://github.com/ZeroPointRepo/awesome-ag-ui) ⭐ 2 | 🐛 1 | 📅 2026-11-30 - AG-UI protocol: 340+ agent integrations, SDKs, middleware, and apps, with a capability matrix per framework.
 * [awesome-apple-silicon-llm](https://github.com/yuxuanfanorion/awesome-apple-silicon-llm) ⭐ 2 | 🐛 2 | 📅 2026-10-08 - Apple Silicon (M-series Mac) LLM inference resources: MLX, llama.cpp/Metal, Core ML/ANE, kernels, papers, and a CUDA-to-MLX port case study.
-* [awesome-lalm](https://github.com/snkii/awesome-lalm) ⭐ 2 | 🐛 3 | 🌐 PowerShell | 📅 2026-08-30 - Awesome Large Audio Language Models (LALMs) - a curated index of audio-understanding foundation models: papers, venues, code, and open weights.
 * [awesome-llm-extraction](https://github.com/alleyxd/awesome-llm-extraction) ⭐ 2 | 🐛 1 | 📅 2026-11-29 - Curated tools for turning documents and text into structured data with LLMs: constrained decoding, PDF and OCR parsing, field extraction and benchmarks.
 * [awesome-llm-papers](https://github.com/InfiniteAICreations/awesome-llm-papers) ⭐ 1 | 🐛 0 | 📅 2024-06-23 - 😎 Awesome lists about all kinds of LLM related papers.
-* [awesome-llms-txt](https://github.com/brethofai/awesome-llms-txt) ⭐ 1 | 🐛 15 | 🌐 Python | 📅 2026-11-30 - A curated list of AI tools that publish llms.txt — making them discoverable to AI agents doing research on behalf of users.
+* [awesome-llms-txt](https://github.com/brethofai/awesome-llms-txt) ⭐ 1 | 🐛 18 | 🌐 Python | 📅 2026-12-01 - A curated list of AI tools that publish llms.txt — making them discoverable to AI agents doing research on behalf of users.
 * [awesome-ai-indonesia](https://github.com/ezkielynagroup/awesome-ai-indonesia) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Daftar kurasi AI untuk developer & UMKM Indonesia: LLM bahasa Indonesia, dataset, NLP, suara, regulasi, API, MCP, n8n.
 * [awesome-explainable-nlp](https://github.com/mohammadi-hadi/awesome-explainable-nlp) ⭐ 0 | 🐛 4 | 📅 2026-11-17 - Curated list of papers, tools, and resources on explainability and interpretability for NLP and large language models.
 * [awesome-jev-family](https://github.com/notsointresting/awesome-jev-family) ⭐ 0 | 🐛 2 | 🌐 Python | 📅 2026-09-22 - A curated list of decision models similar to, alternatives to, or reimplementations of Jev (TypeSafe AI's System One model for typed decisions).
@@ -5281,7 +5235,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Localization (l10n) Topic Lists
 
-* [awesome-mobile-robotics](https://github.com/mathiasmantelli/awesome-mobile-robotics) ⭐ 790 | 🐛 0 | 📅 2026-11-30 - Useful links of different content related to AI, Computer Vision, and Robotics.
+* [awesome-mobile-robotics](https://github.com/mathiasmantelli/awesome-mobile-robotics) ⭐ 791 | 🐛 0 | 📅 2026-11-30 - Useful links of different content related to AI, Computer Vision, and Robotics.
 * [awesome-audio-visual](https://github.com/krantiparida/awesome-audio-visual) ⭐ 780 | 🐛 4 | 📅 2024-01-30 - A curated list of different papers and datasets in various areas of audio-visual processing.
 * [awesome-Visual-Place-Recognition](https://github.com/gmberton/awesome-Visual-Place-Recognition) ⭐ 310 | 🐛 0 | 📅 2025-09-17 - A curated list of awesome Visual Place Recognition papers.
 * [awesome-translation](https://github.com/kiraware/awesome-translation) ⭐ 1 | 🐛 0 | 📅 2025-10-11 - A curated list of open source projects that need translation.
@@ -5292,12 +5246,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Loop Engineering Topic Lists
 
-* [Awesome-Graph-Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering) ⭐ 430 | 🐛 2 | 📅 2026-11-20 - A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and Prompt Engineering.
+* [Awesome-Graph-Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering) ⭐ 432 | 🐛 2 | 📅 2026-11-20 - A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and Prompt Engineering.
 
 ### Low code Topic Lists
 
 * [awesome-lowcode](https://github.com/taowen/awesome-lowcode) ⭐ 14,747 | 🐛 11 | 📅 2024-11-07 - 国内低代码平台从业者交流.
-* [awesome-lowcode](https://github.com/antdimot/awesome-lowcode) ⭐ 593 | 🐛 24 | 📅 2026-11-06 - A collection of Awesome low-code development platform (LCDP).
+* [awesome-lowcode](https://github.com/antdimot/awesome-lowcode) ⭐ 593 | 🐛 28 | 📅 2026-11-06 - A collection of Awesome low-code development platform (LCDP).
 * [awesome-low-code](https://github.com/zenitysec/awesome-low-code) ⭐ 461 | 🐛 17 | 📅 2026-04-05 - Awesome Low Code platforms, vendors, tools and resources.
 * [awesome-nocode-lowcode](https://github.com/valentin-vogel/awesome-nocode-lowcode) ⭐ 418 | 🐛 2 | 📅 2026-11-21 - A curated list of awesome nocode and lowcode ressources for building software without code.
 * [awesome-lesscode](https://github.com/dream2023/awesome-lesscode) ⭐ 201 | 🐛 1 | 📅 2026-05-12 - Less code / no code 前后端实践和工具列表.
@@ -5311,19 +5265,19 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Machine learning Topic Lists
 
-* [awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,594 | 🐛 31 | 📅 2024-08-19 - :octocat: Machine Learning for Cyber Security.
+* [awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,599 | 🐛 31 | 📅 2024-08-19 - :octocat: Machine Learning for Cyber Security.
 * [awesome-machine-learning-on-source-code](https://github.com/src-d/awesome-machine-learning-on-source-code) ⭐ 6,683 | 🐛 8 | 📅 2020-12-03 - Cool links & research papers related to Machine Learning applied to source code (MLonCode).
-* [useful-java-links](https://github.com/Vedenin/useful-java-links) ⭐ 6,215 | 🐛 20 | 🌐 Java | 📅 2026-05-08 - A list of useful Java frameworks, libraries, software and hello worlds examples.
-* [awesome-ai-ml-resources](https://github.com/armankhondker/awesome-ai-ml-resources) ⭐ 4,716 | 🐛 17 | 📅 2026-05-09 - Learn AI/ML for beginners with a roadmap and free resources.
+* [useful-java-links](https://github.com/Vedenin/useful-java-links) ⭐ 6,214 | 🐛 20 | 🌐 Java | 📅 2026-05-08 - A list of useful Java frameworks, libraries, software and hello worlds examples.
+* [awesome-ai-ml-resources](https://github.com/armankhondker/awesome-ai-ml-resources) ⭐ 4,722 | 🐛 18 | 📅 2026-05-09 - Learn AI/ML for beginners with a roadmap and free resources.
 * [awesome-ai-residency](https://github.com/dangkhoasdc/awesome-ai-residency) ⭐ 3,303 | 🐛 1 | 📅 2025-04-04 - List of AI Residency Programs.
 * [awesome-robotics-libraries](https://github.com/jslee02/awesome-robotics-libraries) ⭐ 3,129 | 🐛 10 | 🌐 Python | 📅 2026-11-30 - :sunglasses: A curated list of robotics libraries and software.
 * [awesome-decision-tree-papers](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) ⭐ 2,479 | 🐛 4 | 🌐 Python | 📅 2025-12-28 - A collection of research papers on decision, classification and regression trees with implementations.
-* [machine-learning-with-ruby](https://github.com/arbox/machine-learning-with-ruby) ⭐ 2,226 | 🐛 6 | 🌐 Ruby | 📅 2024-12-26 - Curated list: Resources for machine learning in Ruby.
+* [machine-learning-with-ruby](https://github.com/arbox/machine-learning-with-ruby) ⭐ 2,225 | 🐛 6 | 🌐 Ruby | 📅 2024-12-26 - Curated list: Resources for machine learning in Ruby.
 * [awesome-ml4co](https://github.com/Thinklab-SJTU/awesome-ml4co) ⭐ 2,178 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Awesome machine learning for combinatorial optimization papers.
-* [awesome-normalizing-flows](https://github.com/janosh/awesome-normalizing-flows) ⭐ 1,646 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Awesome resources on normalizing flows.
+* [awesome-normalizing-flows](https://github.com/janosh/awesome-normalizing-flows) ⭐ 1,646 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Awesome resources on normalizing flows.
 * [awesome-vector-search](https://github.com/currentslab/awesome-vector-search) ⭐ 1,595 | 🐛 30 | 📅 2026-07-06 - Collections of vector search related libraries, service and research papers.
 * [awesome-text-summarization](https://github.com/icoxfog417/awesome-text-summarization) ⭐ 1,313 | 🐛 1 | 📅 2022-11-27 - The guide to tackle with the Text Summarization.
-* [nlp-with-ruby](https://github.com/arbox/nlp-with-ruby) ⭐ 1,076 | 🐛 7 | 🌐 Ruby | 📅 2023-06-27 - Curated List: Practical Natural Language Processing done in Ruby.
+* [nlp-with-ruby](https://github.com/arbox/nlp-with-ruby) ⭐ 1,075 | 🐛 7 | 🌐 Ruby | 📅 2023-06-27 - Curated List: Practical Natural Language Processing done in Ruby.
 * [awesome-algorithmic-trading](https://github.com/joelowj/awesome-algorithmic-trading) ⭐ 1,015 | 🐛 26 | 📅 2019-05-21 - A curated list of awesome algorithmic trading frameworks, libraries, software and resources.
 * [awesome-dataset-tools](https://github.com/jsbroks/awesome-dataset-tools) ⭐ 945 | 🐛 8 | 📅 2023-06-09 - 🔧 A curated list of awesome dataset tools.
 * [Awesome-Papers-Autonomous-Agent](https://github.com/lafmdp/Awesome-Papers-Autonomous-Agent) ⭐ 758 | 🐛 8 | 📅 2026-04-23 - A collection of recent papers on building autonomous agent. Two topics included: RL-based / LLM-based agents.
@@ -5333,28 +5287,28 @@ Last generated: 2026-12-01, 9458 lists.
 * [text\_mining\_resources](https://github.com/stepthom/text_mining_resources) ⭐ 599 | 🐛 0 | 📅 2023-02-09 - Resources for learning about Text Mining and Natural Language Processing.
 * [awesome-ml-model-compression](https://github.com/cedrickchee/awesome-ml-model-compression) ⭐ 547 | 🐛 6 | 📅 2024-09-21 - Awesome machine learning model compression research papers, quantization, tools, and learning material.
 * [awesome-lego-machine-learning](https://github.com/360er0/awesome-lego-machine-learning) ⭐ 536 | 🐛 1 | 📅 2025-04-06 - A curated list of resources dedicated to Machine Learning applications to LEGO bricks.
-* [awesome-quantum-ml](https://github.com/artix41/awesome-quantum-ml) ⭐ 531 | 🐛 1 | 📅 2024-06-11 - Curated list of awesome papers and resources in quantum machine learning.
+* [awesome-quantum-ml](https://github.com/artix41/awesome-quantum-ml) ⭐ 532 | 🐛 1 | 📅 2024-06-11 - Curated list of awesome papers and resources in quantum machine learning.
 * [awesome-nlprojects](https://github.com/costezki/awesome-nlprojects) ⭐ 366 | 🐛 0 | 📅 2025-09-03 - List of projects related to Natural Language Processing (NLP) that make a geek smile for they exist.
-* [Awesome-LLM-Reasoning-with-NeSy](https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy) ⭐ 335 | 🐛 3 | 📅 2025-06-19 - ✨✨Latest Advances on Neuro-Symbolic Learning in the era of Large Language Models.
+* [Awesome-LLM-Reasoning-with-NeSy](https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy) ⭐ 336 | 🐛 3 | 📅 2025-06-19 - ✨✨Latest Advances on Neuro-Symbolic Learning in the era of Large Language Models.
 * [awesome-machine-learning-engineer](https://github.com/superlinear-ai/awesome-machine-learning-engineer) ⭐ 303 | 🐛 0 | 📅 2024-10-29 - 🤓 A curated awesome list of Machine Learning Engineering resources. Feel free to contribute!
 * [awesome-self-supervised-multimodal-learning](https://github.com/ys-zong/awesome-self-supervised-multimodal-learning) ⭐ 280 | 🐛 2 | 📅 2026-11-07 - \[T-PAMI] A curated list of self-supervised multimodal learning resources.
 * [awesome-synthetic-data](https://github.com/statice/awesome-synthetic-data) ⭐ 274 | 🐛 18 | 📅 2024-01-11 - A curated list of awesome synthetic data tools (open source and commercial).
 * [awesome-TDA](https://github.com/FatemehTarashi/awesome-TDA) ⭐ 231 | 🐛 0 | 📅 2026-11-23 - A curated list of topological data analysis (TDA) resources and links.
 * [Awesome-NLP-Resources](https://github.com/Akshat4112/Awesome-NLP-Resources) ⭐ 212 | 🐛 0 | 📅 2021-02-11 - This repository contains landmark research papers in Natural Language Processing that came out in this century.
 * [awesome-codex](https://github.com/KarelDO/awesome-codex) ⭐ 206 | 🐛 13 | 📅 2023-01-03 - A list dedicated to products, demos and articles related to 🤖 OpenAI's Codex.
-* [awesome-machine-translation](https://github.com/maidis/awesome-machine-translation) ⭐ 203 | 🐛 13 | 📅 2026-10-07 - A list of awesome Machine Translation frameworks, libraries, software and papers.
+* [awesome-machine-translation](https://github.com/maidis/awesome-machine-translation) ⭐ 203 | 🐛 14 | 📅 2026-10-07 - A list of awesome Machine Translation frameworks, libraries, software and papers.
 * [awesome-information-geometry](https://github.com/nocotan/awesome-information-geometry) ⭐ 198 | 🐛 0 | 📅 2024-07-04 - About A collection of AWESOME things about information geometry Topics.
 * [awesome-graph-reduction](https://github.com/Emory-Melody/awesome-graph-reduction) ⭐ 190 | 🐛 0 | 📅 2026-11-19 - \[IJCAI 2024] Papers about graph reduction including graph coarsening, graph condensation, graph sparsification, graph summarization, etc.
-* [awesome-tensorflow-js](https://github.com/aaronhma/awesome-tensorflow-js) ⭐ 189 | 🐛 0 | 📅 2026-10-31 - Awesome TensorFlow\.js - A curated list of dedicated resources to master TensorFlow\.js.
+* [awesome-tensorflow-js](https://github.com/aaronhma/awesome-tensorflow-js) ⭐ 189 | 🐛 1 | 📅 2026-10-31 - Awesome TensorFlow\.js - A curated list of dedicated resources to master TensorFlow\.js.
 * [Awesome-shiny-apps-for-statistics](https://github.com/huyingjie/Awesome-shiny-apps-for-statistics) ⭐ 180 | 🐛 0 | 🌐 JavaScript | 📅 2018-01-10 - 🌟 A curated list of Awesome Shiny Apps for Statistics (ASAS)🌟.
 * [awesome-all-you-need-papers](https://github.com/kentonishi/awesome-all-you-need-papers) ⭐ 162 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A list of all "all you need" papers. Updated daily using the arXiv API.
-* [awesome-computational-biology](https://github.com/inoue0426/awesome-computational-biology) ⭐ 162 | 🐛 0 | 🌐 Python | 📅 2026-11-23 - Awesome list of computational biology.
-* [awesome-tinyml](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) ⭐ 157 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-01 - A carefully curated collection of high-quality libraries, projects, tutorials, research papers, and other essential resources focused on TinyML — the intersection of machine learning and ultra-low-power embedded systems.
+* [awesome-computational-biology](https://github.com/inoue0426/awesome-computational-biology) ⭐ 162 | 🐛 1 | 🌐 Python | 📅 2026-11-23 - Awesome list of computational biology.
+* [awesome-tinyml](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) ⭐ 157 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-02 - A carefully curated collection of high-quality libraries, projects, tutorials, research papers, and other essential resources focused on TinyML — the intersection of machine learning and ultra-low-power embedded systems.
 * [awesome-machine-learning](https://github.com/RatulGhosh/awesome-machine-learning) ⭐ 139 | 🐛 1 | 📅 2020-10-04 - :book: List of some awesome university courses for Machine Learning! Feel free to contribute!
-* [awesome-weight-space-learning](https://github.com/zehong-wang/awesome-weight-space-learning) ⭐ 132 | 🐛 3 | 📅 2026-05-12 - A collection of weight space learning including papers, codes, and datasets.
+* [awesome-weight-space-learning](https://github.com/zehong-wang/awesome-weight-space-learning) ⭐ 133 | 🐛 4 | 📅 2026-05-12 - A collection of weight space learning including papers, codes, and datasets.
 * [awesome-asynchronous-federated-learning](https://github.com/yyyanbj/awesome-asynchronous-federated-learning) ⭐ 123 | 🐛 0 | 🌐 Python | 📅 2024-01-11 - 📦 Collect some Asynchronous Federated Learning papers.
 * [Machine-Learning](https://github.com/ElizaLo/Machine-Learning) ⭐ 114 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-02-10 - Awesome list (courses, books, videos etc.) and implementation of Machine Learning Algorithms.
-* [awesome-webots](https://github.com/lukicdarkoo/awesome-webots) ⭐ 98 | 🐛 1 | 📅 2022-12-12 - Awesome Webots.
+* [awesome-webots](https://github.com/lukicdarkoo/awesome-webots) ⭐ 98 | 🐛 2 | 📅 2022-12-12 - Awesome Webots.
 * [awesome-healthmetrics](https://github.com/leandromineti/awesome-healthmetrics) ⭐ 80 | 🐛 3 | 📅 2023-09-22 - A curated list of awesome resources at the intersection of healthcare and AI.
 * [Awesome-ML-Cybersecurity](https://github.com/opensci-hub/Awesome-ML-Cybersecurity) ⭐ 78 | 🐛 0 | 📅 2019-11-09 - Machine Learning For Cybersecurity.
 * [FLsystem-paper](https://github.com/AmberLJC/FLsystem-paper) ⭐ 75 | 🐛 1 | 📅 2024-02-07 - Federated Learning Systems Paper List.
@@ -5393,14 +5347,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### macOS Topic Lists
 
-* [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) ⭐ 19,558 | 🐛 1 | 📅 2026-10-21 -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
+* [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) ⭐ 19,563 | 🐛 1 | 📅 2026-10-21 -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
 * [osx-and-ios-security-awesome](https://github.com/ashishb/osx-and-ios-security-awesome) ⭐ 1,783 | 🐛 2 | 🌐 Shell | 📅 2026-11-29 - macOS and iOS related security tools.
-* [macos-apps](https://github.com/gendotnew/macos-apps) ⭐ 850 | 🐛 250 | 📅 2026-09-09 - Awesome macOS apps.
-* [awesome-macadmin-tools](https://github.com/smashism/awesome-macadmin-tools) ⭐ 687 | 🐛 20 | 📅 2025-12-17 - 🕶 Awesome Mac Admin Tools list.
+* [macos-apps](https://github.com/gendotnew/macos-apps) ⭐ 850 | 🐛 254 | 📅 2026-09-09 - Awesome macOS apps.
 * [awesome-macos-commandline](https://github.com/phmullins/awesome-macos-commandline) ⭐ 679 | 🐛 11 | 📅 2022-08-06 - A curated list of awesome command-line software for macOS.
 * [super-awesome-mac](https://github.com/tonnoz/super-awesome-mac) ⭐ 532 | 🐛 26 | 📅 2026-11-17 - A curated collection of my favorite (free) apps for MacOs.
-* [awesome-macos-apps](https://github.com/guyzyl/awesome-macos-apps) ⭐ 135 | 🐛 34 | 📅 2026-10-24 - Curated list of awesome macOS apps.
-* [Mac-Menubar-Megalist](https://github.com/SKaplanOfficial/Mac-Menubar-Megalist) ⭐ 129 | 🐛 76 | 📅 2026-11-29 - Sorted list of 1800+ macOS menubar apps.
+* [awesome-macos-apps](https://github.com/guyzyl/awesome-macos-apps) ⭐ 135 | 🐛 35 | 📅 2026-10-24 - Curated list of awesome macOS apps.
+* [Mac-Menubar-Megalist](https://github.com/SKaplanOfficial/Mac-Menubar-Megalist) ⭐ 129 | 🐛 78 | 📅 2026-11-29 - Sorted list of 1800+ macOS menubar apps.
 * [awesome-macos](https://github.com/milanaryal/awesome-macos) ⭐ 113 | 🐛 63 | 📅 2026-01-03 - A curated list of 😎 awesome apps and tools for  macOS.
 * [awesome-macapps](https://github.com/kyriejoshua/awesome-macapps) ⭐ 31 | 🐛 3 | 📅 2022-09-17 - This is the best for me in MBP. My favorite macOS apps.
 * [awesome-mac](https://github.com/teamy/awesome-mac) ⭐ 9 | 🐛 4 | 🌐 EJS | 📅 2024-05-01 - 这个repo是开发人员和设计人员的一系列令人敬畏的Mac应用程序和工具.
@@ -5425,7 +5378,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Markdown Topic Lists
 
-* [awesome-note-taking](https://github.com/tehtbl/awesome-note-taking) ⭐ 1,033 | 🐛 133 | 📅 2026-04-20 - A curated list of 100+ awesome note-taking apps, PKM tools & knowledge management software — open source and proprietary. Updated regularly.
+* [awesome-note-taking](https://github.com/tehtbl/awesome-note-taking) ⭐ 1,033 | 🐛 134 | 📅 2026-04-20 - A curated list of 100+ awesome note-taking apps, PKM tools & knowledge management software — open source and proprietary. Updated regularly.
 * [awesome-markdown](https://github.com/BubuAnabelas/awesome-markdown) ⭐ 968 | 🐛 86 | 📅 2024-08-21 - :memo: Delightful Markdown stuff.
 * [awesome-marp](https://github.com/marp-team/awesome-marp) ⭐ 531 | 🐛 0 | 📅 2026-04-25 - A curated list of awesome things related to Marp.
 * [awesome-handbooks](https://github.com/hkdobrev/awesome-handbooks) ⭐ 271 | 🐛 0 | 📅 2024-06-16 - A curated list of awesome company handbooks.
@@ -5438,26 +5391,27 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-saltproject](https://github.com/saltstack/awesome-saltproject) ⭐ 51 | 🐛 2 | 🌐 HTML | 📅 2025-01-31 - A collaborative curated list of awesome Salt Project resources, tutorials and other salted stuff (originally maintained by the since-archived repo.
 * [awesome-rmarkdown](https://github.com/harryprince/awesome-rmarkdown) ⭐ 46 | 🐛 3 | 📅 2020-10-21 - An awesome rmarkdown related package collection.
 * [awesome-markdown](https://github.com/mansucache/awesome-markdown) ⭐ 41 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - A curated guide to the Markdown ecosystem: writing, knowledge management, development, conversion, and publishing. Available in English and Chinese.
+* [awesome-typora](https://github.com/mansucache/awesome-typora) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2026-11-17 - Typora themes, plugins, templates and tools, with previews. / Typora 主题、插件、模板与工具，附预览图。.
 * [keep-it-txt](https://github.com/manunamz/keep-it-txt) ⭐ 9 | 🐛 0 | 📅 2022-10-18 - Tip 25 - Keep Knowledge In Plain Text.
 * [awesome](https://github.com/moyu-x/awesome) ⭐ 2 | 🐛 0 | 📅 2020-10-18 - 书单、工具及电影推荐.
 
 ### Marketing Topic Lists
 
-* [PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) ⭐ 8,543 | 🐛 69 | 📅 2026-08-29 - Compiled list of links from "Ask HN: Where can I post my startup to get beta users?".
-* [marketing-for-founders](https://github.com/edostra/marketing-for-founders) ⭐ 7,311 | 🐛 44 | 📅 2026-07-13 - Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup.
+* [PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) ⭐ 8,549 | 🐛 71 | 📅 2026-08-29 - Compiled list of links from "Ask HN: Where can I post my startup to get beta users?".
+* [marketing-for-founders](https://github.com/edostra/marketing-for-founders) ⭐ 7,317 | 🐛 44 | 📅 2026-07-13 - Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup.
 * [awesome-marketing](https://github.com/marketingtoolslist/awesome-marketing) ⭐ 518 | 🐛 246 | 📅 2026-07-27 - A curated list of awesome marketing tools and resources.
 * [awesome-ecommerce-stack](https://github.com/astrotars/awesome-ecommerce-stack) ⭐ 444 | 🐛 49 | 📅 2025-02-17 - 💰 Popular marketing tools and add-ons used by 10,000+ of the top e-commerce stores.
-* [awesome-passive-income](https://github.com/yourincomehome/awesome-passive-income) ⭐ 441 | 🐛 13 | 📅 2020-09-29 - A curated list of ways to make money online.
-* [awesome-marketing](https://github.com/ronakganatra/awesome-marketing) ⭐ 424 | 🐛 27 | 📅 2026-11-12 - A living document of hand-picked resources for marketers.
+* [awesome-passive-income](https://github.com/yourincomehome/awesome-passive-income) ⭐ 442 | 🐛 13 | 📅 2020-09-29 - A curated list of ways to make money online.
+* [awesome-marketing](https://github.com/ronakganatra/awesome-marketing) ⭐ 425 | 🐛 29 | 📅 2026-11-12 - A living document of hand-picked resources for marketers.
 * [awesome-developer-marketing](https://github.com/ronakganatra/awesome-developer-marketing) ⭐ 414 | 🐛 10 | 📅 2026-10-06 - A living document of hand-picked resources for marketers working on dev-centric products.
-* [awesome-digital-marketing](https://github.com/paulbradish/awesome-digital-marketing) ⭐ 327 | 🐛 54 | 📅 2024-07-29 - 😎 A curated list of awesome digital marketing guides, resources, services, & more.
-* [awesome-gtm-engineering](https://github.com/marketinguys/awesome-gtm-engineering) ⭐ 189 | 🐛 26 | 📅 2025-06-08 - A curated list of tools, libraries, frameworks, and resources for Go-To-Market (GTM) Engineering — the intersection of engineering and marketing, focused on growth, automation, attribution, analytics, and experimentation.
-* [awesome-submitlist](https://github.com/alvinunreal/awesome-submitlist) ⭐ 187 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-30 - Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.
-* [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) ⭐ 167 | 🐛 90 | 📅 2026-12-01 - A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.
+* [awesome-digital-marketing](https://github.com/paulbradish/awesome-digital-marketing) ⭐ 328 | 🐛 54 | 📅 2024-07-29 - 😎 A curated list of awesome digital marketing guides, resources, services, & more.
+* [awesome-gtm-engineering](https://github.com/marketinguys/awesome-gtm-engineering) ⭐ 190 | 🐛 27 | 📅 2025-06-08 - A curated list of tools, libraries, frameworks, and resources for Go-To-Market (GTM) Engineering — the intersection of engineering and marketing, focused on growth, automation, attribution, analytics, and experimentation.
+* [awesome-submitlist](https://github.com/alvinunreal/awesome-submitlist) ⭐ 189 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-30 - Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.
+* [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) ⭐ 175 | 🐛 89 | 📅 2026-12-02 - A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.
 * [awesome-mautic](https://github.com/luizeof/awesome-mautic) ⭐ 98 | 🐛 6 | 📅 2023-06-23 - Curated List of Mautic Plugins, Blogs, Repositories and Themes.
-* [awesome-lead-generation](https://github.com/dariubs/awesome-lead-generation) ⭐ 96 | 🐛 65 | 📅 2026-07-30 - A curated list of tools, strategies, and resources for generating and converting leads.
+* [awesome-lead-generation](https://github.com/dariubs/awesome-lead-generation) ⭐ 97 | 🐛 69 | 📅 2026-07-30 - A curated list of tools, strategies, and resources for generating and converting leads.
 * [awesome-email-marketing](https://github.com/LLazyEmail/awesome-email-marketing) ⭐ 93 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01 - ✉️ An awesome list of resources for email marketing.
-* [awesome-solo-founder-oss](https://github.com/princepal9120/awesome-solo-founder-oss) ⭐ 79 | 🐛 20 | 📅 2026-09-25 - Curated OSS stack for solo founders to build, launch, sell, support, and grow polished products.
+* [awesome-solo-founder-oss](https://github.com/princepal9120/awesome-solo-founder-oss) ⭐ 79 | 🐛 21 | 📅 2026-09-25 - Curated OSS stack for solo founders to build, launch, sell, support, and grow polished products.
 * [awesome-ai-gtm](https://github.com/ong/awesome-ai-gtm) ⭐ 28 | 🐛 14 | 📅 2026-06-01 - A curated guide to the new generation of AI GTM tools.
 * [awesome-developer-tools-marketing](https://github.com/tyaga001/awesome-developer-tools-marketing) ⭐ 18 | 🐛 8 | 🌐 TypeScript | 📅 2024-11-14 - Awesome-developer-tools-marketing.
 * [awesome-product-marketing](https://github.com/a692570/awesome-product-marketing) ⭐ 16 | 🐛 11 | 📅 2026-08-18 - A curated and opinionated list of AI-era resources for Product Marketing Managers at developer-focused companies.
@@ -5476,40 +5430,40 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Mathematics Topic Lists
 
-* [awesome-math](https://github.com/rossant/awesome-math) ⭐ 17,028 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A curated list of awesome mathematics resources.
+* [awesome-math](https://github.com/rossant/awesome-math) ⭐ 17,033 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A curated list of awesome mathematics resources.
 * [awesome-scientific-computing](https://github.com/nschloe/awesome-scientific-computing) ⭐ 1,607 | 🐛 24 | 🌐 Python | 📅 2026-07-20 - :sunglasses: Curated list of awesome software for numerical analysis and scientific computing.
-* [awesome-manim](https://github.com/ManimCommunity/awesome-manim) ⭐ 551 | 🐛 3 | 📅 2026-11-23 - A database with many Manim users and content creators.
+* [awesome-manim](https://github.com/ManimCommunity/awesome-manim) ⭐ 553 | 🐛 3 | 📅 2026-11-23 - A database with many Manim users and content creators.
 * [awesome-interactive-math](https://github.com/ubavic/awesome-interactive-math) ⭐ 324 | 🐛 0 | 📅 2026-11-13 - A curated list of tools that can be used for creating interactive mathematical explorables.
 * [awesome-category-theory](https://github.com/madnight/awesome-category-theory) ⭐ 152 | 🐛 0 | 📅 2026-01-26 - A curated list of awesome Category Theory resources.
 * [awesome-math-resources-ru](https://github.com/zelus22/awesome-math-resources-ru) - Список сайтов, инструментов и проектов для школьников, студентов, учителей и исследователей.
 
 ### MATLAB Topic Lists
 
-* [awesome-matlab](https://github.com/uhub/awesome-matlab) ⭐ 1,774 | 🐛 0 | 📅 2026-11-27 - A curated list of awesome MATLAB frameworks, libraries and software.
+* [awesome-matlab](https://github.com/uhub/awesome-matlab) ⭐ 1,773 | 🐛 0 | 📅 2026-11-27 - A curated list of awesome MATLAB frameworks, libraries and software.
 
 ### MCP Topic Lists
 
-* [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) ⭐ 4,633 | 🐛 4,111 | 📅 2026-12-01 - A collection of remote MCP servers.
-* [awesome-a2a](https://github.com/ai-boost/awesome-a2a) ⭐ 714 | 🐛 97 | 📅 2026-12-01 - Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.
-* [awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools) ⭐ 490 | 🐛 288 | 📅 2026-08-04 - A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development.
+* [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) ⭐ 4,738 | 🐛 4,267 | 📅 2026-12-01 - A collection of remote MCP servers.
+* [awesome-a2a](https://github.com/ai-boost/awesome-a2a) ⭐ 715 | 🐛 101 | 📅 2026-12-02 - Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.
+* [awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools) ⭐ 490 | 🐛 291 | 📅 2026-08-04 - A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development.
 * [awesome-fintech](https://github.com/moov-io/awesome-fintech) ⭐ 415 | 🐛 1 | 📅 2026-11-20 - A curated collection of open source fintech libraries for payments, banking, and financial infrastructure.
 * [awesome-openclaw-money-maker](https://github.com/blockrunai/awesome-openclaw-money-maker) ⭐ 380 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - 🦞💰 Curated list of ways to make money with OpenClaw - automations, skills, services, and strategies.
-* [awesome-x402](https://github.com/xpaysh/awesome-x402) ⭐ 310 | 🐛 1,284 | 📅 2026-07-28 - 🚀 Curated list of x402 resources: HTTP 402 Payment Required protocol for blockchain payments, crypto micropayments, AI agents, API monetization. Includes SDKs (TypeScript, Python, Rust), examples, facilitators (Coinbase, Cloudflare), MCP integration, tutorials. Accept USDC payments with one line of code. Perfect for AI agent economy.
-* [awesome-mcp-gateways](https://github.com/e2b-dev/awesome-mcp-gateways) ⭐ 204 | 🐛 44 | 🌐 Python | 📅 2026-10-19 - A list of MCP gateways.
-* [awesome-mcp](https://github.com/alexmili/awesome-mcp) ⭐ 162 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Awesome ModelContextProtocol resources - A curated list of MCP resources.
+* [awesome-x402](https://github.com/xpaysh/awesome-x402) ⭐ 310 | 🐛 1,301 | 📅 2026-07-28 - 🚀 Curated list of x402 resources: HTTP 402 Payment Required protocol for blockchain payments, crypto micropayments, AI agents, API monetization. Includes SDKs (TypeScript, Python, Rust), examples, facilitators (Coinbase, Cloudflare), MCP integration, tutorials. Accept USDC payments with one line of code. Perfect for AI agent economy.
+* [awesome-mcp-gateways](https://github.com/e2b-dev/awesome-mcp-gateways) ⭐ 205 | 🐛 45 | 🌐 Python | 📅 2026-10-19 - A list of MCP gateways.
+* [awesome-mcp](https://github.com/alexmili/awesome-mcp) ⭐ 162 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - Awesome ModelContextProtocol resources - A curated list of MCP resources.
 * [awesome-copilot-for-testers](https://github.com/jaktestowac/awesome-copilot-for-testers) ⭐ 124 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-26 - 👨‍💻 Instructions, prompts, and chat modes to help You with test automation for GitHub Copilot 🤖.
 * [awesome-mcp-enterprise](https://github.com/bh-rat/awesome-mcp-enterprise) ⭐ 123 | 🐛 40 | 📅 2026-11-29 - A curated list of awesome MCP (Model Context Protocol) tools, platforms, and services for enterprises.
-* [awesome-mcp-servers](https://github.com/mctrinh/awesome-mcp-servers) ⭐ 60 | 🐛 172 | 📅 2026-06-10 - A curated list of excellent Model Context Protocol (MCP) servers.
+* [awesome-mcp-servers](https://github.com/mctrinh/awesome-mcp-servers) ⭐ 60 | 🐛 176 | 📅 2026-06-10 - A curated list of excellent Model Context Protocol (MCP) servers.
 * [awesome-agentic-advertising](https://github.com/jshorwitz/awesome-agentic-advertising) ⭐ 48 | 🐛 17 | 📅 2026-09-29 - A curated list of MCP servers, tools, protocols, and resources for AI-powered advertising campaign management. Covers Google Ads, Meta, LinkedIn, Reddit, TikTok, Amazon, and more.
-* [awesome-mcp](https://github.com/abordage/awesome-mcp) ⭐ 31 | 🐛 1 | 📅 2026-12-01 - Curated list of Model Context Protocol (MCP) servers, clients, and frameworks. Automatically updated daily.
+* [awesome-mcp](https://github.com/abordage/awesome-mcp) ⭐ 31 | 🐛 1 | 📅 2026-12-02 - Curated list of Model Context Protocol (MCP) servers, clients, and frameworks. Automatically updated daily.
 * [awesome-mcp](https://github.com/mcphubcloud/awesome-mcp) ⭐ 24 | 🐛 20 | 📅 2025-04-23 - A collection of mcp servers/client/sdks.
-* [awesome-jev](https://github.com/MrJev/awesome-jev) ⭐ 21 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - A curated list of projects, integrations, and resources for Jev, TypeSafe AI's System One model.
+* [awesome-jev](https://github.com/MrJev/awesome-jev) ⭐ 21 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - A curated list of projects, integrations, and resources for Jev, TypeSafe AI's System One model.
 * [awesome-mcp-servers](https://github.com/bgizdov/awesome-mcp-servers) ⭐ 13 | 🐛 23 | 📅 2026-05-30 - This awesome list is automatically generated and regularly updated to ensure you have access to the latest and most comprehensive collection of MCP servers available.
 * [awesome-agent-vault](https://github.com/zriyansh/awesome-agent-vault) ⭐ 12 | 🐛 0 | 📅 2026-06-02 - The category map for agent credential management. Products, integrations, recipes, patterns, threat models. Curated by Authsome.
-* [awesome-mcp](https://github.com/AI-in-Transportation-Lab/awesome-mcp) ⭐ 12 | 🐛 33 | 🌐 Python | 📅 2026-12-01 - A carefully curated collection of high-quality tools, libraries, research papers, projects, and tutorials centered around Model Context Protocol (MCP) — a novel paradigm designed to enable modular, adaptive coordination between large language models (LLMs) and external tools or data contexts.
+* [awesome-mcp](https://github.com/AI-in-Transportation-Lab/awesome-mcp) ⭐ 12 | 🐛 36 | 🌐 Python | 📅 2026-12-02 - A carefully curated collection of high-quality tools, libraries, research papers, projects, and tutorials centered around Model Context Protocol (MCP) — a novel paradigm designed to enable modular, adaptive coordination between large language models (LLMs) and external tools or data contexts.
 * [awesome-mcp](https://github.com/xlxxcc/awesome-mcp) ⭐ 7 | 🐛 10 | 📅 2025-03-20 - Awesome Model Context Protocol Servers.
-* [awesome-gtm-mcp-servers](https://github.com/matteotitta/awesome-gtm-mcp-servers) ⭐ 4 | 🐛 16 | 📅 2026-11-11 - Model Context Protocol servers for the go-to-market stack — CRM, enrichment, SEO, ads, analytics, and lifecycle.
-* [awesome-mcp](https://github.com/eon01/awesome-mcp) ⭐ 3 | 🐛 3 | 📅 2026-07-15 - Awesome MCP devtools, platforms & resources for developers. 🌟 Consider supporting this work by giving it a star.
+* [awesome-gtm-mcp-servers](https://github.com/matteotitta/awesome-gtm-mcp-servers) ⭐ 4 | 🐛 17 | 📅 2026-12-02 - Model Context Protocol servers for the go-to-market stack — CRM, enrichment, SEO, ads, analytics, and lifecycle.
+* [awesome-mcp](https://github.com/eon01/awesome-mcp) ⭐ 3 | 🐛 4 | 📅 2026-07-15 - Awesome MCP devtools, platforms & resources for developers. 🌟 Consider supporting this work by giving it a star.
 * [awesome-mcp](https://github.com/epicmotionSD/awesome-mcp) ⭐ 2 | 🐛 5 | 📅 2025-11-26 - A curated list of awesome MCP (Model Context Protocol) servers, tools, and resources for Claude Desktop and AI assistants.
 * [awesome-mcp-resources](https://github.com/nluninja/awesome-mcp-resources) ⭐ 1 | 🐛 4 | 📅 2026-02-22 - A not complete resources list for MCP protocol.
 * [awesome-mcpb](https://github.com/mgoldsborough/awesome-mcpb) ⭐ 1 | 🐛 11 | 📅 2026-02-19 - A curated list of awesome MCPB (MCP Bundle) packages for the Model Context Protocol.
@@ -5526,7 +5480,6 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Medical imaging Topic Lists
 
-* [awesome-ai4med](https://github.com/freedomintelligence/awesome-ai4med) ⭐ 2,912 | 🐛 3 | 📅 2026-08-04 - A curated list of medical LLMs, multimodal systems, datasets, benchmarks, and more. 🏥.
 * [awesome-multimodal-in-medical-imaging](https://github.com/richard-peng-xia/awesome-multimodal-in-medical-imaging) ⭐ 984 | 🐛 3 | 📅 2026-11-22 - A collection of resources on applications of multi-modal learning in medical imaging.
 * [awesome-dicom](https://github.com/open-dicom/awesome-dicom) ⭐ 417 | 🐛 4 | 📅 2026-11-11 - A curated list of awesome DICOM resources and libraries.
 * [awesome-diabetic-retinopathy-detection](https://github.com/fdu-vts/awesome-diabetic-retinopathy-detection) ⭐ 175 | 🐛 0 | 📅 2024-04-09 - Papers and Public Datasets for Diabetic Retinopathy Detection.
@@ -5562,24 +5515,24 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-Visual-Studio-Code-Extensions](https://github.com/hl2guide/Awesome-Visual-Studio-Code-Extensions) ⭐ 48 | 🐛 1 | 📅 2025-08-04 - A list of awesome Visual Studio Code extensions.
 * [FreeTools](https://github.com/beNative/FreeTools) ⭐ 27 | 🐛 0 | 📅 2026-01-15 - Links to my personal favourite free and open source applications for personal reference.
 * [AwesomeDPT-WindowsSoft](https://github.com/dpteam/AwesomeDPT-WindowsSoft) ⭐ 11 | 🐛 2 | 📅 2023-01-02 - 💻 Список программного обеспечения, которое DartPower Team советует установить каждому!
-* [awesome-azure-openai-copilot](https://github.com/kimtth/awesome-azure-openai-copilot) ⭐ 10 | 🐛 2 | 📅 2026-11-05 - 🔷A curated list of awesome Azure OpenAI🌀and Microsoft Copilot✈️. Monthly Updates.
+* [awesome-azure-openai-copilot](https://github.com/kimtth/awesome-azure-openai-copilot) ⭐ 10 | 🐛 3 | 📅 2026-12-02 - 🔷A curated list of awesome Azure OpenAI🌀and Microsoft Copilot✈️. Monthly Updates.
 * [sql-server-awesome](https://github.com/jvsouza/sql-server-awesome) ⭐ 0 | 🐛 0 | 📅 2023-05-04 - Lista de técnicas e ferramentas para trabalhar com o sistema gerenciador de banco de dados relacional Microsoft SQL Server.
 * [Awesome](https://github.com/Awesome-Windows/Awesome) - :computer: 🎉 An awesome & curated list of best applications and tools for Windows.
 * [awesome-microsoft-copilot-connectors](https://github.com/rdmgator12/awesome-microsoft-copilot-connectors) - Community-maintained directory of every Microsoft 365 Copilot connector — 134 services, Microsoft-built + partner-built, weekly sweeps. Not affiliated with Microsoft.
 
 ### MIDI Topic Lists
 
-* [awesome-music](https://github.com/noteflakes/awesome-music) ⭐ 2,560 | 🐛 75 | 📅 2026-05-27 - Awesome Music Projects.
-* [awesome-music-production](https://github.com/ad-si/awesome-music-production) ⭐ 1,578 | 🐛 22 | 📅 2026-11-08 - A curated list of software, services, and resources to create and distribute music.
+* [awesome-music](https://github.com/noteflakes/awesome-music) ⭐ 2,562 | 🐛 77 | 📅 2026-05-27 - Awesome Music Projects.
+* [awesome-music-production](https://github.com/ad-si/awesome-music-production) ⭐ 1,580 | 🐛 23 | 📅 2026-11-08 - A curated list of software, services, and resources to create and distribute music.
 * [awesome-webfishing](https://github.com/letsgoawaydev/awesome-webfishing) ⭐ 9 | 🐛 0 | 📅 2024-12-12 - Links and stuff related to WEBFISHING.
 
 ### MikroTik Topic Lists
 
-* [awesome-mikrotik](https://github.com/jlbyh2o/awesome-mikrotik) ⭐ 14 | 🐛 6 | 🌐 Python | 📅 2025-11-21 - A curated list of awesome open-source tools, scripts, and resources for MikroTik routers and RouterOS.
+* [awesome-mikrotik](https://github.com/jlbyh2o/awesome-mikrotik) ⭐ 15 | 🐛 6 | 🌐 Python | 📅 2025-11-21 - A curated list of awesome open-source tools, scripts, and resources for MikroTik routers and RouterOS.
 
 ### Minecraft Topic Lists
 
-* [awesome-minecraft](https://github.com/bs-community/awesome-minecraft) ⭐ 670 | 🐛 43 | 📅 2025-08-23 - 📝 The curated list of awesome things related to Minecraft.
+* [awesome-minecraft](https://github.com/bs-community/awesome-minecraft) ⭐ 671 | 🐛 43 | 📅 2025-08-23 - 📝 The curated list of awesome things related to Minecraft.
 * [awesome-packdev](https://github.com/modern-modpacks/awesome-packdev) ⭐ 32 | 🐛 1 | 📅 2026-11-10 - A curated list of mods, apps, and resources simplifying the lives of Minecraft modpack developers.
 * [awesome-mcje-vanilla-tech](https://github.com/RanolP/awesome-mcje-vanilla-tech) ⭐ 20 | 🐛 0 | 📅 2022-09-18 - Curated List for Minecraft: Java Edition Vanilla Technique for Creating Great Stuff.
 * [Awesome-Minecraft-Tools](https://github.com/ShadowDara/Awesome-Minecraft-Tools) ⭐ 4 | 🐛 10 | 🌐 Markdown | 📅 2026-09-01 - A Tool Collection for Minecraft.
@@ -5587,7 +5540,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Mobile Topic Lists
 
-* [awesome-stacks](https://github.com/stackshareio/awesome-stacks) ⭐ 3,960 | 🐛 13 | 🌐 JavaScript | 📅 2024-03-08 - A curated list of tech stacks for building different applications & features.
+* [awesome-stacks](https://github.com/stackshareio/awesome-stacks) ⭐ 3,962 | 🐛 13 | 🌐 JavaScript | 📅 2024-03-08 - A curated list of tech stacks for building different applications & features.
 * [awesome-mobile-graphics](https://github.com/shihchinw/awesome-mobile-graphics) ⭐ 122 | 🐛 0 | 📅 2026-11-24 - A curated list of various learning resources for computer graphics on mobile devices.
 * [mobile-design-resources](https://github.com/josephgoksu/mobile-design-resources) ⭐ 76 | 🐛 0 | 📅 2022-08-11 - 📱 A curated list of mobile design resources.
 * [mobile-xamarin](https://github.com/it-shark-pro/mobile-xamarin) ⭐ 22 | 🐛 2 | 📅 2019-10-20 - 📚 Materials about cross-platform development with Xamarin.
@@ -5615,15 +5568,15 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### MongoDB Topic Lists
 
-* [awesome-mongodb](https://github.com/ramnes/awesome-mongodb) ⭐ 2,684 | 🐛 32 | 📅 2026-11-06 - :leaves: A curated list of awesome MongoDB resources, libraries, tools and applications.
+* [awesome-mongodb](https://github.com/ramnes/awesome-mongodb) ⭐ 2,684 | 🐛 34 | 📅 2026-11-06 - :leaves: A curated list of awesome MongoDB resources, libraries, tools and applications.
 * [awesome-pmm](https://github.com/percona/awesome-pmm) ⭐ 31 | 🐛 0 | 📅 2020-02-26 - A curated list of awesome Percona Monitoring and Management (PMM) free and opensource software, libraries and resources.
 
 ### Monitoring Topic Lists
 
-* [awesome-status-pages](https://github.com/ivbeg/awesome-status-pages) ⭐ 3,856 | 🐛 15 | 📅 2026-11-29 - Awesome list of status page open source software, services and public status pages of major internet companies.
+* [awesome-status-pages](https://github.com/ivbeg/awesome-status-pages) ⭐ 3,858 | 🐛 15 | 📅 2026-11-29 - Awesome list of status page open source software, services and public status pages of major internet companies.
 * [awesome-monitoring](https://github.com/crazy-canux/awesome-monitoring) ⭐ 758 | 🐛 28 | 🌐 Go | 📅 2025-02-25 - INFRASTRUCTURE、OPERATION SYSTEM and APPLICATION monitoring tools.
-* [awesome-networking](https://github.com/nyquist/awesome-networking) ⭐ 741 | 🐛 34 | 📅 2026-11-29 - Curated list of awesome computer networking resources.
-* [awesome-monitoring](https://github.com/Enapiuz/awesome-monitoring) ⭐ 440 | 🐛 16 | 📅 2026-12-01 - List of tools for monitoring and analyze everything.
+* [awesome-networking](https://github.com/nyquist/awesome-networking) ⭐ 743 | 🐛 35 | 📅 2026-11-29 - Curated list of awesome computer networking resources.
+* [awesome-monitoring](https://github.com/Enapiuz/awesome-monitoring) ⭐ 440 | 🐛 17 | 📅 2026-12-01 - List of tools for monitoring and analyze everything.
 * [awesome-consul](https://github.com/josegonzalez/awesome-consul) ⭐ 276 | 🐛 0 | 📅 2026-03-07 - A list of awesome consul projects, libraries.
 * [awesome-o11y](https://github.com/pelekh-o/awesome-o11y) ⭐ 2 | 🐛 1 | 📅 2026-05-04 - Curated list of Observability, Monitoring & AIOps tools.
 
@@ -5633,11 +5586,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### MQTT Topic Lists
 
-* [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt) ⭐ 2,417 | 🐛 0 | 📅 2026-11-29 - Curated list of MQTT brokers, clients, tools, resources and more.
-
-### MySQL Topic Lists
-
-* [mysql-practice-projects](https://github.com/labex-labs/mysql-practice-projects) ⭐ 10 | 🐛 0 | 📅 2026-07-01 - MySQL programming projects with guided practice by LabEx.
+* [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt) ⭐ 2,419 | 🐛 0 | 📅 2026-11-29 - Curated list of MQTT brokers, clients, tools, resources and more.
 
 ### NASA Topic Lists
 
@@ -5649,15 +5598,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### NEO Topic Lists
 
-* [awesome-neo](https://github.com/CityOfZion/awesome-neo) ⭐ 251 | 🐛 1 | 📅 2020-04-17 - Resources for working with the NEO blockchain.
+* [awesome-neo](https://github.com/CityOfZion/awesome-neo) ⭐ 250 | 🐛 1 | 📅 2020-04-17 - Resources for working with the NEO blockchain.
 
 ### Neovim Topic Lists
 
 * [awesome-vim-colorschemes](https://github.com/rafi/awesome-vim-colorschemes) ⭐ 2,911 | 🐛 19 | 🌐 Vim Script | 📅 2026-11-24 - Collection of awesome color schemes for Neo/vim, merged for quick use.
-
-### Nest Topic Lists
-
-* [awesome-nestjs](https://github.com/nestjs/awesome-nestjs) ⭐ 13,214 | 🐛 10 | 📅 2026-11-28 - A curated list of awesome things related to NestJS 😎.
 
 ### Network Topic Lists
 
@@ -5667,14 +5612,14 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Neural Network Topic Lists
 
-* [awesome-speech-recognition-speech-synthesis-papers](https://github.com/zzw922cn/awesome-speech-recognition-speech-synthesis-papers) ⭐ 3,132 | 🐛 9 | 📅 2023-10-19 - Automatic Speech Recognition (ASR), Speaker Verification, Speech Synthesis, Text-to-Speech (TTS), Language Modelling, Singing Voice Synthesis (SVS), Voice Conversion (VC).
+* [awesome-speech-recognition-speech-synthesis-papers](https://github.com/zzw922cn/awesome-speech-recognition-speech-synthesis-papers) ⭐ 3,131 | 🐛 9 | 📅 2023-10-19 - Automatic Speech Recognition (ASR), Speaker Verification, Speech Synthesis, Text-to-Speech (TTS), Language Modelling, Singing Voice Synthesis (SVS), Voice Conversion (VC).
 * [Awesome-Neural-Logic](https://github.com/FLHonker/Awesome-Neural-Logic) ⭐ 142 | 🐛 0 | 📅 2020-10-13 - Awesome Neural Logic and Causality: MLN, NLRL, NLM, etc. 因果推断，神经逻辑，强人工智能逻辑推理前沿领域。.
 * [awesome-neural-art](https://github.com/crypdick/awesome-neural-art) ⭐ 88 | 🐛 0 | 📅 2026-05-05 - A curated list of awesome neural network-based art resources.
 
 ### Next Topic Lists
 
-* [awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs) ⭐ 11,105 | 🐛 455 | 📅 2026-11-02 - :notebook\_with\_decorative\_cover: :books: A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for universal server-rendered React applications).
-* [awesome-nextjs](https://github.com/officialrajdeepsingh/awesome-nextjs) ⭐ 719 | 🐛 9 | 🌐 HTML | 📅 2026-11-13 - A curated list of awesome Nextjs-based libraries that help build small and large-scale applications with next.js.
+* [awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs) ⭐ 11,107 | 🐛 458 | 📅 2026-11-02 - :notebook\_with\_decorative\_cover: :books: A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for universal server-rendered React applications).
+* [awesome-nextjs](https://github.com/officialrajdeepsingh/awesome-nextjs) ⭐ 719 | 🐛 9 | 🌐 HTML | 📅 2026-12-02 - A curated list of awesome Nextjs-based libraries that help build small and large-scale applications with next.js.
 * [awesome-blitzjs](https://github.com/blitz-js/awesome-blitzjs) ⭐ 89 | 🐛 0 | 📅 2026-07-18 - Curated list of awesome resources for blitz.js.
 * [awesome-nextui](https://github.com/avalynndev/awesome-nextui) ⭐ 13 | 🐛 0 | 📅 2024-07-30 - A curated list of awesome things related to nextUI.
 * [awesome-v0](https://github.com/fmerian/awesome-v0) ⭐ 10 | 🐛 1 | 📅 2025-10-17 - A curated list of awesome resources and examples using v0, the AI builder for everyone.
@@ -5687,25 +5632,25 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Natural language processing Topic Lists
 
-* [awesome-nlp](https://github.com/keon/awesome-nlp) ⭐ 19,195 | 🐛 10 | 📅 2026-11-20 - :book: A curated list of resources dedicated to Natural Language Processing (NLP).
-* [awesome-chinese-nlp](https://github.com/crownpku/awesome-chinese-nlp) ⭐ 7,923 | 🐛 11 | 📅 2023-07-27 - A curated list of resources for Chinese NLP 中文自然语言处理相关资料.
+* [awesome-nlp](https://github.com/keon/awesome-nlp) ⭐ 19,197 | 🐛 10 | 📅 2026-11-20 - :book: A curated list of resources dedicated to Natural Language Processing (NLP).
+* [awesome-chinese-nlp](https://github.com/crownpku/awesome-chinese-nlp) ⭐ 7,921 | 🐛 11 | 📅 2023-07-27 - A curated list of resources for Chinese NLP 中文自然语言处理相关资料.
 * [awesome-DeepLearning](https://github.com/PaddlePaddle/awesome-DeepLearning) ⭐ 3,673 | 🐛 444 | 🌐 Jupyter Notebook | 📅 2024-07-25 - 深度学习入门课、资深课、特色课、学术案例、产业实践案例、深度学习知识百科及面试题库The course, case and knowledge of Deep Learning and AI.
 * [the-nlp-pandect](https://github.com/ivan-bilan/the-nlp-pandect) ⭐ 2,043 | 🐛 6 | 🌐 Python | 📅 2026-06-01 - A comprehensive reference for all topics related to Natural Language Processing.
 * [awesome-knowledge-graph](https://github.com/totogo/awesome-knowledge-graph) ⭐ 1,911 | 🐛 52 | 📅 2026-09-11 - A curated list of Knowledge Graph related learning materials, databases, tools and other resources.
-* [NL2SQL\_Handbook](https://github.com/HKUSTDial/NL2SQL_Handbook) ⭐ 1,639 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - This is a continuously updated handbook for readers to easily track the latest Text-to-SQL techniques in the literature and provide practical guidance for researchers and practitioners.
-* [awesome-hallucination-detection](https://github.com/EdinburghNLP/awesome-hallucination-detection) ⭐ 1,140 | 🐛 0 | 📅 2026-11-15 - List of papers on hallucination detection in LLMs.
+* [NL2SQL\_Handbook](https://github.com/HKUSTDial/NL2SQL_Handbook) ⭐ 1,640 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - This is a continuously updated handbook for readers to easily track the latest Text-to-SQL techniques in the literature and provide practical guidance for researchers and practitioners.
+* [awesome-hallucination-detection](https://github.com/EdinburghNLP/awesome-hallucination-detection) ⭐ 1,141 | 🐛 0 | 📅 2026-11-15 - List of papers on hallucination detection in LLMs.
 * [awesome-qa](https://github.com/seriousran/awesome-qa) ⭐ 771 | 🐛 1 | 📅 2022-01-13 - 😎 A curated list of the Question Answering (QA).
 * [Awesome-Story-Generation](https://github.com/yingpengma/Awesome-Story-Generation) ⭐ 680 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - This repository collects an extensive list of awesome papers about Story Generation / Storytelling, exclusively focusing on the era of Large Language Models (LLMs).
 * [Awesome-Korean-NLP](https://github.com/datanada/Awesome-Korean-NLP) ⭐ 661 | 🐛 6 | 📅 2020-09-18 - A curated list of resources for NLP (Natural Language Processing) for Korean.
 * [awesome-bangla](https://github.com/banglakit/awesome-bangla) ⭐ 580 | 🐛 4 | 📅 2026-05-16 - A collection of tools, datasets and resources on Bangla computing.
 * [Awesome-Simultaneous-Translation](https://github.com/zhangshaolei1998/Awesome-Simultaneous-Translation) ⭐ 576 | 🐛 2 | 📅 2024-06-07 - Paper list of simultaneous translation / streaming translation, including text-to-text machine translation and speech-to-text translation.
-* [awesome-arabic](https://github.com/01walid/awesome-arabic) ⭐ 564 | 🐛 48 | 📅 2026-06-09 - A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.
+* [awesome-arabic](https://github.com/01walid/awesome-arabic) ⭐ 565 | 🐛 50 | 📅 2026-06-09 - A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.
 * [awesome-sentiment-analysis](https://github.com/laugustyniak/awesome-sentiment-analysis) ⭐ 554 | 🐛 5 | 📅 2026-07-20 - Repository with all what is necessary for sentiment analysis and related areas.
-* [low-resource-languages](https://github.com/RichardLitt/low-resource-languages) ⭐ 462 | 🐛 1 | 🌐 TeX | 📅 2026-12-01 - A curated list of resources for the conservation, development, and documentation of low resource (human) languages.
+* [low-resource-languages](https://github.com/RichardLitt/low-resource-languages) ⭐ 463 | 🐛 1 | 🌐 TeX | 📅 2026-12-01 - A curated list of resources for the conservation, development, and documentation of low resource (human) languages.
 * [awesome-semantic-search](https://github.com/Agrover112/awesome-semantic-search) ⭐ 366 | 🐛 13 | 📅 2025-12-09 - A curated list of awesome resources related to Semantic Search🔎 and Semantic Similarity tasks.
-* [awesome-legal-nlp](https://github.com/maastrichtlawtech/awesome-legal-nlp) ⭐ 349 | 🐛 10 | 📅 2025-10-14 - 📖 A curated list of LegalNLP resources from all around the web.
+* [awesome-legal-nlp](https://github.com/maastrichtlawtech/awesome-legal-nlp) ⭐ 350 | 🐛 10 | 📅 2025-10-14 - 📖 A curated list of LegalNLP resources from all around the web.
 * [Text-Summarization-Repo](https://github.com/uoneway/Text-Summarization-Repo) ⭐ 349 | 🐛 0 | 📅 2022-02-21 - 텍스트 요약 분야의 주요 연구 주제, Must-read Papers, 이용 가능한 model 및 data 등을 추천 자료와 함께 정리한 저장소입니다.
-* [awesome-legal-data](https://github.com/openlegaldata/awesome-legal-data) ⭐ 334 | 🐛 51 | 📅 2026-12-01 - A collection of datasets and other resources for legal text processing.
+* [awesome-legal-data](https://github.com/openlegaldata/awesome-legal-data) ⭐ 334 | 🐛 53 | 📅 2026-12-01 - A collection of datasets and other resources for legal text processing.
 * [awesome-nlp-polish](https://github.com/ksopyla/awesome-nlp-polish) ⭐ 309 | 🐛 1 | 📅 2021-08-08 - A curated list of resources dedicated to Natural Language Processing (NLP) in polish. Models, tools, datasets.
 * [awesome-ukrainian-nlp](https://github.com/osyvokon/awesome-ukrainian-nlp) ⭐ 240 | 🐛 8 | 📅 2026-02-19 - Curated list of Ukrainian natural language processing (NLP) resources (corpora, pretrained models, libriaries, etc.).
 * [awesome-topic-models](https://github.com/jonaschn/awesome-topic-models) ⭐ 106 | 🐛 0 | 📅 2022-07-11 - ✨ Awesome - A curated list of amazing Topic Models (implementations, libraries, and resources).
@@ -5718,12 +5663,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### No AI Topic Lists
 
-* [awesome-password-cracking](https://github.com/n0kovo/awesome-password-cracking) ⭐ 1,173 | 🐛 0 | 📅 2026-11-12 - A curated list of awesome tools, research, papers and other projects related to password cracking and password security.
+* [awesome-password-cracking](https://github.com/n0kovo/awesome-password-cracking) ⭐ 1,175 | 🐛 0 | 📅 2026-11-12 - A curated list of awesome tools, research, papers and other projects related to password cracking and password security.
 * [awesome-nollm](https://github.com/oagoulart/awesome-nollm) ⭐ 22 | 🐛 0 | 📅 2026-11-04 - Awesome list of software not using LLMs or similar features.
 
 ### Node.js Topic Lists
 
-* [awesome-polars](https://github.com/ddotta/awesome-polars) ⭐ 1,135 | 🐛 0 | 📅 2026-12-01 - A curated list of Polars talks, tools, examples & articles. Contributions welcome !
+* [awesome-polars](https://github.com/ddotta/awesome-polars) ⭐ 1,135 | 🐛 0 | 📅 2026-12-02 - A curated list of Polars talks, tools, examples & articles. Contributions welcome !
 * [awesome-express](https://github.com/rajikaimal/awesome-express) ⭐ 862 | 🐛 14 | 📅 2026-08-22 - :octocat: A curated list of awesome express.js resources.
 * [awesome-nodejs-learning](https://github.com/kryz81/awesome-nodejs-learning) ⭐ 467 | 🐛 8 | 📅 2023-01-26 - A list limited to the best Node.js Learning Resources.
 * [awesome-ava](https://github.com/avajs/awesome-ava) ⭐ 358 | 🐛 1 | 📅 2022-09-12 - Awesome AVA resources.
@@ -5737,41 +5682,37 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Nostr Topic Lists
 
-* [awesome-nostr](https://github.com/aljazceru/awesome-nostr) ⭐ 2,981 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30 - Nostr.net - awesome-nostr is a collection of projects and resources built on nostr to help developers and users find new things.
+* [awesome-nostr](https://github.com/aljazceru/awesome-nostr) ⭐ 2,981 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-02 - Nostr.net - awesome-nostr is a collection of projects and resources built on nostr to help developers and users find new things.
 * [awesome-nsite](https://github.com/nostrver-se/awesome-nsite) ⭐ 27 | 🐛 1 | 📅 2026-09-24 - A collection of tools and apps built using the nsite spec which extends the Blossom spec.
 
 ### Notion Topic Lists
 
-* [awesome-notion](https://github.com/spencerpauly/awesome-notion) ⭐ 850 | 🐛 49 | 📅 2026-03-15 - A curated list of awesome Notion related things.
+* [awesome-notion](https://github.com/spencerpauly/awesome-notion) ⭐ 850 | 🐛 51 | 📅 2026-03-15 - A curated list of awesome Notion related things.
 * [awesome-productivity-tools](https://github.com/ProductivityDirectory/awesome-productivity-tools) ⭐ 173 | 🐛 128 | 📅 2024-08-13 - My Awesome list of productivity tools and products.
 
 ### npm Topic Lists
 
 * [awesome-npm-scripts](https://github.com/RyanZim/awesome-npm-scripts) ⭐ 743 | 🐛 1 | 📅 2026-07-23 - Everything awesome related to npm scripts and using npm as a build tool.
 * [awesome-luau](https://github.com/seaofvoices/awesome-luau) ⭐ 21 | 🐛 0 | 📅 2025-12-16 - A handpicked list of quality Luau packages, hosted on npm.
-* [awesome-npm](https://github.com/brandonhimpfen/awesome-npm) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome npm resources, tips, and best practices.
+* [awesome-npm](https://github.com/awelist/awesome-npm) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome npm resources, tips, and best practices.
 * [awesome-custom-hooks](https://github.com/iaseth/awesome-custom-hooks) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2023-04-19 - A collection of awesome custom React Hooks that I frequently use.
 
 ### NumPy Topic Lists
 
 * [awesome-numpy](https://github.com/KennethanCeyer/awesome-numpy) ⭐ 17 | 🐛 0 | 📅 2023-02-07 - Awesome list of NumPy.
 
-### Nuxt.js Topic Lists
-
-* [awesome](https://github.com/nuxt/awesome) ⭐ 5,555 | 🐛 38 | 📅 2026-10-10 - A curated list of awesome things related to Nuxt.js.
-
 ### Nvidia Topic Lists
 
 * [awesome-vulkan](https://github.com/vinjn/awesome-vulkan) ⭐ 3,732 | 🐛 13 | 📅 2026-05-11 - Awesome Vulkan ecosystem.
-* [awesome-nvidia-physical-simulation](https://github.com/tsubasakong/awesome-nvidia-physical-simulation) ⭐ 10 | 🐛 0 | 📅 2026-04-12 - A curated list of resources for NVIDIA's physical-simulation stack — OpenUSD, Omniverse, Warp, PhysX, Newton, Isaac Sim, DSX, and more. Organized by architectural layer.
+* [awesome-nvidia-physical-simulation](https://github.com/tsubasakong/awesome-nvidia-physical-simulation) ⭐ 10 | 🐛 1 | 📅 2026-04-12 - A curated list of resources for NVIDIA's physical-simulation stack — OpenUSD, Omniverse, Warp, PhysX, Newton, Isaac Sim, DSX, and more. Organized by architectural layer.
 
 ### Obsidian Topic Lists
 
-* [awesome-obsidian-zh](https://github.com/PKM-er/awesome-obsidian-zh) ⭐ 798 | 🐛 0 | 📅 2026-12-01 - Obsidian 优秀中文插件、主题与资源.
+* [awesome-obsidian-zh](https://github.com/PKM-er/awesome-obsidian-zh) ⭐ 798 | 🐛 0 | 📅 2026-12-02 - Obsidian 优秀中文插件、主题与资源.
 
 ### OCaml Topic Lists
 
-* [awesome-ocaml](https://github.com/ocaml-community/awesome-ocaml) ⭐ 3,140 | 🐛 5 | 📅 2026-10-23 - A curated collection of awesome OCaml tools, frameworks, libraries and articles.
+* [awesome-ocaml](https://github.com/ocaml-community/awesome-ocaml) ⭐ 3,141 | 🐛 5 | 📅 2026-10-23 - A curated collection of awesome OCaml tools, frameworks, libraries and articles.
 
 ### oculus Topic Lists
 
@@ -5787,11 +5728,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Open Data Topic Lists
 
-* [awesome-sentinel](https://github.com/kr-stn/awesome-sentinel) ⭐ 586 | 🐛 5 | 📅 2025-02-20 - Curated list of awesome tools, tutorials and APIs for Copernicus Sentinel satellite data.
-* [awesome-portugal-data](https://github.com/rgllm/awesome-portugal-data) ⭐ 521 | 🐛 1 | 📅 2026-11-18 - 🇵🇹 Lista de repositórios de dados abertos em Portugal.
+* [awesome-sentinel](https://github.com/kr-stn/awesome-sentinel) ⭐ 587 | 🐛 5 | 📅 2025-02-20 - Curated list of awesome tools, tutorials and APIs for Copernicus Sentinel satellite data.
+* [awesome-portugal-data](https://github.com/rgllm/awesome-portugal-data) ⭐ 522 | 🐛 1 | 📅 2026-11-18 - 🇵🇹 Lista de repositórios de dados abertos em Portugal.
 * [awesome-spain](https://github.com/geiserx/awesome-spain) ⭐ 373 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - Una selección de software open source que da soporte específico a España.
-* [awesome-ogd-switzerland](https://github.com/rnckp/awesome-ogd-switzerland) ⭐ 189 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - A manually curated list of Open Government Data portals, websites, APIs, tools and other related resources in Switzerland. Relevant links to international websites are listed as well.
-* [awesome-japan-opendata](https://github.com/japan-opendata/awesome-japan-opendata) ⭐ 176 | 🐛 10 | 📅 2026-08-13 - Awesome Japan Open Data - 日本のオープンデータ情報一覧・まとめ.
+* [awesome-ogd-switzerland](https://github.com/rnckp/awesome-ogd-switzerland) ⭐ 190 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - A manually curated list of Open Government Data portals, websites, APIs, tools and other related resources in Switzerland. Relevant links to international websites are listed as well.
+* [awesome-japan-opendata](https://github.com/japan-opendata/awesome-japan-opendata) ⭐ 176 | 🐛 10 | 📅 2026-12-02 - Awesome Japan Open Data - 日本のオープンデータ情報一覧・まとめ.
 * [awesome-europe](https://github.com/geiserx/awesome-europe) ⭐ 158 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A curated list of open source software for Europe — institutions, regulations, standards, and cross-border infrastructure.
 * [open-science-resources](https://github.com/asoplata/open-science-resources) ⭐ 139 | 🐛 5 | 📅 2022-08-12 - A publicly-editable collection of open science resources, including tools, datasets, meta-resources, etc.
 * [open-football](https://github.com/withqwerty/open-football) ⭐ 42 | 🐛 1 | 📅 2026-11-28 - A curated map of open football (soccer) data: free datasets and exports, plus the scrapers and tooling to use them.
@@ -5815,38 +5756,38 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Open Policy Agent Topic Lists
 
-* [awesome-opa](https://github.com/open-policy-agent/awesome-opa) ⭐ 905 | 🐛 12 | 📅 2026-11-04 - A curated list of OPA related tools, frameworks and articles.
+* [awesome-opa](https://github.com/open-policy-agent/awesome-opa) ⭐ 905 | 🐛 13 | 📅 2026-11-04 - A curated list of OPA related tools, frameworks and articles.
 
 ### Open Source Topic Lists
 
-* [open-source-games](https://github.com/bobeff/open-source-games) ⭐ 18,831 | 🐛 60 | 🌐 Python | 📅 2026-02-25 - A list of open source games.
-* [deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas) ⭐ 10,229 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - List of "only yours" cloud services for everyday needs :black\_flag:.
-* [public-apis](https://github.com/marcelscruz/public-apis) ⭐ 9,800 | 🐛 57 | 🌐 JavaScript | 📅 2026-12-01 - A collaborative list of public APIs for developers.
-* [open-source-alternatives](https://github.com/piotrkulpinski/open-source-alternatives) ⭐ 6,950 | 🐛 2 | 📅 2026-12-01 - Curated list of open source alternatives to proprietary software.
-* [awesome-open-source-saas-alternatives](https://github.com/anil-matcha/awesome-open-source-saas-alternatives) ⭐ 3,511 | 🐛 85 | 🌐 JavaScript | 📅 2026-11-30 - Open source alternatives to paid SaaS apps: Notion, Slack, Auth0, Vercel and more. Curated list with licenses and GitHub stars.
+* [open-source-games](https://github.com/bobeff/open-source-games) ⭐ 18,858 | 🐛 60 | 🌐 Python | 📅 2026-02-25 - A list of open source games.
+* [deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas) ⭐ 10,231 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - List of "only yours" cloud services for everyday needs :black\_flag:.
+* [public-apis](https://github.com/marcelscruz/public-apis) ⭐ 9,802 | 🐛 62 | 🌐 JavaScript | 📅 2026-12-02 - A collaborative list of public APIs for developers.
+* [open-source-alternatives](https://github.com/piotrkulpinski/open-source-alternatives) ⭐ 6,950 | 🐛 2 | 📅 2026-12-02 - Curated list of open source alternatives to proprietary software.
+* [awesome-open-source-saas-alternatives](https://github.com/anil-matcha/awesome-open-source-saas-alternatives) ⭐ 3,516 | 🐛 93 | 🌐 JavaScript | 📅 2026-12-02 - Open source alternatives to paid SaaS apps: Notion, Slack, Auth0, Vercel and more. Curated list with licenses and GitHub stars.
 * [awesome\_OpenSetRecognition\_list](https://github.com/gary23ai/awesome_OpenSetRecognition_list) ⭐ 1,210 | 🐛 2 | 📅 2024-03-01 - A curated list of papers & resources linked to open set recognition, out-of-distribution, open set domain adaptation and open world recognition.
-* [diy-synths](https://github.com/Atarity/diy-synths) ⭐ 602 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-11 - List of open-source synths 🎹.
+* [diy-synths](https://github.com/Atarity/diy-synths) ⭐ 603 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-11 - List of open-source synths 🎹.
 * [awesome-jev](https://github.com/cobanov/awesome-jev) ⭐ 601 | 🐛 1 | 📅 2026-11-14 - A curated, source-backed list of projects built with Jev, TypeSafe AI's System One model for typed decisions.
-* [awesome-open-source-alternatives](https://github.com/diegoleme/awesome-open-source-alternatives) ⭐ 518 | 🐛 48 | 📅 2026-11-03 - 😎 A curated list of awesome open-source alternative.
-* [awesome-opensource-israel](https://github.com/lirantal/awesome-opensource-israel) ⭐ 442 | 🐛 15 | 📅 2026-10-18 - A curated list of Israeli-made projects, events, and individuals.
-* [awesome-solana-oss](https://github.com/StockpileLabs/awesome-solana-oss) ⭐ 436 | 🐛 49 | 📅 2026-08-24 - Compilation of awesome open-source Solana repositories on GitHub!
+* [awesome-open-source-alternatives](https://github.com/diegoleme/awesome-open-source-alternatives) ⭐ 518 | 🐛 50 | 📅 2026-11-03 - 😎 A curated list of awesome open-source alternative.
+* [awesome-opensource-israel](https://github.com/lirantal/awesome-opensource-israel) ⭐ 443 | 🐛 15 | 📅 2026-10-18 - A curated list of Israeli-made projects, events, and individuals.
+* [awesome-solana-oss](https://github.com/StockpileLabs/awesome-solana-oss) ⭐ 436 | 🐛 51 | 📅 2026-08-24 - Compilation of awesome open-source Solana repositories on GitHub!
 * [awesome-open-source-power-electronics](https://github.com/upb-lea/awesome-open-source-power-electronics) ⭐ 396 | 🐛 1 | 📅 2026-11-24 - Lists open source power electronic tools.
 * [awesome-jev](https://github.com/fatwang2/awesome-jev) ⭐ 234 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-26 - A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.
 * [cuban-opensource](https://github.com/cuban-opensourcers/cuban-opensource) ⭐ 202 | 🐛 10 | 📅 2024-02-10 - Awesome list of Cuban opensource projects. Just to know what is being openly developed in Cuba.
 * [awesome-acoustic](https://github.com/nitnelav/awesome-acoustic) ⭐ 169 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-01 - A list of awesome open-source acoustic packages and resources.
-* [awesome-builder-programs](https://github.com/doanbactam/awesome-builder-programs) ⭐ 166 | 🐛 2 | 📅 2026-11-25 - A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.
+* [awesome-builder-programs](https://github.com/doanbactam/awesome-builder-programs) ⭐ 167 | 🐛 3 | 📅 2026-11-25 - A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.
 * [progressive-enhancement-resources](https://github.com/voorhoede/progressive-enhancement-resources) ⭐ 151 | 🐛 2 | 📅 2023-02-17 - Resources on Progressive Enhancement. From concept and strategies to feature detection & testing methods. Complete with a list of (code) examples.
 * [awesome-open-source](https://github.com/oscafrica/awesome-open-source) ⭐ 134 | 🐛 2 | 📅 2024-09-27 - 📚 A curated list of awesome resources about open source: projects, articles, books, videos, tools, funding, etc.
-* [awesome-ngo](https://github.com/thiras/awesome-ngo) ⭐ 117 | 🐛 9 | 📅 2022-12-29 - A curated list of FOSS (Free and Open-source Software), freemium tools and guides for NGOs.
+* [awesome-ngo](https://github.com/thiras/awesome-ngo) ⭐ 117 | 🐛 13 | 📅 2022-12-29 - A curated list of FOSS (Free and Open-source Software), freemium tools and guides for NGOs.
 * [awesome-opensource-contribs-kafka](https://github.com/streamthoughts/awesome-opensource-contribs-kafka) ⭐ 110 | 🐛 0 | 📅 2023-07-10 - A list of all awesome open-source contributions for the Apache Kafka project.
 * [made-in-indonesia](https://github.com/rujukan/made-in-indonesia) ⭐ 106 | 🐛 7 | 🌐 HTML | 📅 2023-05-12 - Curated list Open source software made by indonesian. 🇮🇩 Project Perangkat lunak sumber terbuka yang dibuat oleh orang indonesia.
-* [awesome-alt-clouds](https://github.com/datum-cloud/awesome-alt-clouds) ⭐ 95 | 🐛 30 | 🌐 MDX | 📅 2026-12-01 - A list of specialized clouds that span traditional infra, AI, data, connectivity, and more.
+* [awesome-alt-clouds](https://github.com/datum-cloud/awesome-alt-clouds) ⭐ 95 | 🐛 28 | 🌐 MDX | 📅 2026-12-02 - A list of specialized clouds that span traditional infra, AI, data, connectivity, and more.
 * [find-oss](https://github.com/SimoMay/find-oss) ⭐ 94 | 🐛 5 | 📅 2026-10-12 - A list of popular open source alternatives to proprietary SaaS.
 * [awesome-hk-open-source](https://github.com/hkgos/awesome-hk-open-source) ⭐ 85 | 🐛 2 | 📅 2018-06-25 - 收集香港開發者的Open Source.
 * [awesome-fr](https://github.com/websealevel/awesome-fr) ⭐ 57 | 🐛 12 | 📅 2026-10-25 - Une liste organisée de ressources gratuites pour la programmation, le web et le design. Régulièrement mise à jour.
 * [awesome-github-profile](https://github.com/imaaquibali/awesome-github-profile) ⭐ 36 | 🐛 7 | 📅 2022-11-17 - A collection of awesome readme templates to display on your profile.
 * [awesome-oss-maintainers-tools-list](https://github.com/WOSPM/awesome-oss-maintainers-tools-list) ⭐ 33 | 🐛 0 | 📅 2020-04-09 - The list of tools and resources that can be found useful by open source project maintainers.
-* [awesome-oss-perks](https://github.com/aniket-508/awesome-oss-perks) ⭐ 29 | 🐛 5 | 🌐 TypeScript | 📅 2026-09-20 - Curated list of perks for open source software.
+* [awesome-oss-perks](https://github.com/aniket-508/awesome-oss-perks) ⭐ 29 | 🐛 6 | 🌐 TypeScript | 📅 2026-09-20 - Curated list of perks for open source software.
 * [awesome-inclusion-open-science](https://github.com/willingc/awesome-inclusion-open-science) ⭐ 28 | 🐛 2 | 📅 2025-02-16 - Curated resources for inclusive collaboration in open science.
 * [awesome-dotmy-opendata-resources](https://github.com/Sinar/awesome-dotmy-opendata-resources) ⭐ 23 | 🐛 0 | 📅 2026-05-29 - A curated list of Malaysia Centric Open Data, Guides, Resources & Misc.
 * [awesome-pcb-workflow](https://github.com/piyushbag/awesome-pcb-workflow) ⭐ 20 | 🐛 2 | 🌐 Python | 📅 2026-07-03 - Open-source tools for the complete PCB design workflow: AI-assisted EDA, schematic capture, SPICE simulation, signal integrity, layout automation, DFM & fabrication CI/CD, hardware testing agents. OrCAD & KiCad compatible.
@@ -5857,7 +5798,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-open-source-mac-apps](https://github.com/onmyway133/awesome-open-source-mac-apps) ⭐ 10 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-30 - Awesome Open source Mac apps.
 * [awesome-open-source-alternatives](https://github.com/onmyway133/awesome-open-source-alternatives) ⭐ 9 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-30 - A curated list of open source alternatives to popular SaaS.
 * [awesome-shopify-resources](https://github.com/HerDigitalYard/awesome-shopify-resources) ⭐ 9 | 🐛 6 | 📅 2026-05-07 - 📌 Explore an expertly curated selection of top-notch Shopify resources, libraries, and open-source projects.
-* [awesome-weekend-repos](https://github.com/berkayturanci/awesome-weekend-repos) ⭐ 8 | 🐛 2 | 🌐 HTML | 📅 2026-12-01 - One useful open-source repo a weekend — curated by @weekendrepos (YouTube/Instagram).
+* [awesome-weekend-repos](https://github.com/berkayturanci/awesome-weekend-repos) ⭐ 8 | 🐛 2 | 🌐 HTML | 📅 2026-12-02 - One useful open-source repo a weekend — curated by @weekendrepos (YouTube/Instagram).
 * [awesome-free-tools](https://github.com/leoraclet/awesome-free-tools) ⭐ 3 | 🐛 2 | 📅 2026-02-01 - 💸 A curated list of awesome free tools for everyday tasks — focus on open-source and privacy.
 * [awesome](https://github.com/rvdmei/awesome) ⭐ 2 | 🐛 0 | 📅 2021-07-01 - Every day people create and share awesome things, this list is just a sample of awesome work I have encountered.
 * [awesome\_worktools](https://github.com/schwabochino/awesome_worktools) ⭐ 2 | 🐛 2 | 📅 2025-09-04 - IT-Tools, Project managing.
@@ -5871,7 +5812,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### OpenAI Topic Lists
 
-* [awesome-gpt-image-2](https://github.com/youmind-openlab/awesome-gpt-image-2) ⭐ 10,353 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - 🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.
+* [awesome-gpt-image-2](https://github.com/youmind-openlab/awesome-gpt-image-2) ⭐ 10,359 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - 🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.
 * [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images) ⭐ 8,182 | 🐛 10 | 🌐 JavaScript | 📅 2025-05-26 - Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabilities.
 * [Awesome-Open-AI-Sora](https://github.com/Curated-Awesome-Lists/Awesome-Open-AI-Sora) ⭐ 260 | 🐛 5 | 📅 2026-09-03 - Sora AI Awesome List – Your go-to resource hub for all things Sora AI, OpenAI's groundbreaking model for crafting realistic scenes from text. Explore a curated collection of articles, videos, podcasts, and news about Sora's capabilities, advancements, and more.
 * [awesome-gpt4-zh-CN](https://github.com/yunwei37/awesome-gpt4-zh-CN) ⭐ 33 | 🐛 0 | 📅 2023-04-14 - 关于 GPT-4 语言模型的提示（prompt）、工具和资源的中文精选列表（自动持续更新）.
@@ -5891,10 +5832,10 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### OpenClaw Topic Lists
 
-* [awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) ⭐ 5,238 | 🐛 226 | 📅 2026-10-25 - Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resources, Features\&Toolkit.
+* [awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) ⭐ 5,239 | 🐛 227 | 📅 2026-10-25 - Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resources, Features\&Toolkit.
 * [awesome-openclaw](https://github.com/alvinreal/awesome-openclaw) ⭐ 752 | 🐛 27 | 📅 2026-10-15 - A curated list of the best OpenClaw resources: official projects, skills, plugins, dashboards, deployment tooling, memory systems, and guides.
 * [awesome-claws](https://github.com/machinae/awesome-claws) ⭐ 513 | 🐛 21 | 📅 2026-03-17 - A curated list of awesome AI agents inspired by OpenClaw.
-* [awesome-openclaw](https://github.com/vincentkoc/awesome-openclaw) ⭐ 149 | 🐛 76 | 📅 2026-04-20 - Curated awesome list for OpenClaw (formerly Moltbot/Clawdbot): skills, plugins, memory systems, MCP tools, deployment stacks, ecosystem platforms, and developer tooling.
+* [awesome-openclaw](https://github.com/vincentkoc/awesome-openclaw) ⭐ 149 | 🐛 75 | 📅 2026-04-20 - Curated awesome list for OpenClaw (formerly Moltbot/Clawdbot): skills, plugins, memory systems, MCP tools, deployment stacks, ecosystem platforms, and developer tooling.
 * [awesome-openclaw-plugins](https://github.com/composio-community/awesome-openclaw-plugins) ⭐ 49 | 🐛 13 | 🌐 TypeScript | 📅 2026-04-10 - A curated collection of OpenClaw plugins — covering everything from git stats, cost tracking, and secret detection to Docker, API testing, and time tracking. The awesome list for the OpenClaw ecosystem.
 * [awesome-openclaw-learning-skills](https://github.com/botlearn-ai/awesome-openclaw-learning-skills) ⭐ 34 | 🐛 2 | 🌐 MDX | 📅 2026-03-13 - Bots learn, human earns, curated open claw playbook list and skill list for life long learners at.
 * [awesome-openclaw](https://github.com/Anil-matcha/awesome-openclaw) ⭐ 8 | 🐛 4 | 📅 2026-10-04 - A curated list of OpenClaw resources, tools, skills, tutorials & articles. OpenClaw (formerly Moltbot / Clawdbot) — open-source self-hosted AI agent for WhatsApp, Telegram, Discord & 50+ integrations.
@@ -5912,7 +5853,7 @@ Last generated: 2026-12-01, 9458 lists.
 ### OpenGL Topic Lists
 
 * [awesome-opengl](https://github.com/eug/awesome-opengl) ⭐ 2,461 | 🐛 3 | 📅 2026-01-09 - A curated list of awesome OpenGL libraries, debuggers and resources.
-* [awesome-glsl](https://github.com/vanrez-nez/awesome-glsl) ⭐ 1,379 | 🐛 3 | 📅 2023-08-21 - :sparkler: Compilation of the best resources to learn programming OpenGL Shaders.
+* [awesome-glsl](https://github.com/vanrez-nez/awesome-glsl) ⭐ 1,380 | 🐛 3 | 📅 2023-08-21 - :sparkler: Compilation of the best resources to learn programming OpenGL Shaders.
 
 ### OpenStreetMap Topic Lists
 
@@ -5922,7 +5863,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### OpenTelemetry Topic Lists
 
-* [awesome-opentelemetry](https://github.com/magsther/awesome-opentelemetry) ⭐ 996 | 🐛 31 | 📅 2026-11-07 - A curated list of OpenTelemetry resources.
+* [awesome-opentelemetry](https://github.com/magsther/awesome-opentelemetry) ⭐ 996 | 🐛 34 | 📅 2026-11-07 - A curated list of OpenTelemetry resources.
 
 ### OpenUI5 Topic Lists
 
@@ -5939,17 +5880,17 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### OSINT Topic Lists
 
-* [awesome-osint](https://github.com/jivoi/awesome-osint) ⭐ 31,502 | 🐛 3 | 📅 2026-11-29 - :scream: A curated list of amazingly awesome OSINT.
-* [Awesome-Telegram-OSINT](https://github.com/ItIsMeCall911/Awesome-Telegram-OSINT) ⭐ 2,965 | 🐛 24 | 📅 2024-08-03 - 📚 A Curated List of Awesome Telegram OSINT Tools, Sites & Resources.
-* [Awesome-Asset-Discovery](https://github.com/redhuntlabs/Awesome-Asset-Discovery) ⭐ 2,914 | 🐛 23 | 📅 2025-01-22 - List of Awesome Asset Discovery Resources.
-* [non-typical-OSINT-guide](https://github.com/OffcierCia/non-typical-OSINT-guide) ⭐ 1,638 | 🐛 7 | 📅 2026-07-15 - The most unusual OSINT guide you've ever seen. The repository is intended for bored professionals only. PRs are welcome!
+* [awesome-osint](https://github.com/jivoi/awesome-osint) ⭐ 31,554 | 🐛 5 | 📅 2026-11-29 - :scream: A curated list of amazingly awesome OSINT.
+* [Awesome-Telegram-OSINT](https://github.com/ItIsMeCall911/Awesome-Telegram-OSINT) ⭐ 2,966 | 🐛 24 | 📅 2024-08-03 - 📚 A Curated List of Awesome Telegram OSINT Tools, Sites & Resources.
+* [Awesome-Asset-Discovery](https://github.com/redhuntlabs/Awesome-Asset-Discovery) ⭐ 2,915 | 🐛 23 | 📅 2025-01-22 - List of Awesome Asset Discovery Resources.
+* [non-typical-OSINT-guide](https://github.com/OffcierCia/non-typical-OSINT-guide) ⭐ 1,638 | 🐛 8 | 📅 2026-07-15 - The most unusual OSINT guide you've ever seen. The repository is intended for bored professionals only. PRs are welcome!
 * [awesome-search-engines-for-cybersecurity-researchers](https://github.com/onhexgroup/awesome-search-engines-for-cybersecurity-researchers) ⭐ 372 | 🐛 5 | 📅 2026-11-09 - Awesome list of Search Engines for Cybersecurity Researchers.
 * [Osint-Resources](https://github.com/OldBonhart/Osint-Resources) ⭐ 173 | 🐛 0 | 📅 2019-07-06 - Data collected from publicly available sources to be used in an intelligence context.
-* [open-source-aviation](https://github.com/lucianosrp/open-source-aviation) ⭐ 147 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - A list of open-source aviation projects and data.
+* [open-source-aviation](https://github.com/lucianosrp/open-source-aviation) ⭐ 147 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - A list of open-source aviation projects and data.
 * [osint-notes](https://github.com/teal33t/osint-notes) ⭐ 78 | 🐛 1 | 📅 2026-11-22 - Another Comprehensive Collection of OSINT Tools and Notes.
-* [awesome-osint](https://github.com/edwardtay/awesome-osint) ⭐ 33 | 🐛 3 | 📅 2026-11-30 - A curated list of 360+ OSINT tools: people search, domains, social media, geolocation, breach data, forensics, and frameworks.
+* [awesome-osint](https://github.com/edwardtay/awesome-osint) ⭐ 34 | 🐛 3 | 📅 2026-11-30 - A curated list of 360+ OSINT tools: people search, domains, social media, geolocation, breach data, forensics, and frameworks.
 * [awesome-snail-osint](https://github.com/snailsploit/awesome-snail-osint) ⭐ 25 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-27 - An Awesome List of OSINT Resources.
-* [awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Awesome Cyber Security Heaven — one of the larger curated lists of free cybersecurity resources: pentest, OSINT, threat intel, DFIR, DevSecOps, AI/LLM security. Free, open-source & free-tier. License-verified.
+* [awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Awesome Cyber Security Heaven — one of the larger curated lists of free cybersecurity resources: pentest, OSINT, threat intel, DFIR, DevSecOps, AI/LLM security. Free, open-source & free-tier. License-verified.
 
 ### P2P Topic Lists
 
@@ -5966,11 +5907,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Passkeys Topic Lists
 
-* [awesome-iam](https://github.com/kdeldycke/awesome-iam) ⭐ 2,332 | 🐛 2 | 📅 2026-11-30 - 👤 Identity and Access Management knowledge for cloud platforms.
+* [awesome-iam](https://github.com/kdeldycke/awesome-iam) ⭐ 2,334 | 🐛 2 | 📅 2026-11-30 - 👤 Identity and Access Management knowledge for cloud platforms.
 
 ### Photogrammetry Topic Lists
 
-* [awesome-photogrammetry](https://github.com/awesome-photogrammetry/awesome-photogrammetry) ⭐ 835 | 🐛 12 | 📅 2026-05-18 - 😎 Awesome photogrammetry projects.
+* [awesome-photogrammetry](https://github.com/awesome-photogrammetry/awesome-photogrammetry) ⭐ 836 | 🐛 12 | 📅 2026-05-18 - 😎 Awesome photogrammetry projects.
 
 ### PHP Topic Lists
 
@@ -5990,7 +5931,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Pixel Art Topic Lists
 
-* [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ⭐ 1,299 | 🐛 13 | 📅 2026-10-01 - Curated list of everything awesome around pixel art.
+* [awesome-pixel-art](https://github.com/Siilwyn/awesome-pixel-art) ⭐ 1,299 | 🐛 15 | 📅 2026-10-01 - Curated list of everything awesome around pixel art.
 
 ### Plain Text Accounting Topic Lists
 
@@ -5999,7 +5940,7 @@ Last generated: 2026-12-01, 9458 lists.
 ### Platform Engineering Topic Lists
 
 * [awesome-platform-engineering](https://github.com/shospodarets/awesome-platform-engineering) ⭐ 540 | 🐛 0 | 🌐 Shell | 📅 2026-11-29 - Curated list of tools and resources for Platform Engineering.
-* [awesome-platform-engineering](https://github.com/toptechevangelist/awesome-platform-engineering) ⭐ 245 | 🐛 12 | 📅 2026-11-18 - An awesome list of Platform Engineering 平台工程列表.
+* [awesome-platform-engineering](https://github.com/toptechevangelist/awesome-platform-engineering) ⭐ 245 | 🐛 14 | 📅 2026-11-18 - An awesome list of Platform Engineering 平台工程列表.
 
 ### Panic Playdate Topic Lists
 
@@ -6007,7 +5948,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Playwright Topic Lists
 
-* [awesome-qa](https://github.com/malomarrec/awesome-qa) ⭐ 38 | 🐛 22 | 📅 2026-07-28 - A curated list of QA and end-to-end testing tools.
+* [awesome-qa](https://github.com/malomarrec/awesome-qa) ⭐ 39 | 🐛 22 | 📅 2026-07-28 - A curated list of QA and end-to-end testing tools.
 * [awesome-screenshot-tools](https://github.com/aitaskorchestra/awesome-screenshot-tools) ⭐ 1 | 🐛 5 | 📅 2026-02-18 - A curated list of screenshot APIs, tools, libraries, and resources for developers.
 
 ### Point cloud Topic Lists
@@ -6028,7 +5969,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Postman Topic Lists
 
-* [awesome-api-clients](https://github.com/stepci/awesome-api-clients) ⭐ 1,120 | 🐛 7 | 📅 2026-10-05 - List of awesome API clients. Postman and Insomnia alternatives.
+* [awesome-api-clients](https://github.com/stepci/awesome-api-clients) ⭐ 1,121 | 🐛 7 | 📅 2026-10-05 - List of awesome API clients. Postman and Insomnia alternatives.
 
 ### PowerShell Topic Lists
 
@@ -6038,12 +5979,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Privacy Topic Lists
 
-* [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 342,260 | 🐛 0 | 📅 2026-11-28 - A list of Free Software network services and web applications which can be hosted on your own servers.
-* [awesome-privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,398 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
-* [awesome-privacy](https://github.com/lissy93/awesome-privacy) ⭐ 10,147 | 🐛 2 | 🌐 Astro | 📅 2026-11-30 - 🦄 A curated list of privacy & security-focused software and services.
-* [alternative-frontends](https://github.com/digitalblossom/alternative-frontends) ⭐ 2,339 | 🐛 29 | 📅 2024-03-21 - 🔐🌐 Privacy-respecting web frontends for popular services.
+* [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 342,630 | 🐛 0 | 📅 2026-11-28 - A list of Free Software network services and web applications which can be hosted on your own servers.
+* [awesome-privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,403 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
+* [awesome-privacy](https://github.com/lissy93/awesome-privacy) ⭐ 10,153 | 🐛 3 | 🌐 Astro | 📅 2026-11-30 - 🦄 A curated list of privacy & security-focused software and services.
+* [alternative-frontends](https://github.com/digitalblossom/alternative-frontends) ⭐ 2,340 | 🐛 29 | 📅 2024-03-21 - 🔐🌐 Privacy-respecting web frontends for popular services.
 * [awesome-privacy-chinese](https://github.com/international-explore/awesome-privacy-chinese) ⭐ 491 | 🐛 3 | 🌐 HTML | 📅 2026-10-05 - \[WIP]国内隐私合规技术交流.
-* [awesome-privacy](https://github.com/paulaime/awesome-privacy) ⭐ 418 | 🐛 28 | 📅 2026-10-13 - A curated list of tools and services that respect your privacy.
+* [awesome-privacy](https://github.com/paulaime/awesome-privacy) ⭐ 418 | 🐛 29 | 📅 2026-10-13 - A curated list of tools and services that respect your privacy.
 * [awesome-aleo](https://github.com/howardwu/awesome-aleo) ⭐ 393 | 🐛 2 | 📅 2025-09-06 - 🏎️ A curated list of Aleo & Leo code and resources 🏎️.
 * [awesome-privacy](https://github.com/guyanqi/awesome-privacy) ⭐ 343 | 🐛 2 | 📅 2024-07-19 - Repository for collection of research papers on privacy.
 * [awesome-gdpr](https://github.com/oppoverbakke/awesome-gdpr) ⭐ 266 | 🐛 21 | 📅 2026-11-13 - Protection of natural persons with regard to the processing of personal data and on the free movement of such data.
@@ -6064,20 +6005,20 @@ Last generated: 2026-12-01, 9458 lists.
 ### Product Management Topic Lists
 
 * [awesome-engineering-team-management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,647 | 🐛 4 | 📅 2026-11-30 - 👔 How to transition from software development to engineering management.
-* [awesome-product-management](https://github.com/dend/awesome-product-management) ⭐ 2,490 | 🐛 111 | 🌐 CSS | 📅 2026-11-07 - 🚀 A curated list of awesome resources for product/program managers to learn and grow.
+* [awesome-product-management](https://github.com/dend/awesome-product-management) ⭐ 2,490 | 🐛 113 | 🌐 CSS | 📅 2026-11-07 - 🚀 A curated list of awesome resources for product/program managers to learn and grow.
 * [awesome-product-manager](https://github.com/yuhenobi/awesome-product-manager) ⭐ 341 | 🐛 2 | 📅 2026-11-25 - A curated list of awesome resources for product managers to learn and grow.
 * [awesome\_product\_design](https://github.com/tianma-if/awesome_product_design) ⭐ 114 | 🐛 1 | 📅 2026-07-07 - 🚀 现代产品经理与设计师的硬核武器库：系统化产品理论、前沿 AI 工作流、实战文档模板与工具箱，助你打造极致体验的产品。.
 * [awesome-product-management-zh](https://github.com/zuojiangtao/awesome-product-management-zh) ⭐ 17 | 🐛 0 | 📅 2023-12-20 - 🍁供产品/项目经理学习和成长的中文精选资源列表。.
 
 ### ProductHunt Topic Lists
 
-* [awesome-launch-platforms](https://github.com/DirectorySurf/awesome-launch-platforms) ⭐ 276 | 🐛 99 | 📅 2026-10-15 - Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.
-* [awesome-ai-directories](https://github.com/topaidirectories/awesome-ai-directories) ⭐ 61 | 🐛 30 | 📅 2025-07-06 - A comprehensive list of AI directories.
+* [awesome-launch-platforms](https://github.com/DirectorySurf/awesome-launch-platforms) ⭐ 276 | 🐛 101 | 📅 2026-10-15 - Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.
+* [awesome-ai-directories](https://github.com/topaidirectories/awesome-ai-directories) ⭐ 61 | 🐛 31 | 📅 2025-07-06 - A comprehensive list of AI directories.
 
 ### Programming Topic Lists
 
-* [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) ⭐ 566,762 | 🐛 653 | 🌐 Markdown | 📅 2026-11-19 - Master programming by recreating your favorite technologies from scratch.
-* [awesome-programming-books](https://github.com/zero-equals-false/awesome-programming-books) ⭐ 2,125 | 🐛 6 | 📅 2023-10-24 - 📚 A curated list of awesome programming books (Algorithms and data structures, Artificial intelligence, Software Architecture, Human–computer interaction, Operating Systems, Database Systems, IT Security, Concurrency, Interpreters and Compilers, High-Performance Computing, Distributed Systems, Game Development, Mathematical optimization).
+* [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) ⭐ 567,057 | 🐛 654 | 🌐 Markdown | 📅 2026-11-19 - Master programming by recreating your favorite technologies from scratch.
+* [awesome-programming-books](https://github.com/zero-equals-false/awesome-programming-books) ⭐ 2,126 | 🐛 6 | 📅 2023-10-24 - 📚 A curated list of awesome programming books (Algorithms and data structures, Artificial intelligence, Software Architecture, Human–computer interaction, Operating Systems, Database Systems, IT Security, Concurrency, Interpreters and Compilers, High-Performance Computing, Distributed Systems, Game Development, Mathematical optimization).
 * [programming-math-science](https://github.com/bobeff/programming-math-science) ⭐ 1,929 | 🐛 6 | 📅 2026-11-10 - This is a list of links to different freely available learning resources about computer programming, math, and science.
 * [awesome-devbook](https://github.com/738/awesome-devbook) ⭐ 1,006 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-16 - 📕 국내 개발 도서 리스트.
 * [awesome-russian-it](https://github.com/unchase/awesome-russian-it) ⭐ 819 | 🐛 7 | 🌐 HTML | 📅 2025-01-16 - :book: :headphones: :tv: :calendar: Список полезных русскоязычных ресурсов, связанных с ИТ -.
@@ -6088,9 +6029,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [Starred-Repo](https://github.com/yankeexe/Starred-Repo) ⭐ 51 | 🐛 0 | 📅 2020-04-08 - :zap: Collection of Starred Repos to find them easily.
 * [free-networking-resources](https://github.com/getvmio/free-networking-resources) ⭐ 41 | 🐛 0 | 📅 2025-05-01 - Networking Free Resources | This repo collects 32 of free resources for Networking. 🌐 Connect with the world of computer networks through our Networking Nexus repository! Discover a comprehensive library of free networking resources and courses. With our interactive online playground, master the .
 * [awesome-serbia](https://github.com/petarjs/awesome-serbia) ⭐ 21 | 🐛 0 | 📅 2019-03-14 - A curated list of things that show the awesome side of Serbia 😎 🇷🇸.
-* [python-practice-projects](https://github.com/labex-labs/python-practice-projects) ⭐ 18 | 🐛 0 | 📅 2026-07-01 - Python programming projects with guided practice by LabEx.
 * [rust-resources-hub](https://github.com/laruh/rust-resources-hub) ⭐ 14 | 🐛 0 | 📅 2025-04-11 - A curated collection of resources for learning and mastering Rust programming, including guides, books, exercises, and more.
-* [web-development-practice-projects](https://github.com/labex-labs/web-development-practice-projects) ⭐ 10 | 🐛 0 | 📅 2026-07-01 - Web Development programming projects with guided practice by LabEx.
 * [free-embedded-systems-resources](https://github.com/getvmio/free-embedded-systems-resources) ⭐ 9 | 🐛 0 | 📅 2025-05-01 - Embedded Systems Free Resources | This repo collects 14 of free resources for Embedded Systems. 🔌 Bring hardware to life with our Embedded Systems Lab repository! Explore a curated collection of free resources and courses on embedded programming and system design. With an interactive online Playg.
 * [free-python-resources](https://github.com/getvmio/free-python-resources) ⭐ 9 | 🐛 0 | 📅 2025-05-01 - Python Free Resources | This repo collects 177 of free resources for Python. 🐍 Slither into the world of Python with our Python Playground repository! Discover the best free Python courses and resources to master this versatile language. Whether you're a beginner or looking to level up your skill.
 * [awesome-engineering](https://github.com/briancorbinxyz/awesome-engineering) ⭐ 8 | 🐛 0 | 📅 2026-11-15 - Personally curated and opinionated collection of awesome engineering, coding & setup links & useful some snippets for the productive 10X engineer.
@@ -6140,7 +6079,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-AutoIt](https://github.com/J2TeaM/awesome-AutoIt) ⭐ 928 | 🐛 0 | 📅 2022-08-21 - :star: A curated list of awesome UDFs, example scripts, tools and useful resources for AutoIt.
 * [awesome-basic](https://github.com/JohnBlood/awesome-basic) ⭐ 210 | 🐛 9 | 📅 2026-06-08 - A curated list of awesome BASIC dialects, IDEs, and tutorials.
 * [awesome-aha](https://github.com/jondot/awesome-aha) ⭐ 83 | 🐛 0 | 📅 2018-01-04 - Awesome list for "Aha!" moments related to programming and computer science. Accelerate your learning.
-* [awesome-cangjie](https://github.com/gtn1024/awesome-cangjie) ⭐ 32 | 🐛 0 | 🌐 Vue | 📅 2026-11-02 - A curated list of awesome Cangjie frameworks, libraries, software and resources.
+* [awesome-cangjie](https://github.com/gtn1024/awesome-cangjie) ⭐ 33 | 🐛 0 | 🌐 Vue | 📅 2026-11-02 - A curated list of awesome Cangjie frameworks, libraries, software and resources.
 * [awesome-taglines](https://github.com/miketheman/awesome-taglines) ⭐ 29 | 🐛 0 | 📅 2025-02-14 - Awesome list of software taglines.
 * [my-awesome-list](https://github.com/rahilwazir/my-awesome-list) ⭐ 21 | 🐛 1 | 📅 2022-02-13 - Collection of awesome scripts, softwares, articles, projects, answers and many other stuff that I like and some has ease my job (probably yours too).
 * [awesome-languages](https://github.com/lordubuntu/awesome-languages) ⭐ 1 | 🐛 0 | 📅 2024-07-11 - A collection of new, interesting, and awesome programming languages!
@@ -6151,21 +6090,21 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Project management Topic Lists
 
-* [awesome-engineering-management](https://github.com/engineering-management/awesome-engineering-management) ⭐ 2,799 | 🐛 9 | 📅 2026-11-22 - Pointers and tools for learning and day-to-day practice of engineering management & leadership.
-* [awesome-project-management](https://github.com/shahedbd/awesome-project-management) ⭐ 823 | 🐛 37 | 📅 2026-07-28 - Awesome lists about Project Management interesting and useful topics.
+* [awesome-engineering-management](https://github.com/engineering-management/awesome-engineering-management) ⭐ 2,799 | 🐛 10 | 📅 2026-11-22 - Pointers and tools for learning and day-to-day practice of engineering management & leadership.
+* [awesome-project-management](https://github.com/shahedbd/awesome-project-management) ⭐ 824 | 🐛 38 | 📅 2026-07-28 - Awesome lists about Project Management interesting and useful topics.
 * [awesome-tpm](https://github.com/kuchin/awesome-tpm) ⭐ 322 | 🐛 0 | 📅 2022-03-23 - A curated and opinionated list of resources for Technical Program Managers.
 * [awesome-working-management-toolkit](https://github.com/ekaone/awesome-working-management-toolkit) ⭐ 1 | 🐛 0 | 📅 2023-03-10 - 🏫 📆 Collections for working management toolkit to increase your productivity.
 
 ### Prompt Engineering Topic Lists
 
-* [awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) ⭐ 13,916 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 - 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.
-* [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) ⭐ 6,464 | 🐛 153 | 🌐 TypeScript | 📅 2026-11-30 - This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc.
+* [awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) ⭐ 13,925 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 - 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.
+* [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) ⭐ 6,465 | 🐛 154 | 🌐 TypeScript | 📅 2026-12-02 - This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc.
 * [Awesome-Prompting-on-Vision-Language-Model](https://github.com/JindongGu/Awesome-Prompting-on-Vision-Language-Model) ⭐ 512 | 🐛 0 | 📅 2025-03-18 - This repo lists relevant papers summarized in our survey paper: A Systematic Survey of Prompt Engineering on Vision-Language Foundation Models.
 * [awesome-parametric-knowledge-in-llms](https://github.com/trae1oung/awesome-parametric-knowledge-in-llms) ⭐ 44 | 🐛 1 | 📅 2025-05-09 - Must-read papers and blogs about parametric knowledge mechanism in LLMs.
 * [awesome-nanobanana-pro-prompts](https://github.com/ionic-errrrs-code/awesome-nanobanana-pro-prompts) ⭐ 27 | 🐛 0 | 🌐 JavaScript | 📅 2026-01-24 - 🚀 An awesome list of 12,000+ curated Nano Banana Pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano Banana Pro (Nano Banana 2) AI image model.
 * [awesome-prompt-engineering](https://github.com/prompt-engineering/awesome-prompt-engineering) ⭐ 27 | 🐛 0 | 📅 2023-03-30 - Awesome for your to collections.
 * [awesome-gpt-image-1.5](https://github.com/YouMind-OpenLab/awesome-gpt-image-1.5) ⭐ 26 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28 - 🎨 100+ selected GPT Image 1.5 prompts with images, multilingual support, and instant gallery preview. Open-source prompt engineering library.
-* [awesome-gemini-omni-prompts](https://github.com/atlascloudai/awesome-gemini-omni-prompts) ⭐ 20 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - Gemini Omni API Prompts collection updated in real time every day, designed to help creators find inspiration faster. Free & Open Source.
+* [awesome-gemini-omni-prompts](https://github.com/atlascloudai/awesome-gemini-omni-prompts) ⭐ 20 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - Gemini Omni API Prompts collection updated in real time every day, designed to help creators find inspiration faster. Free & Open Source.
 * [awesome-prompt-engineering](https://github.com/tysoncung/awesome-prompt-engineering) ⭐ 2 | 🐛 2 | 📅 2025-10-27 - 🚀 A curated list of awesome prompt engineering resources, tools, and techniques for LLMs.
 
 ### Pug Topic Lists
@@ -6186,7 +6125,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### PWA Topic Lists
 
-* [awesome-pwa](https://github.com/hemanth/awesome-pwa) ⭐ 4,958 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-26 - A curated list of Progressive Web Apps, resources, tools and articles.
+* [awesome-pwa](https://github.com/hemanth/awesome-pwa) ⭐ 4,959 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-26 - A curated list of Progressive Web Apps, resources, tools and articles.
 * [pwa-awesome-ru](https://github.com/FluorescentHallucinogen/pwa-awesome-ru) ⭐ 108 | 🐛 3 | 📅 2025-10-16 - A curated list of awesome PWA resources (primarily in Russian).
 
 ### PyCharm Topic Lists
@@ -6197,14 +6136,14 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [pycrumbs](https://github.com/kirang89/pycrumbs) ⭐ 3,242 | 🐛 9 | 📅 2023-07-04 - Bits and bytes of Python from the Internet.
 * [awesome-dash](https://github.com/ucg8j/awesome-dash) ⭐ 2,274 | 🐛 1 | 🌐 Python | 📅 2024-12-30 - A curated list of awesome Dash (plotly) resources.
-* [awesome-python-scientific-audio](https://github.com/faroit/awesome-python-scientific-audio) ⭐ 1,724 | 🐛 42 | 📅 2026-09-11 - Curated list of python software and packages related to scientific research in audio.
-* [awesome-pyproject](https://github.com/carlosperate/awesome-pyproject) ⭐ 1,015 | 🐛 6 | 📅 2026-08-13 - An Awesome List of projects using the pyproject.toml Python configuration file.
-* [awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) ⭐ 968 | 🐛 5 | 🌐 R | 📅 2026-10-13 - A list of awesome resources for Computational Social Science.
-* [awesome-python-security](https://github.com/guardrailsio/awesome-python-security) ⭐ 967 | 🐛 27 | 📅 2023-08-24 - Awesome Python Security resources 🕶🐍🔐.
+* [awesome-python-scientific-audio](https://github.com/faroit/awesome-python-scientific-audio) ⭐ 1,726 | 🐛 42 | 📅 2026-09-11 - Curated list of python software and packages related to scientific research in audio.
+* [awesome-pyproject](https://github.com/carlosperate/awesome-pyproject) ⭐ 1,016 | 🐛 6 | 📅 2026-08-13 - An Awesome List of projects using the pyproject.toml Python configuration file.
+* [awesome-computational-social-science](https://github.com/gesiscss/awesome-computational-social-science) ⭐ 969 | 🐛 5 | 🌐 R | 📅 2026-10-13 - A list of awesome resources for Computational Social Science.
+* [awesome-python-security](https://github.com/guardrailsio/awesome-python-security) ⭐ 967 | 🐛 28 | 📅 2023-08-24 - Awesome Python Security resources 🕶🐍🔐.
 * [awesome-robotframework](https://github.com/MarketSquare/awesome-robotframework) ⭐ 514 | 🐛 0 | 🌐 Python | 📅 2026-11-24 - A curated list of awesome Robot Framework resources and libraries.
 * [awesome-python](https://github.com/dylanhogg/awesome-python) ⭐ 470 | 🐛 14 | 📅 2026-11-04 - 🐍 Hand-picked awesome Python libraries and frameworks, organised by category.
 * [awesome-odoo](https://github.com/desdelinux/awesome-odoo) ⭐ 436 | 🐛 12 | 📅 2025-10-22 - A curated list of awesome Odoo resources.
-* [awesome-flet](https://github.com/flet-dev/awesome-flet) ⭐ 321 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - ⭐ An awesome list that curates the best Flet extensions, libraries, tools, tutorials, articles and more.
+* [awesome-flet](https://github.com/flet-dev/awesome-flet) ⭐ 321 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - ⭐ An awesome list that curates the best Flet extensions, libraries, tools, tutorials, articles and more.
 * [awesome-locust](https://github.com/aliesbelik/awesome-locust) ⭐ 111 | 🐛 1 | 📅 2026-12-01 - A collection of resources covering different aspects of Locust load testing tool usage.
 * [python\_more\_awesome](https://github.com/wilfreddesert/python_more_awesome) ⭐ 103 | 🐛 2 | 📅 2019-03-24 - The essential Python list.
 * [awesome-fasthtml](https://github.com/amosgyamfi/awesome-fasthtml) ⭐ 86 | 🐛 3 | 🌐 Python | 📅 2024-09-08 - Awesome and Best FastHTML Resources For Python Developers.
@@ -6228,10 +6167,10 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Quantum Computing Topic Lists
 
-* [awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) ⭐ 3,315 | 🐛 35 | 📅 2024-07-24 - A curated list of awesome quantum computing learning and developing resources.
-* [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) ⭐ 2,440 | 🐛 25 | 📅 2026-09-24 - Curated list of open-source quantum software projects.
+* [awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) ⭐ 3,314 | 🐛 35 | 📅 2024-07-24 - A curated list of awesome quantum computing learning and developing resources.
+* [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) ⭐ 2,440 | 🐛 27 | 📅 2026-09-24 - Curated list of open-source quantum software projects.
 * [awesome-qsharp](https://github.com/ebraminio/awesome-qsharp) ⭐ 183 | 🐛 0 | 📅 2022-08-11 - A curated list of Q# code and resources.
-* [awesome-qc](https://github.com/AI-in-Transportation-Lab/awesome-qc) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - A curated collection of QC (Quantum Computing) resources—libraries, projects, tutorials, papers, and more—for researchers and developers in the field.
+* [awesome-qc](https://github.com/AI-in-Transportation-Lab/awesome-qc) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - A curated collection of QC (Quantum Computing) resources—libraries, projects, tutorials, papers, and more—for researchers and developers in the field.
 
 ### quarto Topic Lists
 
@@ -6247,9 +6186,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Retrieval-Augmented Generation Topic Lists
 
-* [Awesome-GraphRAG](https://github.com/DEEP-PolyU/Awesome-GraphRAG) ⭐ 2,685 | 🐛 20 | 📅 2026-06-02 - Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based retrieval-augmented generation.
-* [Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) ⭐ 1,436 | 🐛 180 | 📅 2026-11-23 - 😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.
-* [awesome-ai-memory](https://github.com/iaar-shanghai/awesome-ai-memory) ⭐ 1,331 | 🐛 27 | 🌐 Python | 📅 2026-12-01 - Awesome AI Memory | LLM Memory | A curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and memory-native system design. Awesome-AI-Memory 是一个 集中式、持续更新的 AI 记忆知识库，系统性整理了与 大模型记忆（LLM Memory）与智能体记忆（Agent Memory） 相关的前沿研究、工程框架、系统设计、评测基准与真实应用实践。.
+* [Awesome-GraphRAG](https://github.com/DEEP-PolyU/Awesome-GraphRAG) ⭐ 2,687 | 🐛 20 | 📅 2026-06-02 - Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based retrieval-augmented generation.
+* [Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) ⭐ 1,436 | 🐛 182 | 📅 2026-11-23 - 😎 Awesome list of Retrieval-Augmented Generation (RAG) applications in Generative AI.
 * [Awesome-RAG](https://github.com/liunian-Jay/Awesome-RAG) ⭐ 521 | 🐛 4 | 📅 2026-11-23 - 💡 Awesome RAG: A resource of Retrieval-Augmented Generation (RAG) for LLMs, focusing on the development of technology.
 * [awesome-rag](https://github.com/coree/awesome-rag) ⭐ 455 | 🐛 26 | 📅 2025-12-01 - A curated list of retrieval-augmented generation (RAG) in large language models.
 * [awesome-rag](https://github.com/Poll-The-People/awesome-rag) ⭐ 189 | 🐛 11 | 📅 2025-07-14 - Awesome-rag: a collection of awesome thing related to Retrieval-Augmented Generation.
@@ -6259,7 +6197,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Rails Topic Lists
 
-* [ruby-bookmarks](https://github.com/dreikanter/ruby-bookmarks) ⭐ 2,306 | 🐛 1 | 📅 2026-04-09 - Ruby and Ruby on Rails bookmarks collection.
+* [ruby-bookmarks](https://github.com/dreikanter/ruby-bookmarks) ⭐ 2,305 | 🐛 1 | 📅 2026-04-09 - Ruby and Ruby on Rails bookmarks collection.
 * [awesome-ruby-blogs](https://github.com/Yegorov/awesome-ruby-blogs) ⭐ 415 | 🐛 0 | 🌐 Ruby | 📅 2026-09-30 - A curated list of Awesome Ruby Blogs and Newsletters for Ruby Developers and Newbies.
 * [awesome-rails-security](https://github.com/0xedward/awesome-rails-security) ⭐ 63 | 🐛 4 | 📅 2023-08-23 - A curated list of security resources for a Ruby on Rails application.
 * [awesome-rails-bootstrapped-br](https://github.com/diegolinhares/awesome-rails-bootstrapped-br) ⭐ 60 | 🐛 1 | 📅 2024-10-22 - Construa negócios bootstrapped com Rails de forma ágil. templates, livros, mockups, e muito mais!
@@ -6272,7 +6210,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Raspberry Pi Topic Lists
 
-* [awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) ⭐ 17,202 | 🐛 21 | 🌐 Shell | 📅 2026-11-11 - 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources.
+* [awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi) ⭐ 17,209 | 🐛 22 | 🌐 Shell | 📅 2026-11-11 - 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources.
 * [awesome-raspberry-pi-zh](https://github.com/wwj718/awesome-raspberry-pi-zh) ⭐ 2,512 | 🐛 0 | 📅 2022-11-27 - 树莓派(Raspberry Pi )资源大全中文版 , 包括工具、项目、镜像、资源等.
 * [awesome-raspberry-pi](https://github.com/blackout314/awesome-raspberry-pi) ⭐ 463 | 🐛 0 | 🌐 Shell | 📅 2026-11-25 - Curated list of projects with raspberry pi.
 * [awesome-raspberrypipico](https://github.com/slouchd/awesome-raspberrypipico) ⭐ 119 | 🐛 1 | 📅 2023-04-07 - Curation of Raspberry Pi Pico resources.
@@ -6284,7 +6222,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### RDF (Resource Description Framework) Topic Lists
 
-* [awesome-ontology](https://github.com/ozekik/awesome-ontology) ⭐ 762 | 🐛 8 | 📅 2026-10-12 - A curated list of ontology things.
+* [awesome-ontology](https://github.com/ozekik/awesome-ontology) ⭐ 764 | 🐛 5 | 📅 2026-12-02 - A curated list of ontology things.
 * [awesome-semantic-tools](https://github.com/costezki/awesome-semantic-tools) ⭐ 27 | 🐛 0 | 📅 2019-11-03 - List of projects related to Ontology engineering and Semantic Web technologies that make a geek smile for they exist.
 * [awesome-semantic-web-business](https://github.com/KMax/awesome-semantic-web-business) ⭐ 23 | 🐛 0 | 📅 2019-12-23 - A curated list of awesome resources that feature usages of Semantic Web technologies in business cases (applications).
 
@@ -6311,7 +6249,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### React Native Topic Lists
 
-* [react-native-awesome](https://github.com/crazycodeboy/react-native-awesome) ⭐ 1,815 | 🐛 10 | 📅 2019-12-06 - React Native 学习资源精选仓库(汇聚知识，分享精华)汇集了各类react-native学习资料、工具、组件、开源App、资源下载、以及相关新闻等，只求精不求全。.
+* [react-native-awesome](https://github.com/crazycodeboy/react-native-awesome) ⭐ 1,816 | 🐛 10 | 📅 2019-12-06 - React Native 学习资源精选仓库(汇聚知识，分享精华)汇集了各类react-native学习资料、工具、组件、开源App、资源下载、以及相关新闻等，只求精不求全。.
 * [awesome-weex](https://github.com/joggerplus/awesome-weex) ⭐ 1,546 | 🐛 0 | 📅 2022-05-30 - A curated list of awesome Weex guides, articles, sites, tools, projects and resources.
 * [Awesome-React-Native-Education](https://github.com/hsavit1/Awesome-React-Native-Education) ⭐ 676 | 🐛 2 | 📅 2019-08-13 - Use this to learn React Native.
 * [awesome-react-native-talks](https://github.com/tiaanduplessis/awesome-react-native-talks) ⭐ 355 | 🐛 1 | 📅 2026-10-19 - :sunglasses: A curated list of talks about React Native or topics related to React Native.
@@ -6326,7 +6264,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Redux Topic Lists
 
-* [awesome-redux](https://github.com/xgrommx/awesome-redux) ⭐ 12,305 | 🐛 31 | 📅 2022-10-04 - Awesome list of Redux examples and middlewares.
+* [awesome-redux](https://github.com/xgrommx/awesome-redux) ⭐ 12,306 | 🐛 31 | 📅 2022-10-04 - Awesome list of Redux examples and middlewares.
 
 ### Regular expression Topic Lists
 
@@ -6335,16 +6273,16 @@ Last generated: 2026-12-01, 9458 lists.
 ### Reinforcement learning Topic Lists
 
 * [Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training) ⭐ 2,593 | 🐛 27 | 🌐 Python | 📅 2026-09-05 - Awesome Reasoning LLM Tutorial/Survey/Guide.
-* [awesome-deep-rl](https://github.com/tigerneil/awesome-deep-rl) ⭐ 1,522 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-01 - For deep RL and the future of AI.
+* [awesome-deep-rl](https://github.com/tigerneil/awesome-deep-rl) ⭐ 1,522 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-02 - For deep RL and the future of AI.
 * [awesome-model-based-RL](https://github.com/opendilab/awesome-model-based-RL) ⭐ 1,409 | 🐛 1 | 📅 2026-10-27 - A curated list of awesome model based RL resources (continually updated).
 * [awesome-offline-rl](https://github.com/hanjuku-kaso/awesome-offline-rl) ⭐ 1,083 | 🐛 1 | 📅 2024-05-23 - An index of algorithms for offline reinforcement learning (offline-rl).
 * [awesome-decision-transformer](https://github.com/opendilab/awesome-decision-transformer) ⭐ 920 | 🐛 3 | 📅 2026-05-21 - A curated list of Decision Transformer resources (continually updated).
 * [awesome-deep-rl](https://github.com/kengz/awesome-deep-rl) ⭐ 901 | 🐛 6 | 📅 2025-07-13 - A curated list of awesome Deep Reinforcement Learning resources.
-* [awesome-fly](https://github.com/cobanov/awesome-fly) ⭐ 762 | 🐛 0 | 📅 2026-11-22 - A curated list of fruit fly connectome projects: MaleCNS, FlyWire, brain simulations, embodied models, games, and research tools.
+* [awesome-fly](https://github.com/cobanov/awesome-fly) ⭐ 763 | 🐛 0 | 📅 2026-11-22 - A curated list of fruit fly connectome projects: MaleCNS, FlyWire, brain simulations, embodied models, games, and research tools.
 * [awesome-exploration-rl](https://github.com/opendilab/awesome-exploration-rl) ⭐ 731 | 🐛 0 | 📅 2026-05-21 - A curated list of awesome exploration RL resources (continually updated).
 * [Awesome-Long-Chain-of-Thought-Reasoning](https://github.com/LightChen233/Awesome-Long-Chain-of-Thought-Reasoning) ⭐ 654 | 🐛 12 | 📅 2025-07-18 - Latest Advances on Long Chain-of-Thought Reasoning.
 * [awesome-end-to-end-autonomous-driving](https://github.com/opendilab/awesome-end-to-end-autonomous-driving) ⭐ 505 | 🐛 2 | 📅 2026-06-03 - A curated list of awesome End-to-End Autonomous Driving resources (continually updated).
-* [awesome-legged-locomotion-learning](https://github.com/gaiyi7788/awesome-legged-locomotion-learning) ⭐ 487 | 🐛 0 | 📅 2023-07-10 - A curated list of resources relevant to legged locomotion learning of robotics.
+* [awesome-legged-locomotion-learning](https://github.com/gaiyi7788/awesome-legged-locomotion-learning) ⭐ 487 | 🐛 1 | 📅 2023-07-10 - A curated list of resources relevant to legged locomotion learning of robotics.
 * [awesome-real-world-rl](https://github.com/ugurkanates/awesome-real-world-rl) ⭐ 460 | 🐛 1 | 📅 2022-10-28 - Great resources for making Reinforcement Learning work in Real Life situations. Papers,projects and more.
 * [awesome-rlvr](https://github.com/opendilab/awesome-rlvr) ⭐ 373 | 🐛 9 | 📅 2026-06-01 - A curated list of reinforcement learning with verifiable rewards (continually updated).
 * [DRL4Recsys](https://github.com/cszhangzhen/DRL4Recsys) ⭐ 307 | 🐛 0 | 📅 2023-05-04 - Courses on Deep Reinforcement Learning (DRL) and DRL papers for recommender systems.
@@ -6352,7 +6290,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-Embodied-AI](https://github.com/wadeKeith/Awesome-Embodied-AI) ⭐ 257 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - Curated embodied AI list: surveys, VLA models, datasets, simulators, humanoids, robot learning, and safety resources.
 * [Awesome-Causal-Reinforcement-Learning](https://github.com/libo-huang/Awesome-Causal-Reinforcement-Learning) ⭐ 225 | 🐛 3 | 📅 2026-08-19 - \[TNNLS-2025, arXiv-2023.2.10] Official repository of "A Survey on Causal Reinforcement Learning".
 * [awesome-rl-for-legged-locomotion](https://github.com/apexrl/awesome-rl-for-legged-locomotion) ⭐ 225 | 🐛 0 | 📅 2025-03-28 - A curated list of awesome material on legged robot locomotion using reinforcement learning (RL) and sim-to-real techniques.
-* [awesome-humanoid-manipulation](https://github.com/yanming03/awesome-humanoid-manipulation) ⭐ 166 | 🐛 1 | 📅 2026-06-11 - A curated list of awesome papers and resources on humanoid manipulation, dexterous manipulation, bimanual dexterous manipulation, in-hand manipulation, and humanlike manipulation.
+* [awesome-humanoid-manipulation](https://github.com/yanming03/awesome-humanoid-manipulation) ⭐ 166 | 🐛 2 | 📅 2026-06-11 - A curated list of awesome papers and resources on humanoid manipulation, dexterous manipulation, bimanual dexterous manipulation, in-hand manipulation, and humanlike manipulation.
 * [awesome-offline-to-online-RL-papers](https://github.com/linhlpv/awesome-offline-to-online-RL-papers) ⭐ 108 | 🐛 0 | 📅 2026-07-22 - A list of Offline to Online RL papers (continually updated).
 * [awesome-multi-agent](https://github.com/WeiChengTseng/awesome-multi-agent) ⭐ 61 | 🐛 2 | 📅 2022-01-10 - A curated list of awesome multi-agent learning papers.
 * [awesome-metarl](https://github.com/metarl/awesome-metarl) ⭐ 35 | 🐛 1 | 📅 2020-05-07 - A curated list of awesome Meta Reinforcement Learning.
@@ -6363,12 +6301,12 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### reMarkable tablet Topic Lists
 
-* [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) ⭐ 7,837 | 🐛 27 | 📅 2026-10-05 - A curated list of projects related to the reMarkable tablet.
+* [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) ⭐ 7,839 | 🐛 28 | 📅 2026-10-05 - A curated list of projects related to the reMarkable tablet.
 
 ### Representation learning Topic Lists
 
 * [awesome-network-embedding](https://github.com/chihming/awesome-network-embedding) ⭐ 2,630 | 🐛 4 | 📅 2020-12-08 - A curated list of network embedding techniques.
-* [knowledge-graphs](https://github.com/shaoxiongji/knowledge-graphs) ⭐ 1,807 | 🐛 1 | 🌐 JavaScript | 📅 2022-10-07 - A collection of research on knowledge graphs.
+* [knowledge-graphs](https://github.com/shaoxiongji/knowledge-graphs) ⭐ 1,808 | 🐛 1 | 🌐 JavaScript | 📅 2022-10-07 - A collection of research on knowledge graphs.
 * [awesome-protein-representation-learning](https://github.com/LirongWu/awesome-protein-representation-learning) ⭐ 683 | 🐛 1 | 📅 2024-11-16 - Awesome Protein Representation Learning.
 * [Awesome-Hyperbolic-Representation-and-Deep-Learning](https://github.com/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning) ⭐ 637 | 🐛 1 | 📅 2026-11-29 - Paper list about hyperbolic embedding, hyperbolic models,hyperbolic applications.
 
@@ -6383,13 +6321,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Reverse Engineering Topic Lists
 
-* [awesome-reverse-engineering](https://github.com/alphaSeclab/awesome-reverse-engineering) ⭐ 5,236 | 🐛 11 | 📅 2021-09-01 - Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every Aspect! (More than 3500 open source tools and 2300 posts\&videos).
+* [awesome-reverse-engineering](https://github.com/alphaSeclab/awesome-reverse-engineering) ⭐ 5,235 | 🐛 11 | 📅 2021-09-01 - Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every Aspect! (More than 3500 open source tools and 2300 posts\&videos).
 * [awesome-connected-things-sec](https://github.com/V33RU/awesome-connected-things-sec) ⭐ 3,585 | 🐛 11 | 📅 2026-10-16 - A Curated list of Security Resources for all connected things.
-* [awesome-decomp-games](https://github.com/submitgame/awesome-decomp-games) ⭐ 3,264 | 🐛 60 | 🌐 Python | 📅 2026-11-30 - Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.
-* [awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) ⭐ 2,409 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
+* [awesome-decomp-games](https://github.com/submitgame/awesome-decomp-games) ⭐ 3,269 | 🐛 61 | 🌐 Python | 📅 2026-12-01 - Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.
+* [awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) ⭐ 2,431 | 🐛 8 | 🌐 Python | 📅 2026-12-01 - Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
 * [awesome-radare2](https://github.com/radareorg/awesome-radare2) ⭐ 738 | 🐛 3 | 📅 2020-04-30 - A curated list of awesome projects, articles and the other materials powered by Radare2.
 * [revens](https://github.com/jakiboy/revens) ⭐ 393 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-13 - Windows-based AI-powered Reverse Engineering Toolkit "AIO", Built for Security (Malware analysis, Pentesting) & Educational purposes.
-* [awesome-game-file-format-reversing](https://github.com/velocityra/awesome-game-file-format-reversing) ⭐ 251 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Collection of docs/tools/resources for reverse engineering and working with video game file formats.
+* [awesome-game-file-format-reversing](https://github.com/velocityra/awesome-game-file-format-reversing) ⭐ 251 | 🐛 2 | 🌐 Python | 📅 2026-11-27 - Collection of docs/tools/resources for reverse engineering and working with video game file formats.
 * [awesome-audit-algorithms](https://github.com/erwanlemerrer/awesome-audit-algorithms) ⭐ 123 | 🐛 0 | 📅 2026-06-17 - A curated list of algorithms and papers for auditing black-box algorithms.
 * [awesome-hex-editors](https://github.com/merces/awesome-hex-editors) ⭐ 49 | 🐛 7 | 📅 2026-10-20 - A curated and enriched list of awesome hexadecimal editors for Windows, macOS, and Linux.
 * [awesome-malware-reverse-engineering-certification](https://github.com/cybersecurity-dev/awesome-malware-reverse-engineering-certification) ⭐ 5 | 🐛 0 | 📅 2026-09-15 - Awesome Malware Reverse Engineering Certification.
@@ -6405,7 +6343,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Roblox Topic Lists
 
-* [awesome-roblox](https://github.com/awesome-roblox/awesome-roblox) ⭐ 102 | 🐛 0 | 📅 2026-11-27 - A curated list of awesome things related to Roblox OSS.
+* [awesome-roblox](https://github.com/awesome-roblox/awesome-roblox) ⭐ 103 | 🐛 0 | 📅 2026-11-27 - A curated list of awesome things related to Roblox OSS.
 * [awesome-roblox-ts](https://github.com/coyenn/awesome-roblox-ts) ⭐ 44 | 🐛 0 | 🌐 Luau | 📅 2026-11-30 - A list of all packages for roblox-ts.
 * [awesome-roblox](https://github.com/elevenpassin/awesome-roblox) - A curated list of ROBLOX resources, plugins and frameworks!
 
@@ -6415,17 +6353,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Robotics Topic Lists
 
-* [awesome-robotics](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,334 | 🐛 54 | 📅 2024-09-22 - A list of awesome Robotics resources.
+* [awesome-robotics](https://github.com/Kiloreux/awesome-robotics) ⭐ 7,339 | 🐛 55 | 📅 2024-09-22 - A list of awesome Robotics resources.
 * [awesome-NeRF-and-3DGS-SLAM](https://github.com/3D-Vision-World/awesome-NeRF-and-3DGS-SLAM) ⭐ 2,167 | 🐛 0 | 📅 2026-12-01 - A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites.
-* [awesome-robotics-projects](https://github.com/mjyc/awesome-robotics-projects) ⭐ 1,849 | 🐛 23 | 📅 2026-02-13 - A list of open-source, affordable, less-known, or visionary robotics projects.
-* [awesome-mecheng](https://github.com/m2n037/awesome-mecheng) ⭐ 1,772 | 🐛 38 | 📅 2024-09-24 - Awesome Mechanical Engineering Resources.
-* [awesome-robot-descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) ⭐ 1,712 | 🐛 2 | 📅 2026-10-11 - A curated list of awesome robot descriptions (URDF, MJCF).
+* [awesome-robotics-projects](https://github.com/mjyc/awesome-robotics-projects) ⭐ 1,853 | 🐛 24 | 📅 2026-02-13 - A list of open-source, affordable, less-known, or visionary robotics projects.
+* [awesome-mecheng](https://github.com/m2n037/awesome-mecheng) ⭐ 1,773 | 🐛 40 | 📅 2024-09-24 - Awesome Mechanical Engineering Resources.
 * [awesome-robotics](https://github.com/ahundt/awesome-robotics) ⭐ 1,533 | 🐛 11 | 📅 2024-01-10 - A curated list of awesome links and software libraries that are useful for robots.
 * [awesome\_dynamic\_slam](https://github.com/zhuhu00/awesome_dynamic_slam) ⭐ 736 | 🐛 0 | 📅 2026-10-19 - Dynamic SLAM, Life-long SLAM Research(Lidar, Visual, Sensor Fusion etc.).
 * [awesome-ros-mobile-robot](https://github.com/shannon112/awesome-ros-mobile-robot) ⭐ 508 | 🐛 10 | 📅 2025-10-31 - 😎 A curated list of awesome mobile robots study resources based on ROS (including SLAM, odometry and navigation, manipulation).
-* [awesome-physical-ai](https://github.com/keon/awesome-physical-ai) ⭐ 466 | 🐛 25 | 📅 2026-06-24 - A curated list of academic papers and resources on Physical AI — focusing on Vision-Language-Action (VLA) models, world models, embodied ai, and robotic foundation models.
+* [awesome-physical-ai](https://github.com/keon/awesome-physical-ai) ⭐ 466 | 🐛 26 | 📅 2026-06-24 - A curated list of academic papers and resources on Physical AI — focusing on Vision-Language-Action (VLA) models, world models, embodied ai, and robotic foundation models.
 * [SLAM-Resources-for-Beginner](https://github.com/Taeyoung96/SLAM-Resources-for-Beginner) ⭐ 268 | 🐛 0 | 📅 2023-07-29 - Highly recommended resources for SLAM newbies (Lecture, Reviewed paper, Books, Tutorial, etc).
-* [awesome-ros](https://github.com/ps-micro/awesome-ros) ⭐ 229 | 🐛 0 | 📅 2019-12-27 - 😎 A curated list of awesome robotics resources based on ROS.
+* [awesome-ros](https://github.com/ps-micro/awesome-ros) ⭐ 229 | 🐛 1 | 📅 2019-12-27 - 😎 A curated list of awesome robotics resources based on ROS.
 * [Awesome-Video-Robotic-Papers](https://github.com/H-Freax/Awesome-Video-Robotic-Papers) ⭐ 194 | 🐛 0 | 📅 2025-01-30 - This repository compiles a list of papers related to the application of video technology in the field of robotics! Star⭐ the repo and follow me if you like what you see🤩.
 * [awesome-ros-deliberation](https://github.com/ros-wg-delib/awesome-ros-deliberation) ⭐ 192 | 🐛 0 | 📅 2026-03-16 - A curated list of awesome tools and libraries for deliberation in ROS 2.
 * [awesome-industrial](https://github.com/HighFiveDetroit/awesome-industrial) ⭐ 158 | 🐛 14 | 📅 2021-05-29 - Curated list of Industry 4.0 research, popular events, open-source software projects and learning resources that are worth looking into!
@@ -6433,13 +6370,13 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-and-novel-works-in-slam](https://github.com/runjtu/awesome-and-novel-works-in-slam) ⭐ 141 | 🐛 0 | 📅 2026-09-10 - Collecting some new ideas for slam (Semantic, 3DGS, BEV, Nav, LLM, Multi-session) and will update this repo weekly, for both engineering and academic usings.
 * [awesome-cloud-robotics](https://github.com/Airbotics/awesome-cloud-robotics) ⭐ 138 | 🐛 2 | 📅 2023-10-24 - A curated list of awesome resources, tutorials and tools for cloud robotics.
 * [awesome-frc](https://github.com/andrewda/awesome-frc) ⭐ 126 | 🐛 1 | 📅 2026-09-22 - A curated list of packages and resources regarding the FIRST Robotics Competition.
-* [awesome-foundation-model-ros](https://github.com/ycheng517/awesome-foundation-model-ros) ⭐ 102 | 🐛 0 | 📅 2024-11-14 - A collection ROS projects utilizing foundation models.
+* [awesome-foundation-model-ros](https://github.com/ycheng517/awesome-foundation-model-ros) ⭐ 102 | 🐛 0 | 📅 2026-12-02 - A collection ROS projects utilizing foundation models.
 * [awesome-robotics-simulation](https://github.com/jslee02/awesome-robotics-simulation) ⭐ 96 | 🐛 0 | 🌐 Python | 📅 2026-05-31 - :sunglasses: A curated list of resources for multibody dynamics simulation papers.
 * [awesome-canadian-robotics](https://github.com/norlab-ulaval/awesome-canadian-robotics) ⭐ 76 | 🐛 11 | 📅 2026-11-24 - A curated list of Canadian robotics open-source software, companies and researchers.
 * [awesome-ros-tools](https://github.com/oleg-Shipitko/awesome-ros-tools) ⭐ 74 | 🐛 0 | 📅 2026-11-23 - The list of tools and packages for Robot Operating System development!
 * [awesome-robotics-brazil](https://github.com/mateus-amarante/awesome-robotics-brazil) ⭐ 63 | 🐛 2 | 📅 2026-03-23 - :sunglasses: Awesome list of robotics initiatives in Brazil.
 * [Dexterous-Manipulation](https://github.com/kingchou007/Dexterous-Manipulation) ⭐ 61 | 🐛 0 | 📅 2026-04-16 - A curated collection of resources, papers, and tools on dexterous manipulation.
-* [awesome-robotics](https://github.com/mdrwiega/awesome-robotics) ⭐ 36 | 🐛 0 | 📅 2026-11-29 - Awesome robotics list.
+* [awesome-robotics](https://github.com/mdrwiega/awesome-robotics) ⭐ 36 | 🐛 1 | 📅 2026-11-29 - Awesome robotics list.
 * [awesome-space-robotics](https://github.com/andrejorsula/awesome-space-robotics) ⭐ 34 | 🐛 1 | 🌐 Python | 📅 2026-10-12 - Resources for Space Robotics.
 * [awesome-soft-robotics](https://github.com/turhancan97/awesome-soft-robotics) ⭐ 28 | 🐛 0 | 📅 2026-10-26 - A curated list of Soft Robotics resources, projects, courses, books, video lectures, papers, journals and articles.
 * [awesome-hri-papers-for-industry](https://github.com/mjyc/awesome-hri-papers-for-industry) ⭐ 22 | 🐛 0 | 📅 2023-11-01 - HRI Papers for Industry.
@@ -6464,20 +6401,20 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### RSS Feed Topic Lists
 
-* [favorite-link](https://github.com/guanguans/favorite-link) ⭐ 3,364 | 🐛 1 | 🌐 PHP | 📅 2026-12-01 - ❤️ 每天收集喜欢的开源项目。.
+* [favorite-link](https://github.com/guanguans/favorite-link) ⭐ 3,362 | 🐛 1 | 🌐 PHP | 📅 2026-12-01 - ❤️ 每天收集喜欢的开源项目。.
 
 ### Ruby Topic Lists
 
-* [awesome-ruby-security](https://github.com/pxlpnk/awesome-ruby-security) ⭐ 472 | 🐛 1 | 📅 2024-02-22 - Awesome Ruby Security resources.
+* [awesome-ruby-security](https://github.com/pxlpnk/awesome-ruby-security) ⭐ 471 | 🐛 1 | 📅 2024-02-22 - Awesome Ruby Security resources.
 * [awesome-ruby-china](https://github.com/liukun-lk/awesome-ruby-china) ⭐ 334 | 🐛 0 | 📅 2019-08-28 - A collection of excellent topics.
 * [awesome\_resource\_list](https://github.com/AwesomeRubyist/awesome_resource_list) ⭐ 39 | 🐛 0 | 📅 2018-03-29 - Awesome resources and links for Ruby developers.
 * [awesome-ruby-ast](https://github.com/rajasegar/awesome-ruby-ast) ⭐ 26 | 🐛 0 | 📅 2020-06-29 - A list of awesome tools and libraries which deals with ASTs in Ruby.
 * [awesome-sorbet](https://github.com/andyw8/awesome-sorbet) ⭐ 24 | 🐛 1 | 📅 2025-09-30 - Resources and examples for Sorbet.
-* [awesome-ruby](https://github.com/brandonhimpfen/awesome-ruby) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Ruby resources, libraries, frameworks, and tips to help you level up your Ruby development skills.
+* [awesome-ruby](https://github.com/awelist/awesome-ruby) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Ruby resources, libraries, frameworks, and tips to help you level up your Ruby development skills.
 
 ### Rust Topic Lists
 
-* [awesome-embedded-rust](https://github.com/rust-embedded/awesome-embedded-rust) ⭐ 8,219 | 🐛 28 | 📅 2026-10-27 - Curated list of resources for Embedded and Low-level development in the Rust programming language.
+* [awesome-embedded-rust](https://github.com/rust-embedded/awesome-embedded-rust) ⭐ 8,220 | 🐛 28 | 📅 2026-10-27 - Curated list of resources for Embedded and Low-level development in the Rust programming language.
 * [not-yet-awesome-rust](https://github.com/not-yet-awesome-rust/not-yet-awesome-rust) ⭐ 1,423 | 🐛 27 | 📅 2024-12-16 - A curated list of Rust code and resources that do NOT exist yet, but would be beneficial to the Rust community.
 * [awesome-solana-security](https://github.com/0xMacro/awesome-solana-security) ⭐ 605 | 🐛 18 | 📅 2025-12-06 - A collection of resources to help you build better and more secure Solana programs. Kept up to date.
 * [awesome-rust](https://github.com/katopz/awesome-rust) ⭐ 82 | 🐛 0 | 📅 2023-01-19 - Rust collection FTW.
@@ -6490,17 +6427,17 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Software as a service Topic Lists
 
-* [Awesome-Black-Friday-Cyber-Monday-deals](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) ⭐ 686 | 🐛 33 | 🌐 Python | 📅 2026-12-01 - 🟢 2026 Deals Live - Black Friday & Cyber Monday, Christmas & Holidays Deals for Developers, Techies & Entrepreneurs.
+* [Awesome-Black-Friday-Cyber-Monday-deals](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) ⭐ 686 | 🐛 34 | 🌐 Python | 📅 2026-12-02 - 🟢 2026 Deals Live - Black Friday & Cyber Monday, Christmas & Holidays Deals for Developers, Techies & Entrepreneurs.
 * [awesome-indiehackers](https://github.com/johackim/awesome-indiehackers) ⭐ 676 | 🐛 0 | 📅 2026-11-11 - Awesome list about indie hackers.
-* [awesome-free-saas](https://github.com/LlamaGenAI/awesome-free-saas) ⭐ 345 | 🐛 75 | 📅 2026-04-29 - An awesome list of free SaaS (software as a service) for you.
-* [awesome-saas-directories](https://github.com/mahseema/awesome-saas-directories) ⭐ 266 | 🐛 117 | 📅 2026-02-14 - A curated list of top best SaaS directories and platforms to launch and promote your SaaS product.
+* [awesome-free-saas](https://github.com/LlamaGenAI/awesome-free-saas) ⭐ 345 | 🐛 76 | 📅 2026-04-29 - An awesome list of free SaaS (software as a service) for you.
+* [awesome-saas-directories](https://github.com/mahseema/awesome-saas-directories) ⭐ 265 | 🐛 120 | 📅 2026-02-14 - A curated list of top best SaaS directories and platforms to launch and promote your SaaS product.
 * [awesome-avs](https://github.com/layr-labs/awesome-avs) ⭐ 178 | 🐛 7 | 📅 2025-04-17 - A curated list of awesome projects and resources related to AVS development and EigenLayer.
 * [awesome-priceops](https://github.com/priceops/awesome-priceops) ⭐ 159 | 🐛 1 | 📅 2023-02-24 - Links to articles, guides and resources related to software pricing and its implementation.
 * [awesome-checklists](https://github.com/israelroldan/awesome-checklists) ⭐ 150 | 🐛 1 | 📅 2017-08-15 - A curated list of checklists. Inspired by the awesome list thing.
-* [awesome-bootstrapped-software](https://github.com/preetmishra/awesome-bootstrapped-software) ⭐ 64 | 🐛 5 | 📅 2026-11-28 - Find lean, reliable softwares built by bootstrapped founders who prioritize design, fast support, and sane pricing.
-* [awesome-saas](https://github.com/georgezouq/awesome-saas) ⭐ 53 | 🐛 64 | 📅 2026-07-28 - A curated list for SaaS (Software as a services).
-* [awesome-saas](https://github.com/lendai/awesome-saas) ⭐ 12 | 🐛 5 | 📅 2024-08-09 - 😎 Awesome list for everyone building SaaS.
-* [awesome-chinese-going-global](https://github.com/launotice-lang/awesome-chinese-going-global) ⭐ 2 | 🐛 1 | 📅 2026-05-03 - A curated list of essential tools, services, and learning resources for Chinese entrepreneurs going global. Editorial reviews at chdh.me.
+* [awesome-bootstrapped-software](https://github.com/preetmishra/awesome-bootstrapped-software) ⭐ 64 | 🐛 7 | 📅 2026-11-28 - Find lean, reliable softwares built by bootstrapped founders who prioritize design, fast support, and sane pricing.
+* [awesome-saas](https://github.com/georgezouq/awesome-saas) ⭐ 53 | 🐛 66 | 📅 2026-07-28 - A curated list for SaaS (Software as a services).
+* [awesome-saas](https://github.com/lendai/awesome-saas) ⭐ 12 | 🐛 6 | 📅 2024-08-09 - 😎 Awesome list for everyone building SaaS.
+* [awesome-chinese-going-global](https://github.com/launotice-lang/awesome-chinese-going-global) ⭐ 2 | 🐛 2 | 📅 2026-05-03 - A curated list of essential tools, services, and learning resources for Chinese entrepreneurs going global. Editorial reviews at chdh.me.
 * [enterpriseready](https://github.com/compile7/enterpriseready) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-11-14 - Essential capabilities for B2B SaaS companies to become enterprise-ready.
 
 ### Sailfish OS Topic Lists
@@ -6519,14 +6456,14 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Scala Topic Lists
 
-* [awesome-scala](https://github.com/lauris/awesome-scala) ⭐ 9,269 | 🐛 14 | 🌐 Python | 📅 2024-09-20 - A community driven list of useful Scala libraries, frameworks and software.
+* [awesome-scala](https://github.com/lauris/awesome-scala) ⭐ 9,272 | 🐛 14 | 🌐 Python | 📅 2024-09-20 - A community driven list of useful Scala libraries, frameworks and software.
 * [awesome-gatling](https://github.com/aliesbelik/awesome-gatling) ⭐ 80 | 🐛 1 | 📅 2026-12-01 - A collection of resources covering different aspects of Gatling load testing tool usage.
 * [fucking-awesome-scala](https://github.com/correia-jpv/fucking-awesome-scala) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2026-11-16 - A community driven list of useful Scala libraries, frameworks and software. With repository stars⭐ and forks🍴.
-* [awesome-scala](https://github.com/brandonhimpfen/awesome-scala) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome resources and tips for Scala development.
+* [awesome-scala](https://github.com/awelist/awesome-scala) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome resources and tips for Scala development.
 
 ### Script Topic Lists
 
-* [awesome-pinescript](https://github.com/pAulseperformance/awesome-pinescript) ⭐ 2,009 | 🐛 19 | 🌐 Python | 📅 2026-11-30 - A Comprehensive Collection of Everything Related to Tradingview Pine Script.
+* [awesome-pinescript](https://github.com/pAulseperformance/awesome-pinescript) ⭐ 2,010 | 🐛 19 | 🌐 Python | 📅 2026-11-30 - A Comprehensive Collection of Everything Related to Tradingview Pine Script.
 
 ### SDK Topic Lists
 
@@ -6542,28 +6479,28 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Security Topic Lists
 
-* [awesome-security](https://github.com/sbilly/awesome-security) ⭐ 15,194 | 🐛 440 | 📅 2026-01-11 - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
-* [awesome-web-security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,121 | 🐛 34 | 🌐 Python | 📅 2026-11-02 - 🐶 A curated list of Web Security materials and resources.
-* [awesome-ctf](https://github.com/apsdehal/awesome-ctf) ⭐ 12,040 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 - A curated list of CTF frameworks, libraries, resources and softwares.
+* [awesome-security](https://github.com/sbilly/awesome-security) ⭐ 15,196 | 🐛 441 | 📅 2026-01-11 - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
+* [awesome-web-security](https://github.com/qazbnm456/awesome-web-security) ⭐ 14,122 | 🐛 33 | 🌐 Python | 📅 2026-11-02 - 🐶 A curated list of Web Security materials and resources.
+* [awesome-ctf](https://github.com/apsdehal/awesome-ctf) ⭐ 12,045 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 - A curated list of CTF frameworks, libraries, resources and softwares.
 * [Awesome-WAF](https://github.com/0xInfection/Awesome-WAF) ⭐ 7,699 | 🐛 2 | 🌐 Python | 📅 2026-11-24 - Everything about Web Application Firewalls (WAFs) from Security Standpoint! 🔥.
 * [awesome-infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,806 | 🐛 23 | 📅 2026-08-28 - A curated list of awesome infosec courses and training resources.
-* [awesome-cobaltstrike](https://github.com/zer0yu/awesome-cobaltstrike) ⭐ 4,472 | 🐛 0 | 📅 2023-09-20 - List of Awesome CobaltStrike Resources.
+* [awesome-cobaltstrike](https://github.com/zer0yu/awesome-cobaltstrike) ⭐ 4,473 | 🐛 0 | 📅 2023-09-20 - List of Awesome CobaltStrike Resources.
 * [awesome-golang-security](https://github.com/guardrailsio/awesome-golang-security) ⭐ 1,957 | 🐛 10 | 📅 2024-06-05 - Awesome Golang Security resources 🕶🔐.
 * [awesome-windows-domain-hardening](https://github.com/PaulSec/awesome-windows-domain-hardening) ⭐ 1,807 | 🐛 1 | 📅 2020-01-07 - A curated list of awesome Security Hardening techniques for Windows.
-* [awesome-security-GRC](https://github.com/GRC-Engineer/awesome-security-GRC) ⭐ 1,130 | 🐛 29 | 📅 2025-09-07 - Curated list of resources for security Governance, Risk Management, Compliance and Audit professionals and enthusiasts (if they exist).
+* [awesome-security-GRC](https://github.com/GRC-Engineer/awesome-security-GRC) ⭐ 1,131 | 🐛 30 | 📅 2025-09-07 - Curated list of resources for security Governance, Risk Management, Compliance and Audit professionals and enthusiasts (if they exist).
 * [awesome-serverless-security](https://github.com/puresec/awesome-serverless-security) ⭐ 639 | 🐛 6 | 📅 2022-05-05 - A curated list of awesome serverless security resources such as (e)books, articles, whitepapers, blogs and research papers.
 * [awesome-bluetooth-security](https://github.com/engn33r/awesome-bluetooth-security) ⭐ 626 | 🐛 1 | 📅 2025-10-03 - List of Bluetooth BR/EDR/LE security resources.
-* [awesome-keepass](https://github.com/lgg/awesome-keepass) ⭐ 583 | 🐛 0 | 📅 2026-12-01 - Curated list of KeePass-related projects.
+* [awesome-keepass](https://github.com/lgg/awesome-keepass) ⭐ 584 | 🐛 0 | 📅 2026-12-01 - Curated list of KeePass-related projects.
 * [awesome-arm-exploitation](https://github.com/HenryHoggard/awesome-arm-exploitation) ⭐ 370 | 🐛 2 | 📅 2024-01-04 - A collection of awesome videos, articles, books and resources about ARM exploitation.
 * [awesome-websocket-security](https://github.com/PalindromeLabs/awesome-websocket-security) ⭐ 314 | 🐛 0 | 📅 2022-01-10 - Awesome information for WebSockets security research.
 * [Awesome-Deception](https://github.com/tolgadevsec/Awesome-Deception) ⭐ 184 | 🐛 3 | 📅 2024-12-23 - An awesome list of resources on deception-based security with honeypots and honeytokens.
 * [awesome-threat-modeling](https://github.com/redshiftzero/awesome-threat-modeling) ⭐ 175 | 🐛 1 | 📅 2024-06-28 - A curated list of useful threat modeling resources.
 * [awesome-terraform-compliance](https://github.com/antonbabenko/awesome-terraform-compliance) ⭐ 150 | 🐛 2 | 📅 2026-11-04 - Awesome Terraform Compliance - tools, frameworks, and resources for implementing compliance, security, and governance controls in Terraform and OpenTofu infrastructure.
 * [awesome-side-channel-attack](https://github.com/phonchi/awesome-side-channel-attack) ⭐ 121 | 🐛 2 | 📅 2025-11-23 - A curated list of awesome side-channel attack resources.
-* [awesome-security](https://github.com/mbcrump/awesome-security) ⭐ 106 | 🐛 1 | 📅 2023-06-08 - A collection of awesome ethical hacking and security related content!
+* [awesome-security](https://github.com/mbcrump/awesome-security) ⭐ 107 | 🐛 1 | 📅 2023-06-08 - A collection of awesome ethical hacking and security related content!
 * [awesome-anti-virtualization](https://github.com/zeishr/awesome-anti-virtualization) ⭐ 96 | 🐛 0 | 📅 2025-07-15 - A curated list of awesome resources related to anti virtualization techniques.
-* [awesome-cybersecurity](https://github.com/secnotes/awesome-cybersecurity) ⭐ 90 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - A collection of awesome GitHub repositories about security.
-* [awesome-embedded-security](https://github.com/hexsecs/awesome-embedded-security) ⭐ 83 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01 - Curated list of embedded security tools and resources: firmware analysis, reverse engineering, hardware hacking, IoT security, fuzzing, secure boot, side-channel analysis, and SDR.
+* [awesome-cybersecurity](https://github.com/secnotes/awesome-cybersecurity) ⭐ 90 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - A collection of awesome GitHub repositories about security.
+* [awesome-embedded-security](https://github.com/hexsecs/awesome-embedded-security) ⭐ 86 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-02 - Curated list of embedded security tools and resources: firmware analysis, reverse engineering, hardware hacking, IoT security, fuzzing, secure boot, side-channel analysis, and SDR.
 * [awesome-starknet-security](https://github.com/amanusk/awesome-starknet-security) ⭐ 83 | 🐛 1 | 📅 2025-04-02 - A curated list of awesome Starknet Security Resources. Tools, audits, CTFs and more.
 * [awesome-ctf-challenge-design](https://github.com/kareniel/awesome-ctf-challenge-design) ⭐ 74 | 🐛 1 | 📅 2022-03-17 - 🕶 Design fun and insightful CTF challenges.
 * [awesome-ton-security](https://github.com/Polaristow/awesome-ton-security) ⭐ 45 | 🐛 0 | 📅 2026-07-11 - A curated list of awesome ton security resources.
@@ -6576,8 +6513,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Self-hosted Topic Lists
 
-* [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) ⭐ 22,104 | 🐛 4 | 🌐 Python | 📅 2026-11-17 - List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting.
-* [awesome-unifi](https://github.com/wolffcatskyy/awesome-unifi) ⭐ 94 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30 - A curated list of awesome UniFi and Ubiquiti networking tools, libraries, and resources.
+* [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) ⭐ 22,104 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting.
+* [awesome-unifi](https://github.com/wolffcatskyy/awesome-unifi) ⭐ 95 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30 - A curated list of awesome UniFi and Ubiquiti networking tools, libraries, and resources.
 * [awesome-nas](https://github.com/awesome-nas/awesome-nas) ⭐ 44 | 🐛 0 | 🌐 Python | 📅 2024-03-26 - A curated list of awesome NAS（Network Attached Storage）software and resources.
 * [awesome-webtech](https://github.com/open-webtech/awesome-webtech) ⭐ 13 | 🐛 0 | 📅 2024-08-07 - 😎 A curated list of innovative, open web technologies.
 * [Install-anything-on-Dokku](https://github.com/Bixoto/Install-anything-on-Dokku) ⭐ 4 | 🐛 0 | 📅 2026-08-06 - List of ready-to-use repositories to install anything on Dokku.
@@ -6585,17 +6522,17 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Semantic Web Topic Lists
 
-* [awesome-semantic-web](https://github.com/semantalytics/awesome-semantic-web) ⭐ 1,715 | 🐛 37 | 📅 2026-11-30 - A curated list of various semantic web and linked data resources.
-* [awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management) ⭐ 897 | 🐛 98 | 📅 2026-09-12 - A curated list of amazingly awesome articles, people, applications, software libraries and projects related to the knowledge management space.
+* [awesome-semantic-web](https://github.com/semantalytics/awesome-semantic-web) ⭐ 1,716 | 🐛 37 | 📅 2026-11-30 - A curated list of various semantic web and linked data resources.
+* [awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management) ⭐ 898 | 🐛 99 | 📅 2026-09-12 - A curated list of amazingly awesome articles, people, applications, software libraries and projects related to the knowledge management space.
 * [awesome-humanities-ontologies](https://github.com/CLARIAH/awesome-humanities-ontologies) ⭐ 152 | 🐛 0 | 📅 2025-02-19 - A curated list of ontologies for Digital Humanities.
 * [awesome-semantic-web](https://github.com/jbenner-radham/awesome-semantic-web) ⭐ 62 | 🐛 0 | 📅 2022-09-11 - A curated list of various semantic web and linked data resources.
 * [awesome-bfo](https://github.com/PR0CK0/awesome-bfo) ⭐ 7 | 🐛 0 | 📅 2022-07-26 - A curated list of various BFO and BFO-related resources.
 
 ### Search engine optimization (SEO) Topic Lists
 
-* [awesome-seo-tools](https://github.com/serpapi/awesome-seo-tools) ⭐ 1,167 | 🐛 478 | 🌐 HTML | 📅 2026-11-02 - Curated list of awesome SEO tools.
-* [awesome-seo](https://github.com/teles/awesome-seo) ⭐ 897 | 🐛 180 | 🌐 TypeScript | 📅 2026-10-31 - :star2: A curated list of SEO (Search Engine Optimization) links.
-* [awesome-seo](https://github.com/brandonhimpfen/awesome-seo) ⭐ 22 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome SEO resources and tips to help you improve your website's search engine optimization.
+* [awesome-seo-tools](https://github.com/serpapi/awesome-seo-tools) ⭐ 1,168 | 🐛 489 | 🌐 HTML | 📅 2026-11-02 - Curated list of awesome SEO tools.
+* [awesome-seo](https://github.com/teles/awesome-seo) ⭐ 897 | 🐛 188 | 🌐 TypeScript | 📅 2026-10-31 - :star2: A curated list of SEO (Search Engine Optimization) links.
+* [awesome-seo](https://github.com/awelist/awesome-seo) ⭐ 22 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome SEO resources and tips to help you improve your website's search engine optimization.
 * [awesome-geo](https://github.com/deeflect/awesome-geo) ⭐ 17 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-30 - Curated GEO platforms, repositories, and verification scripts for AI-era discoverability.
 * [awesome-seo-toolkits](https://github.com/tentenco/awesome-seo-toolkits) ⭐ 4 | 🐛 6 | 📅 2024-05-01 - This repository is your one-stop shop for discovering the best SEO (Search Engine Optimization) tools to propel your website to the top of search results.
 * [awesome-seo-book-course-search-engine-optimization](https://github.com/ditectrev/awesome-seo-book-course-search-engine-optimization) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - ⭐ Awesome SEO Book & Course. Learn SEO online with pleasure.
@@ -6604,11 +6541,11 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Server Topic Lists
 
-* [awesome-server-vps-hosting-providers](https://github.com/syntaxscribe/awesome-server-vps-hosting-providers) ⭐ 17 | 🐛 3 | 📅 2026-09-08 - A curated list of awesome companies that provide servers for hosting applications, websites, and services. This includes providers of dedicated bare-metal servers, cloud computing platforms, and virtual private servers (VPS). Each entry is selected based on proven reliability, performance, and positive community recommendations 😊😊.
+* [awesome-server-vps-hosting-providers](https://github.com/syntaxscribe/awesome-server-vps-hosting-providers) ⭐ 17 | 🐛 4 | 📅 2026-09-08 - A curated list of awesome companies that provide servers for hosting applications, websites, and services. This includes providers of dedicated bare-metal servers, cloud computing platforms, and virtual private servers (VPS). Each entry is selected based on proven reliability, performance, and positive community recommendations 😊😊.
 
 ### Server-side rendering Topic Lists
 
-* [awesome-astro](https://github.com/one-aalam/awesome-astro) ⭐ 960 | 🐛 114 | 📅 2026-07-29 - Curated resources on building sites with Astro, a brand new way to build static and server rendered sites, with cross-framework components, styling and reactive store support.
+* [awesome-astro](https://github.com/one-aalam/awesome-astro) ⭐ 960 | 🐛 115 | 📅 2026-07-29 - Curated resources on building sites with Astro, a brand new way to build static and server rendered sites, with cross-framework components, styling and reactive store support.
 * [awesome-universal-rendering](https://github.com/brillout/awesome-universal-rendering) ⭐ 352 | 🐛 0 | 📅 2019-09-15 - Awesome resources about server side sendering (SSR), static rendering, pre-rendering, static site generators (SSG).
 * [awesome-islands](https://github.com/lxsmnsyc/awesome-islands) ⭐ 192 | 🐛 1 | 📅 2024-05-01 - All about Islands Architecture and Partial Hydration.
 
@@ -6630,7 +6567,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Shell Topic Lists
 
-* [awesome-shell](https://github.com/alebcay/awesome-shell) ⭐ 38,054 | 🐛 197 | 📅 2025-08-28 - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
+* [awesome-shell](https://github.com/alebcay/awesome-shell) ⭐ 38,059 | 🐛 197 | 📅 2025-08-28 - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
 * [awesome-mac](https://github.com/deft-actor575/awesome-mac) - 🍏 Discover the best Mac apps, tools, and resources to boost your productivity and streamline your workflow.
 
 ### Simulation Topic Lists
@@ -6650,24 +6587,24 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Software Topic Lists
 
-* [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) ⭐ 13,167 | 🐛 16 | 📅 2024-03-02 - Collection of awesome podcasts.
-* [awesome-education](https://github.com/wowlusitong/awesome-education) ⭐ 2,218 | 🐛 7 | 📅 2021-03-14 - 学生福利-收集支持教育优惠的软件与服务.
-* [awesome-amazon-seller](https://github.com/ScaleLeap/awesome-amazon-seller) ⭐ 467 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - A curated list of tools and resources for Amazon sellers.
+* [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) ⭐ 13,169 | 🐛 17 | 📅 2024-03-02 - Collection of awesome podcasts.
+* [awesome-education](https://github.com/wowlusitong/awesome-education) ⭐ 2,219 | 🐛 7 | 📅 2021-03-14 - 学生福利-收集支持教育优惠的软件与服务.
+* [awesome-amazon-seller](https://github.com/ScaleLeap/awesome-amazon-seller) ⭐ 468 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - A curated list of tools and resources for Amazon sellers.
 * [awesome-aussie](https://github.com/AdamXweb/awesome-aussie) ⭐ 49 | 🐛 79 | 🌐 Just | 📅 2026-11-26 - Curated list of Aussie (Australian) based software and services.
 * [software-list](https://github.com/senkawolf/software-list) ⭐ 8 | 🐛 3 | 🌐 Python | 📅 2026-11-01 - A collection of my favorite software across different platforms, including macOS, Windows, web browser extensions, and development tools.
 * [awesome-comunidad-de-madrid](https://github.com/geiserx/awesome-comunidad-de-madrid) ⭐ 6 | 🐛 2 | 🌐 Shell | 📅 2026-12-01 - Una selección de software open source que da soporte específico a la Comunidad de Madrid.
 * [awesome-softwares-windows](https://github.com/mrhyperion101/awesome-softwares-windows) ⭐ 2 | 🐛 0 | 📅 2024-09-13 - 💻 An awesome & curated list of best applications and tools for Windows.
-* [awesome-software](https://github.com/weiningwei/awesome-software) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A list of awesome softwares.
+* [awesome-software](https://github.com/weiningwei/awesome-software) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - A list of awesome softwares.
 * [Software-Index](https://github.com/NexusWasLost/Software-Index) ⭐ 0 | 🐛 0 | 📅 2026-02-11 - A curated list of awesome free software that I personally love.
 
 ### Software Engineering Topic Lists
 
-* [awesome-cto](https://github.com/kuchin/awesome-cto) ⭐ 35,817 | 🐛 13 | 📅 2026-03-02 - A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups.
-* [awesome-spec-driven-development](https://github.com/Engineering4AI/awesome-spec-driven-development) ⭐ 332 | 🐛 8 | 📅 2026-11-24 - A curated list of awesome resources for spec-driven development (SDD).
+* [awesome-cto](https://github.com/kuchin/awesome-cto) ⭐ 35,819 | 🐛 14 | 📅 2026-03-02 - A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups.
+* [awesome-spec-driven-development](https://github.com/Engineering4AI/awesome-spec-driven-development) ⭐ 332 | 🐛 10 | 📅 2026-11-24 - A curated list of awesome resources for spec-driven development (SDD).
 * [AwesomeLLM4APR](https://github.com/iSEngLab/AwesomeLLM4APR) ⭐ 251 | 🐛 0 | 📅 2026-05-01 - \[TOSEM 2026]A Systematic Literature Review on Large Language Models for Automated Program Repair.
 * [software-development-resources](https://github.com/rafaels88/software-development-resources) ⭐ 90 | 🐛 0 | 📅 2017-08-19 - Curated list of Software Development resources.
 * [awesome-coffee](https://github.com/psanders/awesome-coffee) ⭐ 78 | 🐛 2 | 📅 2026-07-20 - Awesome-coffee is a curated list of resources to help people make the most of each day.
-* [awesome-developer-essentials](https://github.com/dailydotdev/awesome-developer-essentials) ⭐ 66 | 🐛 17 | 📅 2026-11-15 - A curated list of tools, platforms, browser extensions and resources for staying informed, productive, and growing as a software developer.
+* [awesome-developer-essentials](https://github.com/dailydotdev/awesome-developer-essentials) ⭐ 68 | 🐛 18 | 📅 2026-12-02 - A curated list of tools, platforms, browser extensions and resources for staying informed, productive, and growing as a software developer.
 * [awesome-software-engineering-research](https://github.com/FudanSELab/awesome-software-engineering-research) ⭐ 33 | 🐛 0 | 📅 2022-12-16 - A curated list of software engineering research, data set, tool.
 * [awesome-practices](https://github.com/ParanoidUser/awesome-practices) ⭐ 20 | 🐛 0 | 📅 2026-11-19 - Practices and standards that shape how software gets built.
 
@@ -6679,9 +6616,10 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Solidity Topic Lists
 
-* [awesome-solidity](https://github.com/bkrem/awesome-solidity) ⭐ 7,080 | 🐛 11 | 📅 2026-11-29 - ⟠ A curated list of awesome Solidity resources, libraries, tools and more.
+* [awesome-solidity](https://github.com/bkrem/awesome-solidity) ⭐ 7,081 | 🐛 12 | 📅 2026-11-29 - ⟠ A curated list of awesome Solidity resources, libraries, tools and more.
 * [awesome-zkevm](https://github.com/LuozhuZhang/awesome-zkevm) ⭐ 469 | 🐛 0 | 📅 2026-09-23 - A curated list of awesome zkEVM resources, libraries, tools and more.
 * [awesome-solidity](https://github.com/BlockchainLabsNZ/awesome-solidity) ⭐ 267 | 🐛 6 | 📅 2021-08-05 - A curated list of awesome Solidity resources.
+* [awesome-solidity-dev-tools](https://github.com/0xcacti/awesome-solidity-dev-tools) ⭐ 81 | 🐛 2 | 📅 2023-10-20 - Quick awesome repo to track dev tools in the solidity eco. There are a quite a few now, and I am sure that there are more that I am missing. Put them here!
 * [awesome-solidity](https://github.com/solidity-developer/awesome-solidity) ⭐ 23 | 🐛 0 | 📅 2026-11-24 - A curated list of Solidity resources.
 * [awesome-solidity](https://github.com/NightKari/awesome-solidity) ⭐ 2 | 🐛 1 | 📅 2023-03-31 - ⟠ A curated list of awesome Solidity resources, libraries, tools and more.
 
@@ -6691,7 +6629,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Sports Topic Lists
 
-* [awesome-soccer-analytics](https://github.com/matiasmascioto/awesome-soccer-analytics) ⭐ 634 | 🐛 23 | 📅 2020-11-17 - :soccer::chart\_with\_upwards\_trend: A curated list of awesome resources related to Soccer Analytics.
+* [awesome-soccer-analytics](https://github.com/matiasmascioto/awesome-soccer-analytics) ⭐ 634 | 🐛 24 | 📅 2020-11-17 - :soccer::chart\_with\_upwards\_trend: A curated list of awesome resources related to Soccer Analytics.
 * [awesome-computational-intelligence-in-sports](https://github.com/firefly-cpp/awesome-computational-intelligence-in-sports) ⭐ 30 | 🐛 1 | 📅 2026-11-22 - A collection of literature on the use of computational intelligence methods in sports.
 * [awesome-digital-twins-in-sport](https://github.com/firefly-cpp/awesome-digital-twins-in-sport) ⭐ 4 | 🐛 0 | 📅 2026-09-07 - Awesome digital twins in sport.
 
@@ -6702,7 +6640,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Spring Boot Topic Lists
 
-* [awesome-spring-boot](https://github.com/ityouknow/awesome-spring-boot) ⭐ 4,570 | 🐛 17 | 📅 2024-05-25 - Spring Boot Resources.
+* [awesome-spring-boot](https://github.com/ityouknow/awesome-spring-boot) ⭐ 4,568 | 🐛 18 | 📅 2024-05-25 - Spring Boot Resources.
 * [awesome-spring-boot](https://github.com/Sharember/awesome-spring-boot) ⭐ 228 | 🐛 0 | 📅 2018-03-09 - Springboot 各种资料整理(demo、教程、网站、starter文档等)，持续更新，欢迎pr。.
 * [awesome-spring](https://github.com/bsdfzzzy/awesome-spring) ⭐ 29 | 🐛 0 | 📅 2017-12-18 - Spring-boot、spring-cloud 中文资料收集.
 
@@ -6713,13 +6651,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### SQLite Topic Lists
 
-* [awesome-sqlite](https://github.com/planetopendata/awesome-sqlite) ⭐ 409 | 🐛 41 | 📅 2026-08-22 - A collection of awesome sqlite tools, scripts, books, etc.
-* [awesome-sqlite](https://github.com/lichuang/awesome-sqlite) ⭐ 127 | 🐛 8 | 📅 2026-11-15 - Awesome things related to SQLite.
+* [awesome-sqlite](https://github.com/planetopendata/awesome-sqlite) ⭐ 410 | 🐛 42 | 📅 2026-08-22 - A collection of awesome sqlite tools, scripts, books, etc.
+* [awesome-sqlite](https://github.com/lichuang/awesome-sqlite) ⭐ 126 | 🐛 8 | 📅 2026-11-15 - Awesome things related to SQLite.
 * [awesome-sqlite](https://github.com/airsequel/awesome-sqlite) ⭐ 20 | 🐛 5 | 📅 2026-11-02 - A curated list of software, services, and resources for SQLite.
 
 ### SRE Topic Lists
 
-* [awesome-sre](https://github.com/dastergon/awesome-sre) ⭐ 13,801 | 🐛 126 | 📅 2025-08-28 - A curated list of Site Reliability and Production Engineering resources.
+* [awesome-sre](https://github.com/dastergon/awesome-sre) ⭐ 13,803 | 🐛 127 | 📅 2025-08-28 - A curated list of Site Reliability and Production Engineering resources.
 * [awesome-slo](https://github.com/stevedotmt/awesome-slo) ⭐ 282 | 🐛 1 | 📅 2025-06-12 - Curated list of resources on SLOs.
 * [awesome-failure-diagnosis](https://github.com/phamquiluan/awesome-failure-diagnosis) ⭐ 71 | 🐛 1 | 📅 2026-04-26 - Awesome resources for failure diagnosis research.
 * [awesome-sre](https://github.com/adriannovegil/awesome-sre) ⭐ 15 | 🐛 3 | 📅 2026-11-06 - Awesome SRE page.
@@ -6773,13 +6711,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### survival Topic Lists
 
-* [awesome-survival](https://github.com/alx-xlx/awesome-survival) ⭐ 131 | 🐛 0 | 📅 2025-06-04 - A list of awesome survival/survivors books/guides.
+* [awesome-survival](https://github.com/alx-xlx/awesome-survival) ⭐ 132 | 🐛 0 | 📅 2025-06-04 - A list of awesome survival/survivors books/guides.
 * [Awesome-Hexcrawl](https://github.com/HextoryWorld/Awesome-Hexcrawl) ⭐ 125 | 🐛 0 | 📅 2022-01-14 - :world\_map: Awesome list of free Hexcrawl resources.
 
 ### Svelte Topic Lists
 
-* [awesome-svelte](https://github.com/TheComputerM/awesome-svelte) ⭐ 2,183 | 🐛 84 | 📅 2026-11-23 - ⚡ A curated list of awesome Svelte resources.
-* [awesome-sveltekit](https://github.com/janosh/awesome-sveltekit) ⭐ 1,333 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Awesome examples of SvelteKit in the wild.
+* [awesome-svelte](https://github.com/TheComputerM/awesome-svelte) ⭐ 2,184 | 🐛 85 | 📅 2026-11-23 - ⚡ A curated list of awesome Svelte resources.
+* [awesome-sveltekit](https://github.com/janosh/awesome-sveltekit) ⭐ 1,333 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Awesome examples of SvelteKit in the wild.
 * [awesome-svelte](https://github.com/rocketlaunchr/awesome-svelte) ⭐ 366 | 🐛 9 | 📅 2026-07-30 - Awesome Svelte: Useful resources for developing Svelte applications.
 * [awesome-svelte-kit](https://github.com/one-aalam/awesome-svelte-kit) ⭐ 125 | 🐛 1 | 📅 2023-10-21 - Curated resources on building sites with SvelteKit - A server-less-first answer to "the Next.js experience" by the Svelte community.
 * [awesome-svelte](https://github.com/svelte-brasil/awesome-svelte) ⭐ 110 | 🐛 2 | 📅 2026-07-23 - Uma lista de coisas incríveis relacionadas ao Svelte.
@@ -6794,7 +6732,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-swift-async-await](https://github.com/artemnovichkov/awesome-swift-async-await) ⭐ 137 | 🐛 0 | 📅 2026-10-15 - A hand-curated list of Swift async/await resources. Feel free to contribute!
 * [awesome-swift-charts](https://github.com/artemnovichkov/awesome-swift-charts) ⭐ 28 | 🐛 0 | 🌐 CSS | 📅 2026-10-23 - A hand-curated list of Swift Charts resources. Feel free to contribute!
 * [visionOS\_Resources](https://github.com/silvinaroldan/visionOS_Resources) ⭐ 10 | 🐛 0 | 🌐 Swift | 📅 2025-03-19 - 🥽 A collection of examples, projects and resources for visionOS.
-* [awesome-swift](https://github.com/brandonhimpfen/awesome-swift) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Swift frameworks, libraries, and resources.
+* [awesome-swift](https://github.com/awelist/awesome-swift) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-09-06 - A curated list of awesome Swift frameworks, libraries, and resources.
 
 ### SwiftUI Topic Lists
 
@@ -6804,15 +6742,15 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Telegram Topic Lists
 
-* [awesome-telegram](https://github.com/ebertti/awesome-telegram) ⭐ 6,306 | 🐛 50 | 📅 2026-11-29 - Collection great groups, channels, bots and libraries for Telegram.
-* [awesome-telegram](https://github.com/tgrpg/awesome-telegram) ⭐ 2,202 | 🐛 34 | 🌐 JavaScript | 📅 2026-12-01 - Awesome Telegram channels, groups & bots — a curated, daily-updated list (中文 & English) from tgbox.cc | 电报频道、群组、机器人导航合集.
-* [awesome-telegram-mini-apps](https://github.com/telegram-mini-apps-dev/awesome-telegram-mini-apps) ⭐ 1,413 | 🐛 105 | 📅 2026-05-05 - A curated list of awesome things related to Telegram Mini Apps (TMA).
-* [awesome-telegram](https://github.com/kalanakt/awesome-telegram) ⭐ 284 | 🐛 6 | 📅 2026-11-28 - A curated list of awesome telegram groups, channels, bots, open source projects And Libraries.
-* [awesome-telegram-cn](https://github.com/bitmasterv/awesome-telegram-cn) ⭐ 187 | 🐛 5 | 📅 2018-10-26 - Telegram 开发资源、机器人资源整理.
+* [awesome-telegram](https://github.com/ebertti/awesome-telegram) ⭐ 6,310 | 🐛 54 | 📅 2026-11-29 - Collection great groups, channels, bots and libraries for Telegram.
+* [awesome-telegram](https://github.com/tgrpg/awesome-telegram) ⭐ 2,212 | 🐛 34 | 🌐 JavaScript | 📅 2026-12-02 - Awesome Telegram channels, groups & bots — a curated, daily-updated list (中文 & English) from tgbox.cc | 电报频道、群组、机器人导航合集.
+* [awesome-telegram-mini-apps](https://github.com/telegram-mini-apps-dev/awesome-telegram-mini-apps) ⭐ 1,414 | 🐛 105 | 📅 2026-05-05 - A curated list of awesome things related to Telegram Mini Apps (TMA).
+* [awesome-telegram](https://github.com/kalanakt/awesome-telegram) ⭐ 284 | 🐛 7 | 📅 2026-11-28 - A curated list of awesome telegram groups, channels, bots, open source projects And Libraries.
+* [awesome-telegram-cn](https://github.com/bitmasterv/awesome-telegram-cn) ⭐ 187 | 🐛 6 | 📅 2018-10-26 - Telegram 开发资源、机器人资源整理.
 * [awesome-telegram-groups](https://github.com/stkw0/awesome-telegram-groups) ⭐ 149 | 🐛 1 | 📅 2020-11-17 - List of telegram groups.
-* [awesome-telegram-bots](https://github.com/telegram-bot-sdk/awesome-telegram-bots) ⭐ 127 | 🐛 7 | 📅 2023-11-06 - Awesome Telegram Bots built with Telegram Bot SDK!
+* [awesome-telegram-bots](https://github.com/telegram-bot-sdk/awesome-telegram-bots) ⭐ 128 | 🐛 7 | 📅 2023-11-06 - Awesome Telegram Bots built with Telegram Bot SDK!
 * [awesome-telegram-dev-groups-uz](https://github.com/doniyor2109/awesome-telegram-dev-groups-uz) ⭐ 69 | 🐛 3 | 📅 2023-07-06 - Curated list of Uzbek Telegram dev groups.
-* [telegram-groups](https://github.com/gendotnew/telegram-groups) ⭐ 68 | 🐛 0 | 📅 2022-11-19 - Awesome Telegram Groups.
+* [telegram-groups](https://github.com/gendotnew/telegram-groups) ⭐ 67 | 🐛 0 | 📅 2022-11-19 - Awesome Telegram Groups.
 * [awesome-telegram](https://github.com/flutegram/awesome-telegram) ⭐ 21 | 🐛 8 | 📅 2022-12-20 - An awesome list that curates the best Telegram libraries, tools, tutorials, articles, bot and more.
 * [telegram-list](https://github.com/j2a1ck/telegram-list) ⭐ 13 | 🐛 0 | 📅 2026-05-09 - List of good Telegram channel in Persian.
 * [awesome-telegram](https://gitlab.com/listados/awesome-telegram) - Listado de Canales, Grupos, Bots y Recursos de Telegram -> [Versión web]().
@@ -6825,20 +6763,20 @@ Last generated: 2026-12-01, 9458 lists.
 ### Terminal Topic Lists
 
 * [terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) ⭐ 13,166 | 🐛 158 | 🌐 Shell | 📅 2024-07-26 - 💥 A curated list of Terminal frameworks, plugins & resources for CLI lovers.
-* [awesome-hyper](https://github.com/bnb/awesome-hyper) ⭐ 11,030 | 🐛 23 | 📅 2022-09-20 - 🖥 Delightful Hyper plugins, themes, and resources.
-* [awesome-herdr](https://github.com/yigitkonur/awesome-herdr) ⭐ 333 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A curated guide to the Herdr ecosystem: tools, workflows, configs, clients, skills, and integrations.
+* [awesome-hyper](https://github.com/bnb/awesome-hyper) ⭐ 11,031 | 🐛 23 | 📅 2022-09-20 - 🖥 Delightful Hyper plugins, themes, and resources.
+* [awesome-herdr](https://github.com/yigitkonur/awesome-herdr) ⭐ 338 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02 - A curated guide to the Herdr ecosystem: tools, workflows, configs, clients, skills, and integrations.
 * [awesome-ascii](https://github.com/90dy/awesome-ascii) ⭐ 80 | 🐛 10 | 📅 2026-09-28 - 👻 Awesome ASCII games, libraries, tools, softwares and more. just for the fun.
 
 ### Test automation Topic Lists
 
 * [awesome-regression-testing](https://github.com/mojoaxel/awesome-regression-testing) ⭐ 2,432 | 🐛 38 | 📅 2026-10-02 - 🕶️ A curated list of resources around the topic: visual regression testing.
 * [awesome-k6](https://github.com/grafana/awesome-k6) ⭐ 788 | 🐛 6 | 📅 2026-10-30 - A curated list of awesome tools, content and projects using k6.
-* [awesome-ai-testing](https://github.com/tugkanboz/awesome-ai-testing) ⭐ 209 | 🐛 20 | 📅 2026-11-25 - A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.
+* [awesome-ai-testing](https://github.com/tugkanboz/awesome-ai-testing) ⭐ 210 | 🐛 20 | 📅 2026-11-25 - A curated list of AI-powered testing tools, frameworks, and resources for QA engineers. From test generation to self-healing automation, MCP-based testing, LLM evaluation, and more.
 
 ### Testing Topic Lists
 
-* [awesome-testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,435 | 🐛 2 | 📅 2026-12-01 - A curated list of testing resources.
-* [awesome-formal-verification](https://github.com/elniak/awesome-formal-verification) ⭐ 216 | 🐛 8 | 📅 2026-11-11 - Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field.
+* [awesome-testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,436 | 🐛 2 | 📅 2026-12-02 - A curated list of testing resources.
+* [awesome-formal-verification](https://github.com/elniak/awesome-formal-verification) ⭐ 217 | 🐛 8 | 📅 2026-11-11 - Welcome to the ultimate list of resources for formal verification techniques and tools. This repository aims to provide an organized collection of high-quality resources to help professionals, researchers, and enthusiasts stay updated and advance their knowledge in the field.
 * [awesome-webdriverio](https://github.com/webdriverio/awesome-webdriverio) ⭐ 52 | 🐛 6 | 📅 2026-11-12 - A curated list of awesome WebdriverIO resources, libraries and tools.
 * [awesome-cpp-testing](https://github.com/mheriyanto/awesome-cpp-testing) ⭐ 11 | 🐛 2 | 📅 2022-11-27 - :clipboard: Collection of awesome C++ resources for testing,.
 * [awesome-ai-ml-testing](https://github.com/Skopaq-AI/awesome-ai-ml-testing) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-05-29 - This repository serves as a comprehensive collection of resources focused on testing AI/ML systems, which present unique challenges beyond traditional software testing. The curated list provides resources for ensuring the quality, reliability, and fairness of AI/ML systems throughout their lifecycle.
@@ -6846,7 +6784,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Three.js Topic Lists
 
-* [awesome-threejs](https://github.com/AxiomeCG/awesome-threejs) ⭐ 1,036 | 🐛 76 | 📅 2026-07-28 - 3️⃣ A curated list of awesome ThreeJS resources.
+* [awesome-threejs](https://github.com/AxiomeCG/awesome-threejs) ⭐ 1,038 | 🐛 76 | 📅 2026-07-28 - 3️⃣ A curated list of awesome ThreeJS resources.
 * [awesome-threejs](https://github.com/zyj1022/awesome-threejs) ⭐ 181 | 🐛 1 | 🌐 JavaScript | 📅 2023-12-15 - 搜集并学习threejs的相关知识总结、Demo、站点、书籍等。.
 * [awesome-threejs](https://github.com/tankvn/awesome-threejs) ⭐ 6 | 🐛 0 | 📅 2023-02-04 - A curated list of awesome ThreeJS resources.
 
@@ -6872,7 +6810,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Tool Topic Lists
 
-* [Awesome-Ai-Tools](https://github.com/aliammari1/Awesome-Ai-Tools) ⭐ 119 | 🐛 160 | 🌐 TypeScript | 📅 2026-11-08 - Curated collection of 100+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for developers.
+* [Awesome-Ai-Tools](https://github.com/aliammari1/Awesome-Ai-Tools) ⭐ 119 | 🐛 167 | 🌐 TypeScript | 📅 2026-11-08 - Curated collection of 100+ AI tools designed to enhance productivity and creativity, featuring live demos and APIs for developers.
 * [awesome-engineering-toolbox](https://github.com/amazingchow/awesome-engineering-toolbox) ⭐ 1 | 🐛 0 | 🌐 Shell | 📅 2026-01-14 - Sharing the arsenal of tools used in engineering development.
 * [awesome-newsletter-tools](https://github.com/xiaomingx/awesome-newsletter-tools) - 😎 Awesome list of email newsletter tools, platforms, media, and software.
 
@@ -6890,21 +6828,21 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Transformers Topic Lists
 
-* [awesome-multi-agent-papers](https://github.com/kyegomez/awesome-multi-agent-papers) ⭐ 1,726 | 🐛 28 | 🌐 TeX | 📅 2026-12-01 - A compilation of the best multi-agent papers.
+* [awesome-multi-agent-papers](https://github.com/kyegomez/awesome-multi-agent-papers) ⭐ 1,729 | 🐛 28 | 🌐 TeX | 📅 2026-12-01 - A compilation of the best multi-agent papers.
 
 ### Transgender Topic Lists
 
-* [awesome-transgender](https://github.com/cvyl/awesome-transgender) ⭐ 105 | 🐛 7 | 📅 2026-12-01 - A list of LGBTQ+ resources focussed on transgender individuals.
+* [awesome-transgender](https://github.com/cvyl/awesome-transgender) ⭐ 106 | 🐛 8 | 📅 2026-12-01 - A list of LGBTQ+ resources focussed on transgender individuals.
 
 ### Tree-sitter Topic Lists
 
 * [awesome-tree-sitter](https://github.com/drom/awesome-tree-sitter) ⭐ 51 | 🐛 1 | 📅 2021-10-02 - Curated list of awesome tree-sitter language grammars, bindings, tools, libraries.
-* [awesome-tree-sitter](https://github.com/HerringtonDarkholme/awesome-tree-sitter) ⭐ 30 | 🐛 1 | 🌐 HTML | 📅 2026-11-29 - A curated list of tree-sitter resources.
+* [awesome-tree-sitter](https://github.com/HerringtonDarkholme/awesome-tree-sitter) ⭐ 31 | 🐛 1 | 🌐 HTML | 📅 2026-11-29 - A curated list of tree-sitter resources.
 
 ### Tutorial Topic Lists
 
 * [awesome-framer](https://github.com/podo/awesome-framer) ⭐ 621 | 🐛 4 | 📅 2026-10-06 - A curated list of awesome things related to Framer prototyping tool.
-* [build-your-own-x-zh](https://github.com/buhe/build-your-own-x-zh) ⭐ 457 | 🐛 0 | 📅 2024-05-19 - 🤓 Build your own (insert technology here) simplified chinese version.
+* [build-your-own-x-zh](https://github.com/buhe/build-your-own-x-zh) ⭐ 458 | 🐛 0 | 📅 2024-05-19 - 🤓 Build your own (insert technology here) simplified chinese version.
 * [awesome-package-maintainer](https://github.com/jubalh/awesome-package-maintainer) ⭐ 298 | 🐛 0 | 📅 2025-07-08 - How to become a packager.
 * [awesome-harmony](https://github.com/Wscats/awesome-harmony) ⭐ 231 | 🐛 1 | 🌐 JavaScript | 📅 2026-03-30 - 收录来源于网上鸿蒙系统开发的相关资料.
 * [web-gelistirme-101](https://github.com/Hasan-Kilici/web-gelistirme-101) ⭐ 123 | 🐛 0 | 📅 2023-09-11 - Bu GitHub repository'si, web geliştirme alanına yeni başlayanlar için bir rehberdir. Front-end ve back-end konularına odaklanan rehberde, HTML, CSS, JavaScript, UI frameworkleri, sunucu tarafı programlama dilleri gibi konular ele alınmaktadır. Bu kaynaklar, web geliştirme konusunda temel bilgileri öğrenmek isteyenler için harika bir başlangıç nokta.
@@ -6944,8 +6882,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### User interface design Topic Lists
 
-* [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) ⭐ 42,087 | 🐛 269 | 🌐 JavaScript | 📅 2024-07-28 - The best design tools and plugins for everything 👉.
-* [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) ⭐ 2,821 | 🐛 45 | 📅 2023-10-19 - 🎨 A curated list of awesome resources for digital designers.
+* [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) ⭐ 42,097 | 🐛 271 | 🌐 JavaScript | 📅 2024-07-28 - The best design tools and plugins for everything 👉.
+* [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) ⭐ 2,820 | 🐛 46 | 📅 2023-10-19 - 🎨 A curated list of awesome resources for digital designers.
 * [awesome-minimal-sites](https://github.com/nilbuild/awesome-minimal-sites) ⭐ 256 | 🐛 2 | 📅 2025-02-16 - An opinionated collection of minimal yet beautiful websites.
 * [fucking-Awesome-Design-Tools](https://github.com/Correia-jpv/fucking-Awesome-Design-Tools) ⭐ 23 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-16 - The best design tools and plugins for everything. With repository stars⭐ and forks🍴.
 * [Tools-for-UI-Designer](https://github.com/omega-takai/Tools-for-UI-Designer) ⭐ 1 | 🐛 0 | 📅 2019-09-07 - UIデザイナーに役立つサービスやツールをまとめる.
@@ -6956,7 +6894,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Unity Topic Lists
 
-* [awesome-unity](https://github.com/proyecto26/awesome-unity) ⭐ 1,466 | 🐛 10 | 📅 2026-03-22 - A curated list of awesome Unity games! 🎮.
+* [awesome-unity](https://github.com/proyecto26/awesome-unity) ⭐ 1,464 | 🐛 10 | 📅 2026-03-22 - A curated list of awesome Unity games! 🎮.
 * [unity-awesome](https://github.com/NeonArray/unity-awesome) ⭐ 2 | 🐛 0 | 📅 2020-04-19 - A curated list of rad Unity resources aimed at making my life (and your life) easier.
 
 ### Unix Topic Lists
@@ -6987,7 +6925,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### VBA Topic Lists
 
-* [awesome-vba](https://github.com/sancarn/awesome-vba) ⭐ 652 | 🐛 5 | 📅 2026-11-25 - A curated list of awesome VBA/VB6 frameworks, libraries, software and resources.
+* [awesome-vba](https://github.com/sancarn/awesome-vba) ⭐ 651 | 🐛 4 | 📅 2026-11-25 - A curated list of awesome VBA/VB6 frameworks, libraries, software and resources.
 
 ### Vercel Topic Lists
 
@@ -6996,13 +6934,13 @@ Last generated: 2026-12-01, 9458 lists.
 ### Verilog Topic Lists
 
 * [awesome-hdl](https://github.com/drom/awesome-hdl) ⭐ 1,181 | 🐛 5 | 📅 2026-10-27 - Hardware Description Languages.
-* [ASIC-Design-Roadmap](https://github.com/abdelazeem201/ASIC-Design-Roadmap) ⭐ 593 | 🐛 0 | 🌐 Verilog | 📅 2026-10-31 - The journey of designing an ASIC (application specific integrated circuit) is long and involves a number of major steps – moving from a concept to specification to tape-outs. Although the end product is typically quite small (measured in nanometers), this long journey is interesting and filled with many engineering challenges.
+* [ASIC-Design-Roadmap](https://github.com/abdelazeem201/ASIC-Design-Roadmap) ⭐ 595 | 🐛 0 | 🌐 Verilog | 📅 2026-10-31 - The journey of designing an ASIC (application specific integrated circuit) is long and involves a number of major steps – moving from a concept to specification to tape-outs. Although the end product is typically quite small (measured in nanometers), this long journey is interesting and filled with many engineering challenges.
 
 ### Vibe coding Topic Lists
 
-* [awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) ⭐ 5,467 | 🐛 374 | 📅 2026-04-16 - A curated list of vibe coding references, collaborating with AI to write code.
-* [awesome-vibe-coding](https://github.com/awesome-vibe-coding/awesome-vibe-coding) ⭐ 906 | 🐛 209 | 🌐 HTML | 📅 2026-08-13 - A hand-picked collection of tools and resources for Vibe Coding.
-* [awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) ⭐ 146 | 🐛 44 | 📅 2026-11-19 - 🚀 The complete guide to vibe coding — build software with AI through natural language prompts. Tools, frameworks, best practices, and resources curated by Taskade.
+* [awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) ⭐ 5,471 | 🐛 380 | 📅 2026-04-16 - A curated list of vibe coding references, collaborating with AI to write code.
+* [awesome-vibe-coding](https://github.com/awesome-vibe-coding/awesome-vibe-coding) ⭐ 908 | 🐛 209 | 🌐 HTML | 📅 2026-08-13 - A hand-picked collection of tools and resources for Vibe Coding.
+* [awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) ⭐ 146 | 🐛 49 | 📅 2026-11-19 - 🚀 The complete guide to vibe coding — build software with AI through natural language prompts. Tools, frameworks, best practices, and resources curated by Taskade.
 * [awesome-opc](https://github.com/weavefox/awesome-opc) ⭐ 50 | 🐛 7 | 📅 2026-11-04 - 🌐 Collect OPC-related(One Person Companies 一人公司) content, including policies, inspiration, projects, tools, resources, etc., to help OPC quickly find direction.
 * [awesome-vibe-coding](https://github.com/techiediaries/awesome-vibe-coding) ⭐ 37 | 🐛 15 | 📅 2025-04-05 - A curated list of vibe coding assistants, IDEs, tools and references for learning how to efficently collaborate with AI to write code. Best practices of prompt enginnering for developers. AI-powered tools for coding and UX/UI design. Our focus is on tools that allow for generating code or designs using natural language prompts.
 
@@ -7010,10 +6948,10 @@ Last generated: 2026-12-01, 9458 lists.
 
 * [awesome-computer-history](https://github.com/watson/awesome-computer-history) ⭐ 2,980 | 🐛 17 | 📅 2023-02-01 - An Awesome List of computer history videos, documentaries and related folklore.
 * [Awesome-Video-Diffusion-Models](https://github.com/ChenHsing/Awesome-Video-Diffusion-Models) ⭐ 2,333 | 🐛 5 | 📅 2026-09-04 - \[CSUR] A Survey on Video Diffusion Models.
-* [awesome-video](https://github.com/krzemienski/awesome-video) ⭐ 1,958 | 🐛 134 | 🌐 HTML | 📅 2026-10-25 - A curated list of awesome streaming video tools, frameworks, libraries, and learning resources.
-* [awesome-video](https://github.com/sitkevij/awesome-video) ⭐ 438 | 🐛 37 | 🌐 JavaScript | 📅 2026-10-12 - A curated list of awesome video frameworks, libraries, specifications and software.
+* [awesome-video](https://github.com/krzemienski/awesome-video) ⭐ 1,958 | 🐛 136 | 🌐 HTML | 📅 2026-10-25 - A curated list of awesome streaming video tools, frameworks, libraries, and learning resources.
+* [awesome-video](https://github.com/sitkevij/awesome-video) ⭐ 438 | 🐛 39 | 🌐 JavaScript | 📅 2026-10-12 - A curated list of awesome video frameworks, libraries, specifications and software.
 * [awesome-compopt](https://github.com/MartinEesmaa/awesome-compopt) ⭐ 43 | 🐛 0 | 📅 2026-08-18 - A list of the awesome archive compressor and optimizer programs.
-* [awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) ⭐ 18 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - A curated list of user-facing apps for downloading video and audio from YouTube and other sites.
+* [awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) ⭐ 18 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - A curated list of user-facing apps for downloading video and audio from YouTube and other sites.
 * [awesome-media](https://github.com/etmoore/awesome-media) ⭐ 15 | 🐛 3 | 📅 2018-10-27 - My favorite podcasts and YouTube channels.
 * [awesome-edinburgh-audio-vision](https://github.com/Edinburgh-College-of-Art/awesome-edinburgh-audio-vision) ⭐ 0 | 🐛 0 | 📅 2019-06-20 - A curated list of real-time audio-vision resources.
 
@@ -7035,7 +6973,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Visual Studio Topic Lists
 
-* [awesome-vscode](https://github.com/viatsko/awesome-vscode) ⭐ 29,286 | 🐛 95 | 🌐 JavaScript | 📅 2026-06-21 - 🎨 A curated list of delightful VS Code packages and resources.
+* [awesome-vscode](https://github.com/viatsko/awesome-vscode) ⭐ 29,291 | 🐛 99 | 🌐 JavaScript | 📅 2026-06-21 - 🎨 A curated list of delightful VS Code packages and resources.
 
 ### Vite Topic Lists
 
@@ -7044,7 +6982,7 @@ Last generated: 2026-12-01, 9458 lists.
 ### Virtual Private Network Topic Lists
 
 * [awesome-wireguard](https://github.com/cedrickchee/awesome-wireguard) ⭐ 1,514 | 🐛 20 | 📅 2024-09-04 - A curated list of WireGuard tools, projects, and resources.
-* [awesome-privacy](https://github.com/KevinColemanInc/awesome-privacy) ⭐ 1,044 | 🐛 29 | 📅 2026-11-17 - 💡Limiting personal data leaks on the internet.
+* [awesome-privacy](https://github.com/KevinColemanInc/awesome-privacy) ⭐ 1,045 | 🐛 31 | 📅 2026-11-17 - 💡Limiting personal data leaks on the internet.
 * [awesome-vpn](https://github.com/udpsec/awesome-vpn) ⭐ 544 | 🐛 1 | 📅 2020-10-31 - 科学上网的有趣项目集锦，欢迎大家pr自己喜欢的项目到这里。.
 
 ### VRChat Topic Lists
@@ -7070,7 +7008,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Wayland Topic Lists
 
-* [awesome-wayland](https://github.com/rcalixte/awesome-wayland) ⭐ 1,652 | 🐛 1 | 📅 2026-11-29 - A curated list of Wayland resources.
+* [awesome-wayland](https://github.com/rcalixte/awesome-wayland) ⭐ 1,654 | 🐛 1 | 📅 2026-11-29 - A curated list of Wayland resources.
 * [awesome-wayland](https://github.com/tversteeg/awesome-wayland) - Collection of awesome wayland applications and tools.
 
 ### Web Topic Lists
@@ -7084,7 +7022,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Web Components Topic Lists
 
-* [awesome-web-components](https://github.com/web-padawan/awesome-web-components) ⭐ 3,637 | 🐛 21 | 📅 2026-10-15 - A curated list of awesome Web Components resources.
+* [awesome-web-components](https://github.com/web-padawan/awesome-web-components) ⭐ 3,636 | 🐛 22 | 📅 2026-10-15 - A curated list of awesome Web Components resources.
 * [awesome-polymer](https://github.com/StartPolymer/awesome-polymer) ⭐ 46 | 🐛 0 | 📅 2018-08-02 - A collection of awesome Polymer resources.
 * [awesome-web-components](https://github.com/zedix/awesome-web-components) ⭐ 11 | 🐛 2 | 📅 2026-11-27 - A curated list of web components libraries and resources.
 
@@ -7103,7 +7041,7 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### WebAuthn Topic Lists
 
-* [awesome-webauthn](https://github.com/yackermann/awesome-webauthn) ⭐ 1,865 | 🐛 8 | 📅 2026-11-18 - 🔐 A curated list of awesome WebAuthn and Passkey resources.
+* [awesome-webauthn](https://github.com/yackermann/awesome-webauthn) ⭐ 1,866 | 🐛 8 | 📅 2026-11-18 - 🔐 A curated list of awesome WebAuthn and Passkey resources.
 * [awesome-fido2](https://github.com/deepzz0/awesome-fido2) ⭐ 8 | 🐛 0 | 📅 2026-07-30 - FIDO2: CTAP1/2 and WebAuthn.
 
 ### Webpack Topic Lists
@@ -7117,16 +7055,16 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Website Topic Lists
 
-* [awesome-useful-websites](https://github.com/atakanaltok/awesome-useful-websites) ⭐ 1,333 | 🐛 257 | 📅 2026-05-28 - Hand-curated list of awesome and useful websites.
+* [awesome-useful-websites](https://github.com/atakanaltok/awesome-useful-websites) ⭐ 1,333 | 🐛 262 | 📅 2026-05-28 - Hand-curated list of awesome and useful websites.
 * [websites](https://github.com/gendotnew/websites) ⭐ 260 | 🐛 51 | 📅 2026-06-23 - Awesome Websites.
 * [awesome-music-listening](https://github.com/ybayle/awesome-music-listening) ⭐ 169 | 🐛 12 | 📅 2025-10-14 - Awesome list of websites dedicated to listening to music.
 * [oldschoolsitescatalogue](https://github.com/rarelygoeshere/oldschoolsitescatalogue) ⭐ 37 | 🐛 0 | 📅 2026-10-28 - A list of all the old-school sites I can find.
 * [awesome-website-shortcuts](https://github.com/JiangWeixian/awesome-website-shortcuts) ⭐ 9 | 🐛 0 | 📅 2022-06-11 - Awesome website shortcuts collective like `repo.new`.
-* [awesome-websites](https://github.com/luh-99/awesome-websites) ⭐ 4 | 🐛 1 | 📅 2026-11-30 - (NOT OFFICIAL) Useful or fun websites that make the internet a hell of a lot easier. If you find this useful, feel free to leave a star ^-^.
+* [awesome-websites](https://github.com/luh-99/awesome-websites) ⭐ 4 | 🐛 0 | 📅 2026-12-02 - (NOT OFFICIAL) Useful or fun websites that make the internet a hell of a lot easier. If you find this useful, feel free to leave a star ^-^.
 
 ### WebSocket Topic Lists
 
-* [awesome-websockets](https://github.com/facundofarias/awesome-websockets) ⭐ 1,862 | 🐛 15 | 📅 2026-10-26 - A curated list of Websocket libraries and resources.
+* [awesome-websockets](https://github.com/facundofarias/awesome-websockets) ⭐ 1,862 | 🐛 16 | 📅 2026-10-26 - A curated list of Websocket libraries and resources.
 
 ### WebXR Topic Lists
 
@@ -7149,8 +7087,8 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### Windows Topic Lists
 
-* [awesome-windows](https://github.com/0pandadev/awesome-windows) ⭐ 3,235 | 🐛 108 | 📅 2026-11-30 - An awesome & curated list of tools and apps for Windows 10/11.
-* [awesome-windows](https://github.com/thechampagne/awesome-windows) ⭐ 315 | 🐛 82 | 📅 2026-11-20 - :computer: :tada: An awesome & curated list of best applications and tools for Windows.
+* [awesome-windows](https://github.com/0pandadev/awesome-windows) ⭐ 3,240 | 🐛 110 | 📅 2026-11-30 - An awesome & curated list of tools and apps for Windows 10/11.
+* [awesome-windows](https://github.com/thechampagne/awesome-windows) ⭐ 314 | 🐛 85 | 📅 2026-11-20 - :computer: :tada: An awesome & curated list of best applications and tools for Windows.
 * [awesome-komorebi](https://github.com/lgug2z/awesome-komorebi) ⭐ 267 | 🐛 1 | 📅 2026-05-26 - A curated list of awesome projects in the Komorebi ecosystem 🍉.
 * [awesome-windows](https://github.com/awesome-soft/awesome-windows) ⭐ 51 | 🐛 9 | 📅 2018-11-09 - A curated list of awesome software for Windows.
 * [awesome-windows-xp](https://github.com/zachflower/awesome-windows-xp) ⭐ 44 | 🐛 1 | 📅 2024-05-22 - :floppy\_disk: A curated list of resources for running Windows XP in $CURRENT\_DATE.
@@ -7170,13 +7108,13 @@ Last generated: 2026-12-01, 9458 lists.
 
 ### World models Topic Lists
 
-* [Awesome-Efficient-Diffusion](https://github.com/AI-Efficiency/Awesome-Efficient-Diffusion) ⭐ 213 | 🐛 5 | 📅 2026-11-16 - A curated list of papers and code on efficient diffusion models for image, video, world modeling, and language generation. Covering acceleration, quantization, compression, caching, and distillation.
+* [Awesome-Efficient-Diffusion](https://github.com/AI-Efficiency/Awesome-Efficient-Diffusion) ⭐ 214 | 🐛 5 | 📅 2026-11-16 - A curated list of papers and code on efficient diffusion models for image, video, world modeling, and language generation. Covering acceleration, quantization, compression, caching, and distillation.
 * [awesome-video-diffusions](https://github.com/longxiang-ai/awesome-video-diffusions) ⭐ 47 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A curated and auto-updated collection of video diffusion / video generation papers from arXiv, covering text-to-video, image-to-video, controllable generation, world models, video editing, and 16+ research categories.
 * [Awesome-World-Models-for-Healthcare](https://github.com/chengwang96/Awesome-World-Models-for-Healthcare) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - A rigorously curated list of medical world models, patient digital twins, counterfactual simulators, and intervention planning systems.
 
 ### Windows Subsystem for Linux Topic Lists
 
-* [Awesome-WSL](https://github.com/sirredbeard/Awesome-WSL) ⭐ 6,627 | 🐛 18 | 📅 2026-11-21 - Awesome list dedicated to Windows Subsystem for Linux.
+* [Awesome-WSL](https://github.com/sirredbeard/Awesome-WSL) ⭐ 6,628 | 🐛 18 | 📅 2026-11-21 - Awesome list dedicated to Windows Subsystem for Linux.
 
 ### xmake Topic Lists
 
@@ -7217,297 +7155,339 @@ Last generated: 2026-12-01, 9458 lists.
 
 ## Other Lists
 
-* [free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 144,587 | 🐛 12 | 🌐 HTML | 📅 2026-12-01 - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
-* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,945 | 🐛 43 | 🌐 Python | 📅 2026-11-30 - A curated list of awesome Machine Learning frameworks, libraries and software.
-* [awesome-vue](https://github.com/vuejs/awesome-vue) ⭐ 73,451 | 🐛 122 | 📅 2026-11-03 - 🎉 A curated list of awesome things related to Vue.js.
-* [architect-awesome](https://github.com/xingshaocheng/architect-awesome) ⭐ 60,829 | 🐛 64 | 📅 2024-04-11 - 后端架构师技术图谱.
-* [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,392 | 🐛 217 | 📅 2026-09-21 - A curated list of awesome remote jobs and resources. Inspired by.
-* [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) ⭐ 49,963 | 🐛 26 | 📅 2024-10-25 - A curated list of software and architecture related design patterns.
-* [engineering-blogs](https://github.com/kilimchoi/engineering-blogs) ⭐ 39,072 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21 - A curated list of engineering blogs.
-* [Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8) ⭐ 30,516 | 🐛 32 | 📅 2025-11-14 - 直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵.
-* [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) ⭐ 27,910 | 🐛 4 | 📅 2026-11-30 - 😱 Falsehoods Programmers Believe in.
-* [awesome-pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,887 | 🐛 196 | 📅 2026-07-25 - A collection of awesome penetration testing resources and tools.
-* [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,529 | 🐛 516 | 📅 2025-07-31 - Awesome-LLM: a curated list of Large Language Model.
-* [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,476 | 🐛 12 | 📅 2026-11-13 - 💅🏻 ⚒ A collection of awesome design systems.
-* [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) ⭐ 25,680 | 🐛 1 | 📅 2026-11-16 - A curated list of awesome places to learn and/or practice algorithms.
+* [free-for-dev](https://github.com/ripienaar/free-for-dev) ⭐ 144,682 | 🐛 12 | 🌐 HTML | 📅 2026-12-02 - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
+* [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,954 | 🐛 43 | 🌐 Python | 📅 2026-11-30 - A curated list of awesome Machine Learning frameworks, libraries and software.
+* [awesome-vue](https://github.com/vuejs/awesome-vue) ⭐ 73,445 | 🐛 123 | 📅 2026-11-03 - 🎉 A curated list of awesome things related to Vue.js.
+* [architect-awesome](https://github.com/xingshaocheng/architect-awesome) ⭐ 60,826 | 🐛 64 | 📅 2024-04-11 - 后端架构师技术图谱.
+* [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) ⭐ 51,439 | 🐛 220 | 📅 2026-09-21 - A curated list of awesome remote jobs and resources. Inspired by.
+* [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) ⭐ 49,977 | 🐛 26 | 📅 2024-10-25 - A curated list of software and architecture related design patterns.
+* [engineering-blogs](https://github.com/kilimchoi/engineering-blogs) ⭐ 39,075 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21 - A curated list of engineering blogs.
+* [Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8) ⭐ 30,534 | 🐛 32 | 📅 2025-11-14 - 直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵.
+* [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) ⭐ 27,915 | 🐛 4 | 📅 2026-11-30 - 😱 Falsehoods Programmers Believe in.
+* [awesome-pentest](https://github.com/enaqx/awesome-pentest) ⭐ 27,903 | 🐛 197 | 📅 2026-07-25 - A collection of awesome penetration testing resources and tools.
+* [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,533 | 🐛 461 | 📅 2025-07-31 - Awesome-LLM: a curated list of Large Language Model.
+* [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,484 | 🐛 12 | 📅 2026-11-13 - 💅🏻 ⚒ A collection of awesome design systems.
+* [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) ⭐ 25,679 | 🐛 2 | 📅 2026-11-16 - A curated list of awesome places to learn and/or practice algorithms.
 * [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,364 | 🐛 276 | 📅 2024-03-26 - A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP.
-* [Public-APIs](https://github.com/n0shake/Public-APIs) ⭐ 24,172 | 🐛 218 | 📅 2026-05-03 - 📚 A public list of APIs from round the web.
-* [Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) ⭐ 24,149 | 🐛 24 | 📅 2026-09-03 - A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-consistent-150K openly to support the community's development of image generation and unified models(click to website to see our blog).
+* [Public-APIs](https://github.com/n0shake/Public-APIs) ⭐ 24,169 | 🐛 220 | 📅 2026-05-03 - 📚 A public list of APIs from round the web.
+* [Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) ⭐ 24,160 | 🐛 24 | 📅 2026-09-03 - A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-consistent-150K openly to support the community's development of image generation and unified models(click to website to see our blog).
 * [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,674 | 🐛 97 | 📅 2024-05-17 - A curated list of awesome computer vision resources.
-* [awesome-readme](https://github.com/matiassingers/awesome-readme) ⭐ 21,789 | 🐛 1 | 📅 2026-11-23 - A curated list of awesome READMEs.
-* [awesome-blockchain-cn](https://github.com/chaozh/awesome-blockchain-cn) ⭐ 18,939 | 🐛 18 | 🌐 JavaScript | 📅 2024-02-29 - 收集所有区块链(BlockChain)技术开发相关资料，包括Fabric和Ethereum开发资料.
-* [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) ⭐ 18,161 | 🐛 6 | 🌐 Shell | 📅 2026-12-01 - A collection of ZSH frameworks, plugins, themes and tutorials.
+* [awesome-readme](https://github.com/matiassingers/awesome-readme) ⭐ 21,797 | 🐛 1 | 📅 2026-11-23 - A curated list of awesome READMEs.
+* [awesome-blockchain-cn](https://github.com/chaozh/awesome-blockchain-cn) ⭐ 18,941 | 🐛 18 | 🌐 JavaScript | 📅 2024-02-29 - 收集所有区块链(BlockChain)技术开发相关资料，包括Fabric和Ethereum开发资料.
+* [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) ⭐ 18,163 | 🐛 7 | 🌐 Shell | 📅 2026-12-02 - A collection of ZSH frameworks, plugins, themes and tutorials.
 * [Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) ⭐ 18,098 | 🐛 123 | 📅 2026-10-29 - :sparkles::sparkles:Latest Advances on Multimodal Large Language Models.
-* [Awesome-GitHub-Repo](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo) ⭐ 17,461 | 🐛 372 | 📅 2026-06-10 - 收集整理 GitHub 上高质量、有趣的开源项目。.
-* [ToolsOfTheTrade](https://github.com/cjbarber/ToolsOfTheTrade) ⭐ 17,241 | 🐛 14 | 📅 2026-10-22 - Tools of The Trade, from Hacker News.
-* [awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free) ⭐ 17,168 | 🐛 21 | 🌐 JavaScript | 📅 2026-12-01 - 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。.
+* [Awesome-GitHub-Repo](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo) ⭐ 17,459 | 🐛 372 | 📅 2026-06-10 - 收集整理 GitHub 上高质量、有趣的开源项目。.
+* [ToolsOfTheTrade](https://github.com/cjbarber/ToolsOfTheTrade) ⭐ 17,244 | 🐛 14 | 📅 2026-10-22 - Tools of The Trade, from Hacker News.
+* [awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free) ⭐ 17,238 | 🐛 22 | 🌐 JavaScript | 📅 2026-12-02 - 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。.
 * [awesome-java-cn](https://github.com/jobbole/awesome-java-cn) ⭐ 15,676 | 🐛 8 | 📅 2024-01-31 - Java资源大全中文版，包括开发库、开发工具、网站、博客、微信、微博等，由伯乐在线持续更新。.
-* [awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ⭐ 15,654 | 🐛 34 | 📅 2026-11-18 - ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.
-* [awesome-programming-books](https://github.com/jobbole/awesome-programming-books) ⭐ 15,624 | 🐛 40 | 📅 2021-08-26 - 经典编程书籍大全，涵盖：计算机系统与网络、系统架构、算法与数据结构、前端开发、后端开发、移动开发、数据库、测试、项目与团队、程序员职业修炼、求职面试等.
-* [awesome-microservices](https://github.com/mfornos/awesome-microservices) ⭐ 14,599 | 🐛 31 | 📅 2026-08-20 - A curated list of Microservice Architecture related principles and technologies.
-* [awesome-malware-analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,482 | 🐛 25 | 📅 2024-06-07 - Defund the Police.
-* [awesome-distributed-systems](https://github.com/theanalyst/awesome-distributed-systems) ⭐ 12,455 | 🐛 24 | 📅 2025-01-10 - A curated list to learn about distributed systems.
-* [awesome-ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,435 | 🐛 9 | 📅 2026-08-26 - A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
+* [awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ⭐ 15,662 | 🐛 39 | 📅 2026-11-18 - ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.
+* [awesome-programming-books](https://github.com/jobbole/awesome-programming-books) ⭐ 15,628 | 🐛 40 | 📅 2021-08-26 - 经典编程书籍大全，涵盖：计算机系统与网络、系统架构、算法与数据结构、前端开发、后端开发、移动开发、数据库、测试、项目与团队、程序员职业修炼、求职面试等.
+* [awesome-microservices](https://github.com/mfornos/awesome-microservices) ⭐ 14,602 | 🐛 31 | 📅 2026-08-20 - A curated list of Microservice Architecture related principles and technologies.
+* [awesome-malware-analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,487 | 🐛 25 | 📅 2024-06-07 - Defund the Police.
+* [awesome-distributed-systems](https://github.com/theanalyst/awesome-distributed-systems) ⭐ 12,461 | 🐛 24 | 📅 2025-01-10 - A curated list to learn about distributed systems.
+* [awesome-ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,437 | 🐛 9 | 📅 2026-08-26 - A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
 * [awesome-deep-vision](https://github.com/kjw0612/awesome-deep-vision) ⭐ 11,199 | 🐛 47 | 📅 2023-08-15 - A curated list of deep learning resources for computer vision.
-* [awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) ⭐ 10,853 | 🐛 17 | 📅 2021-05-08 - :metal: awesome-semantic-segmentation.
-* [awesome-honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,701 | 🐛 41 | 🌐 Python | 📅 2026-06-01 - An awesome list of honeypot resources.
-* [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ⭐ 10,511 | 🐛 550 | 📅 2026-11-02 - A curated list of Claude Skills.
+* [awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) ⭐ 10,854 | 🐛 17 | 📅 2021-05-08 - :metal: awesome-semantic-segmentation.
+* [awesome-honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,706 | 🐛 41 | 🌐 Python | 📅 2026-06-01 - An awesome list of honeypot resources.
+* [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) ⭐ 10,518 | 🐛 586 | 📅 2026-11-02 - A curated list of Claude Skills.
 * [awesome-rl](https://github.com/aikorea/awesome-rl) ⭐ 10,056 | 🐛 7 | 📅 2023-05-25 - Reinforcement learning resources curated.
-* [awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ⭐ 10,018 | 🐛 109 | 🌐 Go Template | 📅 2026-12-01 - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
-* [awesome-architecture](https://github.com/toutiaoio/awesome-architecture) ⭐ 9,680 | 🐛 10 | 📅 2021-01-06 - 架构师技术图谱，助你早日成为架构师.
-* [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9,304 | 🐛 33 | 📅 2026-11-25 - A curated list of data engineering tools for software developers.
-* [awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting) ⭐ 9,021 | 🐛 11 | 🌐 Python | 📅 2026-11-30 - Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
-* [awesome-electronics](https://github.com/kitspace/awesome-electronics) ⭐ 8,414 | 🐛 40 | 📅 2026-11-30 - A curated list of awesome resources for Electronic Engineers and hobbyists.
-* [awesome-chrome-devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools) ⭐ 7,243 | 🐛 2 | 📅 2026-10-06 - Awesome tooling and resources in the Chrome DevTools & DevTools Protocol ecosystem.
+* [awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) ⭐ 10,032 | 🐛 109 | 🌐 Go Template | 📅 2026-12-01 - A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
+* [awesome-architecture](https://github.com/toutiaoio/awesome-architecture) ⭐ 9,681 | 🐛 10 | 📅 2021-01-06 - 架构师技术图谱，助你早日成为架构师.
+* [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9,312 | 🐛 33 | 📅 2026-11-25 - A curated list of data engineering tools for software developers.
+* [awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting) ⭐ 9,023 | 🐛 13 | 🌐 Python | 📅 2026-11-30 - Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
+* [awesome-electronics](https://github.com/kitspace/awesome-electronics) ⭐ 8,421 | 🐛 41 | 📅 2026-11-30 - A curated list of awesome resources for Electronic Engineers and hobbyists.
+* [Awesome-Red-Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,171 | 🐛 18 | 📅 2023-12-28 - List of Awesome Red Teaming Resources.
+* [awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps) ⭐ 7,522 | 🐛 1 | 📅 2026-11-21 - A curated list of roadmaps.
+* [awesome-chrome-devtools](https://github.com/ChromeDevTools/awesome-chrome-devtools) ⭐ 7,244 | 🐛 2 | 📅 2026-10-06 - Awesome tooling and resources in the Chrome DevTools & DevTools Protocol ecosystem.
 * [awesome-java-books](https://github.com/sorenduan/awesome-java-books) ⭐ 7,098 | 🐛 9 | 📅 2022-09-14 - Java开发者技术书籍大全 - Java入门书籍，Java基础及进阶书籍，框架与中间件，架构设计，设计模式，数学与算法，JVM周边语言，项目管理&领导力&流程，职业素养与个人成长，格局与视野，面试参考书等。.
 * [awesome-NeRF](https://github.com/awesome-NeRF/awesome-NeRF) ⭐ 6,774 | 🐛 1 | 🌐 TeX | 📅 2025-01-06 - A curated list of awesome neural radiance fields papers.
 * [awesome-c-cn](https://github.com/jobbole/awesome-c-cn) ⭐ 6,678 | 🐛 1 | 📅 2023-02-10 - C 资源大全中文版，包括了：构建系统、编译器、数据库、加密、初中高的教程/指南、书籍、库等。.
 * [awesome-pipeline](https://github.com/pditommaso/awesome-pipeline) ⭐ 6,636 | 🐛 33 | 📅 2026-11-16 - A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin.
+* [awesome-rnn](https://github.com/kjw0612/awesome-rnn) ⭐ 6,206 | 🐛 4 | 📅 2022-02-03 - Recurrent Neural Network - A curated list of resources dedicated to RNN.
 * [awesome-fp-js](https://github.com/stoeffel/awesome-fp-js) ⭐ 6,033 | 🐛 1 | 📅 2026-01-15 - :sunglasses: A curated list of awesome functional programming stuff in js.
 * [awesome-monorepo](https://github.com/korfuri/awesome-monorepo) ⭐ 5,901 | 🐛 34 | 📅 2024-08-16 - A curated list of awesome Monorepo tools, software and architectures.
-* [awesome-nodejs-projects](https://github.com/sqreen/awesome-nodejs-projects) ⭐ 5,593 | 🐛 23 | 📅 2024-05-16 - Curated list of awesome open-source applications made with Node.js.
+* [awesome-nodejs-projects](https://github.com/sqreen/awesome-nodejs-projects) ⭐ 5,594 | 🐛 24 | 📅 2024-05-16 - Curated list of awesome open-source applications made with Node.js.
 * [awesome-domain-adaptation](https://github.com/zhaoxin94/awesome-domain-adaptation) ⭐ 5,461 | 🐛 2 | 📅 2025-12-08 - A collection of AWESOME things about domain adaptation.
-* [awesome-cmake](https://github.com/onqtam/awesome-cmake) ⭐ 5,454 | 🐛 6 | 📅 2026-08-13 - A curated list of awesome CMake resources, scripts, modules and examples.
-* [awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) ⭐ 5,417 | 🐛 90 | 📅 2026-10-30 - Awesome list for Hyprland \[maintainer=@yavko].
-* [awesome-knowledge-graph](https://github.com/husthuke/awesome-knowledge-graph) ⭐ 5,188 | 🐛 8 | 📅 2021-03-11 - 整理知识图谱相关学习资料.
-* [awesome-audio-visualization](https://github.com/willianjusten/awesome-audio-visualization) ⭐ 5,121 | 🐛 37 | 🌐 Shell | 📅 2026-08-13 - A curated list about Audio Visualization.
-* [awesome-english](https://github.com/yvoronoy/awesome-english) ⭐ 4,986 | 🐛 21 | 🌐 HTML | 📅 2026-11-10 - A collection of awesome study resources for learners of English.
+* [awesome-cmake](https://github.com/onqtam/awesome-cmake) ⭐ 5,455 | 🐛 6 | 📅 2026-08-13 - A curated list of awesome CMake resources, scripts, modules and examples.
+* [awesome-hyprland](https://github.com/hyprland-community/awesome-hyprland) ⭐ 5,417 | 🐛 91 | 📅 2026-10-30 - Awesome list for Hyprland \[maintainer=@yavko].
+* [awesome-knowledge-graph](https://github.com/husthuke/awesome-knowledge-graph) ⭐ 5,189 | 🐛 8 | 📅 2021-03-11 - 整理知识图谱相关学习资料.
+* [awesome-scifi](https://github.com/sindresorhus/awesome-scifi) ⭐ 5,176 | 🐛 2 | 📅 2025-12-22 - Sci-Fi worth consuming.
+* [awesome-audio-visualization](https://github.com/willianjusten/awesome-audio-visualization) ⭐ 5,121 | 🐛 38 | 🌐 Shell | 📅 2026-08-13 - A curated list about Audio Visualization.
+* [awesome-english](https://github.com/yvoronoy/awesome-english) ⭐ 5,004 | 🐛 21 | 🌐 HTML | 📅 2026-11-10 - A collection of awesome study resources for learners of English.
+* [Awesome-RxJava](https://github.com/happydog-intj/Awesome-RxJava) ⭐ 4,803 | 🐛 7 | 📅 2021-05-26 - RxJava resources.
 * [awesome-Face\_Recognition](https://github.com/ChanChiChoi/awesome-Face_Recognition) ⭐ 4,768 | 🐛 11 | 📅 2023-02-09 - Papers about Face Detection; Face Alignment; Face Recognition && Face Identification && Face Verification && Face Representation; Face Reconstruction; Face Tracking; Face Super-Resolution && Face Deblurring; Face Generation && Face Synthesis; Face Transfer; Face Anti-Spoofing; Face Retrieval;.
-* [awesome-persona-skills](https://github.com/tmstack/awesome-persona-skills) ⭐ 4,718 | 🐛 0 | 📅 2026-11-20 - 同事.skill、老板.skill、前任.skill、自己.skill、永生.skill、女娲.skill…….
+* [awesome-persona-skills](https://github.com/tmstack/awesome-persona-skills) ⭐ 4,735 | 🐛 0 | 📅 2026-11-20 - 同事.skill、老板.skill、前任.skill、自己.skill、永生.skill、女娲.skill…….
 * [awesome-books](https://github.com/guanpengchn/awesome-books) ⭐ 4,581 | 🐛 1 | 🌐 JavaScript | 📅 2020-03-30 - :books: 开发者推荐阅读的书籍.
-* [Awesome-Incremental-Learning](https://github.com/xialeiliu/Awesome-Incremental-Learning) ⭐ 4,532 | 🐛 7 | 📅 2026-10-26 - Awesome Incremental Learning.
-* [awesome-machine-learning-cn](https://github.com/jobbole/awesome-machine-learning-cn) ⭐ 4,519 | 🐛 3 | 📅 2024-04-03 - 机器学习资源大全中文版，包括机器学习领域的框架、库以及软件.
-* [awesome-newsletters](https://github.com/zudochkin/awesome-newsletters) ⭐ 4,514 | 🐛 82 | 📅 2026-10-01 - A list of amazing Newsletters.
-* [Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) ⭐ 4,507 | 🐛 15 | 📅 2026-10-29 - A comprehensive list of papers using large language/multi-modal models for Robotics/RL, including papers, codes, and related websites.
+* [Awesome-Incremental-Learning](https://github.com/xialeiliu/Awesome-Incremental-Learning) ⭐ 4,533 | 🐛 7 | 📅 2026-10-26 - Awesome Incremental Learning.
+* [awesome-reversing](https://github.com/tylerha97/awesome-reversing) ⭐ 4,526 | 🐛 20 | 📅 2023-08-19 - A curated list of awesome reversing resources.
+* [awesome-machine-learning-cn](https://github.com/jobbole/awesome-machine-learning-cn) ⭐ 4,520 | 🐛 3 | 📅 2024-04-03 - 机器学习资源大全中文版，包括机器学习领域的框架、库以及软件.
+* [awesome-newsletters](https://github.com/zudochkin/awesome-newsletters) ⭐ 4,513 | 🐛 82 | 📅 2026-10-01 - A list of amazing Newsletters.
+* [Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) ⭐ 4,506 | 🐛 15 | 📅 2026-10-29 - A comprehensive list of papers using large language/multi-modal models for Robotics/RL, including papers, codes, and related websites.
 * [AI-Infra-from-Zero-to-Hero](https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero) ⭐ 4,482 | 🐛 14 | 📅 2025-07-25 - 🚀 Awesome System for Machine Learning ⚡️ AI System Papers and Industry Practice. ⚡️ System for Machine Learning, LLM (Large Language Model), GenAI (Generative AI). 🍻 OSDI, NSDI, SIGCOMM, SoCC, MLSys, etc. 🗃️ Llama3, Mistral, etc. 🧑‍💻 Video Tutorials.
 * [awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) ⭐ 4,422 | 🐛 34 | 📅 2026-07-13 - A curated list of Model Context Protocol (MCP) servers.
-* [awesome-analytics](https://github.com/oxnr/awesome-analytics) ⭐ 4,336 | 🐛 54 | 📅 2026-11-20 - A curated list of analytics frameworks, software and other tools.
+* [awesome-analytics](https://github.com/oxnr/awesome-analytics) ⭐ 4,337 | 🐛 55 | 📅 2026-11-20 - A curated list of analytics frameworks, software and other tools.
 * [awesome-python-books](https://github.com/Junnplus/awesome-python-books) ⭐ 4,324 | 🐛 9 | 📅 2025-07-17 - :books: Directory of Python books.
 * [awesome-point-cloud-analysis](https://github.com/Yochengliu/awesome-point-cloud-analysis) ⭐ 4,235 | 🐛 3 | 📅 2023-05-19 - A list of papers and datasets about point cloud analysis (processing).
+* [awesome-selfhost-docker](https://github.com/hotheadhacker/awesome-selfhost-docker) ⭐ 4,175 | 🐛 27 | 🌐 HTML | 📅 2026-10-12 - 🚀 Curated list of open-source, self-hosted projects deployable with Docker and docker-compose. Your go-to resource for amazing self-hostable software.
 * [awesome-automl-papers](https://github.com/hibayesian/awesome-automl-papers) ⭐ 4,168 | 🐛 2 | 📅 2024-06-11 - A curated list of automated machine learning papers, articles, tutorials, slides and projects.
 * [awesome-network-analysis](https://github.com/briatte/awesome-network-analysis) ⭐ 4,161 | 🐛 23 | 🌐 R | 📅 2026-08-20 - A curated list of awesome network analysis resources.
-* [awesome-action-recognition](https://github.com/jinwchoi/awesome-action-recognition) ⭐ 4,049 | 🐛 6 | 📅 2023-05-13 - A curated list of action recognition and related area resources.
-* [awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,001 | 🐛 613 | 📅 2026-08-27 - Curated list of AI-powered developer tools.
-* [awesome-apache-airflow](https://github.com/jghoman/awesome-apache-airflow) ⭐ 3,949 | 🐛 4 | 🌐 Shell | 📅 2026-11-25 - Curated list of resources about Apache Airflow.
-* [awesome-landing-page](https://github.com/nordicgiant2/awesome-landing-page) ⭐ 3,828 | 🐛 7 | 📅 2022-01-02 - A series of beautiful and practical landing page templates.
+* [awesome-action-recognition](https://github.com/jinwchoi/awesome-action-recognition) ⭐ 4,050 | 🐛 6 | 📅 2023-05-13 - A curated list of action recognition and related area resources.
+* [awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,001 | 🐛 622 | 📅 2026-08-27 - Curated list of AI-powered developer tools.
+* [awesome-apache-airflow](https://github.com/jghoman/awesome-apache-airflow) ⭐ 3,948 | 🐛 2 | 🌐 Shell | 📅 2026-12-01 - Curated list of resources about Apache Airflow.
+* [awesome-rest](https://github.com/marmelab/awesome-rest) ⭐ 3,937 | 🐛 15 | 📅 2026-11-23 - A collaborative list of great resources about RESTful API architecture, development, test, and performance.
+* [awesome-landing-page](https://github.com/nordicgiant2/awesome-landing-page) ⭐ 3,829 | 🐛 7 | 📅 2022-01-02 - A series of beautiful and practical landing page templates.
 * [awesome-libra](https://github.com/reed-hong/awesome-libra) ⭐ 3,806 | 🐛 65 | 📅 2021-02-13 - A Curated List of Awesome Facebook Libra Resources.
 * [awesome-node-based-uis](https://github.com/xyflow/awesome-node-based-uis) ⭐ 3,711 | 🐛 30 | 📅 2025-06-29 - A curated list with resources about node-based UIs.
-* [awesome-mental-health](https://github.com/dreamingechoes/awesome-mental-health) ⭐ 3,701 | 🐛 62 | 🌐 HTML | 📅 2025-05-02 - A curated list of awesome articles, websites and resources about mental health in the software industry.
-* [awesome-minimalist](https://github.com/neiesc/awesome-minimalist) ⭐ 3,675 | 🐛 0 | 🌐 Astro | 📅 2026-09-28 - A curated list of awesome minimalist frameworks (simple and lightweight).
-* [awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) ⭐ 3,638 | 🐛 18 | 📅 2026-09-15 - A curated list of state-of-the-art research in embodied AI, focusing on vision-language-action (VLA) models, vision-language navigation (VLN), and related multimodal learning approaches.
+* [awesome-mental-health](https://github.com/dreamingechoes/awesome-mental-health) ⭐ 3,701 | 🐛 63 | 🌐 HTML | 📅 2025-05-02 - A curated list of awesome articles, websites and resources about mental health in the software industry.
+* [awesome-minimalist](https://github.com/neiesc/awesome-minimalist) ⭐ 3,676 | 🐛 0 | 🌐 Astro | 📅 2026-09-28 - A curated list of awesome minimalist frameworks (simple and lightweight).
+* [awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) ⭐ 3,639 | 🐛 19 | 📅 2026-09-15 - A curated list of state-of-the-art research in embodied AI, focusing on vision-language-action (VLA) models, vision-language navigation (VLN), and related multimodal learning approaches.
 * [awesome-etl](https://github.com/pawl/awesome-etl) ⭐ 3,608 | 🐛 24 | 📅 2026-05-01 - A curated list of awesome ETL frameworks, libraries, and software.
-* [awesome-canbus](https://github.com/iDoka/awesome-canbus) ⭐ 3,595 | 🐛 8 | 📅 2026-11-16 - :articulated\_lorry: Awesome CAN bus tools, hardware and resources for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.
-* [awesome-devblog](https://github.com/awesome-devblog/awesome-devblog) ⭐ 3,582 | 🐛 12 | 📅 2026-11-30 - 어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).
+* [awesome-canbus](https://github.com/iDoka/awesome-canbus) ⭐ 3,600 | 🐛 9 | 📅 2026-11-16 - :articulated\_lorry: Awesome CAN bus tools, hardware and resources for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.
+* [awesome-devblog](https://github.com/awesome-devblog/awesome-devblog) ⭐ 3,583 | 🐛 13 | 📅 2026-11-30 - 어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).
 * [awesome-online-ide](https://github.com/styfle/awesome-online-ide) ⭐ 3,546 | 🐛 17 | 📅 2024-12-03 - 🌩️ A list of awesome online development environments.
+* [awesome-repos](https://github.com/pawelborkar/awesome-repos) ⭐ 3,543 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-08 - A curated list of GitHub Repositories full of FREE Resources.
+* [awesome-oscp](https://github.com/0x4D31/awesome-oscp) ⭐ 3,535 | 🐛 6 | 📅 2024-04-28 - A curated list of awesome OSCP resources.
 * [awesome-functional-programming](https://github.com/xgrommx/awesome-functional-programming) ⭐ 3,534 | 🐛 13 | 📅 2024-01-16 - Yet another resource for collecting articles, videos etc. regarding functional programming.
-* [awesome-oscp](https://github.com/0x4D31/awesome-oscp) ⭐ 3,534 | 🐛 6 | 📅 2024-04-28 - A curated list of awesome OSCP resources.
-* [awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) ⭐ 3,461 | 🐛 10 | 📅 2026-11-16 - Collection of Games that have the source code available on GitHub.
-* [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) ⭐ 3,446 | 🐛 18 | 📅 2025-09-03 - A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.
-* [awesome-productivity](https://github.com/jyguyomarch/awesome-productivity) ⭐ 3,419 | 🐛 247 | 📅 2024-08-14 - A curated list of delightful productivity resources.
+* [awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) ⭐ 3,463 | 🐛 10 | 📅 2026-11-16 - Collection of Games that have the source code available on GitHub.
+* [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) ⭐ 3,447 | 🐛 18 | 📅 2025-09-03 - A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.
+* [awesome-productivity](https://github.com/jyguyomarch/awesome-productivity) ⭐ 3,420 | 🐛 250 | 📅 2024-08-14 - A curated list of delightful productivity resources.
 * [awesome-devenv](https://github.com/jondot/awesome-devenv) ⭐ 3,417 | 🐛 44 | 📅 2024-07-29 - A curated list of awesome tools, resources and workflow tips making an awesome development environment.
 * [awesome-ai4s](https://github.com/hyperai/awesome-ai4s) ⭐ 3,410 | 🐛 12 | 📅 2026-07-22 - AI for Science 论文解读合集（持续更新ing），论文/数据集/教程下载：hyper.ai.
-* [awesome-design-cn](https://github.com/jobbole/awesome-design-cn) ⭐ 3,397 | 🐛 4 | 📅 2020-01-02 - 设计师资源大全，包含：ICON图标、Logo设计、PhotoShop插件、交互设计工具、流程图、线框图/原型图、设计博客等.
+* [awesome-design-cn](https://github.com/jobbole/awesome-design-cn) ⭐ 3,398 | 🐛 4 | 📅 2020-01-02 - 设计师资源大全，包含：ICON图标、Logo设计、PhotoShop插件、交互设计工具、流程图、线框图/原型图、设计博客等.
 * [awesome-devteam](https://github.com/leehosung/awesome-devteam) ⭐ 3,393 | 🐛 0 | 📅 2026-04-16 - 좋은 개발팀을 만드는데 도움이 되는 자료.
 * [awesome-opensource-data-engineering](https://github.com/gunnarmorling/awesome-opensource-data-engineering) ⭐ 3,318 | 🐛 30 | 📅 2024-10-04 - An Awesome List of Open-Source Data Engineering Projects.
 * [awesome-llms-for-video-understanding](https://github.com/yoloytang/awesome-llms-for-video-understanding) ⭐ 3,307 | 🐛 7 | 📅 2026-11-29 - 🔥🔥🔥 \[IEEE TCSVT] Latest Papers, Codes and Datasets on Vid-LLMs.
-* [awesome-kan](https://github.com/mintisan/awesome-kan) ⭐ 3,295 | 🐛 6 | 📅 2026-10-13 - A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.
-* [awesome-dot-net-performance](https://github.com/adamsitnik/awesome-dot-net-performance) ⭐ 3,293 | 🐛 7 | 📅 2026-11-16 - A curated list of awesome .NET Performance books, courses, trainings, conference talks, blogs and most inspiring open source contributors. Inspired by awesome-. stuff.
+* [awesome-kan](https://github.com/mintisan/awesome-kan) ⭐ 3,296 | 🐛 6 | 📅 2026-10-13 - A comprehensive collection of KAN(Kolmogorov-Arnold Network)-related resources, including libraries, projects, tutorials, papers, and more, for researchers and developers in the Kolmogorov-Arnold Network field.
+* [awesome-dot-net-performance](https://github.com/adamsitnik/awesome-dot-net-performance) ⭐ 3,294 | 🐛 7 | 📅 2026-11-16 - A curated list of awesome .NET Performance books, courses, trainings, conference talks, blogs and most inspiring open source contributors. Inspired by awesome-. stuff.
 * [awesome-coding-js](https://github.com/ConardLi/awesome-coding-js) ⭐ 3,279 | 🐛 19 | 📅 2024-01-10 - Algorithms and data structures implemented in JavaScript, with detailed explanations and tutorials.
-* [awesome-cocoscreator](https://github.com/leo501/awesome-cocoscreator) ⭐ 3,277 | 🐛 6 | 📅 2024-10-29 - Cocos Creator 游戏资源合集.
+* [awesome-cocoscreator](https://github.com/leo501/awesome-cocoscreator) ⭐ 3,278 | 🐛 6 | 📅 2024-10-29 - Cocos Creator 游戏资源合集.
 * [awesome-haskell](https://github.com/krispo/awesome-haskell) ⭐ 3,274 | 🐛 17 | 🌐 Python | 📅 2026-08-03 - A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line.
-* [awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,255 | 🐛 28 | 📅 2024-07-31 - A curated list of awesome curated lists of many topics.
+* [awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,254 | 🐛 29 | 📅 2024-07-31 - A curated list of awesome curated lists of many topics.
 * [awesome-personal-blogs](https://github.com/jkup/awesome-personal-blogs) ⭐ 3,135 | 🐛 43 | 📅 2024-08-05 - A delightful list of personal tech blogs.
-* [awesome-ocr](https://github.com/kba/awesome-ocr) ⭐ 3,128 | 🐛 81 | 📅 2024-07-06 - Links to awesome OCR projects.
-* [awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey) ⭐ 3,126 | 🐛 29 | 📅 2026-10-15 - A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources.
-* [awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp) ⭐ 3,067 | 🐛 10 | 📅 2026-05-30 - A curated list of my favourite music DSP and audio programming resources.
+* [awesome-ocr](https://github.com/kba/awesome-ocr) ⭐ 3,129 | 🐛 81 | 📅 2024-07-06 - Links to awesome OCR projects.
+* [awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey) ⭐ 3,128 | 🐛 29 | 📅 2026-10-15 - A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources.
+* [awesome-saas-boilerplates](https://github.com/xcomptek/awesome-saas-boilerplates) ⭐ 3,089 | 🐛 3 | 📅 2026-11-30 - List of SaaS boilerplates (starter kits).
+* [awesome-musicdsp](https://github.com/olilarkin/awesome-musicdsp) ⭐ 3,068 | 🐛 11 | 📅 2026-05-30 - A curated list of my favourite music DSP and audio programming resources.
 * [awesome-algorithm-interview](https://github.com/lcylmhlcy/awesome-algorithm-interview) ⭐ 3,055 | 🐛 2 | 📅 2024-08-18 - 算法工程师(人工智能CV方向)面试问题及相关资料.
-* [awesome-api](https://github.com/Kikobeats/awesome-api) ⭐ 2,997 | 🐛 5 | 📅 2026-11-24 - A curated list of awesome resources for design and implement RESTful API's.
-* [awesome-logseq](https://github.com/logseq/awesome-logseq) ⭐ 2,941 | 🐛 6 | 📅 2026-04-27 - Awesome Logseq resources created by the community <3.
-* [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) ⭐ 2,920 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A Paper List for Humanoid Robot Learning.
-* [awesome-network-automation](https://github.com/networktocode/awesome-network-automation) ⭐ 2,901 | 🐛 5 | 📅 2026-11-11 - Curated Awesome list about Network Automation.
-* [awesome-productivity-cn](https://github.com/eastlakeside/awesome-productivity-cn) ⭐ 2,862 | 🐛 27 | 📅 2022-08-08 - 绝妙的个人生产力（Awesome Productivity - Chinese version）.
+* [awesome-api](https://github.com/Kikobeats/awesome-api) ⭐ 2,999 | 🐛 6 | 📅 2026-11-24 - A curated list of awesome resources for design and implement RESTful API's.
+* [awesome-logseq](https://github.com/logseq/awesome-logseq) ⭐ 2,942 | 🐛 6 | 📅 2026-04-27 - Awesome Logseq resources created by the community <3.
+* [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) ⭐ 2,922 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - A Paper List for Humanoid Robot Learning.
+* [awesome-network-automation](https://github.com/networktocode/awesome-network-automation) ⭐ 2,900 | 🐛 5 | 📅 2026-11-11 - Curated Awesome list about Network Automation.
+* [awesome-productivity-cn](https://github.com/eastlakeside/awesome-productivity-cn) ⭐ 2,864 | 🐛 27 | 📅 2022-08-08 - 绝妙的个人生产力（Awesome Productivity - Chinese version）.
+* [awesome-research](https://github.com/emptymalei/awesome-research) ⭐ 2,846 | 🐛 52 | 📅 2026-11-16 - :seedling: a curated list of tools to help you with your research/life; I built a front end around this repo, please use the link below \[This repo is deprecated. Instead, I maintain all the contents using the following website].
 * [awesome-html5](https://github.com/diegocard/awesome-html5) ⭐ 2,834 | 🐛 19 | 📅 2023-09-26 - :memo: A curated list of awesome HTML5 resources.
+* [awesome-quantified-self](https://github.com/woop/awesome-quantified-self) ⭐ 2,820 | 🐛 53 | 📅 2026-07-06 - :bar\_chart: Websites, Resources, Devices, Wearables, Applications, and Platforms for Self Tracking.
 * [awesome-mysql-cn](https://github.com/jobbole/awesome-mysql-cn) ⭐ 2,771 | 🐛 6 | 📅 2022-06-27 - MySQL 资源大全中文版，分析工具、备份、性能测试、配置、部署、GUI 等.
 * [awesome-ceo](https://github.com/kuchin/awesome-ceo) ⭐ 2,694 | 🐛 4 | 📅 2023-02-16 - A curated and opinionated list of resources for startup founders and leaders of high-growth companies.
-* [awesome-free-models](https://github.com/12britz/awesome-free-models) ⭐ 2,685 | 🐛 44 | 📅 2026-11-22 - A curated list of free AI models, APIs, and tools you can use without paying a cent.
+* [awesome-free-models](https://github.com/12britz/awesome-free-models) ⭐ 2,684 | 🐛 40 | 📅 2026-12-02 - A curated list of free AI models, APIs, and tools you can use without paying a cent.
 * [awesome-italia-remote](https://github.com/italiaremote/awesome-italia-remote) ⭐ 2,667 | 🐛 11 | 🌐 Go | 📅 2026-10-12 - A list of remote-friendly or full-remote companies that targets Italian talents.
-* [awesome-docsify](https://github.com/docsifyjs/awesome-docsify) ⭐ 2,665 | 🐛 3 | 📅 2026-11-17 - 💖 A curated list of awesome things related to docsify.
-* [awesome-implicit-representations](https://github.com/vsitzmann/awesome-implicit-representations) ⭐ 2,659 | 🐛 7 | 📅 2024-02-11 - A curated list of resources on implicit neural representations.
+* [awesome-docsify](https://github.com/docsifyjs/awesome-docsify) ⭐ 2,666 | 🐛 3 | 📅 2026-11-17 - 💖 A curated list of awesome things related to docsify.
+* [awesome-implicit-representations](https://github.com/vsitzmann/awesome-implicit-representations) ⭐ 2,660 | 🐛 7 | 📅 2024-02-11 - A curated list of resources on implicit neural representations.
 * [awesome-mysql](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,620 | 🐛 35 | 🌐 Python | 📅 2026-12-01 - A curated list of awesome MySQL software, libraries, tools and resources.
 * [awesome-programmers](https://github.com/rekihattori/awesome-programmers) ⭐ 2,578 | 🐛 10 | 🌐 CSS | 📅 2021-05-11 - A list of history's greatest software engineers and tech pioneers.
-* [awesome-crypto-trading-bots](https://github.com/botcrypto-io/awesome-crypto-trading-bots) ⭐ 2,574 | 🐛 109 | 📅 2026-08-10 - Awesome crypto trading bots.
-* [awesome-duckdb](https://github.com/davidgasquez/awesome-duckdb) ⭐ 2,552 | 🐛 15 | 📅 2026-11-24 - 🦆 A curated list of awesome DuckDB resources.
+* [awesome-crypto-trading-bots](https://github.com/botcrypto-io/awesome-crypto-trading-bots) ⭐ 2,575 | 🐛 112 | 📅 2026-08-10 - Awesome crypto trading bots.
+* [awesome-duckdb](https://github.com/davidgasquez/awesome-duckdb) ⭐ 2,554 | 🐛 17 | 📅 2026-11-24 - 🦆 A curated list of awesome DuckDB resources.
 * [awesome-draft-js](https://github.com/nikgraf/awesome-draft-js) ⭐ 2,523 | 🐛 0 | 📅 2022-05-04 - Awesome list of Draft.js resources.
 * [awesome-images](https://github.com/heyalexej/awesome-images) ⭐ 2,520 | 🐛 17 | 📅 2026-07-06 - A curated list of amazingly awesome free (stock) photo resources inspired by all the other awesomes.
-* [Awesome-Model-Quantization](https://github.com/AI-Efficiency/Awesome-Model-Quantization) ⭐ 2,474 | 🐛 6 | 📅 2026-11-16 - A curated collection of papers, benchmarks, surveys, and tools for model quantization, covering low-bit networks, LLMs, multimodal and generative models, vector and lattice quantization, and efficient deployment.
-* [awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) ⭐ 2,471 | 🐛 21 | 🌐 Python | 📅 2026-03-02 - List of awesome open source hardware tools, generators, and reusable designs.
-* [Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM) ⭐ 2,449 | 🐛 7 | 📅 2025-11-05 - A collection of AWESOME things about Graph-Related LLMs.
-* [awesome-japanese](https://github.com/yudataguy/awesome-japanese) ⭐ 2,430 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-29 - Awesome Japanese Learning Resources.
+* [Awesome-Model-Quantization](https://github.com/AI-Efficiency/Awesome-Model-Quantization) ⭐ 2,475 | 🐛 6 | 📅 2026-11-16 - A curated collection of papers, benchmarks, surveys, and tools for model quantization, covering low-bit networks, LLMs, multimodal and generative models, vector and lattice quantization, and efficient deployment.
+* [awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) ⭐ 2,472 | 🐛 22 | 🌐 Python | 📅 2026-03-02 - List of awesome open source hardware tools, generators, and reusable designs.
+* [Awesome-Graph-LLM](https://github.com/XiaoxinHe/Awesome-Graph-LLM) ⭐ 2,450 | 🐛 7 | 📅 2025-11-05 - A collection of AWESOME things about Graph-Related LLMs.
+* [awesome-python-scripts](https://github.com/hastagab/awesome-python-scripts) ⭐ 2,435 | 🐛 67 | 🌐 Python | 📅 2025-09-29 - A Curated list of Awesome Python Scripts that Automate Stuffs.
+* [awesome-japanese](https://github.com/yudataguy/awesome-japanese) ⭐ 2,433 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-02 - Awesome Japanese Learning Resources.
 * [awesome-eventstorming](https://github.com/mariuszgil/awesome-eventstorming) ⭐ 2,411 | 🐛 6 | 📅 2024-10-23 - Awesome EventStorming.
 * [awesome-opensource-documents](https://github.com/44bits/awesome-opensource-documents) ⭐ 2,382 | 🐛 12 | 📅 2026-09-19 - :blue\_book: A curated list of awesome open source or open source licensed documents, guides, books.
 * [awesome-htmx](https://github.com/rajasegar/awesome-htmx) ⭐ 2,331 | 🐛 9 | 📅 2026-11-20 - Awesome things about htmx.
 * [awesome-browser-exploit](https://github.com/escapingbug/awesome-browser-exploit) ⭐ 2,316 | 🐛 0 | 📅 2023-09-18 - Awesome list of browser exploitation tutorials.
-* [awesome-bongocat](https://github.com/ayangweb/awesome-bongocat) ⭐ 2,271 | 🐛 24 | 📅 2026-11-27 - 🚀 汇聚优质的第三方 BongoCat 模型！.
-* [Awesome-Medical-Dataset](https://github.com/openmedlab/Awesome-Medical-Dataset) ⭐ 2,246 | 🐛 67 | 📅 2026-10-02 - Collection of awesome medical dataset resources.
+* [awesome-rat](https://github.com/alphaSeclab/awesome-rat) ⭐ 2,294 | 🐛 0 | 📅 2020-02-17 - RAT And C\&C Resources. 250+ Open Source Projects, 1200+ RAT/C\&C blog/video.
+* [awesome-bongocat](https://github.com/ayangweb/awesome-bongocat) ⭐ 2,272 | 🐛 24 | 📅 2026-11-27 - 🚀 汇聚优质的第三方 BongoCat 模型！.
+* [Awesome-Medical-Dataset](https://github.com/openmedlab/Awesome-Medical-Dataset) ⭐ 2,249 | 🐛 67 | 📅 2026-10-02 - Collection of awesome medical dataset resources.
 * [awesome-foundation-agents](https://github.com/foundationagents/awesome-foundation-agents) ⭐ 2,234 | 🐛 8 | 📅 2025-07-28 - About Awesome things towards foundation agents. Papers / Repos / Blogs / .
 * [awesome-gpt4](https://github.com/radi-cho/awesome-gpt4) ⭐ 2,233 | 🐛 13 | 📅 2024-03-18 - A curated list of prompts, tools, and resources regarding the GPT-4 language model.
-* [Awesome-CloudSec-Labs](https://github.com/iknowjason/Awesome-CloudSec-Labs) ⭐ 2,222 | 🐛 6 | 📅 2025-10-01 - Awesome free cloud native security learning labs. Includes CTF, self-hosted workshops, guided vulnerability labs, and research labs.
+* [Awesome-CloudSec-Labs](https://github.com/iknowjason/Awesome-CloudSec-Labs) ⭐ 2,223 | 🐛 6 | 📅 2025-10-01 - Awesome free cloud native security learning labs. Includes CTF, self-hosted workshops, guided vulnerability labs, and research labs.
 * [Awesome-Image-Inpainting](https://github.com/zengyh1900/Awesome-Image-Inpainting) ⭐ 2,187 | 🐛 6 | 🌐 Python | 📅 2026-02-09 - A curated list of image inpainting and video inpainting papers and resources.
 * [awesome-mobx](https://github.com/mobxjs/awesome-mobx) ⭐ 2,182 | 🐛 13 | 📅 2024-03-23 - A collection of awesome things regarding MobX.
 * [awesome-jvm](https://github.com/deephacks/awesome-jvm) ⭐ 2,175 | 🐛 17 | 📅 2022-08-30 - A curated list of awesome loosely performance related JVM stuff. Inspired by awesome-python.
 * [awesome-consensus](https://github.com/dgryski/awesome-consensus) ⭐ 2,152 | 🐛 2 | 📅 2024-05-29 - Awesome list for Paxos and friends.
 * [awesome-exploit-development](https://github.com/fabiobaroni/awesome-exploit-development) ⭐ 2,125 | 🐛 3 | 📅 2022-05-27 - A curated list of resources (books, tutorials, courses, tools and vulnerable applications) for learning about Exploit Development.
-* [awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists) ⭐ 2,123 | 🐛 1 | 📅 2026-11-16 - 📌✨ A collection of awesome dynamic pinned gists for GitHub.
+* [awesome-pinned-gists](https://github.com/matchai/awesome-pinned-gists) ⭐ 2,124 | 🐛 1 | 📅 2026-11-16 - 📌✨ A collection of awesome dynamic pinned gists for GitHub.
 * [awesome-linux-containers](https://github.com/Friz-zy/awesome-linux-containers) ⭐ 2,114 | 🐛 12 | 📅 2024-04-09 - A curated list of awesome Linux Containers frameworks, libraries and software.
-* [awesome-pascal](https://github.com/Fr0sT-Brutal/awesome-pascal) ⭐ 2,103 | 🐛 25 | 🌐 Pascal | 📅 2026-02-27 - A curated list of awesome Delphi/FreePascal/(any)Pascal frameworks, libraries, resources, and shiny things. Inspired by awesome-. stuff. Open source and freeware only!
-* [awesome-local-ai](https://github.com/janhq/awesome-local-ai) ⭐ 2,062 | 🐛 150 | 📅 2024-11-13 - An awesome repository of local AI tools.
+* [awesome-pascal](https://github.com/Fr0sT-Brutal/awesome-pascal) ⭐ 2,104 | 🐛 25 | 🌐 Pascal | 📅 2026-02-27 - A curated list of awesome Delphi/FreePascal/(any)Pascal frameworks, libraries, resources, and shiny things. Inspired by awesome-. stuff. Open source and freeware only!
+* [awesome-local-ai](https://github.com/janhq/awesome-local-ai) ⭐ 2,062 | 🐛 151 | 📅 2024-11-13 - An awesome repository of local AI tools.
+* [awesome-react-renderer](https://github.com/chentsulin/awesome-react-renderer) ⭐ 2,062 | 🐛 9 | 📅 2025-10-10 - Awesome list of React Renderer.
 * [awesome-android-security](https://github.com/saeidshirazi/awesome-android-security) ⭐ 2,047 | 🐛 0 | 📅 2026-11-29 - A curated list of Android Security materials and resources For Pentesters and Bug Hunters.
 * [awesome-ciandcd](https://github.com/cicdops/awesome-ciandcd) ⭐ 2,016 | 🐛 40 | 📅 2026-04-14 - Continuous integration and continuous delivery.
-* [awesome-bookmarks](https://github.com/PanJiaChen/awesome-bookmarks) ⭐ 2,012 | 🐛 13 | 🌐 JavaScript | 📅 2022-07-29 - :sparkling\_heart: A curated list of awesome things.
-* [awesome-interactive-journalism](https://github.com/wbkd/awesome-interactive-journalism) ⭐ 1,999 | 🐛 5 | 📅 2019-11-20 - A list of awesome interactive journalism projects.
+* [awesome-bookmarks](https://github.com/PanJiaChen/awesome-bookmarks) ⭐ 2,012 | 🐛 14 | 🌐 JavaScript | 📅 2022-07-29 - :sparkling\_heart: A curated list of awesome things.
+* [awesome-interactive-journalism](https://github.com/wbkd/awesome-interactive-journalism) ⭐ 2,001 | 🐛 5 | 📅 2019-11-20 - A list of awesome interactive journalism projects.
 * [awesome-mpc](https://github.com/rdragos/awesome-mpc) ⭐ 1,997 | 🐛 9 | 📅 2026-07-24 - A curated list of multi party computation resources and links.
 * [awesome-deepbio](https://github.com/gokceneraslan/awesome-deepbio) ⭐ 1,996 | 🐛 6 | 📅 2021-11-07 - A curated list of awesome deep learning applications in the field of computational biology.
 * [awesome-gameserver-cn](https://github.com/hstcscolor/awesome-gameserver-cn) ⭐ 1,978 | 🐛 4 | 📅 2026-04-28 - 中文游戏服务器资源大全.
-* [awesome-lockpicking](https://github.com/fabacab/awesome-lockpicking) ⭐ 1,969 | 🐛 14 | 📅 2022-06-28 - :unlock::sunglasses: A curated list of awesome guides, tools, and other resources related to the security and compromise of locks, safes, and keys.
-* [awesome-keycloak](https://github.com/thomasdarimont/awesome-keycloak) ⭐ 1,951 | 🐛 15 | 📅 2026-11-11 - A curated list of resources for learning about.
-* [awesome-markdown](https://github.com/mundimark/awesome-markdown) ⭐ 1,936 | 🐛 116 | 📅 2026-09-29 - A collection about awesome markdown (& beyond) - let's fix markdown quirks & oddities and let's fill-in / add the missing parts (tables? footnotes? generic blocks? etc.).
-* [awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) ⭐ 1,931 | 🐛 6 | 📅 2026-11-25 - Open source technology for agriculture, farming, and gardening.
-* [Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) ⭐ 1,931 | 🐛 1 | 📅 2026-11-23 - This is a curated list of "Embodied AI or robot with Large Language Models" research. Watch this repository for the latest updates! 🔥.
-* [awesome-android-ai-dev-sources](https://github.com/gracker/awesome-android-ai-dev-sources) ⭐ 1,930 | 🐛 20 | 🌐 Python | 📅 2026-11-09 - 这个项目记录了个人订阅的一些科技人的Blog地址,欢迎大家推荐,一起来完善! 欢迎自荐.
+* [awesome-lockpicking](https://github.com/fabacab/awesome-lockpicking) ⭐ 1,970 | 🐛 14 | 📅 2022-06-28 - :unlock::sunglasses: A curated list of awesome guides, tools, and other resources related to the security and compromise of locks, safes, and keys.
+* [awesome-slam-datasets](https://github.com/youngguncho/awesome-slam-datasets) ⭐ 1,953 | 🐛 14 | 📅 2024-12-13 - A curated list of awesome datasets for SLAM.
+* [awesome-keycloak](https://github.com/thomasdarimont/awesome-keycloak) ⭐ 1,951 | 🐛 16 | 📅 2026-11-11 - A curated list of resources for learning about.
+* [awesome-markdown](https://github.com/mundimark/awesome-markdown) ⭐ 1,937 | 🐛 117 | 📅 2026-09-29 - A collection about awesome markdown (& beyond) - let's fix markdown quirks & oddities and let's fill-in / add the missing parts (tables? footnotes? generic blocks? etc.).
+* [Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) ⭐ 1,933 | 🐛 1 | 📅 2026-11-23 - This is a curated list of "Embodied AI or robot with Large Language Models" research. Watch this repository for the latest updates! 🔥.
+* [awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) ⭐ 1,932 | 🐛 6 | 📅 2026-11-25 - Open source technology for agriculture, farming, and gardening.
+* [awesome-android-ai-dev-sources](https://github.com/gracker/awesome-android-ai-dev-sources) ⭐ 1,930 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - 这个项目记录了个人订阅的一些科技人的Blog地址,欢迎大家推荐,一起来完善! 欢迎自荐.
 * [awesome-adversarial-machine-learning](https://github.com/yenchenlin/awesome-adversarial-machine-learning) ⭐ 1,916 | 🐛 5 | 📅 2020-11-26 - A curated list of awesome adversarial machine learning resources.
-* [awesome-baremetal](https://github.com/alexellis/awesome-baremetal) ⭐ 1,914 | 🐛 11 | 📅 2025-03-24 - Bare-metal is awesome. Let's share our favourite tools.
-* [Awesome-LLM4AD](https://github.com/Thinklab-SJTU/Awesome-LLM4AD) ⭐ 1,907 | 🐛 3 | 📅 2026-10-15 - A curated list of awesome LLM/VLM/VLA/World Model for Autonomous Driving(LLM4AD) resources (continually updated).
+* [awesome-baremetal](https://github.com/alexellis/awesome-baremetal) ⭐ 1,915 | 🐛 11 | 📅 2025-03-24 - Bare-metal is awesome. Let's share our favourite tools.
+* [Awesome-LLM4AD](https://github.com/Thinklab-SJTU/Awesome-LLM4AD) ⭐ 1,908 | 🐛 3 | 📅 2026-10-15 - A curated list of awesome LLM/VLM/VLA/World Model for Autonomous Driving(LLM4AD) resources (continually updated).
 * [awesome-developer-first](https://github.com/agamm/awesome-developer-first) ⭐ 1,903 | 🐛 3 | 📅 2026-11-09 - A curated list of awesome developer-first tools products.
-* [Awesome-LLM-Compression](https://github.com/HuangOwen/Awesome-LLM-Compression) ⭐ 1,901 | 🐛 3 | 📅 2026-11-16 - Awesome LLM compression research papers and tools.
+* [Awesome-LLM-Compression](https://github.com/HuangOwen/Awesome-LLM-Compression) ⭐ 1,901 | 🐛 1 | 📅 2026-12-01 - Awesome LLM compression research papers and tools.
 * [awesome-gog-galaxy](https://github.com/mixaill/awesome-gog-galaxy) ⭐ 1,895 | 🐛 66 | 📅 2023-11-23 - A list of GOG Galaxy 2.0 integrations and upcoming features.
-* [Awesome-PlayStation-Vita](https://github.com/MuxaJlbl4/Awesome-PlayStation-Vita) ⭐ 1,886 | 🐛 0 | 🌐 Markdown | 📅 2026-11-07 - List of awesome stuff for PlayStation Vita.
+* [Awesome-PlayStation-Vita](https://github.com/MuxaJlbl4/Awesome-PlayStation-Vita) ⭐ 1,887 | 🐛 0 | 🌐 Markdown | 📅 2026-11-07 - List of awesome stuff for PlayStation Vita.
+* [awesome-prometheus](https://github.com/warpnet/awesome-prometheus) ⭐ 1,869 | 🐛 10 | 📅 2024-07-30 - A curated list of awesome Prometheus resources, projects and tools.
 * [Awesome-Anything](https://github.com/VainF/Awesome-Anything) ⭐ 1,864 | 🐛 3 | 📅 2023-11-15 - General AI methods for Anything: AnyObject, AnyGeneration, AnyModel, AnyTask, AnyX.
 * [awesome-flutter-plugins](https://github.com/jahnli/awesome-flutter-plugins) ⭐ 1,860 | 🐛 2 | 📅 2026-07-24 - 🔥🔥 收集好用的Flutter插件以便更效率的开发.
 * [awesome-home-networking-cn](https://github.com/blanboom/awesome-home-networking-cn) ⭐ 1,860 | 🐛 7 | 📅 2025-10-28 - 家庭网络知识整理.
 * [awesome-generative-art](https://github.com/kosmos/awesome-generative-art) ⭐ 1,858 | 🐛 15 | 📅 2024-06-04 - Awesome generative art.
+* [awesome-regex](https://github.com/aloisdg/awesome-regex) ⭐ 1,835 | 🐛 52 | 📅 2024-10-19 - A curated collection of awesome Regex libraries, tools, frameworks and software.
 * [awesome-dynamodb](https://github.com/alexdebrie/awesome-dynamodb) ⭐ 1,830 | 🐛 14 | 📅 2026-03-23 - List of resources for learning about modeling, operating, and using Amazon DynamoDB.
 * [awesome-okr](https://github.com/domenicosolazzo/awesome-okr) ⭐ 1,825 | 🐛 2 | 📅 2022-08-10 - A curated list about OKR (Objective - Key Results).
 * [awesome-php-cn](https://github.com/jobbole/awesome-php-cn) ⭐ 1,808 | 🐛 3 | 📅 2021-08-05 - PHP资源大全中文版，库、框架、模板、安全、代码分析、日志、第三方库、配置工具、Web 工具等.
 * [Algorithmic-Resources](https://github.com/hkirat/Algorithmic-Resources) ⭐ 1,807 | 🐛 27 | 📅 2024-07-16 - A Curated list of Topic wise Theory and Questions to Get You Started On Competitive Coding.
-* [awesome-broadcasting](https://github.com/ebu/awesome-broadcasting) ⭐ 1,805 | 🐛 30 | 📅 2026-09-30 - A curated list of amazingly awesome open source resources related to broadcast technologies.
+* [awesome-broadcasting](https://github.com/ebu/awesome-broadcasting) ⭐ 1,807 | 🐛 31 | 📅 2026-09-30 - A curated list of amazingly awesome open source resources related to broadcast technologies.
 * [awesome-libgen](https://github.com/freereadorg/awesome-libgen) ⭐ 1,776 | 🐛 1 | 📅 2024-01-27 - 😎 Awesome list of Library Genesis, the world's largest free library.
 * [algovis](https://github.com/enjalot/algovis) ⭐ 1,770 | 🐛 8 | 📅 2022-12-05 - Collection of projects and links about algorithm visualization.
-* [awesome-dbt](https://github.com/Hiflylabs/awesome-dbt) ⭐ 1,758 | 🐛 6 | 📅 2026-12-01 - A curated list of awesome dbt resources.
+* [awesome-dbt](https://github.com/Hiflylabs/awesome-dbt) ⭐ 1,759 | 🐛 6 | 📅 2026-12-01 - A curated list of awesome dbt resources.
 * [awesome-cbir-papers](https://github.com/willard-yuan/awesome-cbir-papers) ⭐ 1,757 | 🐛 4 | 📅 2026-10-15 - 📝Awesome and classical image retrieval papers.
 * [awesome](https://github.com/vuetifyjs/awesome) ⭐ 1,752 | 🐛 3 | 📅 2026-10-10 - 🎉 The best resources related to Vuetify.
-* [awesome-lit](https://github.com/web-padawan/awesome-lit) ⭐ 1,740 | 🐛 8 | 📅 2026-10-21 - A curated list of awesome Lit resources.
-* [awesome-gitops](https://github.com/weaveworks/awesome-gitops) ⭐ 1,733 | 🐛 14 | 📅 2025-12-10 - A curated list for awesome GitOps resources.
-* [awesome-decentralized-web](https://github.com/gdamdam/awesome-decentralized-web) ⭐ 1,728 | 🐛 0 | 📅 2026-10-22 - A curated list of peer-to-peer, federated, and local-first protocols, applications, and developer tools. Excludes cryptocurrency, tokens, and AI agents.
+* [awesome-lit](https://github.com/web-padawan/awesome-lit) ⭐ 1,741 | 🐛 8 | 📅 2026-10-21 - A curated list of awesome Lit resources.
+* [awesome-gitops](https://github.com/weaveworks/awesome-gitops) ⭐ 1,734 | 🐛 14 | 📅 2025-12-10 - A curated list for awesome GitOps resources.
+* [awesome-decentralized-web](https://github.com/gdamdam/awesome-decentralized-web) ⭐ 1,729 | 🐛 2 | 📅 2026-10-22 - A curated list of peer-to-peer, federated, and local-first protocols, applications, and developer tools. Excludes cryptocurrency, tokens, and AI agents.
 * [awesome-ocr](https://github.com/wanghaisheng/awesome-ocr) ⭐ 1,711 | 🐛 12 | 📅 2022-06-24 - A curated list of promising OCR resources.
 * [awesome-google-vrp-writeups](https://github.com/xdavidhu/awesome-google-vrp-writeups) ⭐ 1,703 | 🐛 0 | 🌐 Python | 📅 2026-11-22 - 🐛 A list of writeups from the Google VRP Bug Bounty program.
 * [awesome-css-cn](https://github.com/jobbole/awesome-css-cn) ⭐ 1,688 | 🐛 0 | 📅 2020-06-28 - CSS 资源大全中文版，内容包括：CSS预处理器、框架、CSS结构、代码风格指南、命名习惯等等.
-* [awesome-LaTeX](https://github.com/egeerardyn/awesome-LaTeX) ⭐ 1,687 | 🐛 3 | 📅 2026-11-20 - Curated list of LaTeX awesomeness.
+* [awesome-LaTeX](https://github.com/egeerardyn/awesome-LaTeX) ⭐ 1,688 | 🐛 4 | 📅 2026-11-20 - Curated list of LaTeX awesomeness.
+* [Awesome-Scene-Text-Recognition](https://github.com/chongyangtao/Awesome-Scene-Text-Recognition) ⭐ 1,673 | 🐛 4 | 📅 2018-07-30 - A curated list of resources dedicated to scene text localization and recognition.
+* [awesome-RemoteWork](https://github.com/hugo53/awesome-RemoteWork) ⭐ 1,668 | 🐛 87 | 📅 2025-12-27 - Resources for remote workers: approaches, hiring page, remote life and more.
 * [awesome-metaverse](https://github.com/M3-org/awesome-metaverse) ⭐ 1,666 | 🐛 10 | 📅 2024-09-03 - Awesome metaverse projects.
-* [Awesome-LLM-RAG-Application](https://github.com/lizhe2004/Awesome-LLM-RAG-Application) ⭐ 1,663 | 🐛 25 | 📅 2026-11-27 - The resources about the application based on LLM with RAG pattern.
+* [Awesome-LLM-RAG-Application](https://github.com/lizhe2004/Awesome-LLM-RAG-Application) ⭐ 1,664 | 🐛 25 | 📅 2026-11-27 - The resources about the application based on LLM with RAG pattern.
 * [awesome-diffusion-model-in-rl](https://github.com/opendilab/awesome-diffusion-model-in-rl) ⭐ 1,660 | 🐛 4 | 📅 2026-05-30 - A curated list of Diffusion Model in RL resources (continually updated).
-* [awesome-gnome](https://github.com/Kazhnuz/awesome-gnome) ⭐ 1,645 | 🐛 27 | 📅 2025-12-27 - A curated list of awesome apps, extensions, modules, themes and tools for the Gnome Desktop Environment.
-* [awesome-fantasy](https://github.com/RichardLitt/awesome-fantasy) ⭐ 1,634 | 🐛 0 | 📅 2026-10-01 - :european\_castle: Fantasy literature worth reading.
-* [Awesome-FDE-Roadmap](https://github.com/pierpaolo28/Awesome-FDE-Roadmap) ⭐ 1,633 | 🐛 4 | 📅 2026-09-13 - 🚀 The definitive roadmap to becoming a Forward Deployment Engineer (FDE). Master AI Agents, Enterprise Data Architecture, and Strategic Consulting. Bridging the gap between HQ and the field. Inspired by the "Delta" role at Palantir, OpenAI, and Scale AI.
-* [awesome-loginless](https://github.com/fiatjaf/awesome-loginless) ⭐ 1,633 | 🐛 8 | 📅 2022-01-08 - An awesome list of internet services that don't require logins or registrations.
+* [awesome-gnome](https://github.com/Kazhnuz/awesome-gnome) ⭐ 1,644 | 🐛 27 | 📅 2025-12-27 - A curated list of awesome apps, extensions, modules, themes and tools for the Gnome Desktop Environment.
+* [awesome-fantasy](https://github.com/RichardLitt/awesome-fantasy) ⭐ 1,636 | 🐛 0 | 📅 2026-10-01 - :european\_castle: Fantasy literature worth reading.
+* [Awesome-FDE-Roadmap](https://github.com/pierpaolo28/Awesome-FDE-Roadmap) ⭐ 1,636 | 🐛 4 | 📅 2026-09-13 - 🚀 The definitive roadmap to becoming a Forward Deployment Engineer (FDE). Master AI Agents, Enterprise Data Architecture, and Strategic Consulting. Bridging the gap between HQ and the field. Inspired by the "Delta" role at Palantir, OpenAI, and Scale AI.
+* [awesome-loginless](https://github.com/fiatjaf/awesome-loginless) ⭐ 1,633 | 🐛 9 | 📅 2022-01-08 - An awesome list of internet services that don't require logins or registrations.
 * [awesome-geek-podcasts](https://github.com/guipdutra/awesome-geek-podcasts) ⭐ 1,617 | 🐛 2 | 🌐 Ruby | 📅 2023-03-27 - A curated list of podcasts we like to listen to.
 * [awesome-edr-bypass](https://github.com/tkmru/awesome-edr-bypass) ⭐ 1,610 | 🐛 1 | 📅 2026-11-15 - Awesome EDR Bypass Resources For Ethical Hacking.
 * [awesome-niri](https://github.com/niri-wm/awesome-niri) ⭐ 1,595 | 🐛 14 | 🌐 Nix | 📅 2026-11-05 - An awesome list for niri related projects \[Maintainer - @Vortriz].
 * [awesome-job-list](https://github.com/randallkanna/awesome-job-list) ⭐ 1,590 | 🐛 13 | 📅 2024-04-01 - A list of the best places to job hunt. I've been curating this for the past 7 years.
 * [awesome-progressive-web-apps](https://github.com/TalAter/awesome-progressive-web-apps) ⭐ 1,584 | 🐛 16 | 📅 2026-11-06 - :sunrise: A collection of awesome resources for building progressive web apps.
-* [awesome-gemini](https://github.com/kr1sp1n/awesome-gemini) ⭐ 1,577 | 🐛 8 | 📅 2026-11-05 - A collection of awesome things regarding the gemini protocol ecosystem.
+* [awesome-gemini](https://github.com/kr1sp1n/awesome-gemini) ⭐ 1,578 | 🐛 8 | 📅 2026-11-05 - A collection of awesome things regarding the gemini protocol ecosystem.
 * [Awesome-Advanced-Windows-Exploitation-References](https://github.com/yeyintminthuhtut/Awesome-Advanced-Windows-Exploitation-References) ⭐ 1,576 | 🐛 2 | 📅 2022-01-13 - List of Awesome Advanced Windows Exploitation References.
 * [awesome-echarts](https://github.com/ecomfe/awesome-echarts) ⭐ 1,576 | 🐛 8 | 📅 2025-01-16 - Awesome list of Apache ECharts.
+* [awesome-search](https://github.com/frutik/awesome-search) ⭐ 1,576 | 🐛 13 | 🌐 HTML | 📅 2026-12-02 - Awesome Search - this is all about the (e-commerce, but not only) search and its awesomeness.
+* [awesome-reversing](https://github.com/HACKE-RC/awesome-reversing) ⭐ 1,575 | 🐛 1 | 📅 2025-03-18 - A collection of resources to learn Reverse Engineering from start!
 * [awesome-bci](https://github.com/NeuroTechX/awesome-bci) ⭐ 1,570 | 🐛 23 | 📅 2026-11-30 - Curated Collection of BCI resources.
 * [Awesome-Image-Quality-Assessment](https://github.com/chaofengc/Awesome-Image-Quality-Assessment) ⭐ 1,555 | 🐛 8 | 🌐 TeX | 📅 2026-11-28 - A comprehensive collection of IQA papers.
 * [Awesome-Meta-Learning](https://github.com/sudharsan13296/Awesome-Meta-Learning) ⭐ 1,554 | 🐛 1 | 📅 2020-11-24 - A curated list of Meta Learning papers, code, books, blogs, videos, datasets and other resources.
 * [Awesome-LLM-Synthetic-Data](https://github.com/wasiahmad/Awesome-LLM-Synthetic-Data) ⭐ 1,553 | 🐛 11 | 📅 2025-06-05 - A reading list on LLM based Synthetic Data Generation 🔥.
+* [awesome-rime](https://github.com/ayaka14732/awesome-rime) ⭐ 1,540 | 🐛 6 | 📅 2026-11-25 - A curated list of Rime IME schemata and configs | Rime 輸入方案和配置列表.
 * [awesome-android-architecture](https://github.com/juude/awesome-android-architecture) ⭐ 1,512 | 🐛 4 | 📅 2019-03-05 - Android架构合集.
-* [awesome-cli-coding-agents](https://github.com/bradagi/awesome-cli-coding-agents) ⭐ 1,507 | 🐛 228 | 🌐 Python | 📅 2026-11-30 - Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure.
+* [awesome-cli-coding-agents](https://github.com/bradagi/awesome-cli-coding-agents) ⭐ 1,511 | 🐛 234 | 🌐 Python | 📅 2026-11-30 - Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure.
 * [awesome-lite-websites](https://github.com/mdibaiee/awesome-lite-websites) ⭐ 1,506 | 🐛 3 | 📅 2024-02-20 - A list of awesome lightweight websites without all the bloat.
 * [awesome-indie](https://github.com/josephzhang23/awesome-indie) ⭐ 1,499 | 🐛 9 | 📅 2022-06-16 - Awesome-indie 中文版 - 帮助独立开发者赚钱的资源.
-* [awesome-plotters](https://github.com/beardicus/awesome-plotters) ⭐ 1,493 | 🐛 13 | 📅 2025-12-03 - A curated list of code and resources for computer-controlled drawing machines and other visual art robots.
+* [awesome-plotters](https://github.com/beardicus/awesome-plotters) ⭐ 1,494 | 🐛 13 | 📅 2025-12-03 - A curated list of code and resources for computer-controlled drawing machines and other visual art robots.
 * [awesome-move](https://github.com/MystenLabs/awesome-move) ⭐ 1,491 | 🐛 23 | 📅 2024-08-14 - Code and content from the Move community.
+* [awesome-smart-tv](https://github.com/vitalets/awesome-smart-tv) ⭐ 1,488 | 🐛 7 | 📅 2026-11-09 - :zap:A curated list of awesome resources for building Smart TV apps.
 * [Awesome-LLMs-Datasets](https://github.com/lmmlzn/Awesome-LLMs-Datasets) ⭐ 1,487 | 🐛 9 | 📅 2026-03-11 - Summarize existing representative LLMs text datasets.
 * [amas](https://github.com/sindresorhus/amas) ⭐ 1,483 | 🐛 0 | 📅 2024-12-01 - Awesome & Marvelous Amas.
-* [awesome-indie-hacker-tools](https://github.com/iAmCorey/awesome-indie-hacker-tools) ⭐ 1,453 | 🐛 250 | 🌐 TypeScript | 📅 2026-05-16 - 独立开发/出海开发相关技术栈及工具收录 / Find the best tools for indie hackers here.
+* [awesome-RecSys](https://github.com/jihoo-kim/awesome-RecSys) ⭐ 1,483 | 🐛 4 | 📅 2022-02-13 - A curated list of awesome Recommender System (Books, Conferences, Researchers, Papers, GitHub Repositories, Useful Sites, YouTube Videos).
+* [awesome-reasonml](https://github.com/vramana/awesome-reasonml) ⭐ 1,473 | 🐛 2 | 📅 2024-06-21 - A collection of awesome things regarding Reason/OCaml ecosystem.
+* [awesome-indie-hacker-tools](https://github.com/iAmCorey/awesome-indie-hacker-tools) ⭐ 1,454 | 🐛 252 | 🌐 TypeScript | 📅 2026-05-16 - 独立开发/出海开发相关技术栈及工具收录 / Find the best tools for indie hackers here.
+* [Awesome-RL-based-Reasoning-MLLMs](https://github.com/Sun-Haoyuan23/Awesome-RL-based-Reasoning-MLLMs) ⭐ 1,451 | 🐛 9 | 📅 2026-09-29 - This repository provides valuable reference for researchers in the field of multimodality, please start your exploratory travel in RL-based Reasoning MLLMs!
 * [awesome-captcha](https://github.com/ZYSzys/awesome-captcha) ⭐ 1,446 | 🐛 17 | 🌐 JavaScript | 📅 2026-10-20 - :key: Curated list of awesome captcha libraries and crack tools.
-* [awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news) ⭐ 1,443 | 🐛 8 | 📅 2026-11-30 - Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resources and shiny things.
+* [awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news) ⭐ 1,444 | 🐛 9 | 📅 2026-11-30 - Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resources and shiny things.
 * [awesome-crdt](https://github.com/alangibson/awesome-crdt) ⭐ 1,412 | 🐛 9 | 📅 2026-07-28 - A collection of awesome CRDT resources.
 * [Awesome-Multimodal-Research](https://github.com/Eurus-Holmes/Awesome-Multimodal-Research) ⭐ 1,409 | 🐛 2 | 🌐 Python | 📅 2023-08-05 - A curated list of Multimodal Related Research.
 * [awesome-projects-boilerplates](https://github.com/melvin0008/awesome-projects-boilerplates) ⭐ 1,409 | 🐛 22 | 📅 2024-08-06 - Boilerplates for mobile and web apps.
 * [awesome-meteor](https://github.com/Urigo/awesome-meteor) ⭐ 1,407 | 🐛 1 | 📅 2022-03-31 - A curated, community driven list of awesome Meteor packages, libraries, resources and shiny things.
 * [awesome-engineering-strategy](https://github.com/aleixmorgadas/awesome-engineering-strategy) ⭐ 1,396 | 🐛 1 | 📅 2026-02-27 - 🎉 How to design and execute engineering strategies for tech leadership.
 * [awesome-earthobservation-code](https://github.com/acgeospatial/awesome-earthobservation-code) ⭐ 1,395 | 🐛 17 | 🌐 HTML | 📅 2026-05-13 - A curated list of awesome tools, tutorials, code, projects, links, stuff about Earth Observation, Geospatial Satellite Imagery.
-* [awesome-billing](https://github.com/kdeldycke/awesome-billing) ⭐ 1,389 | 🐛 2 | 📅 2026-11-30 - 💰 Billing & Payments knowledge for cloud platforms.
+* [awesome-billing](https://github.com/kdeldycke/awesome-billing) ⭐ 1,390 | 🐛 2 | 📅 2026-12-02 - 💰 Billing & Payments knowledge for cloud platforms.
 * [awesome-db](https://github.com/numetriclabz/awesome-db) ⭐ 1,378 | 🐛 40 | 📅 2024-03-04 - A curated list of amazingly awesome database libraries, resources and shiny things by.
 * [awesome-human-pose-estimation](https://github.com/wangzheallen/awesome-human-pose-estimation) ⭐ 1,378 | 🐛 6 | 📅 2020-08-07 - Human Pose Estimation Related Publication.
 * [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) ⭐ 1,367 | 🐛 6 | 📅 2026-01-30 - A curated list of Game Boy Advance development resources.
-* [awesome-hcloud](https://github.com/hetznercloud/awesome-hcloud) ⭐ 1,365 | 🐛 14 | 📅 2026-10-09 - A curated list of awesome libraries, tools, and integrations for Hetzner Cloud.
-* [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin) ⭐ 1,358 | 🐛 23 | 📅 2026-11-28 - A curated list of bitcoin services and tools for software developers.
-* [awesome-high-performance-computing](https://github.com/trevor-vincent/awesome-high-performance-computing) ⭐ 1,349 | 🐛 0 | 📅 2026-11-30 - A curated list of awesome high performance computing resources.
+* [awesome-hcloud](https://github.com/hetznercloud/awesome-hcloud) ⭐ 1,366 | 🐛 14 | 📅 2026-10-09 - A curated list of awesome libraries, tools, and integrations for Hetzner Cloud.
+* [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin) ⭐ 1,358 | 🐛 24 | 📅 2026-11-28 - A curated list of bitcoin services and tools for software developers.
+* [awesome-high-performance-computing](https://github.com/trevor-vincent/awesome-high-performance-computing) ⭐ 1,348 | 🐛 0 | 📅 2026-11-30 - A curated list of awesome high performance computing resources.
 * [awesome-datahoarding](https://github.com/simon987/awesome-datahoarding) ⭐ 1,341 | 🐛 15 | 📅 2023-09-14 - List of data-hoarding related tools.
 * [awesome-networking](https://github.com/facyber/awesome-networking) ⭐ 1,340 | 🐛 57 | 📅 2026-05-23 - A collection of awesome networking courses, books, tutorials and other resources.
-* [awesome-open-company](https://github.com/opencompany/awesome-open-company) ⭐ 1,329 | 🐛 12 | 📅 2024-03-30 - A community-curated list of awesome open companies.
-* [Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) ⭐ 1,317 | 🐛 11 | 🌐 Python | 📅 2026-11-30 - A curated collection of automated research tools, covering literature search, paper reading, experiment management, and code generation to help researchers accelerate their workflow.
+* [awesome-python-htmx](https://github.com/PyHAT-stack/awesome-python-htmx) ⭐ 1,336 | 🐛 15 | 📅 2024-08-20 - A curated list of things related to python-based web development using htmx.
+* [awesome-open-company](https://github.com/opencompany/awesome-open-company) ⭐ 1,331 | 🐛 12 | 📅 2024-03-30 - A community-curated list of awesome open companies.
+* [Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) ⭐ 1,319 | 🐛 11 | 🌐 Python | 📅 2026-11-30 - A curated collection of automated research tools, covering literature search, paper reading, experiment management, and code generation to help researchers accelerate their workflow.
+* [awesome-recursion-schemes](https://github.com/passy/awesome-recursion-schemes) ⭐ 1,317 | 🐛 6 | 📅 2024-04-25 - Resources for learning and using recursion schemes.
 * [awesome-dl4nlp](https://github.com/brianspiering/awesome-dl4nlp) ⭐ 1,311 | 🐛 1 | 📅 2026-01-24 - A curated list of awesome Deep Learning (DL) for Natural Language Processing (NLP) resources.
+* [awesome-shopify](https://github.com/julionc/awesome-shopify) ⭐ 1,308 | 🐛 43 | 📅 2026-10-31 - 📌✨A curated list of awesome Shopify resources, libraries and open source projects.
 * [Awesome-Code-LLM](https://github.com/huybery/Awesome-Code-LLM) ⭐ 1,295 | 🐛 6 | 📅 2024-12-10 - 👨‍💻 An awesome and curated list of best code-LLM for research.
 * [awesome-mobile-web-development](https://github.com/myshov/awesome-mobile-web-development) ⭐ 1,295 | 🐛 6 | 📅 2023-12-15 - All that you need to create a great mobile web experience.
+* [awesome-cg-vfx-pipeline](https://github.com/cgwire/awesome-cg-vfx-pipeline) ⭐ 1,291 | 🐛 0 | 📅 2026-11-16 - List of open-source technologies that help in the process of building a pipeline for CG and VFX productions.
 * [awesome-pretrained-stylegan2](https://github.com/justinpinkney/awesome-pretrained-stylegan2) ⭐ 1,291 | 🐛 15 | 🌐 Python | 📅 2022-07-18 - A collection of pre-trained StyleGAN 2 models to download.
-* [awesome-cg-vfx-pipeline](https://github.com/cgwire/awesome-cg-vfx-pipeline) ⭐ 1,289 | 🐛 0 | 📅 2026-11-16 - List of open-source technologies that help in the process of building a pipeline for CG and VFX productions.
 * [awesome-mixture-of-experts](https://github.com/XueFuzhao/awesome-mixture-of-experts) ⭐ 1,289 | 🐛 4 | 📅 2024-12-08 - A collection of AWESOME things about mixture-of-experts.
 * [Awesome-LiDAR-Camera-Calibration](https://github.com/Deephome/Awesome-LiDAR-Camera-Calibration) ⭐ 1,287 | 🐛 1 | 📅 2024-08-20 - A Collection of LiDAR-Camera-Calibration Papers, Toolboxes and Notes.
 * [awesome-micro-frontends](https://github.com/rajasegar/awesome-micro-frontends) ⭐ 1,286 | 🐛 1 | 📅 2023-12-24 - An Awesome list of posts, videos and tutorials on Micro Frontends.
 * [awesome-graph](https://github.com/jbmusso/awesome-graph) ⭐ 1,276 | 🐛 21 | 📅 2026-02-26 - A curated list of resources for graph databases and graph computing tools.
+* [awesome-random-forest](https://github.com/kjw0612/awesome-random-forest) ⭐ 1,259 | 🐛 3 | 📅 2023-11-16 - Random Forest - a curated list of resources regarding random forest.
 * [awesome-3d-diffusion](https://github.com/cwchenwang/awesome-3d-diffusion) ⭐ 1,258 | 🐛 4 | 📅 2026-10-23 - A collection of papers on diffusion models for 3D generation.
-* [awesome-opensource-email](https://github.com/Mindbaz/awesome-opensource-email) ⭐ 1,245 | 🐛 31 | 📅 2026-11-25 - Awesome Opensource Email Resources.
+* [awesome-opensource-email](https://github.com/Mindbaz/awesome-opensource-email) ⭐ 1,245 | 🐛 32 | 📅 2026-11-25 - Awesome Opensource Email Resources.
 * [Awesome-Azure-Pentest](https://github.com/Kyuu-Ji/Awesome-Azure-Pentest) ⭐ 1,240 | 🐛 2 | 📅 2023-12-27 - A collection of resources, tools and more for penetration testing and securing Microsofts cloud platform Azure.
 * [Awesome-CLIP](https://github.com/yzhuoning/Awesome-CLIP) ⭐ 1,232 | 🐛 16 | 📅 2024-06-28 - Awesome list for research on CLIP (Contrastive Language-Image Pre-Training).
-* [awesome-gui-agent](https://github.com/showlab/awesome-gui-agent) ⭐ 1,223 | 🐛 22 | 📅 2025-08-17 - 💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents.
+* [Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) ⭐ 1,229 | 🐛 0 | 📅 2026-12-02 - This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).
+* [awesome-gui-agent](https://github.com/showlab/awesome-gui-agent) ⭐ 1,223 | 🐛 23 | 📅 2025-08-17 - 💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents.
 * [awesome-legal](https://github.com/ankane/awesome-legal) ⭐ 1,219 | 🐛 0 | 📅 2026-07-04 - Awesome free legal documents for companies.
 * [awesome-microbit](https://github.com/carlosperate/awesome-microbit) ⭐ 1,215 | 🐛 9 | 🌐 Python | 📅 2026-11-13 - A curated list of BBC micro:bit resources.
 * [awesome-information-retrieval](https://github.com/harpribot/awesome-information-retrieval) ⭐ 1,214 | 🐛 10 | 📅 2023-04-20 - A curated list of awesome information retrieval resources.
 * [awesome-pocketbase](https://github.com/benallfree/awesome-pocketbase) ⭐ 1,214 | 🐛 0 | 📅 2026-11-26 - A collection of PocketBase community resources.
+* [awesome-sar](https://github.com/RadarCODE/awesome-sar) ⭐ 1,214 | 🐛 9 | 📅 2025-07-22 - A curated list of awesome Synthetic Aperture Radar (SAR) software, libraries, and resources.
 * [awesome-hacking](https://github.com/shmilylty/awesome-hacking) ⭐ 1,213 | 🐛 2 | 📅 2020-04-20 - Awesome hacking chinese version.
 * [Awesome-Multimodal-Large-Language-Models](https://github.com/yfzhang114/Awesome-Multimodal-Large-Language-Models) ⭐ 1,211 | 🐛 5 | 📅 2026-11-07 - Reading notes about Multimodal Large Language Models, Large Language Models, and Diffusion Models.
 * [awesome-freedom](https://github.com/hiddify/awesome-freedom) ⭐ 1,209 | 🐛 15 | 📅 2026-11-25 - In this repository we have collected all awesome tools for iranian people.
-* [awesome-dashboard](https://github.com/obazoud/awesome-dashboard) ⭐ 1,199 | 🐛 14 | 📅 2026-11-28 - A curated list of amazingly awesome dashboards/visualization resources.
-* [awesome-nocode-lowcode](https://github.com/kairichard/awesome-nocode-lowcode) ⭐ 1,199 | 🐛 17 | 📅 2026-11-28 - A curated list of awesome nocode / lowcode applications to build other applications.
+* [awesome-dashboard](https://github.com/obazoud/awesome-dashboard) ⭐ 1,200 | 🐛 14 | 📅 2026-11-28 - A curated list of amazingly awesome dashboards/visualization resources.
+* [awesome-nocode-lowcode](https://github.com/kairichard/awesome-nocode-lowcode) ⭐ 1,199 | 🐛 19 | 📅 2026-12-02 - A curated list of awesome nocode / lowcode applications to build other applications.
 * [awesome-3D-generation](https://github.com/justimyhxu/awesome-3D-generation) ⭐ 1,197 | 🐛 2 | 📅 2023-03-09 - A curated list of awesome 3d generation papers.
+* [Awesome-Robotics-Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) ⭐ 1,193 | 🐛 7 | 📅 2026-10-29 - A comprehensive list of papers about Robot Manipulation, including papers, codes, and related websites.
 * [awesome-gametalks](https://github.com/hzoo/awesome-gametalks) ⭐ 1,191 | 🐛 6 | 📅 2024-05-09 - :speech\_balloon: A curated list of gaming talks (development, design, etc).
-* [awesome-proxmox-ve](https://github.com/Corsinvest/awesome-proxmox-ve) ⭐ 1,178 | 🐛 0 | 📅 2026-12-01 - A collection of awesome Proxmox VE documentation, tools, api, blogs, site.
-* [Awesome-Foundation-Models](https://github.com/uncbiag/Awesome-Foundation-Models) ⭐ 1,176 | 🐛 2 | 📅 2026-09-14 - A curated list of foundation models for vision and language tasks.
+* [awesome-quincy-larson-emails](https://github.com/freeCodeCamp/awesome-quincy-larson-emails) ⭐ 1,185 | 🐛 3 | 🌐 Python | 📅 2026-11-18 - This repository is an archive of emails that are sent by the awesome Quincy Larson every week.
+* [awesome-proxmox-ve](https://github.com/Corsinvest/awesome-proxmox-ve) ⭐ 1,179 | 🐛 0 | 📅 2026-12-02 - A collection of awesome Proxmox VE documentation, tools, api, blogs, site.
+* [Awesome-Foundation-Models](https://github.com/uncbiag/Awesome-Foundation-Models) ⭐ 1,177 | 🐛 2 | 📅 2026-09-14 - A curated list of foundation models for vision and language tasks.
+* [awesome-mojo](https://github.com/mojicians/awesome-mojo) ⭐ 1,172 | 🐛 6 | 📅 2026-11-04 - A curated list of awesome Mojo 🔥 frameworks, libraries, software and resources.
 * [awesome-mobile-CTF](https://github.com/xtiankisutsa/awesome-mobile-CTF) ⭐ 1,169 | 🐛 1 | 📅 2022-06-26 - This is a curated list of mobile based CTFs, write-ups and vulnerable apps. Most of them are android based due to the popularity of the platform.
 * [awesome-automotive](https://github.com/Marcin214/awesome-automotive) ⭐ 1,165 | 🐛 18 | 📅 2025-01-07 - A curated list of delightful and free automotive engineering resources, looking for contributors ❗.
+* [awesome-MEV-resources](https://github.com/0xalpharush/awesome-MEV-resources) ⭐ 1,154 | 🐛 2 | 📅 2023-12-21 - Get up to speed on Maximum Extractable Value.
 * [awesome-instruction-dataset](https://github.com/yaodongC/awesome-instruction-dataset) ⭐ 1,153 | 🐛 4 | 📅 2024-01-04 - A collection of open-source dataset to train instruction-following LLMs (ChatGPT,LLaMA,Alpaca).
-* [awesome-MEV-resources](https://github.com/0xalpharush/awesome-MEV-resources) ⭐ 1,153 | 🐛 2 | 📅 2023-12-21 - Get up to speed on Maximum Extractable Value.
-* [awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware) ⭐ 1,138 | 🐛 5 | 📅 2026-11-30 - 🛠Helpful items for making open source hardware projects.
+* [awesome-selenium](https://github.com/christian-bromann/awesome-selenium) ⭐ 1,141 | 🐛 21 | 📅 2026-09-19 - A curated list of delightful Selenium resources.
+* [awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware) ⭐ 1,139 | 🐛 5 | 📅 2026-11-30 - 🛠Helpful items for making open source hardware projects.
+* [awesome-react-headless-components](https://github.com/jxom/awesome-react-headless-components) ⭐ 1,135 | 🐛 4 | 📅 2026-08-05 - Awesome list of React headless components!
 * [awesome-element](https://github.com/ElementUI/awesome-element) ⭐ 1,133 | 🐛 12 | 📅 2023-05-15 - A curated list of Element projects.
-* [awesome-job-boards](https://github.com/emredurukn/awesome-job-boards) ⭐ 1,126 | 🐛 36 | 📅 2026-11-30 - A curated list of awesome job boards.
+* [awesome-job-boards](https://github.com/emredurukn/awesome-job-boards) ⭐ 1,127 | 🐛 40 | 📅 2026-11-30 - A curated list of awesome job boards.
+* [awesome-sites-to-test-on](https://github.com/BMayhew/awesome-sites-to-test-on) ⭐ 1,124 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - A curated list of sites to practice testing on.
 * [awesome-helm](https://github.com/cdwv/awesome-helm) ⭐ 1,123 | 🐛 17 | 📅 2026-05-16 - Collaborative list of awesome helm charts and resources. PRs are welcome!
 * [awesome-gameemulator](https://github.com/liminbai/awesome-gameemulator) ⭐ 1,121 | 🐛 1 | 📅 2025-07-09 - Game emulator information.
-* [awesome-genome-visualization](https://github.com/cmdcolin/awesome-genome-visualization) ⭐ 1,118 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - A list of interesting genome browser and genome visualization programs.
+* [awesome-genome-visualization](https://github.com/cmdcolin/awesome-genome-visualization) ⭐ 1,118 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - A list of interesting genome browser and genome visualization programs.
+* [awesome-rl-for-cybersecurity](https://github.com/Kim-Hammar/awesome-rl-for-cybersecurity) ⭐ 1,118 | 🐛 3 | 📅 2026-07-21 - A curated list of resources dedicated to reinforcement learning applied to cyber security.
 * [awesome-hadoop](https://github.com/youngwookim/awesome-hadoop) ⭐ 1,117 | 🐛 2 | 📅 2024-05-07 - A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources.
 * [awesome-bev-perception-multi-cameras](https://github.com/chaytonmin/awesome-bev-perception-multi-cameras) ⭐ 1,114 | 🐛 5 | 📅 2024-04-26 - Awesome papers about Multi-Camera 3D Object Detection and Segmentation in Bird's-Eye-View, such as DETR3D, BEVDet, BEVFormer, BEVDepth, UniAD.
 * [awesome-bluesky](https://github.com/fishttp/awesome-bluesky) ⭐ 1,114 | 🐛 27 | 📅 2025-09-16 - A list of all known tools available for the Bluesky platform.
 * [awesome-linters](https://github.com/caramelomartins/awesome-linters) ⭐ 1,114 | 🐛 30 | 📅 2024-08-07 - A community-driven list of awesome linters.
-* [awesome-maplibre](https://github.com/maplibre/awesome-maplibre) ⭐ 1,113 | 🐛 5 | 📅 2026-11-30 - A collection of awesome things that use or support MapLibre!
+* [awesome-maplibre](https://github.com/maplibre/awesome-maplibre) ⭐ 1,113 | 🐛 3 | 📅 2026-12-02 - A collection of awesome things that use or support MapLibre!
 * [awesome-equivariant-network](https://github.com/chen-cai-osu/awesome-equivariant-network) ⭐ 1,102 | 🐛 8 | 📅 2024-08-19 - Paper list for equivariant neural network.
+* [awesome-quill](https://github.com/quilljs/awesome-quill) ⭐ 1,093 | 🐛 21 | 📅 2024-04-12 - A curated list of awesome things related to Quill.
 * [awesome-hugo](https://github.com/theNewDynamic/awesome-hugo) ⭐ 1,083 | 🐛 15 | 🌐 HTML | 📅 2025-06-18 - A curated list of awesome things related to Hugo, The world's fastest framework for building websites.
-* [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) ⭐ 1,081 | 🐛 81 | 📅 2024-06-14 - 🏝 A curated list of awesome resources for Digital Nomads.
+* [awesome-digital-nomads](https://github.com/cbovis/awesome-digital-nomads) ⭐ 1,081 | 🐛 82 | 📅 2024-06-14 - 🏝 A curated list of awesome resources for Digital Nomads.
 * [awesome-image-captioning](https://github.com/zhjohnchan/awesome-image-captioning) ⭐ 1,070 | 🐛 3 | 📅 2023-03-28 - A curated list of image captioning and related area resources. :-).
-* [awesome-explorables](https://github.com/blob42/awesome-explorables) ⭐ 1,069 | 🐛 27 | 📅 2026-08-14 - A curated list of awesome explorable explanations.
+* [awesome-explorables](https://github.com/blob42/awesome-explorables) ⭐ 1,069 | 🐛 26 | 📅 2026-08-14 - A curated list of awesome explorable explanations.
 * [Awesome-LLM4IE-Papers](https://github.com/quqxui/Awesome-LLM4IE-Papers) ⭐ 1,063 | 🐛 1 | 📅 2024-11-18 - Awesome papers about generative Information Extraction (IE) using Large Language Models (LLMs).
 * [awesome-badges](https://github.com/badges/awesome-badges) ⭐ 1,060 | 🐛 3 | 🌐 Markdown | 📅 2026-11-22 - A curated collection of awesome things related to status badges.
 * [awesome-blackmagic](https://github.com/tnfe/awesome-blackmagic) ⭐ 1,054 | 🐛 0 | 📅 2022-03-21 - 🎭 ♠♥奇技淫巧 💠黑魔法大集合♦♣ 👺.
+* [awesome-ielts](https://github.com/ucatal/awesome-ielts) ⭐ 1,054 | 🐛 1 | 📅 2026-12-02 - An awesome list for students who prepare for IELTS in public domains (on-going).
 * [awesome-mpvue](https://github.com/mpvue/awesome-mpvue) ⭐ 1,054 | 🐛 0 | 📅 2019-03-17 - A curated list of awesome things related to mpvue.
-* [Awesome-Multimodal-Object-Tracking](https://github.com/983632847/Awesome-Multimodal-Object-Tracking) ⭐ 1,052 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-30 - A continuously updated project to track the latest progress in the field of multi-modal object tracking. This project focuses solely on single-object tracking.
-* [awesome-ielts](https://github.com/ucatal/awesome-ielts) ⭐ 1,050 | 🐛 16 | 📅 2026-10-30 - An awesome list for students who prepare for IELTS in public domains (on-going).
+* [Awesome-Multimodal-Object-Tracking](https://github.com/983632847/Awesome-Multimodal-Object-Tracking) ⭐ 1,053 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-12-02 - A continuously updated project to track the latest progress in the field of multi-modal object tracking. This project focuses solely on single-object tracking.
+* [awesome-sheet-music](https://github.com/ad-si/awesome-sheet-music) ⭐ 1,050 | 🐛 4 | 📅 2026-11-25 - A curated list of awesome sheet music software, libraries and resources.
 * [awesome-collision-detection](https://github.com/jslee02/awesome-collision-detection) ⭐ 1,049 | 🐛 6 | 🌐 Python | 📅 2026-12-01 - :sunglasses: A curated list of awesome collision detection libraries and resources.
-* [awesome-gpt](https://github.com/formulahendry/awesome-gpt) ⭐ 1,047 | 🐛 31 | 📅 2024-05-29 - A curated list of awesome projects and resources related to GPT, ChatGPT, OpenAI, LLM, and more.
 * [awesome-burp-suite](https://github.com/alphaSeclab/awesome-burp-suite) ⭐ 1,046 | 🐛 0 | 📅 2020-02-20 - Awesome Burp Suite Resources. 400+ open source Burp plugins, 400+ posts and videos.
-* [awesome-embedded-systems](https://github.com/embedded-boston/awesome-embedded-systems) ⭐ 1,043 | 🐛 11 | 📅 2024-01-04 - A curated list of delightful Embedded Systems libraries, RTOSes, modules, references and more!
+* [awesome-gpt](https://github.com/formulahendry/awesome-gpt) ⭐ 1,046 | 🐛 31 | 📅 2024-05-29 - A curated list of awesome projects and resources related to GPT, ChatGPT, OpenAI, LLM, and more.
+* [awesome-embedded-systems](https://github.com/embedded-boston/awesome-embedded-systems) ⭐ 1,044 | 🐛 11 | 📅 2024-01-04 - A curated list of delightful Embedded Systems libraries, RTOSes, modules, references and more!
 * [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) ⭐ 1,039 | 🐛 2 | 📅 2026-11-16 - :tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.
-* [awesome-icons](https://github.com/notlmn/awesome-icons) ⭐ 1,036 | 🐛 24 | 📅 2026-10-12 - A curated list of awesome downloadable SVG/PNG/Font icon projects.
+* [awesome-icons](https://github.com/notlmn/awesome-icons) ⭐ 1,036 | 🐛 25 | 📅 2026-10-12 - A curated list of awesome downloadable SVG/PNG/Font icon projects.
 * [awesome-learning](https://github.com/afontcu/awesome-learning) ⭐ 1,032 | 🐛 0 | 📅 2025-03-18 - A curated list of awesome learning material.
 * [Awesome-MCoT](https://github.com/yaotingwangofficial/Awesome-MCoT) ⭐ 1,031 | 🐛 4 | 🌐 TeX | 📅 2026-10-03 - Multimodal Chain-of-Thought Reasoning: A Comprehensive Survey.
 * [Awesome-LongTailed-Learning](https://github.com/YifanZhang07/Awesome-LongTailed-Learning) ⭐ 1,030 | 🐛 2 | 🌐 Python | 📅 2025-11-25 - A codebase and a curated list of awesome deep long-tailed learning (TPAMI 2023).
@@ -7517,47 +7497,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-bilibili-extra](https://github.com/HCLonely/awesome-bilibili-extra) - 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序【月底更新】.
 * [Awesome-European-Tech](https://github.com/uscne/Awesome-European-Tech) - An up-to-date, community-made list of European tech alternatives. The aim is to highlight projects and companies that meet GDPR, UK GDPR, and Swiss FADP standards, following regulations and practices that benefit users.
 * [awesome-immigration](https://github.com/acacess/awesome-immigration) - An Awesome list of long-term visas.
-* [awesome-prometheus](https://github.com/warpnet/awesome-prometheus) - A curated list of awesome Prometheus resources, projects and tools.
-* [awesome-python-htmx](https://github.com/PyHAT-stack/awesome-python-htmx) - A curated list of things related to python-based web development using htmx.
-* [awesome-python-scripts](https://github.com/hastagab/awesome-python-scripts) - A Curated list of Awesome Python Scripts that Automate Stuffs.
-* [awesome-quantified-self](https://github.com/woop/awesome-quantified-self) - :bar\_chart: Websites, Resources, Devices, Wearables, Applications, and Platforms for Self Tracking.
-* [awesome-quill](https://github.com/quilljs/awesome-quill) - A curated list of awesome things related to Quill.
-* [awesome-quincy-larson-emails](https://github.com/freeCodeCamp/awesome-quincy-larson-emails) - This repository is an archive of emails that are sent by the awesome Quincy Larson every week.
-* [awesome-random-forest](https://github.com/kjw0612/awesome-random-forest) - Random Forest - a curated list of resources regarding random forest.
-* [awesome-rat](https://github.com/alphaSeclab/awesome-rat) - RAT And C\&C Resources. 250+ Open Source Projects, 1200+ RAT/C\&C blog/video.
-* [awesome-react-headless-components](https://github.com/jxom/awesome-react-headless-components) - Awesome list of React headless components!
-* [awesome-react-renderer](https://github.com/chentsulin/awesome-react-renderer) - Awesome list of React Renderer.
-* [awesome-reasonml](https://github.com/vramana/awesome-reasonml) - A collection of awesome things regarding Reason/OCaml ecosystem.
-* [awesome-RecSys](https://github.com/jihoo-kim/awesome-RecSys) - A curated list of awesome Recommender System (Books, Conferences, Researchers, Papers, GitHub Repositories, Useful Sites, YouTube Videos).
-* [awesome-recursion-schemes](https://github.com/passy/awesome-recursion-schemes) - Resources for learning and using recursion schemes.
-* [Awesome-Red-Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) - List of Awesome Red Teaming Resources.
-* [awesome-regex](https://github.com/aloisdg/awesome-regex) - A curated collection of awesome Regex libraries, tools, frameworks and software.
-* [awesome-RemoteWork](https://github.com/hugo53/awesome-RemoteWork) - Resources for remote workers: approaches, hiring page, remote life and more.
-* [awesome-repos](https://github.com/pawelborkar/awesome-repos) - A curated list of GitHub Repositories full of FREE Resources.
-* [awesome-research](https://github.com/emptymalei/awesome-research) - :seedling: a curated list of tools to help you with your research/life; I built a front end around this repo, please use the link below \[This repo is deprecated. Instead, I maintain all the contents using the following website].
-* [awesome-rest](https://github.com/marmelab/awesome-rest) - A collaborative list of great resources about RESTful API architecture, development, test, and performance.
-* [awesome-reversing](https://github.com/HACKE-RC/awesome-reversing) - A collection of resources to learn Reverse Engineering from start!
-* [awesome-reversing](https://github.com/tylerha97/awesome-reversing) - A curated list of awesome reversing resources.
-* [awesome-rime](https://github.com/ayaka14732/awesome-rime) - A curated list of Rime IME schemata and configs | Rime 輸入方案和配置列表.
-* [Awesome-RL-based-Reasoning-MLLMs](https://github.com/Sun-Haoyuan23/Awesome-RL-based-Reasoning-MLLMs) - This repository provides valuable reference for researchers in the field of multimodality, please start your exploratory travel in RL-based Reasoning MLLMs!
-* [awesome-rl-for-cybersecurity](https://github.com/Kim-Hammar/awesome-rl-for-cybersecurity) - A curated list of resources dedicated to reinforcement learning applied to cyber security.
-* [awesome-rnn](https://github.com/kjw0612/awesome-rnn) - Recurrent Neural Network - A curated list of resources dedicated to RNN.
-* [awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps) - A curated list of roadmaps.
-* [Awesome-Robotics-Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) - A comprehensive list of papers about Robot Manipulation, including papers, codes, and related websites.
-* [Awesome-RxJava](https://github.com/happydog-intj/Awesome-RxJava) - RxJava resources.
-* [awesome-saas-boilerplates](https://github.com/xcomptek/awesome-saas-boilerplates) - List of SaaS boilerplates (starter kits).
-* [awesome-sar](https://github.com/RadarCODE/awesome-sar) - A curated list of awesome Synthetic Aperture Radar (SAR) software, libraries, and resources.
-* [Awesome-Scene-Text-Recognition](https://github.com/chongyangtao/Awesome-Scene-Text-Recognition) - A curated list of resources dedicated to scene text localization and recognition.
-* [awesome-scifi](https://github.com/sindresorhus/awesome-scifi) - Sci-Fi worth consuming.
-* [awesome-search](https://github.com/frutik/awesome-search) - Awesome Search - this is all about the (e-commerce, but not only) search and its awesomeness.
-* [Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) - This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).
-* [awesome-selenium](https://github.com/christian-bromann/awesome-selenium) - A curated list of delightful Selenium resources.
-* [awesome-selfhost-docker](https://github.com/hotheadhacker/awesome-selfhost-docker) - 🚀 Curated list of open-source, self-hosted projects deployable with Docker and docker-compose. Your go-to resource for amazing self-hostable software.
-* [awesome-sheet-music](https://github.com/ad-si/awesome-sheet-music) - A curated list of awesome sheet music software, libraries and resources.
-* [awesome-shopify](https://github.com/julionc/awesome-shopify) - 📌✨A curated list of awesome Shopify resources, libraries and open source projects.
-* [awesome-sites-to-test-on](https://github.com/BMayhew/awesome-sites-to-test-on) - A curated list of sites to practice testing on.
-* [awesome-slam-datasets](https://github.com/youngguncho/awesome-slam-datasets) - A curated list of awesome datasets for SLAM.
-* [awesome-smart-tv](https://github.com/vitalets/awesome-smart-tv) - :zap:A curated list of awesome resources for building Smart TV apps.
 * [Awesome-SOAR](https://github.com/correlatedsecurity/Awesome-SOAR) - A curated Cyber "Security Orchestration, Automation and Response (SOAR)" awesome list.
 * [awesome-software-architecture](https://github.com/simonaronsson/awesome-software-architecture) - A curated list of resources on software architecture.
 * [awesome-space](https://github.com/orbitalindex/awesome-space) - 🛰️🚀A list of awesome space-related packages and resources maintained by The Orbital Index.
@@ -7689,7 +7628,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-AI4Animation](https://github.com/yoloytang/Awesome-AI4Animation) - \[ICCVW 2025] This repository includes latest papers, projects and datasets on GenAI for Cel-Animation. Accepted by ICCV 2025 AISTORY Workshop.
 * [Awesome-AI4CFD](https://github.com/WillDreamer/Awesome-AI4CFD) - Recent Advances on Machine Learning for Computational Fluid Dynamics: A Survey.
 * [awesome-ai4eda](https://github.com/Thinklab-SJTU/awesome-ai4eda) - Awesome Artificial Intelligence for Electronic Design Automation Papers.
-* [awesome-ai4pde](https://github.com/lizhihao2022/awesome-ai4pde) - Awesome AI4PDE is a curated list of resources and literature focusing on the intersection of Artificial Intelligence and Partial Differential Equations (PDEs).
 * [Awesome-AIGC-3D](https://github.com/hitcslj/Awesome-AIGC-3D) - A curated list of awesome AIGC 3D papers.
 * [awesome-aigc-image-video-detection](https://github.com/ant-research/awesome-aigc-image-video-detection) - A curated collection of the latest research and resources on AI-Generated Image and Video Detection.
 * [awesome-AIOps](https://github.com/OpsPAI/awesome-AIOps) - A curated list of awesome academic researches and industrial materials about Artificial Intelligence for IT Operations (AIOps).
@@ -7798,7 +7736,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-cocos-creator](https://github.com/potato47/awesome-cocos-creator) - Cocos Creator 资源汇总.
 * [Awesome-Code-as-Agent-Harness-Papers](https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers) - A curated list of papers and resources based on the survey "Code as Agent Harness".
 * [awesome-code-formatters](https://github.com/rishirdua/awesome-code-formatters) - A curated list of awesome code formatting tools and libraries.
-* [Awesome-Code-Intelligence](https://github.com/QiushiSun/Awesome-Code-Intelligence) - Neural Code Intelligence Survey 2024-25; Reading lists and resources.
 * [awesome-codepoints](https://github.com/Codepoints/awesome-codepoints) - Awesome Code Points.
 * [awesome-coder](https://github.com/coder/awesome-coder) - A curated list of awesome Coder resources.
 * [awesome-coldfusion](https://github.com/seancoyne/awesome-coldfusion) - A curated list of awesome ColdFusion frameworks, libraries and software.
@@ -8085,7 +8022,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-Human-Video-Generation](https://github.com/wentaoL86/Awesome-Human-Video-Generation) - A work list of recent human video generation method. This repository focus on half/full body human video generation method, The Nerf, Gaussian splashing, Motion Pose, and talking head/Portrait is not included. Our details survey is online now.
 * [awesome-hyper-v-exploitation](https://github.com/shogunlab/awesome-hyper-v-exploitation) - A curated list of Hyper-V exploitation resources, fuzzing and vulnerability research.
 * [awesome-hyperledger-fabric](https://github.com/wearetheledger/awesome-hyperledger-fabric) - A curated list of resources for creating applications with hyperledger fabric.
-* [awesome-hyperos](https://github.com/imkkingshuk/awesome-hyperos) - Awesome-HyperOS : A curated list of awesome resources, tools, customroms, modules, guides, and mods for Xiaomi HyperOS. This collection aims to help users and developers make the most out of their HyperOS devices.
 * [awesome-hyperspectral-image-unmixing](https://github.com/xiuheng-wang/awesome-hyperspectral-image-unmixing) - Resource collection for the paper "Integration of Physics-Based and Data-Driven Models for Hyperspectral Image Unmixing: A summary of current methods" (SPM 2023).
 * [awesome-ibmcloud](https://github.com/victorshinya/awesome-ibmcloud) - A curated list of awesome IBM Cloud SDKs, open source repositories, tools, blogs and other resources.
 * [awesome-ideation-tools](https://github.com/zazaalaza/awesome-ideation-tools) - Problem solving and idea generation tools.
@@ -8129,7 +8065,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-ipsum](https://github.com/templeman/awesome-ipsum) - A curated list of awesome lorem ipsum generators.
 * [awesome-ironsworn](https://github.com/Billiam/awesome-ironsworn) - An awesome list of awesome Ironsworn projects.
 * [awesome-Islam](https://github.com/AhmedKamal/awesome-Islam) - A curated list of awesome islam related projects, frameworks, resources and other awesomeness.
-* [awesome-ISP](https://github.com/starkfan007/awesome-ISP) - A curated list of awesome ISP frameworks, papers, libraries, resources, and shiny things.
 * [Awesome-IT-Books](https://github.com/piggsoft/Awesome-IT-Books) - 旨在维护一个目录，集合各个优秀的IT技术书籍，方便大家进行检索。.
 * [awesome-it-communities-ua](https://github.com/grem11n/awesome-it-communities-ua) - Awesome Ukrainian IT Communities.
 * [awesome-italian-tech-communities](https://github.com/GuidoPenta/awesome-italian-tech-communities) - Italian tech communities (telegram groups, podcasts, Yt channels, other).
@@ -8265,6 +8200,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-memento](https://github.com/machawk1/awesome-memento) - A list of things related to software, literature, and other content for 🕣 Memento.
 * [awesome-meshtastic](https://github.com/ShakataGaNai/awesome-meshtastic) - A curated list of amazingly awesome Meshtastic resources.
 * [awesome-mesos](https://github.com/dharmeshkakadia/awesome-mesos) - Everything about Apache Mesos.
+* [awesome-meta-learning](https://github.com/dragen1860/awesome-meta-learning) - A curated list of Meta-Learning resources/papers.
 * [awesome-metal](https://github.com/adamnemecek/awesome-metal) - A collection of Metal and MetalKit projects and resources. Very much work in progress.
 * [awesome-micro-expression-recognition](https://github.com/Vision-Intelligence-and-Robots-Group/awesome-micro-expression-recognition) - A GitHub repository about micro-expression recognition, micro-expression detection, and micro-expression analysis.
 * [awesome-micro-ros-projects](https://github.com/kaiaai/awesome-micro-ros-projects) - A list of awesome micro-ROS projects.
@@ -8418,7 +8354,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-prml-ja](https://github.com/tsg-ut/awesome-prml-ja) - インターネット各地に散逸する「パターン認識と機械学習」の解説資料を集約するリポジトリ.
 * [awesome-product-hunt](https://github.com/fmerian/awesome-product-hunt) - Awesome developer tools launched on Product Hunt.
 * [awesome-profiling](https://github.com/msaroufim/awesome-profiling) - Awesome utilities for performance profiling.
-* [awesome-program](https://github.com/shaohua0116/awesome-program) - A curated list of papers related to program synthesis, program induction, program execution, program and code repair, and programmatic reinforcement learning.
 * [awesome-program-analysis](https://github.com/pfalcon/awesome-program-analysis) - Program Analisys and Transformation survey and links (particular focus on SSA).
 * [awesome-programming](https://github.com/hardikvasa/awesome-programming) - A curated list of awesome programming talks, articles, books, resources and more!
 * [awesome-programming-games](https://github.com/readyready15728/awesome-programming-games) - An ultra mega giga curated list of programming games.
@@ -8473,7 +8408,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-remote-sensing-vision-language-models](https://github.com/lzw-lzw/awesome-remote-sensing-vision-language-models) - Awesome-Remote-Sensing-Vision-Language-Models.
 * [awesome-remote-work](https://github.com/zenika-open-source/awesome-remote-work) - 😎 Awesome lists about remote work.
 * [awesome-repositories](https://github.com/0xRitesh/awesome-repositories) - Useful GitHub Repos That Every Developer Should Follow.
-* [awesome-representation-learning](https://github.com/Mehooz/awesome-representation-learning) - The newest reading list for representation learning.
 * [awesome-reproducible-research](https://github.com/leipzig/awesome-reproducible-research) - A curated list of reproducible research case studies, projects, tutorials, and media.
 * [awesome-rescript](https://github.com/rescript-lang/awesome-rescript) - A collection of materials about the ReScript programming language and toolchain.
 * [awesome-resources-cs](https://github.com/Bam92/awesome-resources-cs) - A sum of all available resources in CS, software engineering, etc.
@@ -8482,7 +8416,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-rethinkdb](https://github.com/joshwiens/awesome-rethinkdb) - A curated list of awesome RethinkDB resources, libraries, tools and applications.
 * [awesome-reticulum](https://github.com/lorien/awesome-reticulum) - A curated list of projects related to Reticulum Network.
 * [awesome-retrospectives](https://github.com/josephearl/awesome-retrospectives) - A curated list of resources for facilitating and learning about retrospectives.
-* [awesome-rgbd-datasets](https://github.com/alelopes/awesome-rgbd-datasets) - This repository contains information for the paper "A Survey on RGB-D Datasets" and is a collaborative initiative to update the datasets list faster.
 * [awesome-ripple](https://github.com/vhpoet/awesome-ripple) - A curated list of Ripple resources.
 * [awesome-rive](https://github.com/rive-app/awesome-rive) - An awesome list that curates Rive runtime examples, articles and tutorials, videos, resources and more!
 * [Awesome-RL-based-Agentic-Search-Papers](https://github.com/ventr1c/Awesome-RL-based-Agentic-Search-Papers) - The official repository of "A Comprehensive Survey on Reinforcement Learning-based Agentic Search: Foundations, Roles, Optimizations, Evaluations, and Applications".
@@ -8514,7 +8447,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-scene-representation](https://github.com/robo-alex/awesome-scene-representation) - A curated list of awesome scene representation(NeRFs) papers, code, and resources.
 * [awesome-scholarly-data-analysis](https://github.com/napsternxg/awesome-scholarly-data-analysis) - A curated collection of resources on scholarly data analysis ranging from datasets, papers, and code about bibliometrics, citation analysis, and other scholarly commons resources.
 * [Awesome-Scientific-Datasets-and-LLMs](https://github.com/InternScience/Awesome-Scientific-Datasets-and-LLMs) - A curated collection of papers, datasets, and resources on Scientific Datasets and Large Language Models (LLMs).
-* [Awesome-Scientific-Language-Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models) - A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery (EMNLP'24).
+* [Awesome-Scientific-Language-Models](https://github.com/yuz9yuz/Awesome-Scientific-Language-Models) - A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery (EMNLP'24).
 * [awesome-scs](https://github.com/SJTU-SCS/awesome-scs) - 上海交通大学网安学院本科编程作业参考.
 * [awesome-se](https://github.com/SJTU-SE/awesome-se) - 👨‍💻 ❤️ 💻 上海交通大学软件学院本科编程作业参考.
 * [awesome-security-collection](https://github.com/alphaSeclab/awesome-security-collection) - 1000+ GitHub Security Resource Collection Repos.
@@ -8649,7 +8582,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-twitter-algo](https://github.com/igorbrigadir/awesome-twitter-algo) - The release of the Twitter algorithm, annotated for recsys.
 * [awesome-ucp](https://github.com/upsonic/awesome-ucp) - A curated list of awesome Universal Commerce Protocol (UCP) resources, tools, and implementations.
 * [awesome-ue4](https://github.com/terrehbyte/awesome-ue4) - A curated list of resources for working with Unreal Engine 4. (Awesome Unreal Engine 4).
-* [awesome-ui](https://github.com/kevindeasis/awesome-ui) - An "Awesome" curated list but for design (UI & UX) resources. Contains theory, tutorials, books, libraries, and other resources.
+* [awesome-ui](https://github.com/thirstyeggplant/awesome-ui) - An "Awesome" curated list but for design (UI & UX) resources. Contains theory, tutorials, books, libraries, and other resources.
 * [awesome-ui-agents](https://github.com/opendilab/awesome-ui-agents) - A curated list of of awesome UI agents resources, encompassing Web, App, OS, and beyond (continually updated).
 * [awesome-uncopyright](https://github.com/johnjago/awesome-uncopyright) - Curated list of all things public domain.
 * [Awesome-Unicode](https://github.com/jagracey/Awesome-Unicode) - :joy: :ok\_hand: A curated list of delightful Unicode tidbits, packages and resources.
@@ -8669,14 +8602,12 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-vehicle-re-identification](https://github.com/knwng/awesome-vehicle-re-identification) - Collection of dataset\&paper\&code on Vehicle Re-Identification.
 * [awesome-version-managers](https://github.com/bernardoduarte/awesome-version-managers) - A curated list of awesome Version Managers.
 * [awesome-vibe-coding-tools](https://github.com/jiji262/awesome-vibe-coding-tools) - A curated list of vibe coding plugins, IDEs, and development tools that enhance programming productivity through artificial intelligence.
-* [awesome-vibe-research](https://github.com/modelscope/awesome-vibe-research) - An open, collaboratively-built repository for AI-assisted scientific research — collecting and curating agents, skills, workflows, tools, and best practices across the full research lifecycle. 面向 AI 辅助科研的开放共建仓库 收集和沉淀科研全流程中的 agents、skills、workflows、tools 与最佳实践.
 * [awesome-vibecoding](https://github.com/roboco-io/awesome-vibecoding) - A curated list of resources, tutorials, best practices, and examples for Vibe Coding, the emerging paradigm of intuitive, AI-driven software development. Explore how vibe-driven collaboration between humans and AI is reshaping the future of programming.
 * [Awesome-Video-Captioning](https://github.com/tgc1997/Awesome-Video-Captioning) - A curated list of research papers in Video Captioning.
 * [awesome-video-domain-adaptation](https://github.com/xuyu0010/awesome-video-domain-adaptation) - A comprehensive collection of awesome research and other items about video domain adaptation.
 * [awesome-video-editing](https://github.com/wentianli/awesome-video-editing) - A paper list on video editing (in a cinematographic sense) and its related computer vision tasks.
 * [awesome-video-enhancement](https://github.com/liuzhen03/awesome-video-enhancement) - Paper list for video enhancement, including video super-resolution, interpolation, denoising, deblurring and inpainting.
 * [awesome-video-generation](https://github.com/AlonzoLeeeooo/awesome-video-generation) - A collection of awesome video generation studies.
-* [Awesome-Video-LMM-Post-Training](https://github.com/yunlong10/Awesome-Video-LMM-Post-Training) - 🔥🔥🔥 Latest Papers, Codes and Datasets on Video-LMM Post-Training.
 * [awesome-video-object-segmentation](https://github.com/suhwan-cho/awesome-video-object-segmentation) - A list of video object segmentation (VOS) papers.
 * [awesome-video-text-retrieval](https://github.com/danieljf24/awesome-video-text-retrieval) - A curated list of deep learning resources for video-text retrieval.
 * [awesome-vietnamese](https://github.com/virusvn/awesome-vietnamese) - Open source by Vietnamese people.
@@ -8719,6 +8650,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-webex](https://github.com/CiscoDevNet/awesome-webex) - A curated list of Cisco Webex resources for developers.
 * [awesome-webpack-perf](https://github.com/iamakulov/awesome-webpack-perf) - A curated list of webpack tools for web performance.
 * [awesome-webshell](https://github.com/alphaSeclab/awesome-webshell) - Awesome webshell collection. Including 150 GitHub repo, and 200+ blog posts.
+* [awesome-websites](https://github.com/merrier/awesome-websites) - List of awesome websites.
 * [awesome-websites](https://github.com/StanForever/awesome-websites) - A curated list of awesome websites.
 * [awesome-WebVR](https://github.com/tjiahen/awesome-WebVR) - A curated list of awesome WebVR packages and resources.
 * [awesome-webxr-development](https://github.com/Pico-Developer/awesome-webxr-development) - Building blocks for WebXR apps.
@@ -8794,6 +8726,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [research-papers](https://github.com/gendotnew/research-papers) - Awesome Research Papers.
 * [RGBD-semantic-segmentation](https://github.com/Yangzhangcst/RGBD-semantic-segmentation) - A paper list of RGBD semantic segmentation (processing).
 * [robertoatila-is-cool](https://github.com/Explosion-Scratch/robertoatila-is-cool) - Star to change the repo title to your username!
+* [roc-awesome](https://github.com/lukewilliamboswell/roc-awesome) - Awesome Roc.
 * [sentinel-awesome](https://github.com/sentinel-group/sentinel-awesome) - A curated list of awesome things (resource, sample, extensions) for Sentinel.
 * [staticsitegenerators](https://github.com/bevry/staticsitegenerators) - A comprehensive, partially automatically generated comparison of static site generators.
 * [tamil-nlp-catalog](https://github.com/narVidhai/tamil-nlp-catalog) - Awesome List of Tamil NLP & AI Resources.
@@ -8808,7 +8741,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [World-Simulator](https://github.com/ALEEEHU/World-Simulator) - \[IEEE TPAMI 2026] Simulating the Real World: Survey & Resources, which contains our survey "Simulating the Real World: A Unified Survey of Multimodal Generative Models" (IEEE TPAMI, 2026) and Awesome-Text2X-Resources. Watch this repository for the latest updates! 🔥.
 * [adversarial-attacks-and-defenses-for-windows-pe-malware-detection](https://github.com/ryderling/adversarial-attacks-and-defenses-for-windows-pe-malware-detection) - A curated resource list of adversarial attacks and defenses for Windows PE malware detection.
 * [awesome](https://github.com/awelist/awesome) - A collection of awesome lists that are about a variety of different topics.
-* [awesome](https://github.com/bagonyi/awesome) - List of awesome tools / books / pages that I find useful for (self) development.
 * [awesome](https://github.com/bnb-chain/awesome) - A curated list of awesome projects in BNB Chain ecosystem.
 * [awesome](https://github.com/ceramicnetwork/awesome) - A list of awesome projects built on Ceramic.
 * [awesome](https://github.com/cncolder/awesome) - A curated list of my GitHub shopping cart.
@@ -8876,6 +8808,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome-AI-for-Materials-Generation](https://github.com/ZhixunLEE/Awesome-AI-for-Materials-Generation) - \[arXiv 2025] Materials Generation in the Era of Artificial Intelligence: A Comprehensive Survey.
 * [awesome-ai-from-scratch](https://github.com/buddhi19/awesome-ai-from-scratch) - Let's learn AI from an engineering perspective! This guide takes you from the fundamentals to advanced concepts with resources for each step of your journey in AI.
 * [awesome-ai-marketing](https://github.com/xaramore/awesome-ai-marketing) - A curated list of awesome AI tools for marketing, including content creation, analytics, personalization, and more.
+* [awesome-ai-native-jobs](https://github.com/landedjobs/awesome-ai-native-jobs) - The map of the AI-native job market: every new role (AI Engineer, GTM Engineer, FDE, RAG), real salaries, skills, interview prep, and projects to land them. MIT.
 * [awesome-ai-news](https://github.com/taielab/awesome-ai-news) - 🚀 A curated list of awesome AI-powered news aggregation, RSS management, and content automation tools.
 * [awesome-ai-rust-rewrites](https://github.com/malisper/awesome-ai-rust-rewrites) - Awesome AI Rust rewrites.
 * [awesome-ai-saas](https://github.com/sarat9/awesome-ai-saas) - List of handy AI gpt tools and apps for every day life.
@@ -8955,6 +8888,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-autism-tech](https://github.com/hbcondo/awesome-autism-tech) - A curated list of awesome technologies related to Autism Spectrum Disorder (ASD).
 * [awesome-auto-alignment](https://github.com/icip-cas/awesome-auto-alignment) - Collection of papers for scalable automated alignment.
 * [awesome-automl](https://github.com/ChanChiChoi/awesome-automl) - Collecting related resources of automated machine learning here.
+* [awesome-AutoML](https://github.com/dragen1860/awesome-AutoML) - A curated list of AutoML papers/tutorials/slides etc.
 * [awesome-automotive-radar-slam](https://github.com/fengzealtos/awesome-automotive-radar-slam) - A curated list of automotive radar slam and odometry papers.
 * [awesome-autonomous-driving-security-resources](https://github.com/allenpandas/awesome-autonomous-driving-security-resources) - 🚗 A repository for documenting and exploring the world of autonomous driving safety, featuring a curated collection of research papers, reports, and resource.
 * [awesome-autoware](https://github.com/evshary/awesome-autoware) - A curated list of the awesome projects in Autoware!
@@ -9147,6 +9081,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-debugger](https://github.com/taowen/awesome-debugger) - Record & replay or time travel debugging.
 * [awesome-decentralized-communities](https://github.com/andorsk/awesome-decentralized-communities) - A list of decentralized communities/events NOT blockchain specific.
 * [Awesome-Decks](https://github.com/rafaecheve/Awesome-Decks) - Curated list of pitch deck slides.
+* [awesome-deep-computation](https://github.com/piyush3db/awesome-deep-computation) - A curated list of Deep Learning hardware, cycle/memory optimisation techniques.
 * [awesome-deep-learning](https://github.com/HI-AGI/awesome-deep-learning) - 深度学习资料.
 * [Awesome-Deep-Learning-of-Remote-Sensing](https://github.com/whut2962575697/Awesome-Deep-Learning-of-Remote-Sensing) - Awesome Deep Learning of Remote Sensing.
 * [awesome-deeplearning-study](https://github.com/taki0112/awesome-deeplearning-study) - Summary of DeepLearning (Korean and English are included).
@@ -9201,7 +9136,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-dpsg](https://github.com/mstoetzer/awesome-dpsg) - A curated collection of Free Software, web applications and useful tools for working within DPSG (Deutsche Pfadfinderschaft St. Georg). These resources support group leaders, board members and active members in organizing, communicating and shaping their scouting activities.
 * [awesome-dragonruby](https://github.com/awesome-dragonruby/awesome-dragonruby) - A collection of awesome DragonRuby example apps, libraries, tools, frameworks, software and resources.
 * [awesome-drone](https://github.com/Pana/awesome-drone) - A list of drone develop resource.
-* [awesome-drone-engineers](https://github.com/brandonhimpfen/awesome-drone-engineers) - A curated list of resources, tools, and communities for drone engineers.
+* [awesome-drone-engineers](https://github.com/awelist/awesome-drone-engineers) - A curated list of resources, tools, and communities for drone engineers.
 * [awesome-drummer](https://github.com/alexjj/awesome-drummer) - Resources and references related to Drummer web scripting environment software.
 * [awesome-drupal-ai](https://github.com/ajv009/awesome-drupal-ai) - A curated list of AI tools, skills, plugins, modules, and resources for Drupal development and site building.
 * [awesome-dsdev](https://github.com/asiekierka/awesome-dsdev) - Resources for homebrew NDS development.
@@ -9258,7 +9193,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-expat](https://github.com/marceloboeira/awesome-expat) - :earth\_americas: A curated list of resources for expats.
 * [awesome-f1](https://github.com/subinium/awesome-f1) - 🏎️ A curated collection of high-quality Formula 1 and motorsport resources — APIs, datasets, telemetry tools, visualization, sim racing, and learning materials.
 * [awesome-f5](https://github.com/f5devcentral/awesome-f5) - :sparkles: An awesome list of tools that will help you with your F5 products :sparkles:.
-* [awesome-face-generation](https://github.com/zhangzjn/awesome-face-generation) - Basic GAN frameworks and approaches for face swap, reenactment, and stylizing.
 * [awesome-faraday](https://github.com/lostisland/awesome-faraday) - A curated list of awesome middleware and adapters for Faraday.
 * [awesome-farm](https://github.com/farm-fe/awesome-farm) - A curated list of awesome things related to Farm.
 * [awesome-farming-tech](https://github.com/thefarmhub/awesome-farming-tech) - A collection of valuable resources for making your own IoT aquaponic monitoring system.
@@ -9359,6 +9293,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-gsr](https://github.com/mintisan/awesome-gsr) - A comprehensive collection of GSR-related resources, including libraries, datasets, tutorials, papers, and more, for researchers and developers in the Galvanic Skin Response field.
 * [awesome-gtm-engineering](https://github.com/eliasstravik/awesome-gtm-engineering) - A curated list of awesome resources for GTM Engineering.
 * [awesome-gui-agents](https://github.com/supernalintelligence/awesome-gui-agents) - Awesome list of GUI agents (browser and computer use).
+* [awesome-gui-world-model](https://github.com/gpengzhi/awesome-gui-world-model) - A curated list of papers and resources for GUI world models.
 * [awesome-guix](https://github.com/tieong/awesome-guix) - Awesome list for GNU Guix.
 * [awesome-gutenberg](https://github.com/dseidl/awesome-gutenberg) - 🎉 A curated list of awesome things related to Gutenberg.
 * [awesome-hackbright](https://github.com/atrnh/awesome-hackbright) - 👩🏼‍💻 A list of libraries, resources, tools, and more, curated by Hackbright Academy engineers.
@@ -9429,6 +9364,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-institutional-trading](https://github.com/LabinatorSolutions/awesome-institutional-trading) - The ultimate collection of institutional trading resources: order flow, market microstructure, options GEX, and algorithmic frameworks.
 * [awesome-interior-design](https://github.com/mrspartak/awesome-interior-design) - A curated collection of interior design resources for professionals and enthusiasts. Includes design principles, color palettes, space planning, furniture layouts, CAD tools, material libraries, and professional tips. Find hand-picked blogs, books, software, and free resources to create beautiful spaces.
 * [awesome-internettime](https://github.com/ERnsTL/awesome-internettime) - List of Awesome Swatch Internet Time Tools.
+* [awesome-internship](https://github.com/99x-incubator/awesome-internship) - Internship roadmap and curated list of resources.
 * [awesome-interview-questions-5000-jobs](https://github.com/hireabo/awesome-interview-questions-5000-jobs) - Ace Your Jobs with Confidence!
 * [awesome-intrinsic-image-video-decomposition](https://github.com/hedlen/awesome-intrinsic-image-video-decomposition) - A collection of intrinsic image/video decomposition based on traditional methods and deep learning methods.
 * [awesome-intuitive-physics-ai](https://github.com/jiafei1224/awesome-intuitive-physics-ai) - Reading list for research topics in intuitive physics for artificial cognition.
@@ -9437,7 +9373,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-investment](https://github.com/thomasmktong/awesome-investment) - A curated list of delightful investment services and resources.
 * [awesome-io\_uring](https://github.com/noteflakes/awesome-io_uring) - Awesome io\_uring.
 * [awesome-ionic](https://github.com/chrisbernal/awesome-ionic) - A curated list of Ionic Framework resources, components, libraries, and snippets.
-* [awesome-ios-presentation](https://github.com/minsOne/awesome-ios-presentation) - Curated list of iOS presentations.
 * [awesome-iOS-resource](https://github.com/Shanesun/awesome-iOS-resource) - :iphone: A curated list of awesome iOS resources, including conferences, books, blogs, articles, websites and documentations.
 * [awesome-ipfs-cn](https://github.com/kenwoodjw/awesome-ipfs-cn) - Awesome-ipfs中文版.
 * [Awesome-iPhoneBlog.de-List](https://github.com/confluencepoint/Awesome-iPhoneBlog.de-List) - Knowledgebase & Linksammlung der iPhoneblog.de-Slack-Community.
@@ -9466,6 +9401,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-jsx](https://github.com/composite/awesome-jsx) - ⚡ A curated list of awesome JSX ecosystem and resources.
 * [awesome-juggling](https://github.com/GiantZOC/awesome-juggling) - 🤹 This is an awesome list for juggling resources.
 * [awesome-jupyter-widgets](https://github.com/nicole-brewer/awesome-jupyter-widgets) - A curated list of awesome Jupyter widget packages and projects.
+* [awesome-k](https://github.com/mkmik/awesome-k) - K/q/kdb+ resources.
 * [awesome-kafka](https://github.com/conduktor/awesome-kafka) - A curated list of awesome Apache Kafka resources, tools, libraries, and applications.
 * [awesome-kafka](https://github.com/nayekabhishek1/awesome-kafka) - A curated list about Apache Kafka.
 * [awesome-kahoot](https://github.com/gcruchon/awesome-kahoot) - Liste de quiz Kahoot pour animer vos team meetings!
@@ -9480,7 +9416,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-kitsu](https://github.com/cgwire/awesome-kitsu) - List of open-source technologies related to the Kitsu collaboration platform.
 * [Awesome-Knowledge-Graph-Reasoning](https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning) - AKGR: Awesome Knowledge Graph Reasoning is a collection of knowledge graph reasoning works, including papers, codes and datasets.
 * [awesome-knowledge-graphs](https://github.com/frutik/awesome-knowledge-graphs) - Graph databases, Knowledge Graphs, SPARQ.
-* [awesome-knowledge-injection](https://github.com/ant-research/awesome-knowledge-injection) - A bilingual awesome list for VLM/MLLM knowledge injection research: benchmarks, papers, tools, resources, and ecosystem updates.
 * [awesome-korean-developer-groups](https://github.com/ragingwind/awesome-korean-developer-groups) - Korea Developers Groups.
 * [awesome-korean-products-hacking](https://github.com/kaist-hacking/awesome-korean-products-hacking) - A collection of links related to Korean products hacking.
 * [awesome-korean-techblog](https://github.com/maczniak/awesome-korean-techblog) - 한국어 기술 블로그 목록 (list of Korean tech blogs).
@@ -9891,7 +9826,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-robot-combat](https://github.com/IainIsCreative/awesome-robot-combat) - A list of resources, links, and tips for people who want to building fighting robots.
 * [awesome-robust-depth-estimation](https://github.com/hitcslj/awesome-robust-depth-estimation) - A curated list of awesome robust depth estimation papers.
 * [awesome-rocketpool](https://github.com/o4b-eth/awesome-rocketpool) - 🚀 A curated list of awesome Rocketpool resources.
-* [awesome-roku](https://github.com/slheavner/awesome-roku) - A place for all things Roku, Scenegraph, and Brightscript.
 * [awesome-rowlist](https://github.com/justinwoo/awesome-rowlist) - An attempt to catalog RowList/RowToList/row type content and memes.
 * [awesome-rse-fair](https://github.com/hifis-net/awesome-rse-fair) - An awesome list of FAIR resources for Research Software Engineers and Engineering (RSE).
 * [awesome-rseng](https://github.com/rseng/awesome-rseng) - A curated list of GitHub organizations that primarily serve open source or academic software projects.
@@ -9962,7 +9896,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-sml](https://github.com/i4ki/awesome-sml) - Useful things for Standard ML.
 * [awesome-snap](https://github.com/Code-WvS/awesome-snap) - Index of libraries and extensions for Snap!-BYOB.
 * [awesome-snowpack](https://github.com/rajasegar/awesome-snowpack) - Awesome list of Snowpack resources.
-* [awesome-social-media](https://github.com/brandonhimpfen/awesome-social-media) - A curated list of resources and tips to level up your social media game!
+* [awesome-social-media](https://github.com/awelist/awesome-social-media) - A curated list of resources and tips to level up your social media game!
 * [awesome-social-projects](https://github.com/Jciel/awesome-social-projects) - Lista de projetos Open Source com alguma finalidade de cunho social ou politico/social.
 * [awesome-soft](https://github.com/Himura2la/awesome-soft) - My humble attempts to collect all great pieces of software I use, recommend, or know about.
 * [awesome-software-analytics](https://github.com/feststelltaste/awesome-software-analytics) - Curated list of awesome resources and links about Software Analytics.
@@ -9987,7 +9921,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-spatial-data](https://github.com/bchapuis/awesome-spatial-data) - A list of awesome spatial datasets.
 * [awesome-speaker-embedding](https://github.com/ranchlai/awesome-speaker-embedding) - A curated list of speaker-embedding speaker-verification, speaker-identification resources.
 * [awesome-specification-driven-development](https://github.com/aabs/awesome-specification-driven-development) - An Awesome List of Specification Driven Development resources.
-* [Awesome-Speech-Generation](https://github.com/kuan2jiu99/Awesome-Speech-Generation) - Survey on speech generation work.
 * [awesome-speleo](https://github.com/semper-ad-fundum/awesome-speleo) - Awesome caving and speleology resources.
 * [awesome-spiffe-spire](https://github.com/elinesterov/awesome-spiffe-spire) - Curated list of SPIFFE and SPIRE resources.
 * [awesome-spiking-neural-networks](https://github.com/vvvityaaa/awesome-spiking-neural-networks) - A curated list of materials for Spiking Neural Networks, 3rd generation of artificial neural networks.
@@ -10027,6 +9960,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-swm-tools](https://github.com/aleqsio/awesome-swm-tools) - A list of all swmansion tools, products, libraries and offerings.
 * [awesome-synthesis](https://github.com/MikeMorenoDSP/awesome-synthesis) - A curated list of software for learning synthesis.
 * [awesome-synthux](https://github.com/synthux-academy/awesome-synthux) - A community driven, open, and awesome list of links to share anything of interest related to Synthux and the mission of learning, building and programming synthesizers.
+* [awesome-systemd](https://github.com/firasuke/awesome-systemd) - A curated list of awesome systemd-like projects.
 * [awesome-sytac-training](https://github.com/sytac/awesome-sytac-training) - A list of the best training you can attend.
 * [awesome-tabular-foundation-models](https://github.com/jxucoder/awesome-tabular-foundation-models) - A curated list of resources, papers, and code for Tabular Foundation Models (TFMs), also known as Large Tabular Models (LTMs).
 * [awesome-tadoku](https://github.com/t9md/awesome-tadoku) - Tadoku(多読)+α リソースリンク集と一口コメント.
@@ -10062,7 +9996,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-tk](https://github.com/mardukbp/awesome-tk) - A curated list of awesome Tk apps and resources for developers.
 * [awesome-tlaplus](https://github.com/kaelzhang81/awesome-tlaplus) - A curated list of TLA+ resources.
 * [awesome-toolkit](https://github.com/wtwang1998/awesome-toolkit) - A list of awesome toolkits for self-use.
-* [awesome-tools](https://github.com/tsunejui/awesome-tools) - A curated list of tools and libraries I found.
 * [awesome-tools-site](https://github.com/lecepin/awesome-tools-site) - 常用高频工具网站.
 * [awesome-tos](https://github.com/lubien/awesome-tos) - A curated list of useful Tree of Savior links.
 * [awesome-trackmania](https://github.com/EvoEsports/awesome-trackmania) - Curated list of all awesome TrackMania resources!
@@ -10071,7 +10004,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-triton-resources](https://github.com/doraemonzzz/awesome-triton-resources) - Awesome Triton Resources.
 * [awesome-trunk-based-dev](https://github.com/cgbystrom/awesome-trunk-based-dev) - A curated list of trunk based development resources.
 * [awesome-trust-registries](https://github.com/andorsk/awesome-trust-registries) - Curated list of trust regisry systems, vendors, and ecoystems.
-* [awesome-tsetlin-machine](https://github.com/cair/awesome-tsetlin-machine) - A curated list of Tsetlin Machine research.
 * [awesome-tsukuba](https://github.com/Make-IT-TSUKUBA/awesome-tsukuba) - 筑波大学に関連する便利なツール・サイト・スマホアプリなど.
 * [awesome-ttgo-vga](https://github.com/iandstanley/awesome-ttgo-vga) - List of TTGO-VGA stuff.
 * [awesome-tts-colab](https://github.com/troyanovsky/awesome-tts-colab) - Collection of awesome TTS and voice cloning models to run with Google Colab.
@@ -10157,7 +10089,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-webmcp](https://github.com/webmachinelearning/awesome-webmcp) - 🤖 A curated list of awesome things related to the WebMCP proposal.
 * [awesome-webmcp](https://github.com/yigitkonur/awesome-webmcp) - A curated list of WebMCP resources – the new web standard that lets websites expose structured tools for AI agents. Replace screen-scraping with reliable, schema-driven interaction. Includes specs, SDKs, demos, tutorials, and platform integrations for Chrome 146+. Learn how to make your site AI-agent ready.
 * [awesome-webrtc](https://github.com/ninjasort/awesome-webrtc) - A curated list of awesome WebRTC modules and resources.
-* [awesome-websites](https://github.com/merrier/awesome-websites) - List of awesome websites.
 * [Awesome-Websites](https://github.com/osintambition/Awesome-Websites) - A Collection of some awesome websites to make your life easier and saving time.
 * [awesome-whatthefar](https://github.com/WhatTheFar/awesome-whatthefar) - 😎 Curated list of awesome WhatTheFar.
 * [awesome-windows](https://github.com/quark-bar/awesome-windows) - A curated list of awesome applications, softwares, tools and shiny things for Windows.
@@ -10194,6 +10125,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome\_face\_forensics](https://github.com/LightningChan/awesome_face_forensics) - Resources for face forgery detection.
 * [awesome\_ImageAesthetics](https://github.com/miyamotty/awesome_ImageAesthetics) - A list of Image Aesthetics papers and resources.
 * [Awesome\_Information\_Extraction](https://github.com/wutong8023/Awesome_Information_Extraction) - Literature Survey of Information Extraction, especially Relation Extraction, Event Extraction, and Slot Filling.
+* [awesome\_lidar\_slam](https://github.com/slamlabapp/awesome_lidar_slam) - Curated resources for LiDAR-based SLAM: algorithms, datasets, tools, free learning materials, and leading research groups. Perfect for researchers, developers, and enthusiasts.
 * [awesome\_machine\_learning\_interview\_question](https://github.com/rohan-paul/awesome_machine_learning_interview_question) - WORLD'S MOST COMPREHENSIVE RESOURCE FOR MACHINE LEARNING INTERVIEW QUESTIONS.
 * [awesome\_moocs](https://github.com/thu-keg/awesome_moocs) - This is a repo listing some must-read papers on *AI-driven MOOCs* or *Intelligent Education* published in recent years, mainly contributed by the MOOC team members at Knowledge Engineering Group (\[KEG]\( of Tsinghua University.
 * [awesome\_npms](https://github.com/dongtong/awesome_npms) - 收集经常使用到的一些高质量的NPM包.
@@ -10349,6 +10281,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome](https://github.com/kirillsulim/awesome) - My awesome list.
 * [awesome](https://github.com/krisl/awesome) - Every so often, you see something awesome.
 * [awesome](https://github.com/lean-stack/awesome) - Small private awesome links list.
+* [awesome](https://github.com/leon1108/awesome) - Awesome projects.
 * [awesome](https://github.com/lexfrei/awesome) - A curated list of my pet projects — mostly Go, Kubernetes, and self-hosting.
 * [awesome](https://github.com/longshihui/awesome) - This project record and sort my GitHub star.
 * [Awesome](https://github.com/mhrstmnn/Awesome) - A list of awesome things.
@@ -10370,7 +10303,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [Awesome](https://github.com/Windfarer/Awesome) - Collection of awesome stuff.
 * [awesome](https://github.com/yuceltoluyag/awesome) - My awesome stars.
 * [Awesome](https://github.com/zYeoman/Awesome) - My Awesome list.
-* [awesome-0x4c-social-media-monetization-glossary](https://github.com/0x4c-quest/awesome-0x4c-social-media-monetization-glossary) - Important Social Media Monetization Glossary Terms.
 * [awesome-2d-gamedev](https://github.com/saschalucius/awesome-2d-gamedev) - Resources for 2D Game Development.
 * [awesome-3D-gaussian-splatting](https://github.com/XiaomingX/awesome-3D-gaussian-splatting) - Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
 * [awesome-3D-human](https://github.com/nxsEdson/awesome-3D-human) - A detailed survey on 3D human pose estimation.
@@ -10539,6 +10471,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-bookmarks](https://github.com/alexander-irbis/awesome-bookmarks) - Personal bookmarks.
 * [awesome-bookmarks](https://github.com/mpielvitori/awesome-bookmarks) - My awesome tech bookmarks.
 * [awesome-bookmarks](https://github.com/pexea12/awesome-bookmarks) - My personal bookmarks.
+* [awesome-books](https://github.com/berialcheng/awesome-books) - Curated collection of good books.
 * [awesome-books](https://github.com/huntzhan/awesome-books) - Keep tracking my book reading plan.
 * [awesome-books](https://github.com/lxjsword/awesome-books) - 📚 集合各类精品 IT 技术书籍，方便大家进行学习，也会推荐一些书，定期更新，长期维护！.
 * [awesome-bootstrap](https://github.com/blackout314/awesome-bootstrap) - A curated list of amazingly awesome Bootstrap add-ons, resources and shiny things.
@@ -10734,6 +10667,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-dev-study](https://github.com/fabiorbap/awesome-dev-study) - A repository with links that I use for development study.
 * [awesome-dev-tools](https://github.com/lucgagan/awesome-dev-tools) - A list of awesome dev tools.
 * [awesome-dev-tools](https://github.com/mearyansingh/awesome-dev-tools) - Awesome-dev-tools.
+* [awesome-dev-tools](https://github.com/sporto/awesome-dev-tools) - A collection of great tools for web development.
 * [awesome-devasc](https://github.com/a60814billy/awesome-devasc) - Resources for study DevNet Associate certification.
 * [awesome-developer](https://github.com/chyrain/awesome-developer) - 收集GitHub的各种awesome项目集锦.
 * [awesome-developer-marketing](https://github.com/dailydotdev/awesome-developer-marketing) - A curated list of awesome tools, platforms, and resources for marketing to software developers.
@@ -10749,6 +10683,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-devops-tools](https://github.com/tysoncung/awesome-devops-tools) - A comprehensive collection of DevOps tools for modern software development and operations.
 * [awesome-devteam](https://github.com/hunderboy/awesome-devteam) - 좋은 개발팀을 만드는데 도움이 되는 자료.
 * [awesome-dh-hse](https://github.com/nevmenandr/awesome-dh-hse) - Digital Humanities publications of HSE DH MA program 👨🏻‍🎓.
+* [awesome-digital-humanities](https://github.com/shamangeorge/awesome-digital-humanities) - A curated list of digital humanities resources.
 * [awesome-digital-manufacturing](https://github.com/growbotics-ai/awesome-digital-manufacturing) - A curated collection of high-quality, open-source digital manufacturing projects, tools, software, and resources. This repository highlights cutting-edge advancements that inspire and propel the digital manufacturing community forward.
 * [awesome-digital-nomads](https://github.com/the0day/awesome-digital-nomads) - A curated list of awesome resources for Digital Nomads.
 * [awesome-digital-sovereignty](https://github.com/cornelius/awesome-digital-sovereignty) - Curated list of resources about digital sovereignty.
@@ -10809,7 +10744,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-engineering-leadership](https://github.com/dmitryvinn/awesome-engineering-leadership) - List of Engineer Leadership Resources.
 * [awesome-engineering-management](https://github.com/briancorbinxyz/awesome-engineering-management) - Awesome resources for awesome engineering and product manager/owners: A collection of tools, articles, courses, and communities, and quotes.
 * [awesome-engineering-management](https://github.com/jamescarr/awesome-engineering-management) - A collection of awesome links on all topics related to engineering management.
-* [awesome-engineering-management](https://github.com/rudolfolah/awesome-engineering-management) - Engineering manager resources, a curated list of articles, books, frameworks, newsletters, podcasts, courses.
 * [awesome-eos](https://github.com/cryptopeng/awesome-eos) - Eos blockchain develop information.
 * [awesome-eos-security](https://github.com/hknio/awesome-eos-security) - A curated list of awesome EOS security tools and resources.
 * [awesome-EPiServer](https://github.com/b1thunt3r/awesome-EPiServer) - EPiServer related link collection.
@@ -10942,7 +10876,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-graphql](https://github.com/s4kibs4mi/awesome-graphql) - Awesome list of GraphQL & Relay.
 * [awesome-grumps](https://github.com/jonesnc/awesome-grumps) - A list of YouTube channels making Game Grumps-related content.
 * [awesome-gtnn](https://github.com/n-kats/awesome-gtnn) - Lists of awesome resources for geometric or topological neural network.
-* [awesome-gui-world-model](https://github.com/gpengzhi/awesome-gui-world-model) - A curated list of papers and resources for GUI world models.
 * [awesome-guidelines](https://github.com/eric-erki/awesome-guidelines) - List of awesome reverse engineering resources.
 * [awesome-hackathon](https://github.com/florianherrengt/awesome-hackathon) - A collection of awesome resources to build an MVP.
 * [awesome-hackchinese](https://github.com/jay-pee/awesome-hackchinese) - A curated list of awesome resources for hacking the Chinese language.
@@ -10988,7 +10921,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-image-matting](https://github.com/kshitijagrwl/awesome-image-matting) - A curated list of research and resources for image matting.
 * [awesome-images](https://github.com/ApoorvSaxena/awesome-images) - Collection of awesome things regarding image optimisations and utility.
 * [awesome-impact-evaluators](https://github.com/davidgasquez/awesome-impact-evaluators) - 💡 A curated list of resources for understanding and implementing Impact Evaluators.
-* [awesome-implicit-nerf](https://github.com/alvin528/awesome-implicit-nerf) - 很棒的NeRF和隐式表示项目.
 * [awesome-incident-response](https://github.com/eric-erki/awesome-incident-response) - A curated list of tools for incident response.
 * [awesome-indies](https://github.com/soasme/awesome-indies) - A curated list of awesome resources for indie hackers, solopreneurs, and bootstrappers building and growing their own ventures.
 * [awesome-ineat](https://github.com/ineat/awesome-ineat) - 👋 START HERE! A curated list of Ineat resources, integrations & projects.
@@ -10997,7 +10929,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-infra-for-ai](https://github.com/korchasa/awesome-infra-for-ai) - Awesome Infra for AI — infrastructure for serving, operating and governing AI models & agents (LLMOps/serving). Auto-compiled.
 * [awesome-inscriptions](https://github.com/TrustlessLabs/awesome-inscriptions) - A curated list of awesome things related to inscriptions in web3.
 * [awesome-inspiration](https://github.com/lancejpollard/awesome-inspiration) - These are all projects to gain inspiration from for implementation, in various programming languages.
-* [awesome-inspiration](https://github.com/ninjasort/awesome-inspiration) - Inspirational links for digital nomads.
 * [awesome-instant-pot](https://github.com/rkram5424/awesome-instant-pot) - Instant Pot recipes, accessories, resources, and more.
 * [awesome-institutional-hpc](https://github.com/frankier/awesome-institutional-hpc) - List of tools you can use to get the most from your institutional HPC resources.
 * [awesome-interview](https://github.com/Anonymity94/awesome-interview) - Awesome-interview.
@@ -11160,7 +11091,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-machine-master](https://github.com/webexfavorhero/awesome-machine-master) - Python exam.
 * [awesome-macOS](https://github.com/fgrmt/awesome-macOS) - My personal list of macOS apps and tools.
 * [awesome-macos](https://github.com/paikwiki/awesome-macos) - My app list for macOS.
-* [awesome-macos-command-line](https://github.com/iamdanre/awesome-macos-command-line) - macOS-CLI.
 * [awesome-made-by-indonesian](https://github.com/fdciabdul/awesome-made-by-indonesian) - A list of project that is made by Indonesian.
 * [awesome-magento](https://github.com/biotech/awesome-magento) - Curated list of awesome Magento Extensions, Resources and other Highlights.
 * [awesome-mamba](https://github.com/AI-in-Transportation-Lab/awesome-mamba) - A carefully curated collection of high-quality libraries, projects, tutorials, research papers, and other essential resources focused on Structured State Space Models (SSMs), with a special emphasis on S4, Mamba, and their variants.
@@ -11522,6 +11452,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-servicenow](https://github.com/stevezero/awesome-servicenow) - Curated list of resources for learning, using, and developing on the Now Platform.
 * [awesome-services-tools](https://github.com/nirnejak/awesome-services-tools) - A collection of awesome services that help with development, design, and deployment.
 * [awesome-shadows-of-brimstone](https://github.com/akavel/awesome-shadows-of-brimstone) - A curated list of links to useful & interesting content for the Shadows of Brimstone board game series.
+* [awesome-shai-hulud](https://github.com/srylax/awesome-shai-hulud) - Shai-Hulud Repository.
 * [Awesome-Shape-Correspondence](https://github.com/yzy1996/Awesome-Shape-Correspondence) - A collection of resources on Shape Correspondences and some of my reading notes.
 * [awesome-sharepoint-framework](https://github.com/apsolut-resources/awesome-sharepoint-framework) - Useful resources for creating apps with the SharePoint Framework.
 * [awesome-shortcuts](https://github.com/irtaza9/awesome-shortcuts) - Less clicking, more creating. Navigate to your favorite actions on the websites you love with just one click.
@@ -11540,6 +11471,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-skills](https://github.com/peiking88/awesome-skills) - Collect all popular skills in one go.
 * [awesome-slack-apps-for-developers](https://github.com/axolo-co/awesome-slack-apps-for-developers) - A curated list of awesome, Slack apps.
 * [awesome-small-dev-shops](https://github.com/gilbertginsberg/awesome-small-dev-shops) - 😎 A curated list of awesome small dev shops (<= 30 employees).
+* [awesome-small-llms](https://github.com/andy1314chen/awesome-small-llms) - Latest Tiny Large Language Models.
 * [awesome-small-web-stuff](https://github.com/lowtze/awesome-small-web-stuff) - A list of websites and services that are fast, light, and responsive.
 * [awesome-smart-card](https://github.com/rust-card/awesome-smart-card) - Awesome resources to learn smart card technology.
 * [awesome-smbx](https://github.com/GabrielKiesshau/awesome-smbx) - A list of awesome smbx content.
@@ -11553,11 +11485,13 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-software-career-guide](https://github.com/linnykoleh/awesome-software-career-guide) - The most important advices, cheat-codes, tools, books, videos, and articles that can help you to grow as a Software Engineer.
 * [awesome-software-development-resources](https://github.com/diegorv/awesome-software-development-resources) - A curated list of awesome things related to Software Development ♥.
 * [awesome-software-engineer-newsletters](https://github.com/nestornotes/awesome-software-engineer-newsletters) - A curated list of the best newsletters, podcasts, and YouTube channels for software engineers to stay current without burning out.
+* [awesome-software-performance](https://github.com/shybyte/awesome-software-performance) - Awesome Software Performance.
 * [awesome-software-quality](https://github.com/eric-erki/awesome-software-quality) - List of free software testing and verification resources.
 * [awesome-softwares](https://github.com/Tripse/awesome-softwares) - Awesome softwares！常用的软件推荐，好用的软件推荐，实用的软件推荐.
 * [awesome-solana](https://github.com/xiaomingx/awesome-solana) - A curated list of awesome frameworks, libraries and software for the solana programming language.
 * [awesome-solana-development-resources](https://github.com/dharniel45/awesome-solana-development-resources) - This is a curated list of amazing resources to kickstart your Solana development Journey.
 * [awesome-sole](https://github.com/giopaglia/awesome-sole) - Awesome list for a thesis at @aclai-lab -- --.
+* [awesome-sole-creator](https://github.com/dembrandt/awesome-sole-creator) - Tools for Design, frontend, branding & marketing. Mac + CLI. Mostly free.
 * [awesome-solidfire](https://github.com/scaleoutsean/awesome-solidfire) - Awesome SolidFire: An Unofficial Collection of NetApp SolidFire Resources.
 * [awesome-solidity](https://github.com/awesome-solidity/awesome-solidity) - Awesome Solidity.
 * [awesome-solidity](https://github.com/xiaomingx/awesome-solidity) - ⟠ A curated list of awesome Solidity resources, libraries, tools and more.
@@ -11610,7 +11544,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-sysml](https://github.com/mycr0ft/awesome-sysml) - A curated list of SysML v2 language tools, implementations, samples, syntax highlighters, editors, commercial tools, and containerized applications.
 * [awesome-system-design](https://github.com/joseteodoro/awesome-system-design) - System design links to improve tech skills.
 * [awesome-system-one](https://github.com/andyrewlee/awesome-system-one) - A list of System One models (also called decision models): Jev, the first, plus open and hosted alternatives, agents, tools, SDKs and benchmarks.
-* [awesome-taiwan-foods](https://github.com/goodjack/awesome-taiwan-foods) - Awesome Taiwan Foods 台灣獲獎食品.
 * [awesome-taiwanese-products-in-seattle](https://github.com/johnlinp/awesome-taiwanese-products-in-seattle) - An awesome list of Taiwanese products that can be found in Seattle supermarkets.
 * [awesome-talks](https://github.com/oscarotero/awesome-talks) - Collection of design talks in galician and spanish.
 * [awesome-taproot](https://github.com/chainx-org/awesome-taproot) - Taproot is Bitcoin's most anticipated upgrade since Segregated Witness (SegWit) in 2017.
@@ -11680,6 +11613,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-unity](https://github.com/eric-erki/awesome-unity) - A curated list of awesome Unity assets, resources, and more.
 * [awesome-unity3d-study](https://github.com/raystudio9236/awesome-unity3d-study) - Unity3d 资料汇总.
 * [awesome-urban-environment-cis](https://github.com/FiliusSit/awesome-urban-environment-cis) - Подборка ресурсов по теме городов, жилья, строительства, урбанизма и комфортного проживания в России и СНГ.
+* [awesome-url-shrinkers](https://github.com/drovosek01/awesome-url-shrinkers) - List and comparison of services for shrink or short URLs.
 * [awesome-uruguay-open-source](https://github.com/carlosplanchon/awesome-uruguay-open-source) - 🇺🇾 Awesome open-source projects, communities, datasets, and developer resources connected to Uruguay.
 * [awesome-useful-link](https://github.com/LeoHeo/awesome-useful-link) - Useful link(Overall).
 * [awesome-userland](https://github.com/lassik/awesome-userland) - Links pertaining to userland tools.
@@ -11739,7 +11673,7 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome-web-audio](https://github.com/mikkergimenez/awesome-web-audio) - A curated collection of web-based audio production tools.
 * [awesome-web-design](https://github.com/eric-erki/awesome-web-design) - A curated list of awesome resources for digital designers.
 * [awesome-web-design](https://github.com/gnas256/awesome-web-design) - Credit: Nicole Saidy.
-* [awesome-web-dev](https://github.com/sajmoni/awesome-web-dev) - A list of awesome tools, libraries and apps for web developers.
+* [awesome-web-designs](https://github.com/mratanusarkar/awesome-web-designs) - A curated collection of web designs and websites with stunning UI/UX which are beautiful, artistic and inspiring for designers and developers.
 * [awesome-web-developer](https://github.com/ivqonsanada/awesome-web-developer) - My Web Developer Awesome List.
 * [awesome-web-developer-up-to-date](https://github.com/zedix/awesome-web-developer-up-to-date) - Awesome resources to keep yourself up to date as a (front) web developer.
 * [awesome-web-frontend](https://github.com/Mike-bel/awesome-web-frontend) - This is a better way to collect some web repositories on GitHub for a web developer.
@@ -11805,7 +11739,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [awesome\_godot](https://github.com/antzgames/awesome_godot) - A curated list of awesome Godot stuff.
 * [awesome\_hacking](https://github.com/theripperjhon/awesome_hacking) - Compendio de herramientas hacking.
 * [awesome\_iot](https://github.com/Anyz01/awesome_iot) - Awesome IoT. A collaborative list of great resources about IoT Framework, Library, OS, Platform.
-* [awesome\_lidar\_slam](https://github.com/slamlabapp/awesome_lidar_slam) - Curated resources for LiDAR-based SLAM: algorithms, datasets, tools, free learning materials, and leading research groups. Perfect for researchers, developers, and enthusiasts.
 * [awesome\_links](https://github.com/favstats/awesome_links) - A curated list of Useful Links.
 * [awesome\_list\_ai\_bot\_programming](https://github.com/tehruhn/awesome_list_ai_bot_programming) - Awesome curated list of everything to do with AI powered bot programming.
 * [awesome\_mit\_open\_source](https://github.com/yingshaoxo/awesome_mit_open_source) - A list that contains some MIT licensed open source project.
@@ -11925,7 +11858,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [personal-collection-about-awesome-blogs-articles](https://github.com/VanZhang-CN-SZ-SN9037/personal-collection-about-awesome-blogs-articles) - Here is my personal collection about some awesome-blogs and good-articles.
 * [personal-wiki](https://github.com/davd-gzl/personal-wiki) - Many cool links and topics about stuff I'm learning.
 * [phonetics](https://github.com/awesome-german/phonetics) - IPA-based German pronunciation guides.
-* [podcasts](https://github.com/awesome-german/podcasts) - Curated list of the best podcasts to learn, practice, and enjoy German through real conversation and culture.
 * [pragmatics](https://github.com/awesome-german/pragmatics) - Resources for German pragmatics, covering contextual language use, politeness strategies, and discourse analysis.
 * [privacidad-asombrosa-spanish](https://github.com/Ar0d3x/privacidad-asombrosa-spanish) - Herramientas básicas para la privacidad: gestores de contraseñas, autentificación de factores, PGP, navegadores, etc.
 * [programas-basicos-windows](https://github.com/pwqw/programas-basicos-windows) - Lista de programas básicos para Windows.
@@ -11954,7 +11886,6 @@ Last generated: 2026-12-01, 9458 lists.
 * [TiagoDanin-Packages](https://github.com/TiagoDanin/TiagoDanin-Packages) - README with my npm packages.
 * [toolbox](https://github.com/nicolas-heinig/toolbox) - My toolbox 🧰 A list of tools I use on the job.
 * [TYPO3-knowledge-resources](https://github.com/nextmotion/TYPO3-knowledge-resources) - Awesome list of TYPO3 knowledge resources.
-* [ultimate-awesome](https://github.com/mysticzone/ultimate-awesome) - 一段时间内可能有用或在用的资源，仅供查询.
 * [vaulti](https://github.com/itsmmunoz/vaulti) - Curated collection of tools, resources, and utilities.
 * [Visual-awesome](https://github.com/zhu18/Visual-awesome) - 可视化效果收集.
 * [vocabulary](https://github.com/awesome-german/vocabulary) - Curated resources and tools to expand German vocabulary by topic, frequency, and context.
@@ -11970,9 +11901,8 @@ Last generated: 2026-12-01, 9458 lists.
 * [xn----uwf2a0bgvg4cev0cxda1dd7k1erf](https://github.com/mczrtoy/xn----uwf2a0bgvg4cev0cxda1dd7k1erf) - รับนวดภูเก็ต รับนวดในเมืองภูเก็ต.
 * [YA-awesome](https://github.com/chengcyber/YA-awesome) - Yet Another Awesome List 🤓.
 * [YAACL](https://github.com/waelouf/YAACL) - YAACL (Yet Another Awesome Clone List).
-* [youtube](https://github.com/awesome-german/youtube) - Best YouTube channels for learning German through engaging video content, lessons, and real-life dialogues.
 * [ZF-awesome-apps](https://github.com/exakat/ZF-awesome-apps) - Curated list of applications using Zend Framework 3 and 2.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
